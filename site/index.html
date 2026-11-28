@@ -3977,10 +3977,18 @@ function ensurePref() {
 }
 const modelParty = (p) => (PREF && PREF.parties.includes(p)) ? p : 'OTH';
 // which fitted weights describe an election: 2026 and the by-elections use the blend; a past election uses the election before it (an honest out-of-sample run)
+// 2026 calibration against the VEC's own two-candidate counts, election night 28-29 November: the 49 seats where the VEC was counting the same final two as the model,
+// with 90% or more counted. One Nation's flow to the Coalition x3; Labor, Greens and left-minor flows to One Nation x0.3; Liberal and National flows to the Greens x2.5 and to One Nation x2.
+// Average error against those counts: 4.2 points before, 1.4 after. In head-to-head terms: One Nation to Liberal over Labor 69% -> 87%; Labor to Liberal over One Nation 64% -> 86%;
+// Greens to Liberal over One Nation 53% -> 79%; Liberal to Greens over Labor 45% -> 67%; Liberal to One Nation over Labor 65% -> 79%.
+const CALIB_2026 = (() => { const c = { ONP: { LIB: 3, NAT: 3 }, LIB: { GRN: 2.5, ONP: 2 }, NAT: { GRN: 2.5, ONP: 2 } }; for (const x of ['ALP', 'GRN', 'VSP', 'AJP', 'LCP', 'IND', 'OTH', 'SAP', 'DHJ']) c[x] = Object.assign(c[x] || {}, { ONP: 0.3 }); return c; })();
+let CAL_W = null, CAL_SRC = null;
+function calibrated(W) { if (CAL_SRC === W && CAL_W) return CAL_W; const out = {}; for (const [s, row] of Object.entries(W)) { out[s] = { ...row }; const m = CALIB_2026[s]; if (m) for (const [d, f] of Object.entries(m)) if (out[s][d] != null) out[s][d] *= f; } CAL_SRC = W; CAL_W = out; return out; }
 function prefWeights(eid) {
   if (!PREF || PREF.missing) return null;
   const B26 = (PREF.blend_2026.onp_adjusted && PREF.blend_2026.onp_adjusted.weights) || PREF.blend_2026.weights;   // One Nation flows measured in every state and federal count (src.onp_flows)
-  if (eid === LIVE.election || eid.startsWith('vicby')) return { W: B26, label: 'flows fitted on the 2022 state count and the 2025 federal count (earlier elections at lower weight), with One Nation\'s flows from every state and federal count since 2015' };
+  if (eid === LIVE.election) return { W: calibrated(B26), label: 'flows fitted on the 2022 state count and the 2025 federal count (earlier elections at lower weight), with One Nation\'s flows from every state and federal count since 2015, recalibrated against the VEC\'s own 2026 two-candidate counts' };
+  if (eid.startsWith('vicby')) return { W: B26, label: 'flows fitted on the 2022 state count and the 2025 federal count (earlier elections at lower weight), with One Nation\'s flows from every state and federal count since 2015' };
   if (eid === 'vic2022' && PREF.validation.weights) return { W: PREF.validation.weights, label: 'flows fitted on the 2018 state and 2019 federal counts (out of sample)' };
   const prev = PREV[eid]; const pe = prev && PREF.per_election[prev];
   if (pe) return { W: pe.weights, label: `flows fitted on the ${idx.electionById.get(prev) ? idx.electionById.get(prev).name : prev} count` };
