@@ -760,6 +760,19 @@ table.data td { padding: 7px 8px; border-bottom-color: var(--surface-2); }
 .lcqt { font-size: 12px; color: var(--fg-3); margin-top: 3px; white-space: nowrap; }
 .v2 .callout.touch { margin-top: 18px; background: var(--lime-tint); }
 .touchbox { background: var(--lime-tint, #F0F7E1); border: 0; }
+.data th.wcol, .data td.wcol { width: 34px; padding-left: 6px; padding-right: 0; text-align: center; }
+.watch-btn { position: relative; }
+.watch-btn:not(.big)[data-tip]:hover::after, .watch-btn:not(.big)[data-tip]:focus-visible::after { content: attr(data-tip); position: absolute; left: -4px; bottom: calc(100% + 6px); background: var(--fg, #1B2B4B); color: var(--bg, #fff); font-size: 12px; font-weight: 600; line-height: 1; padding: 6px 9px; border-radius: 6px; white-space: nowrap; z-index: 5; pointer-events: none; }
+.watch-btn { border: 0; background: none; padding: 2px; margin-right: 0; cursor: pointer; vertical-align: middle; border-radius: 50%; line-height: 0; display: inline-flex; align-items: center; gap: 6px; }
+.watch-btn img { filter: grayscale(1); opacity: .32; transition: opacity .15s, filter .15s, transform .15s; }
+.watch-btn:hover img { opacity: .65; }
+.watch-btn.on img { filter: none; opacity: 1; }
+.watch-btn.on:hover img { transform: scale(1.08); }
+.watch-btn:focus-visible { outline: 2px solid var(--accent, #3E7A75); outline-offset: 2px; }
+.watch-btn.big { margin: 0 0 0 14px; padding: 4px 12px 4px 6px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface, #fff); line-height: 1; vertical-align: middle; }
+.watch-btn.big .wl { font-family: var(--font-body, inherit); font-size: 14px; font-weight: 600; color: var(--fg-2); letter-spacing: 0; }
+.watch-btn.big.on { border-color: var(--accent, #3E7A75); }
+.watch-btn.big.on .wl { color: var(--fg); }
 </style>
 
 </head>
@@ -951,7 +964,7 @@ table.data td { padding: 7px 8px; border-bottom-color: var(--surface-2); }
         <div class="tip" id="strip-tip" hidden></div><p class="hint" id="strip-note" style="margin-top:8px"></p></div>
       <div class="panel"><h3>Seat by seat</h3>
         <div class="row" style="margin-bottom:8px">
-          <div class="field" style="flex:0 1 180px"><label for="dash-status">Show</label><select id="dash-status"><option value="all">All seats</option><option value="changing">Changing hands</option><option value="doubt">In doubt or leaning</option><option value="called">Called or declared</option><option value="pending">Not yet called</option></select></div>
+          <div class="field" style="flex:0 1 180px"><label for="dash-status">Show</label><select id="dash-status"><option value="all">All seats</option><option value="changing">Changing hands</option><option value="doubt">In doubt or leaning</option><option value="called">Called or declared</option><option value="pending">Not yet called</option><option value="watching">Seats I'm watching (0)</option></select></div>
           <div class="field" style="flex:0 1 150px"><label for="dash-party">Winner / leader</label><select id="dash-party"><option value="all">Any party</option><option value="ALP">Labor</option><option value="COAL">Coalition</option><option value="GRN">Greens</option><option value="ONP">One Nation</option><option value="VSP">Socialists</option><option value="IND">Independents</option><option value="OTH">Others</option></select></div>
           <div class="field" style="flex:0 1 150px"><label for="dash-held">Held by</label><select id="dash-held"><option value="all">Any party</option><option value="ALP">Labor</option><option value="COAL">Coalition</option><option value="GRN">Greens</option><option value="ONP">One Nation</option><option value="VSP">Socialists</option><option value="IND">Independents</option><option value="OTH">Others</option></select></div>
           <div class="field" style="flex:0 1 190px"><label for="dash-sort">Sort by</label><select id="dash-sort"><option value="margin">Margin, closest first</option><option value="updated">Most recently updated</option><option value="swing">2CP swing</option><option value="name">Seat name</option><option value="status">Status</option></select></div>
@@ -1966,6 +1979,14 @@ const HELD_CODE = { Labor: 'ALP', Liberal: 'COAL', National: 'COAL', Nationals: 
 const STATUS_LABEL = { declared: 'Declared', called: 'Called', leaning: 'Leaning', doubt: 'In doubt', counting: 'Counting', nocount: 'No count yet' };
 const STATUS_RANK = { doubt: 0, leaning: 1, counting: 2, called: 3, declared: 4, nocount: 5 };
 const dash = { status: 'all', party: 'all', held: 'all', sort: 'margin', q: '', strip: 'primary' };
+// Seats you're watching: kept in this browser only (localStorage), toggled with the little Atlas globe beside a seat's name
+const WATCH_KEY = 'atlas.watch';
+const WATCH = (() => { try { return new Set(JSON.parse(localStorage.getItem(WATCH_KEY) || '[]')); } catch (e) { return new Set(); } })();
+function setWatchBtn(b, cid) { const on = WATCH.has(cid), nm = b.dataset.name || 'this seat'; b.classList.toggle('on', on); b.dataset.tip = on ? 'Watching · tap to stop' : 'Watch this seat'; b.setAttribute('aria-pressed', on ? 'true' : 'false'); b.title = on ? `Watching ${nm}: click to stop` : `Watch ${nm}`; b.setAttribute('aria-label', b.title); const l = b.querySelector('.wl'); if (l) l.textContent = on ? 'Watching' : 'Watch this seat'; }
+function toggleWatch(cid) { if (WATCH.has(cid)) WATCH.delete(cid); else WATCH.add(cid); try { localStorage.setItem(WATCH_KEY, JSON.stringify([...WATCH])); } catch (e) {}
+  document.querySelectorAll('.watch-btn').forEach(b => { if (b.dataset.cid === cid) setWatchBtn(b, cid); }); updateWatchOpt(); if (dash.status === 'watching' && typeof renderDashTable === 'function') renderDashTable(); }
+function watchBtn(cid, name, big) { const b = h('button', { class: 'watch-btn' + (big ? ' big' : ''), type: 'button', 'data-cid': cid, 'data-name': name || '', onclick: (ev) => { ev.stopPropagation(); ev.preventDefault(); toggleWatch(cid); } }, h('img', { src: 'mark.png', alt: '', width: big ? 26 : 20, height: big ? 25 : 19 }), big ? h('span', { class: 'wl' }, '') : ''); setWatchBtn(b, cid); return b; }
+function updateWatchOpt() { const o = document.querySelector('#dash-status option[value="watching"]'); if (o) o.textContent = `Seats I'm watching (${WATCH.size})`; }
 const activeView = () => { const v = document.querySelector('.view.active'); return v ? v.id.slice(5) : ''; };
 // one seat's standing: who holds it going in, who has it now (or leads), how sure, and by how much
 function seatStatus(eid, cid) {
@@ -2513,7 +2534,7 @@ function renderDashTableLive(list, rows, eid) {
   const KEY = dash.sort === 'swing' ? { head: '2CP swing', tip: 'swing to the leader\'s party in the two-candidate vote, against 2022', cell: (r) => r.swing != null ? h('span', { title: `to ${PARTY_NAME[r.wparty] || ''}` }, pts(r.swing) + '%', h('small', { class: 'hint', style: 'display:block;font-weight:400;font-size:11px' }, `to ${PARTY_SHORT[r.wparty] || ''}`)) : '–' }
     : dash.sort === 'updated' ? { head: 'Updated', tip: 'when the VEC figures for this seat last changed', cell: (r) => r.updated ? fmtTime(r.updated) : '–' }
     : { head: 'Margin', tip: 'the leader\'s two-candidate share above 50%; before a seat reports, the grey figure is the margin at the last contest there', cell: marginCell };
-  const t = h('table', { class: 'data' }, h('thead', {}, h('tr', {}, h('th', {}, 'Seat'), h('th', { title: 'the Atlas projection\'s two-candidate split (the VEC\'s own pair until the model has loaded, and the declared result once published)' }, 'Two-candidate'), h('th', { title: KEY.tip, style: 'text-align:center' }, KEY.head), h('th', {}, 'Result'), h('th', {}, 'Counted'))));
+  const t = h('table', { class: 'data' }, h('thead', {}, h('tr', {}, h('th', { class: 'wcol', title: 'Tap a globe to watch that seat, then pick Seats I\'m watching under Show' }, h('img', { src: 'mark.png', alt: 'Watch', width: 18, height: 17, style: 'vertical-align:middle;opacity:.8' })), h('th', {}, 'Seat'), h('th', { title: 'the Atlas projection\'s two-candidate split (the VEC\'s own pair until the model has loaded, and the declared result once published)' }, 'Two-candidate'), h('th', { title: KEY.tip, style: 'text-align:center' }, KEY.head), h('th', {}, 'Result'), h('th', {}, 'Counted'))));
   const tb = h('tbody'); t.append(tb);
   for (const r of list) {
     const w = r.winner, wp = r.wparty, o = tcpOther(r);
@@ -2524,7 +2545,7 @@ function renderDashTableLive(list, rows, eid) {
     const g = countProgress(r.cid);
     const inPct = r.countedShare != null && r.basis === 'projection' ? `${Math.round(100 * r.countedShare)}% in` : (g && g.pctEnrol != null ? `${g.pctEnrol}% of enrolment` : '–');
     const tr = h('tr', { class: 'clickable' + (isFresh(eid, null, r.cid) ? ' fresh' : ''), title: 'Click for the primary vote and the count in detail', onclick: (ev) => { const btn = ev.currentTarget.querySelector('.more-btn'); if (btn) btn.click(); } },
-      h('td', {}, h('div', { class: 'seatcell' }, h('strong', {}, r.name), h('button', { class: 'map-btn', title: `Show ${r.name} on the map`, onclick: goMap }, 'Map →')), h('div', { class: 'seatprev' }, prev + prevM)),
+      h('td', { class: 'wcol' }, watchBtn(r.cid, r.name)), h('td', {}, h('div', { class: 'seatcell' }, h('strong', {}, r.name), h('button', { class: 'map-btn', title: `Show ${r.name} on the map`, onclick: goMap }, 'Map →')), h('div', { class: 'seatprev' }, prev + prevM)),
       h('td', {}, r.share != null ? h('div', { class: 'tcp2' }, tcpBar(r, eid), h('div', { class: 'nm' }, h('b', {}, `${w && w.cand ? candName(w.cand) : PARTY_NAME[wp] || ''} ${pct(r.share)}`), o ? ` v ${o.cand ? candName(o.cand) : PARTY_NAME[o.party] || ''} ${pct(1 - r.share)}` : ''),
         r.robust ? h('div', { class: 'hint', style: 'font-size:12px;margin-top:2px', title: r.robust }, `⚑ Final two not settled: ${w && w.cand ? candName(w.cand) : 'the leader'} wins either way`) : r.pairRisk || (r.disagree && r.disagree.some(x => /final two/.test(x))) ? h('div', { class: 'hint', style: 'font-size:12px;margin-top:2px', title: r.pairRisk || r.disagree.join('; ') }, '⚑ Final two not settled') : '') : h('span', { class: 'hint' }, '–')),
       h('td', { style: 'text-align:center;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap' }, KEY.cell(r)),
@@ -2561,9 +2582,9 @@ function renderDashTableLive(list, rows, eid) {
     if (r.disagree) facts.append(h('div', {}, h('b', {}, 'Not called: '), r.disagree.join('; ')));
     if (r.robust) facts.append(h('div', {}, h('b', {}, 'Called: '), r.robust));
     facts.append(h('div', {}, h('b', {}, 'Status: '), STATUS_LABEL[r.status] + (r.updated ? ` · updated ${fmtTime(r.updated)}` : '')));
-    tb.append(h('tr', { class: 'detail-row', hidden: true }, h('td', { colspan: 5 }, h('div', { class: 'seatmore' }, fpBox, facts))));
+    tb.append(h('tr', { class: 'detail-row', hidden: true }, h('td', { colspan: 6 }, h('div', { class: 'seatmore' }, fpBox, facts))));
   }
-  el('dash-table').innerHTML = ''; el('dash-table').append(list.length ? t : h('div', { class: 'empty' }, 'No seats match.'));
+  el('dash-table').innerHTML = ''; el('dash-table').append(list.length ? t : h('div', { class: 'empty' }, dash.status === 'watching' ? 'You\'re not watching any seats yet. Tap the little globe beside a seat\'s name to add it.' : 'No seats match.'));
   el('dash-note').textContent = `${list.length} of ${rows.length} seats. Two-candidate: the Atlas projection's split between the final two. The pill: solid once a seat is called or declared, tinted while projected or leaning, dashed while in doubt. ${KEY.head === 'Margin' ? 'Margin: the leader\'s two-candidate share above 50' : KEY.head === 'Updated' ? 'Updated: when the seat\'s figures last changed' : '2CP swing: to the leader\'s party, against 2022'}; pick another sort to see a different figure in that column. Click a seat for every candidate's primary vote, the swing and the count in detail; Map → opens it on the map.`;
 }
 function renderDashTable(rows, eid) {
@@ -2574,6 +2595,7 @@ function renderDashTable(rows, eid) {
     if (dash.status === 'doubt' && !(r.status === 'doubt' || r.status === 'leaning')) return false;
     if (dash.status === 'called' && !r.sure) return false;
     if (dash.status === 'pending' && r.sure) return false;
+    if (dash.status === 'watching' && !WATCH.has(r.cid)) return false;
     if (dash.party !== 'all' && r.wparty !== dash.party) return false;
     if (dash.held !== 'all' && r.held !== dash.held) return false;
     if (q) { const cands = D.candidates.filter(x => x.election_id === eid && x.contest_id === r.cid).map(x => `${x.given_name} ${x.surname}`).join(' '); if (!(r.name + ' ' + cands + ' ' + (r.heldLabel || '')).toLowerCase().includes(q)) return false; }
@@ -2581,14 +2603,14 @@ function renderDashTable(rows, eid) {
   const m = (r) => r.margin != null ? Math.abs(r.margin) : r.lastMargin != null ? Math.abs(r.lastMargin) : 9;
   list.sort((a, b) => dash.sort === 'name' ? a.name.localeCompare(b.name) : dash.sort === 'updated' ? String(b.updated || '').localeCompare(String(a.updated || '')) || m(a) - m(b) : dash.sort === 'swing' ? (b.swing ?? -9) - (a.swing ?? -9) : dash.sort === 'status' ? STATUS_RANK[a.status] - STATUS_RANK[b.status] || m(a) - m(b) : m(a) - m(b));
   if (live) return renderDashTableLive(list, rows, eid);
-  const t = h('table', { class: 'data' }, h('thead', {}, h('tr', {}, h('th', {}, 'Seat'), h('th', {}, 'Held by'), h('th', {}, live ? 'Leading / elected' : 'Elected'), h('th', { class: 'num', title: live ? 'the Atlas projection\'s two-candidate share for the leader (the VEC\'s own pair until the model has loaded, and the declared result once published)' : '' }, live ? 'Projected 2CP' : '2CP'), h('th', { class: 'num' }, 'Margin'), h('th', { class: 'num', title: live ? 'swing in the projected two-candidate share against 2022' : '' }, '2CP swing'), live ? h('th', { title: 'the VEC\'s indicative two-candidate count between its nominated pair (projected from matched booths until complete); ≠ when its leader differs from the projection' }, 'VEC 2CP') : '', h('th', {}, 'Primary leader'), h('th', {}, live ? 'Counted' : 'Formal'), h('th', {}, 'Status'), live ? h('th', {}, 'Updated') : '')));
+  const t = h('table', { class: 'data' }, h('thead', {}, h('tr', {}, h('th', { class: 'wcol', title: 'Tap a globe to watch that seat, then pick Seats I\'m watching under Show' }, h('img', { src: 'mark.png', alt: 'Watch', width: 18, height: 17, style: 'vertical-align:middle;opacity:.8' })), h('th', {}, 'Seat'), h('th', {}, 'Held by'), h('th', {}, live ? 'Leading / elected' : 'Elected'), h('th', { class: 'num', title: live ? 'the Atlas projection\'s two-candidate share for the leader (the VEC\'s own pair until the model has loaded, and the declared result once published)' : '' }, live ? 'Projected 2CP' : '2CP'), h('th', { class: 'num' }, 'Margin'), h('th', { class: 'num', title: live ? 'swing in the projected two-candidate share against 2022' : '' }, '2CP swing'), live ? h('th', { title: 'the VEC\'s indicative two-candidate count between its nominated pair (projected from matched booths until complete); ≠ when its leader differs from the projection' }, 'VEC 2CP') : '', h('th', {}, 'Primary leader'), h('th', {}, live ? 'Counted' : 'Formal'), h('th', {}, 'Status'), live ? h('th', {}, 'Updated') : '')));
   const tb = h('tbody'); t.append(tb);
   for (const r of list) {
     const w = r.winner, wp = r.wparty; const name = w && w.cand ? `${w.cand.surname}` : (wp ? PARTY_NAME[wp] : '–');
     const how = r.basis === 'projection' ? ` · ${Math.round(100 * (r.countedShare || 0))}% in` : r.pr ? (r.pr.method === 'official' ? '' : r.pr.method === 'projected' ? ' · VEC proj.' : ' · VEC count') : '';
     const goMap = (ev) => { ev.stopPropagation(); setUnit('contest'); setElection(eid); selectContest(eid, r.cid, true); showView('map'); };
     const tr = h('tr', { class: 'clickable' + (live && isFresh(eid, null, r.cid) ? ' fresh' : ''), title: live ? 'Click for the count in detail' : '', onclick: (ev) => { const btn = ev.currentTarget.querySelector('.more-btn'); if (btn) btn.click(); } },
-      h('td', {}, h('div', { class: 'seatcell' }, h('strong', {}, r.name), h('button', { class: 'map-btn', title: `Show ${r.name} on the map`, onclick: goMap }, 'Map →')), r.changed || r.changing ? h('div', { class: 'gain' }, `${PARTY_NAME[wp]} ${r.changed ? 'gain' : 'leading'} from ${PARTY_NAME[r.held]}`) : ''),
+      h('td', { class: 'wcol' }, watchBtn(r.cid, r.name)), h('td', {}, h('div', { class: 'seatcell' }, h('strong', {}, r.name), h('button', { class: 'map-btn', title: `Show ${r.name} on the map`, onclick: goMap }, 'Map →')), r.changed || r.changing ? h('div', { class: 'gain' }, `${PARTY_NAME[wp]} ${r.changed ? 'gain' : 'leading'} from ${PARTY_NAME[r.held]}`) : ''),
       h('td', {}, r.held ? h('span', { class: 'chip' }, h('i', { style: `background:${partyColor(r.held)}` }), r.heldLabel) : h('span', { class: 'hint' }, r.heldLabel || '–')),
       h('td', {}, wp ? h('span', { class: 'chip' }, h('i', { style: `background:${partyColor(wp)}` }), `${name} (${PARTY_NAME[w.party] || w.party})`) : h('span', { class: 'hint' }, '–')),
       h('td', { class: 'num tcpcell' }, r.share != null ? h('span', { class: 'tcpwrap' }, tcpBar(r, eid), h('span', { class: 'tcpv' }, pct(r.share) + how)) : '–'),
@@ -2607,7 +2629,7 @@ function renderDashTable(rows, eid) {
       if (r.robust) bits.push(h('div', {}, h('b', {}, 'Called: '), r.robust));
       tb.append(h('tr', { class: 'detail-row', hidden: true }, h('td', { colspan: ncol, class: 'hint' }, ...bits))); }
   }
-  el('dash-table').innerHTML = ''; el('dash-table').append(list.length ? t : h('div', { class: 'empty' }, 'No seats match.'));
+  el('dash-table').innerHTML = ''; el('dash-table').append(list.length ? t : h('div', { class: 'empty' }, dash.status === 'watching' ? 'You\'re not watching any seats yet. Tap the little globe beside a seat\'s name to add it.' : 'No seats match.'));
   el('dash-note').textContent = `${list.length} of ${rows.length} seats. Margin: the leader's two-candidate share above 50${live ? '; before a seat reports, the grey figure is the margin at the last contest there' : ''}. 2CP swing: for the leader's party against the same seat last time. ${live ? 'Click a seat for the count in detail; ' : ''}Map → opens it on the map.`;
 }
 
@@ -5617,7 +5639,7 @@ function renderSeat() {
   const c22 = idx.contestById.get('vic2022|' + cid);
   root.append(h('div', { class: 'shead' }, h('div', { class: 'wrap' }, loc,
     h('div', { class: 'crumbs' }, h('button', { onclick: () => { SEAT.cid = null; renderSeat(); } }, 'Electorates'), ' › ', c.contest_name),
-    h('h1', {}, c.contest_name),
+    h('h1', {}, c.contest_name, watchBtn(cid, c.contest_name, true)),
     h('p', { class: 'lead', style: 'max-width:30em' }, `Legislative Assembly electorate. ${c22 && c22.enrolment ? fmt(c22.enrolment) + ' electors were enrolled in 2022.' : ''}`),
     h('div', { class: 'badges' }, ...seatNightBadges(cid), h('span', { class: 'badge' }, h('span', { class: 'dot', style: `background:${partyColor(hc)}` }), 'Held by ' + (c.held_by || '–')),
       lc ? h('span', { class: 'badge' }, `Margin ${(100 * lc.margin).toFixed(1)} points (${shortName(lc.e)})`) : '',
@@ -5956,7 +5978,7 @@ async function boot() {
     fillElectionSelect(el('sel-gap'), ids); el('sel-gap').value = state.gap;
     fillElectionSelect(el('dash-election'), ids); el('dash-election').value = state.election;
     el('dash-election').addEventListener('change', (e) => setElection(e.target.value));
-    for (const [k, f] of [['dash-status', 'status'], ['dash-party', 'party'], ['dash-held', 'held'], ['dash-sort', 'sort']]) el(k).addEventListener('change', (e) => { dash[f] = e.target.value; renderDashTable(); });
+    for (const [k, f] of [['dash-status', 'status'], ['dash-party', 'party'], ['dash-held', 'held'], ['dash-sort', 'sort']]) el(k).addEventListener('change', (e) => { dash[f] = e.target.value; renderDashTable(); }); updateWatchOpt();
     el('dash-q').addEventListener('input', (e) => { dash.q = e.target.value; renderDashTable(); });
     try { dash.strip = localStorage.getItem('atlas.strip') || 'primary'; } catch (e) {}
     if (Date.now() >= POLLS_CLOSE && !LIVE.userTouched && !selected && !location.hash.includes('/')) { LIVE.nightDefault = true; state.election = LIVE.election; state.metric = 'tcpwin'; state.unit = 'booth'; el('sel-election').value = state.election; el('sel-metric').value = 'tcpwin'; for (const o of el('seg-unit').querySelectorAll('button')) o.setAttribute('aria-pressed', o.dataset.v === 'booth'); el('f-party').hidden = true; syncModelOptions(); }   // election night: open on the 2026 booths, coloured by who is ahead after preferences (seat calls are on the Dashboard and the Called seats layer)
