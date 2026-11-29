@@ -25,11 +25,15 @@ def mparty(p):
 
 def main(eid):
     cards = json.load(open(os.path.join(ROOT, f'raw/htv/cards_{eid}.json')))['cards']
+    man = os.path.join(ROOT, f'raw/htv/cards_{eid}_manual.json')   # cards read by eye; a parsed card for the same registration wins
+    if os.path.exists(man):
+        for reg, e in json.load(open(man))['cards'].items(): cards.setdefault(reg, e)
     c = json.load(gzip.open(os.path.join(ROOT, 'site/data/candidates.json.gz')))
     cands = {r[2]: dict(zip(c['cols'], r)) for r in c['rows'] if r[0] == eid}
     if eid == 'vic2026' and not cands:
-        c26 = json.load(gzip.open(os.path.join(ROOT, 'site/data/c2026_candidates.json.gz')))
-        cands = {r[c26['cols'].index('candidate_id')]: dict(zip(c26['cols'], r)) for r in c26['rows']}
+        # the VEC feed's candidate ids, the ones the browser model runs on
+        L = json.load(open(os.path.join(ROOT, 'site/data/live/latest.json')))
+        cands = {k['candidate_id']: dict(candidate_id=k['candidate_id'], contest_id=cid, surname=k.get('surname'), party=k.get('party')) for cid, ct in L['contests'].items() for k in ct['candidates']}
     out_cards = defaultdict(list)
     seen = set()
     for reg, e in sorted(cards.items(), key=lambda kv: int(kv[0]) if kv[0].isdigit() else 0):

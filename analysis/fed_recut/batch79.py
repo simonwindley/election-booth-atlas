@@ -26,7 +26,7 @@ lg = ''.join(f'<span><i style="background:{COL[p]}"></i>{PN[p]}</span>' for p in
 vis = (f'<div class="pn"><div class="ct">Federal seats, 38 in all, at four levels of One Nation support<span>2026 state vote on federal lines; One Nation scaled, everything else from the count so far</span></div>{sc}'
        f'<div class="lg">{lg}</div></div>'
        f'<div class="row2"><div class="pn k"><div class="kk"><b>Same map, bigger.</b> One Nation\'s state vote by federal division lines up almost exactly with its 2025 Senate vote, about five times higher.</div></div>'
-       f'<div class="pn k"><div class="kk"><b>Taken from Labor.</b> On the same lines since 2022: One Nation {ch["ONP"]:+.0f} points, Labor {ch["ALP"]:+.0f}, Coalition {ch["COAL"]:+.0f}. One Nation preferences then flow mostly to the Coalition.</div></div>'
+       f'<div class="pn k"><div class="kk"><b>Matched Labor\'s fall.</b> On the same lines since 2022: One Nation {ch["ONP"]:+.0f} points, Labor {ch["ALP"]:+.0f}, Coalition {ch["COAL"]:+.0f}. One Nation preferences then flow mostly to the Coalition.</div></div>'
        f'<div class="pn k"><div class="kk"><b>The open question</b> is whether that holds at a federal election. That is for federal polling to say, not a state count.</div></div></div>'
        f'<div class="fine">VEC first preferences to {TS} Melbourne time, re-cut onto the 2024 federal divisions (sitting federal independents adjusted). One Nation scaled in every division by the same factor; '
        f'the difference returned to the parties that lost ground there since 2022, which assumes votes go back where they came from. Scenarios, not forecasts.</div>')
@@ -48,5 +48,5 @@ alt = (f'Election Booth Atlas card titled "How much hinges on One Nation?": fede
        f'Whether that holds at a federal election is for federal polling to say. Scenarios, not forecasts: the difference is returned to the parties that lost ground in each division since 2022.')
 alt_x = (f'Card: "How much hinges on One Nation?" Victoria\'s 38 federal seats from the 2026 state count re-cut onto federal lines, One Nation scaled: '
          + '; '.join(f'{lv}%: ' + ', '.join(f'{PN[p]} {c[p]}' for p in ORD if c[p]) for lv, note, c in rows)
-         + f'. Its vote has the same map as its 2025 Senate vote, ~5x higher, and since 2022 came almost all from Labor ({ch["ALP"]:+.0f}). Scenarios, not forecasts.')
+         + f'. Its vote has the same map as its 2025 Senate vote, ~5x higher; since 2022 its rise has matched Labor\'s fall ({ch["ALP"]:+.0f}). Scenarios, not forecasts.')
 json.dump(dict(alt=alt, alt_x=alt_x), open('h40.json', 'w')); print(len(alt), len(alt_x))

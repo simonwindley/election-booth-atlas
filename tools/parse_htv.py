@@ -25,6 +25,12 @@ def norm(s):
 def load_candidates(election_id, path='site/data/candidates.json.gz'):
     c = json.load(gzip.open(path, 'rt'))
     rows = [dict(zip(c['cols'], r)) for r in c['rows'] if r[0] == election_id]
+    if not rows and os.path.exists('site/data/live/latest.json'):
+        # the coming election's candidates live in the VEC feed until the results are archived; use its ids (the ones the model sees)
+        L = json.load(open('site/data/live/latest.json'))
+        if L.get('election_id', election_id) == election_id or election_id == 'vic2026':
+            rows = [dict(election_id=election_id, contest_id=cid, candidate_id=k['candidate_id'], surname=k.get('surname') or '', given_name=k.get('given_name') or '',
+                         party=k.get('party') or '') for cid, ct in L['contests'].items() for k in ct['candidates']]
     by_contest = defaultdict(list)
     for r in rows:
         by_contest[r['contest_id']].append(r)

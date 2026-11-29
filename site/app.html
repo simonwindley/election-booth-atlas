@@ -381,6 +381,9 @@ tr.detail-row td div + div { margin-top: 2px; }
 .seatmore { display: grid; grid-template-columns: minmax(260px, 1.1fr) minmax(240px, 1fr); gap: 10px 28px; padding: 4px 2px 6px; }
 @media (max-width: 760px) { .seatmore { grid-template-columns: 1fr; } }
 .seatmore h4 { margin: 0 0 6px; font-size: 11px; text-transform: uppercase; letter-spacing: .06em; color: var(--fg-3); }
+.seatmore .cbcbox { grid-column: 1 / -1; border-top: 1px solid var(--line); padding-top: 10px; min-width: 0; } .seatmore .cbcbox:empty { display: none; }
+.cbc-badge { display: inline-block; margin-left: 8px; font-size: 11px; font-weight: 700; text-transform: none; letter-spacing: 0; padding: 1px 8px; border-radius: 999px; border: 1px solid var(--line); color: var(--fg-2); background: var(--surface-2); vertical-align: 1px; } .cbc-badge.off { color: var(--accent-ink); background: var(--accent); border-color: var(--accent); }
+@media (max-width: 760px) { #dash-table .detail-row .seatmore { position: sticky; left: 0; width: calc(100vw - 80px); box-sizing: border-box; grid-template-columns: minmax(0, 1fr); } .cbc-badge { margin: 4px 0 0; } }
 .fpr { display: grid; grid-template-columns: minmax(110px, 170px) 1fr 54px 46px; align-items: center; gap: 8px; font-size: 13px; margin-top: 4px; color: var(--fg); }
 .fpr .t { height: 10px; background: var(--surface-2); border-radius: 3px; overflow: hidden; } .fpr .t i { display: block; height: 100%; }
 .fpr b { text-align: right; font-variant-numeric: tabular-nums; } .fpr small { text-align: right; font-size: 11px; color: var(--fg-3); font-variant-numeric: tabular-nums; }
@@ -2519,10 +2522,19 @@ function renderDashTableLive(list, rows, eid) {
     const prev = r.heldLabel && r.heldLabel !== '–' ? `Previously ${r.heldLabel}` : 'New seat';
     const prevM = r.lastMargin != null && r.lastParty ? ` · ${PARTY_SHORT[r.lastParty] || r.lastParty} margin ${(100 * Math.abs(r.lastMargin)).toFixed(1)}` : '';
     const more = h('button', { class: 'more-btn', 'aria-expanded': 'false', title: 'Show the count in detail', onclick: (ev) => { ev.stopPropagation(); const d = ev.currentTarget.closest('tr').nextElementSibling; const open = d.hidden; d.hidden = !open; ev.currentTarget.setAttribute('aria-expanded', open); ev.currentTarget.textContent = open ? '▾' : '▸'; } }, '▸');
+    // the count by count, folded into the row: the VEC's distribution where it's out, otherwise the model; built the first time the row opens
+    let detailRow = null, cbFilled = false;
+    const fillReplay = (play) => { const box = detailRow && detailRow.querySelector('.cbcbox'); if (!box) return;
+      if (!cbFilled) { cbFilled = true; const w = PREF && !PREF.missing ? countByCount(eid, r.cid) : null, off = officialCounts(eid, r.cid), src = off ? (off.source === 'indicative' ? 'ind' : 'off') : 'mod';
+        box.append(h('h4', {}, 'Count by count', w ? h('span', { class: 'cbc-badge' + (src === 'mod' ? '' : ' off') }, src === 'off' ? 'VEC official count' : src === 'ind' ? 'VEC indicative count' : 'Modelled · tuned to real preference flows') : ''),
+          w || h('div', { class: 'hint' }, 'The replay appears once there are first preferences to run through.')); }
+      if (play) { box.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); const pb = [...box.querySelectorAll('button')].find(b => /^(Play|Replay)$/.test(b.textContent.trim())); if (pb) setTimeout(() => pb.click(), 400); } };
+    const replayBtn = h('button', { class: 'map-btn replay-btn', title: `Replay the count in ${r.name}, preference by preference`, onclick: (ev) => { ev.stopPropagation(); if (detailRow && detailRow.hidden) { const mb = ev.currentTarget.closest('tr').querySelector('.more-btn'); if (mb) mb.click(); } fillReplay(true); } }, '▶ Replay');
+    more.addEventListener('click', () => { if (detailRow && !detailRow.hidden) fillReplay(false); });
     const g = countProgress(r.cid);
     const inPct = r.countedShare != null && r.basis === 'projection' ? `${Math.round(100 * r.countedShare)}% in` : (g && g.pctEnrol != null ? `${g.pctEnrol}% of enrolment` : '–');
     const tr = h('tr', { class: 'clickable' + (isFresh(eid, null, r.cid) ? ' fresh' : ''), title: 'Click for the primary vote and the count in detail', onclick: (ev) => { const btn = ev.currentTarget.querySelector('.more-btn'); if (btn) btn.click(); } },
-      h('td', { class: 'wcol' }, watchBtn(r.cid, r.name)), h('td', {}, h('div', { class: 'seatcell' }, h('strong', {}, r.name), h('button', { class: 'map-btn', title: `Show ${r.name} on the map`, onclick: goMap }, 'Map →')), h('div', { class: 'seatprev' }, prev + prevM)),
+      h('td', { class: 'wcol' }, watchBtn(r.cid, r.name)), h('td', {}, h('div', { class: 'seatcell' }, h('strong', {}, r.name), h('button', { class: 'map-btn', title: `Show ${r.name} on the map`, onclick: goMap }, 'Map →'), replayBtn), h('div', { class: 'seatprev' }, prev + prevM)),
       h('td', {}, r.share != null ? h('div', { class: 'tcp2' }, tcpBar(r, eid), h('div', { class: 'nm' }, h('b', {}, `${w && w.cand ? candName(w.cand) : PARTY_NAME[wp] || ''} ${pct(r.share)}`), o ? ` v ${o.cand ? candName(o.cand) : PARTY_NAME[o.party] || ''} ${pct(1 - r.share)}` : ''),
         r.robust ? h('div', { class: 'hint', style: 'font-size:12px;margin-top:2px', title: r.robust }, `⚑ Final two not settled: ${w && w.cand ? candName(w.cand) : 'the leader'} wins either way`) : r.pairRisk || (r.disagree && r.disagree.some(x => /final two/.test(x))) ? h('div', { class: 'hint', style: 'font-size:12px;margin-top:2px', title: r.pairRisk || r.disagree.join('; ') }, '⚑ Final two not settled') : '') : h('span', { class: 'hint' }, '–')),
       h('td', { style: 'text-align:center;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap' }, KEY.cell(r)),
@@ -2559,10 +2571,11 @@ function renderDashTableLive(list, rows, eid) {
     if (r.disagree) facts.append(h('div', {}, h('b', {}, 'Not called: '), r.disagree.join('; ')));
     if (r.robust) facts.append(h('div', {}, h('b', {}, 'Called: '), r.robust));
     facts.append(h('div', {}, h('b', {}, 'Status: '), STATUS_LABEL[r.status] + (r.updated ? ` · updated ${fmtTime(r.updated)}` : '')));
-    tb.append(h('tr', { class: 'detail-row', hidden: true }, h('td', { colspan: 6 }, h('div', { class: 'seatmore' }, fpBox, facts))));
+    detailRow = h('tr', { class: 'detail-row', hidden: true }, h('td', { colspan: 6 }, h('div', { class: 'seatmore' }, fpBox, facts, h('div', { class: 'cbcbox' }))));
+    tb.append(detailRow);
   }
   el('dash-table').innerHTML = ''; el('dash-table').append(list.length ? t : h('div', { class: 'empty' }, dash.status === 'watching' ? 'No seats in your atlas yet. Tap the little globe beside a seat to add it.' : 'No seats match.'));
-  el('dash-note').textContent = `${list.length} of ${rows.length} seats. Two-candidate: the Atlas projection's split between the final two. The pill: solid once a seat is called or declared, tinted while projected or leaning, dashed while in doubt. ${KEY.head === 'Margin' ? 'Margin: the leader\'s two-candidate share above 50' : KEY.head === 'Updated' ? 'Updated: when the seat\'s figures last changed' : '2CP swing: to the leader\'s party, against 2022'}; pick another sort to see a different figure in that column. Click a seat for every candidate's primary vote, the swing and the count in detail; Map → opens it on the map.`;
+  el('dash-note').textContent = `${list.length} of ${rows.length} seats. ▶ Replay runs a seat's count, preference by preference. Two-candidate: the Atlas projection's split between the final two. The pill: solid once a seat is called or declared, tinted while projected or leaning, dashed while in doubt. ${KEY.head === 'Margin' ? 'Margin: the leader\'s two-candidate share above 50' : KEY.head === 'Updated' ? 'Updated: when the seat\'s figures last changed' : '2CP swing: to the leader\'s party, against 2022'}; pick another sort to see a different figure in that column. Click a seat for every candidate's primary vote, the swing and the count in detail; Map → opens it on the map.`;
 }
 function renderDashTable(rows, eid) {
   rows = rows || dashRows(eid || state.election); eid = eid || state.election;
@@ -4291,7 +4304,7 @@ function countByCount(eid, cid) {
           return `From the VEC’s indicative distribution of preferences. ${w ? `${cand(w).surname} already had more than half the formal votes ${at === 0 ? 'on first preferences' : `after count ${at}`}, which decides the seat, so the VEC ran the rest of the count afterwards to show the final two.` : ''} Its figures can differ by a few votes from the final count. Striped: votes that arrived at this count.`; })()
       : off
       ? 'From the VEC’s distribution of preferences: the lowest candidate is excluded and their ballots go to the next preference still standing, until two remain' + (Object.values(D_.counts[N].totals).filter(v => v > 0).length > 2 ? ' or one candidate has more than half the votes' : '') + '. Striped: votes that arrived at this count.'
-      : (live ? 'Modelled from the first preferences counted so far, using how preferences have flowed in past counts' + (D_.cardsUsed ? ' and this seat’s how-to-vote cards' : '') + '. The VEC publishes its own distribution after the count (winners are expected to be declared 9 to 15 December) and it replaces this when it lands.'
+      : (live ? 'Modelled from the first preferences counted so far, using how preferences have flowed in past counts, tuned to the real preference flows in this year’s two-candidate counts' + (D_.cardsUsed ? ' and this seat’s how-to-vote cards' : '') + '. The VEC publishes its own distribution after the count (winners are expected to be declared 9 to 15 December) and it replaces this when it lands.'
               : `Modelled from the final first preferences (${D_.label}).`)), flows);
   show(st.k);
   wrap.dataset.summary = `${N} exclusion${N === 1 ? '' : 's'} · ${off ? (off.source === 'indicative' ? 'VEC indicative count' : live ? 'VEC count' : 'official') : 'modelled'}`;
