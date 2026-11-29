@@ -40,6 +40,20 @@ def load_candidates(election_id, path='site/data/candidates.json.gz'):
 def load_register(path):
     j = json.load(open(path))
     cards = j['cards'] if 'cards' in j else (j.get('htv') or {}).get('cards', [])
+    # the 2026 register (daily.json) has one row per registration per district: merge them, so each PDF is read once,
+    # for every district it covers (before this, --only re-read a card once per row: 73 times for a statewide party card)
+    if cards and 'contest_id' in cards[0] and 'contest_ids' not in cards[0]:
+        merged = {}
+        for c in cards:
+            reg = str(c.get('registration') or '')
+            if not reg:
+                continue
+            m = merged.setdefault(reg, dict(c, contest_ids=[], areas=[]))
+            if c.get('contest_id') and c.get('house', 'LA') == 'LA' and c['contest_id'] not in m['contest_ids']:
+                m['contest_ids'].append(c['contest_id'])
+            if c.get('area'):
+                m['areas'].append(c['area'])
+        cards = list(merged.values())
     return cards
 
 
@@ -336,7 +350,7 @@ def infer_missing(numbers, cands, owner=None):
 
 # ----------------------------------------------------------------------------- per card
 
-def parse_card(pdf_path, contests, by_contest, owners=None, ocr=True, max_pages=12):
+def parse_card(pdf_path, contests, by_contest, owners=None, ocr=True, max_pages=100):
     owners = owners or {}
     """Returns {contest_id: result} for every contest in `contests` the card appears to cover."""
     results = {}
@@ -480,6 +494,8 @@ def main():
     ap.add_argument('--limit', type=int, default=0); ap.add_argument('--only', default='')
     ap.add_argument('--seconds', type=float, default=0, help='stop (and save) after this many seconds')
     ap.add_argument('--candidates', default='site/data/candidates.json.gz')
+    ap.add_argument('--contests', default='', help='only read these districts off each card (comma list of contest ids)')
+    ap.add_argument('--save-every', type=int, default=10)
     a = ap.parse_args()
     by_contest = load_candidates(a.election, a.candidates)
     cards = load_register(a.register)
@@ -499,6 +515,9 @@ def main():
             if not (a.retry and (not done[reg]['contests'] or any(r.get('status') != 'complete' for r in done[reg]['contests'].values()))):
                 continue
         contests = card.get('contest_ids') or []
+        if a.contests:
+            keep = set(a.contests.split(',')); contests = [k for k in contests if k in keep]
+            if not contests: continue
         owners = {k: owner_of(card, by_contest[k])[0] for k in contests if k in by_contest}
         res = parse_card(path, contests, by_contest, owners, ocr=not a.no_ocr)
         entry = {'registrant': card.get('registrant'), 'kind': card.get('kind'), 'registered': card.get('registered'),
@@ -516,7 +535,7 @@ def main():
         n += 1
         st = Counter(r.get('status') for r in entry['contests'].values())
         print(f'{reg:>5} {card.get("registrant","")[:34]:34} {len(entry["contests"])} contest(s): ' + ', '.join(f'{k} {v}' for k, v in st.most_common()))
-        if n % 10 == 0:
+        if n % a.save_every == 0:
             json.dump(out, open(a.out, 'w'), indent=0)
         if a.limit and n >= a.limit:
             break
