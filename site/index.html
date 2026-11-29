@@ -54,7 +54,7 @@ if (/(\.github\.io|electionboothatlas\.(org|com))$/.test(location.hostname)) {
 .v2 .badge.night{background:#1B2B4B;color:#fff;font-weight:600}.v2 .badge.night.called,.v2 .badge.night.declared{background:var(--accent);color:#fff}.v2 .badge.night.leaning{background:#3d5a80;color:#fff}.v2 .badge.night.plain{background:#fff;color:#1B2B4B;border:1.5px solid #1B2B4B}.pulse{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--lime,#a6d05a);box-shadow:0 0 0 3px rgba(166,208,90,.35);vertical-align:middle;margin-right:7px}
 .whatnext{margin:0;padding-left:20px;display:grid;gap:8px;font-size:15.5px;line-height:1.45}
 details.closedvote{border:1px solid var(--line);border-radius:14px;background:var(--surface);padding:12px 16px}details.closedvote>summary{cursor:pointer;font-weight:700;font-size:16px}details.closedvote[open]>summary{margin-bottom:10px}
-.res-right{display:flex;flex-direction:column;gap:16px;min-width:0}.res-right .mm-svg{max-height:380px}
+.res-right{display:flex;flex-direction:column;gap:16px;min-width:0}.resgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto 1fr;grid-template-areas:'fp right' 'cb right';gap:16px;align-items:start}.resgrid>.r-fp{grid-area:fp}.resgrid>.res-right{grid-area:right}.resgrid>.r-cb{grid-area:cb}@media (max-width:860px){.resgrid{grid-template-columns:minmax(0,1fr);grid-template-rows:auto;grid-template-areas:'fp' 'right' 'cb'}}.res-right .mm-svg{max-height:380px}
 .mx{margin-top:14px;border-top:1px solid var(--line);padding-top:10px}.mx>summary{cursor:pointer;font-weight:700;font-size:15px;color:var(--accent)}.mx[open]>summary{margin-bottom:10px}.mx-list{margin:0 0 12px;padding-left:20px;display:grid;gap:6px;font-size:14.5px;line-height:1.45}
 .mx-t td{vertical-align:top}.mx-tag{display:inline-block;font-size:12px;padding:1px 8px;border-radius:999px;background:var(--surface-2);color:var(--fg-2);margin:0 4px 2px 0;white-space:nowrap}.mx-tag.mxc{background:#e3f1ef;color:#1f5f66}.mx-check{margin-top:12px;padding:10px 12px;border-radius:10px;font-size:14px;background:#eef6ea}.mx-check.no{background:#fbeee8}
 .mm{position:relative;--mm-fill:#EAF4FA}.mm-stage{position:relative;width:100%;background:var(--mm-bg,#F7F5EF);border-radius:12px;overflow:hidden;touch-action:none}.mm-svg{display:block;width:100%;height:auto;max-height:520px;cursor:grab}.mm-svg:active{cursor:grabbing}
@@ -5477,35 +5477,78 @@ function seatResultsFill(box, cid) {
   box.append(h('div', { class: 'box' },
     h('div', { style: 'font-size:17px' }, h('strong', {}, `${lc.counted.booths_reported} of ${lc.counted.booths_listed} election-day booths reported`), lc.counted.pct_enrolment != null ? h('span', { class: 'hint' }, ` · ${lc.counted.pct_enrolment}% of enrolment counted${g && g.pct22 != null ? ` (${Math.round(100 * g.pct22)}% of the 2022 vote)` : ''}`) : ''),
     h('div', { class: 'hint', style: 'margin-top:4px' }, parts.length ? 'Counted so far: ' + parts.join(' · ') : 'Nothing counted yet', lc.stage ? ` · ${lc.stage}` : '', lc.updated_at ? ` · updated ${fmtTime(lc.updated_at)}` : '')));
-  const grid = h('div', { class: 'grid2', style: 'margin-top:16px' }); box.append(grid);
+  const grid = h('div', { class: 'resgrid', style: 'margin-top:16px' }); box.append(grid);
   const cs = (lc.candidates || []).filter(x => x.fp_votes != null).sort((a, b) => b.fp_votes - a.fp_votes); const ft = cs.reduce((a, x) => a + x.fp_votes, 0);
   const pn = (x) => PARTY_NAME[x.party] && x.party !== 'OTH' ? PARTY_NAME[x.party] : (x.party_name || '');
-  if (cs.length && ft) grid.append(h('div', { class: 'box' }, h('h3', {}, 'First preferences'),
+  if (cs.length && ft) grid.append(h('div', { class: 'box r-fp' }, h('h3', {}, 'First preferences'),
     ...cs.map(x => h('div', { style: 'margin:6px 0' },
       h('div', { class: 'row', style: 'justify-content:space-between;gap:8px;align-items:baseline' }, h('span', { class: 'chip' }, h('i', { style: `background:${partyColor(x.party)}` }), `${x.surname}${x.given_name ? ', ' + x.given_name : ''}`, h('span', { class: 'hint' }, ` ${pn(x)}`)), h('span', { class: 'mono' }, `${fmt(x.fp_votes)} · ${pct(x.fp_votes / ft)}`)),
       h('div', { class: 'bar' }, h('b', { style: `width:${(100 * x.fp_votes / ft).toFixed(1)}%;background:${partyColor(x.party)}` })))),
     lc.informal != null ? h('div', { class: 'hint' }, `${fmt(lc.informal)} informal (${pct(lc.informal / (ft + lc.informal))})`) : ''));
   const pr = liveProjection(cid);
+  const tcpBox = seatTcpBox(cid, pr);
+  const mapBox = h('div', { class: 'box' }, h('h3', {}, 'Booths on the map'), seatMiniMap(cid, 'live'), h('div', { class: 'mm-foot' }, h('a', { href: '#map', onclick: (ev) => { ev.preventDefault(); setUnit('booth'); setElection(LIVE.election); showView('map'); flyToContest(LIVE.election, cid); } }, 'Show on the full map →')));
+  grid.append(h('div', { class: 'res-right' }, tcpBox || '', mapBox));
+  // the count by count sits under the first preferences (it fills the column beside the map): on the night it is the most useful thing on the page
+  const cb = h('div', { class: 'box r-cb' }, h('h3', {}, 'Count by count'), h('p', { class: 'hint', style: 'margin:0 0 8px' }, 'Who is knocked out, and where their votes go, until two candidates remain.')); grid.append(cb);
+  if (PREF) { const w = countByCount(eid, cid); cb.append(w || h('div', { class: 'empty' }, 'This appears once there are first preferences to run through.')); if (w && !officialCounts(eid, cid)) { const sn = (idx.contestById.get(eid + '|' + cid) || {}).contest_name || ''; const k = 'mx|' + cid; const d = seatModelExplainer(eid, cid, sn); if (SEAT_RES[k]) d.open = true; d.addEventListener('toggle', () => { SEAT_RES[k] = d.open; }); cb.append(d); } }
+  else { cb.append(h('div', { class: 'empty' }, 'Loading…')); Promise.all([ensurePref(), ensureHtv(eid), ensureHtv(HTV_BASE)]).then(() => { if (box.isConnected) seatResultsFill(box, cid); }); }
+  box.append(seatBoothsReporting(cid));
+}
+// the seat page's two-candidate box: the Atlas projection (the same figure as the dashboard and the map), with the VEC's own count alongside;
+// the VEC's final two once it publishes the distribution. Before the model has loaded, the VEC's figures as before.
+function seatTcpBox(cid, pr) {
+  const ready = PREF && !PREF.missing && HTV[LIVE.election] !== undefined && HTV[HTV_BASE] !== undefined && DEMOG_BOOTH;
+  const P = pr && pr.method === 'official' ? null : ready ? projectSeat(cid) : null;
+  if (P && P.tcp && P.tcp.pair.length === 2) {
+    const nm = (x) => x.cand ? candName(x.cand) : x.party; const idOf = (x) => x.cand && x.cand.candidate_id;
+    let vec = '';
+    if (pr) { const cp = pr.countedPair || pr.pair; const same = cp.length === 2 && P.tcp.pair.every(x => cp.some(y => idOf(y) === idOf(x)));
+      vec = same ? ` The VEC's two-candidate count so far: ${cp.map(x => `${nm(x)} ${pct(x.share)}`).join(' v ')}.` : ` The VEC is counting ${cp.map(nm).join(' v ')} (so far ${nm(cp[0])} ${pct(cp[0].share)}), a different pair from our projection.`; }
+    const pb = projectionBlock(cid); const det = pb && pb._detail ? h('details', { class: 'ladder' }, h('summary', {}, 'How this is projected'), pb._detail) : '';
+    return h('div', { class: 'box' }, h('h3', {}, 'Projected two-candidate result (Atlas)'),
+      ...P.tcp.pair.map(x => h('div', { style: 'margin:6px 0' },
+        h('div', { class: 'row', style: 'justify-content:space-between;gap:8px;align-items:baseline' }, h('span', { class: 'chip' }, h('i', { style: `background:${partyColor(x.party)}` }), nm(x)), h('span', { class: 'mono' }, `≈${pct(x.share)}`)),
+        h('div', { class: 'bar' }, h('b', { style: `width:${(100 * x.share).toFixed(1)}%;background:${partyColor(x.party)}` })))),
+      h('div', { class: 'hint' }, `${Math.round(100 * P.countedShare)}% of the expected vote counted; the rest projected, then run through our preference model.${vec}`), det);
+  }
   const pw2 = vecPairNote(cid, pr);
-  if (pr) grid.append(h('div', { class: 'box' }, h('h3', {}, pr.method === 'official' ? 'Final two' : pw2 ? 'The VEC\u2019s pair, projected' : pr.method === 'projected' ? 'Projected two-candidate result' : 'Two-candidate count so far'), pw2 || '',
+  return pr ? h('div', { class: 'box' }, h('h3', {}, pr.method === 'official' ? 'Final two' : pw2 ? 'The VEC\u2019s pair, projected' : pr.method === 'projected' ? 'Projected two-candidate result' : 'Two-candidate count so far'), pw2 || '',
     ...pr.pair.map(x => h('div', { style: 'margin:6px 0' },
       h('div', { class: 'row', style: 'justify-content:space-between;gap:8px;align-items:baseline' }, h('span', { class: 'chip' }, h('i', { style: `background:${partyColor(x.party)}` }), x.cand ? x.cand.surname : x.party), h('span', { class: 'mono' }, `${x.votes != null ? fmt(x.votes) + ' · ' : ''}${pct(x.share)}`)),
       h('div', { class: 'bar' }, h('b', { style: `width:${(100 * x.share).toFixed(1)}%;background:${partyColor(x.party)}` })))),
-    h('div', { class: 'hint' }, pr.method === 'projected' ? `${PARTY_NAME[pr.baseParty]} had ${pct(pr.base)} after preferences in 2022; the ${pts(pr.swing)} pt swing is measured at ${pr.booths} matched booth${pr.booths === 1 ? '' : 's'}. Counted so far: ${pr.countedPair.map(x => `${x.cand ? x.cand.surname : x.party} ${pct(x.share)}`).join(' v ')}.` : pr.method === 'official' ? 'From the VEC distribution of preferences.' : 'The VEC’s two-candidate count so far.')));
-  { // the seat's map sits under the two-candidate result, beside the first preferences
-    const mapBox = h('div', { class: 'box' }, h('h3', {}, 'Booths on the map'), seatMiniMap(cid, 'live'), h('div', { class: 'mm-foot' }, h('a', { href: '#map', onclick: (ev) => { ev.preventDefault(); setUnit('booth'); setElection(LIVE.election); showView('map'); flyToContest(LIVE.election, cid); } }, 'Show on the full map →')));
-    const right = h('div', { class: 'res-right' }), prb = grid.children[1];
-    if (prb) { prb.replaceWith(right); right.append(prb, mapBox); } else grid.append(mapBox); }
-  box.append(seatBoothsReporting(cid));
-  const cb = h('div', { class: 'box', style: 'margin-top:16px' }, h('h3', {}, 'Count by count'), h('p', { class: 'hint', style: 'margin:0 0 8px' }, 'Who is knocked out, and where their votes go, until two candidates remain.')); box.append(cb);
-  if (PREF) { const w = countByCount(eid, cid); cb.append(w || h('div', { class: 'empty' }, 'This appears once there are first preferences to run through.')); if (w && !officialCounts(eid, cid)) { const sn = (idx.contestById.get(eid + '|' + cid) || {}).contest_name || ''; const k = 'mx|' + cid; const d = seatModelExplainer(eid, cid, sn); if (SEAT_RES[k]) d.open = true; d.addEventListener('toggle', () => { SEAT_RES[k] = d.open; }); cb.append(d); } }
-  else { cb.append(h('div', { class: 'empty' }, 'Loading…')); Promise.all([ensurePref(), ensureHtv(eid), ensureHtv(HTV_BASE)]).then(() => { if (box.isConnected) seatResultsFill(box, cid); }); }
+    h('div', { class: 'hint' }, pr.method === 'projected' ? `${PARTY_NAME[pr.baseParty]} had ${pct(pr.base)} after preferences in 2022; the ${pts(pr.swing)} pt swing is measured at ${pr.booths} matched booth${pr.booths === 1 ? '' : 's'}. Counted so far: ${pr.countedPair.map(x => `${x.cand ? x.cand.surname : x.party} ${pct(x.share)}`).join(' v ')}.` : pr.method === 'official' ? 'From the VEC distribution of preferences.' : 'The VEC’s two-candidate count so far.')) : null;
 }
+
 /* ---------- the seat's own small map: its outline and its booths as dots (an SVG, no map engine or tiles) ----------
    Before the night: who won each booth after preferences in 2022. From 6 pm: 2026 booths, grey until they report, then
    coloured by who leads there (two-candidate count where there is one, else first preferences); rings mark the last 10 minutes.
    Hover or tap a dot for its figures; click to open it on the main map. +/− zoom, drag to pan; the view is kept per seat. */
 const MINI = { view: new Map() };
+// election night: each booth's two-candidate figure for the seat's projected final two (the Atlas pair), so the booth map matches the seat's headline:
+// the VEC's own two-candidate count where it is counting that pair at the booth, otherwise the booth's first preferences through the model forced to the pair
+// (with the seat's tilt, if it has one). Cached per seat and feed time.
+const ATLAS_BOOTH = new Map();
+function atlasBoothTcp(cid) {
+  const key = cid + '|' + (LIVE.fetchedAt || 'none'); if (ATLAS_BOOTH.has(key)) return ATLAS_BOOTH.get(key);
+  const P = PREF && HTV[LIVE.election] !== undefined && HTV[HTV_BASE] !== undefined && DEMOG_BOOTH ? projectSeat(cid) : null;
+  const lc = LIVE.latest && LIVE.latest.contests[cid]; if (!P || !P.tcp || P.tcp.pair.length !== 2 || !lc) { ATLAS_BOOTH.set(key, null); return null; }
+  const ids = P.tcp.pair.map(x => x.cand && x.cand.candidate_id); const keep = new Set(ids); const byId = new Map(P.tcp.pair.map(x => [x.cand.candidate_id, x]));
+  const pw = prefWeights(LIVE.election, cid); const W = P.tcp.tilt ? tiltW(pw.W, P.tcp.tilt.party, P.tcp.tilt.theta) : pw.W; const cards = seatCards(LIVE.election, cid); const base = HTV[HTV_BASE];
+  const vecPair = (lc.tcp_pair || []).length === 2 ? lc.tcp_pair : null; const samePair = !!(vecPair && ids.every(i => vecPair.includes(i)));
+  const out = { pair: P.tcp.pair, samePair, vecPair, booths: new Map() };
+  for (const [bid, b] of Object.entries(lc.booths || {})) {
+    if (!b.reported || !b.fp) continue; let shares = null, source = null;
+    if (b.tcp && ids.every(i => b.tcp[i] != null) && (b.tcp[ids[0]] + b.tcp[ids[1]]) > 0) { const t = b.tcp[ids[0]] + b.tcp[ids[1]]; shares = ids.map(i => b.tcp[i] / t); source = 'vec'; }
+    else { const fps = Object.entries(b.fp).filter(([, v]) => v > 0).map(([id, v]) => { const c = lc.candidates.find(x => x.candidate_id === id); return { id, party: c ? c.party : 'OTH', votes: v, cand: idx.candById.get(LIVE.election + '|' + id) || c }; });
+      if (!ids.every(i => fps.some(f => f.id === i))) continue; const bb_ = idx.boothsByKey.get(LIVE.election + '|' + bid);
+      const { final } = fps.length > 2 ? simulateCount(fps, W, keep, { cards, pairwise: cards && base ? base.pairwise : null, adj: BALLOT && BALLOT.model, adjScale: adjScaleVenue(bb_ && bb_.venue_id) }) : { final: new Map(fps.map(f => [f.id, f.votes])) };
+      const a = final.get(ids[0]) || 0, z = final.get(ids[1]) || 0; if (!(a + z)) continue; shares = [a / (a + z), z / (a + z)]; source = 'model'; }
+    const top = shares[0] >= shares[1] ? 0 : 1; const vt = vecPair && !samePair && b.tcp && vecPair.every(i => b.tcp[i] != null) ? (() => { const t = b.tcp[vecPair[0]] + b.tcp[vecPair[1]]; if (!t) return null; const w = b.tcp[vecPair[0]] >= b.tcp[vecPair[1]] ? 0 : 1; const c = lc.candidates.find(x => x.candidate_id === vecPair[w]); return { cand: c, party: c && c.party, share: b.tcp[vecPair[w]] / t }; })() : null;
+    out.booths.set(bid, { top: { cand: byId.get(ids[top]).cand, party: byId.get(ids[top]).party, share: shares[top] }, source, vec: vt });
+  }
+  ATLAS_BOOTH.set(key, out); return out;
+}
 function seatMiniMap(cid, mode) {
   const live = mode === 'live', eid = live ? LIVE.election : 'vic2022';
   const oc = live ? { contest_id: cid } : contestIn('vic2022', cid, LIVE.election);
@@ -5517,8 +5560,9 @@ function seatMiniMap(cid, mode) {
   const zoom = (f) => { if (!vb) return; const cx = vb[0] + vb[2] / 2, cy = vb[1] + vb[3] / 2, w = Math.min(base[2], Math.max(base[2] / 12, vb[2] / f)), hh = w * base[3] / base[2]; vb = [cx - w / 2, cy - hh / 2, w, hh]; setVB(); };
   wrap.append(stage, tip, h('div', { class: 'mm-zs' }, zb('+', 'Zoom in', () => zoom(1.6)), zb('−', 'Zoom out', () => zoom(1 / 1.6)), zb('⤢', 'Whole seat', () => { vb = base.slice(); setVB(); })), leg);
   if (!oc) { stage.replaceChildren(h('div', { class: 'empty' }, 'No 2022 booths to show for this seat.')); return wrap; }
-  loadGz('boundary_vic_la_2022', 'geojson').then(fc => {
+  Promise.all([loadGz('boundary_vic_la_2022', 'geojson'), live ? Promise.all([ensurePref(), ensureHtv(LIVE.election), ensureHtv(HTV_BASE), ensureDemogBooth()]).catch(() => null) : null]).then(([fc]) => {
     const f = (fc.features || []).find(x => x.properties.contest_id === cid); if (!f) { stage.replaceChildren(h('div', { class: 'empty' }, 'No boundary for this seat.')); return; }
+    const AB = live ? atlasBoothTcp(cid) : null;
     const [[x0, y0], [x1, y1]] = bboxOf(f.geometry), k = Math.cos(((y0 + y1) / 2) * Math.PI / 180);
     const W = 600, S = W / ((x1 - x0) * k), H = Math.max(200, Math.min(560, (y1 - y0) * S)), Sx = Math.min(S, H / (y1 - y0)), pad = 16;
     const px = (x) => pad + (x - x0) * k * Sx, py = (y) => pad + (y1 - y) * Sx;
@@ -5536,10 +5580,10 @@ function seatMiniMap(cid, mode) {
     const bs = D.booths.filter(b => b.election_id === eid && b.contest_id === oc.contest_id && b.booth_type === 'ordinary' && b.lat != null && b.lon != null);
     const recent = live && LIVE.fetchedAt ? Date.parse(LIVE.fetchedAt) - 10 * 60000 : null;
     const info = bs.map(b => {
-      const ps = partyShares(eid, b.booth_id), t = (!live || b.reported) ? tcpShares(eid, b.booth_id) : null, top = t ? [...t].sort((a, c) => c.share - a.share)[0] : null;
+      const ab = AB && AB.booths.get(b.booth_id); const ps = partyShares(eid, b.booth_id), t = ab ? null : (!live || b.reported) ? tcpShares(eid, b.booth_id) : null, top = ab ? ab.top : t ? [...t].sort((a, c) => c.share - a.share)[0] : null;
       let lead = null; for (const q of PARTIES) if (ps[q] && (!lead || ps[q].share > ps[lead].share)) lead = q;
       const counted = !live || !!b.reported, party = top ? grpParty(top.party) : (counted ? lead : null);
-      return { b, ps, top, lead, counted, party, fresh: !!(recent && b.reported && b.updated_at && Date.parse(b.updated_at) >= recent) };
+      return { b, ps, top, lead, counted, party, ab, fresh: !!(recent && b.reported && b.updated_at && Date.parse(b.updated_at) >= recent) };
     });
     const maxF = Math.max(1, ...info.map(x => x.ps.formal || 0));
     info.sort((a, c) => (a.counted - c.counted) || ((c.ps.formal || 0) - (a.ps.formal || 0)));   // uncounted underneath, small on top
@@ -5549,10 +5593,11 @@ function seatMiniMap(cid, mode) {
       if (x.fresh) svg.append(mk('circle', { class: 'mm-ring', cx, cy, r: r + 4, 'data-r': r + 4, fill: 'none', stroke: '#1B2B4B', 'stroke-width': 1.6, 'vector-effect': 'non-scaling-stroke' }));
       const c = mk('circle', { cx, cy, r, fill: x.counted && x.party ? partyColor(x.party) : 'var(--surface)', stroke: x.counted ? '#fff' : '#9aa0a8', 'stroke-width': x.counted ? 1.2 : 1.5, 'vector-effect': 'non-scaling-stroke', class: 'mm-dot', tabindex: '0' });
       const show = () => {
-        const sw = live && x.top ? venueTcpSwing(eid, x.b, x.party, x.top.share) : null;
+        const sw = live && x.top && !(x.ab && x.ab.source === 'model') ? venueTcpSwing(eid, x.b, x.party, x.top.share) : null;
         tip.replaceChildren(h('strong', {}, x.b.booth_name),
           !x.counted ? h('div', { class: 'hint' }, 'Not counted yet') :
-            h('div', {}, x.top ? `${x.top.cand ? x.top.cand.surname : PARTY_SHORT[x.party]} (${PARTY_SHORT[x.party] || x.party}) ${pct(x.top.share)} after preferences` : x.lead ? `${PARTY_SHORT[x.lead]} leads on primaries, ${pct(x.ps[x.lead].share)}` : ''),
+            h('div', {}, x.top ? `${x.top.cand ? x.top.cand.surname : PARTY_SHORT[x.party]} (${PARTY_SHORT[x.party] || x.party}) ${pct(x.top.share)} after preferences${x.ab ? (x.ab.source === 'vec' ? ' (VEC count)' : ' (Atlas estimate)') : ''}` : x.lead ? `${PARTY_SHORT[x.lead]} leads on primaries, ${pct(x.ps[x.lead].share)}` : ''),
+          x.ab && x.ab.vec ? h('div', { class: 'hint' }, `The VEC is counting a different pair here: ${x.ab.vec.cand ? (x.ab.vec.cand.surname || x.ab.vec.cand.name) : ''} (${PARTY_SHORT[grpParty(x.ab.vec.party)] || x.ab.vec.party}) ${pct(x.ab.vec.share)}`) : '',
           x.counted ? h('div', { class: 'hint' }, `${fmt(x.ps.formal || 0)} formal votes${sw != null ? ` · swing ${pts(sw)} since 2022` : ''}${live && x.b.updated_at ? ` · in at ${fmtTime(x.b.updated_at)}` : ''}`) : '',
           h('div', { class: 'hint', style: 'margin-top:2px' }, 'Click to open it on the map'));
         const sb = stage.getBoundingClientRect(), cb = c.getBoundingClientRect(); tip.hidden = false;
@@ -5571,7 +5616,7 @@ function seatMiniMap(cid, mode) {
     svg.addEventListener('pointerup', () => { drag = null; });
     // legend: the parties on the map, then the uncounted
     const ps = [...new Set(info.filter(x => x.counted && x.party).map(x => x.party))];
-    leg.replaceChildren(h('span', { class: 'hint' }, live ? 'Who leads at each booth' : 'Who won each booth after preferences, 2022'),
+    leg.replaceChildren(h('span', { class: 'hint' }, live ? (AB ? `Who leads at each booth after preferences, ${candName(AB.pair[0].cand)} v ${candName(AB.pair[1].cand)}${AB.samePair ? ' (VEC count where in, Atlas estimate elsewhere)' : ' (Atlas estimate; the VEC is counting a different pair)'}` : 'Who leads at each booth') : 'Who won each booth after preferences, 2022'),
       ...ps.map(p => h('span', { class: 'chip' }, h('i', { style: `background:${partyColor(p)}` }), PARTY_SHORT[p] || p)),
       live && info.some(x => !x.counted) ? h('span', { class: 'chip' }, h('i', { style: 'background:var(--surface);border:1.5px solid #9aa0a8;box-sizing:border-box' }), 'Not counted yet') : '',
       live && info.some(x => x.fresh) ? h('span', { class: 'chip' }, h('i', { style: 'background:none;border:1.6px solid #1B2B4B;box-sizing:border-box' }), 'Last 10 minutes') : '');
@@ -5688,22 +5733,24 @@ function venueTcpSwing(eid, b, party, share) {
 function seatBoothsReporting(cid) {
   const eid = LIVE.election, bs = D.booths.filter(b => b.election_id === eid && b.contest_id === cid && b.reported && b.booth_type === 'ordinary');
   if (!bs.length) return '';
+  const AB = atlasBoothTcp(cid);
   bs.sort((a, b) => String(b.updated_at || '').localeCompare(String(a.updated_at || '')) || a.booth_name.localeCompare(b.booth_name));
   const chipP = (p, txt) => h('span', { class: 'chip' }, h('i', { style: `background:${partyColor(p)}` }), txt);
   const rows = bs.map(b => {
     const ps = partyShares(eid, b.booth_id); let lead = null; for (const q of PARTIES) if (ps[q] && (!lead || ps[q].share > ps[lead].share)) lead = q;
-    const t = tcpShares(eid, b.booth_id), top = t ? [...t].sort((x, y) => y.share - x.share)[0] : null, tp = top ? grpParty(top.party) : null;
-    const sw = top ? venueTcpSwing(eid, b, tp, top.share) : null;
+    const ab = AB && AB.booths.get(b.booth_id);
+    const t = ab ? null : tcpShares(eid, b.booth_id), top = ab ? ab.top : t ? [...t].sort((x, y) => y.share - x.share)[0] : null, tp = top ? grpParty(top.party) : null;
+    const sw = top && !(ab && ab.source === 'model') ? venueTcpSwing(eid, b, tp, top.share) : null;
     return h('tr', { class: 'clickable', title: 'Show this booth on the map', onclick: () => { setUnit('booth'); setElection(eid); showView('map'); setTimeout(() => select(eid, b.booth_id, true), 400); } },
       h('td', {}, b.booth_name), h('td', { class: 'num' }, fmt(ps.formal)),
       h('td', {}, lead ? chipP(lead, `${PARTY_SHORT[lead] || lead} ${pct(ps[lead].share)}`) : '–'),
-      h('td', {}, top ? chipP(tp, `${PARTY_SHORT[tp] || tp} ${pct(top.share)}`) : h('span', { class: 'hint' }, 'not yet')),
+      h('td', {}, top ? h('span', { title: ab ? (ab.source === 'vec' ? 'VEC two-candidate count' : 'Atlas estimate from this booth\'s first preferences' + (ab.vec ? ` (the VEC is counting a different pair: ${(ab.vec.cand && (ab.vec.cand.surname || ab.vec.cand.name)) || ''} ${pct(ab.vec.share)})` : '')) : '' }, chipP(tp, `${PARTY_SHORT[tp] || tp} ${ab && ab.source === 'model' ? '≈' : ''}${pct(top.share)}`)) : h('span', { class: 'hint' }, 'not yet')),
       h('td', { class: 'num' }, sw == null ? '–' : `${PARTY_SHORT[tp] || tp} ${pts(sw)}`), h('td', { class: 'num hint' }, b.updated_at ? fmtTime(b.updated_at) : ''));
   });
   const n = D.booths.filter(b => b.election_id === eid && b.contest_id === cid && b.booth_type === 'ordinary').length;
   return h('div', { class: 'box', style: 'margin-top:16px' }, h('h3', {}, `Booths reporting · ${bs.length} of ${n}`),
-    h('p', { class: 'hint', style: 'margin:0 0 8px' }, 'Election-day polling places, newest first. Swing: the two-candidate leader at that booth, against the same venue in 2022. Click a booth to see it on the map.'),
-    h('div', { class: 'tablewrap', style: 'max-height:420px;overflow:auto' }, h('table', { class: 'data' }, h('thead', {}, h('tr', {}, h('th', {}, 'Polling place'), h('th', { class: 'num' }, 'Formal'), h('th', {}, 'Leads on primaries'), h('th', {}, 'Two-candidate'), h('th', { class: 'num' }, 'Swing since 2022'), h('th', { class: 'num' }, 'In at'))), h('tbody', {}, ...rows))));
+    h('p', { class: 'hint', style: 'margin:0 0 8px' }, AB ? `Election-day polling places, newest first. After preferences: ${candName(AB.pair[0].cand)} v ${candName(AB.pair[1].cand)}, our projected final two: the VEC's count where it is counting that pair, else our estimate from the booth's first preferences (≈). Swing (VEC counts only): against the same venue in 2022. Click a booth to see it on the map.` : 'Election-day polling places, newest first. Swing: the two-candidate leader at that booth, against the same venue in 2022. Click a booth to see it on the map.'),
+    h('div', { class: 'tablewrap', style: 'max-height:420px;overflow:auto' }, h('table', { class: 'data' }, h('thead', {}, h('tr', {}, h('th', {}, 'Polling place'), h('th', { class: 'num' }, 'Formal'), h('th', {}, 'Leads on primaries'), h('th', {}, 'After preferences'), h('th', { class: 'num' }, 'Swing since 2022'), h('th', { class: 'num' }, 'In at'))), h('tbody', {}, ...rows))));
 }
 function seatWhatNext() {
   // from the VEC's published timeline (rules/vic2026_timeline_count.json, verified 22 November)
