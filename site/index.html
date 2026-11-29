@@ -401,6 +401,7 @@ tr.detail-row td div + div { margin-top: 2px; }
 .cnt2 { white-space: nowrap; } .cnt2 small { display: block; font-size: 11px; color: var(--fg-3); }
 .seatmore { display: grid; grid-template-columns: minmax(260px, 1.1fr) minmax(240px, 1fr); gap: 10px 28px; padding: 4px 2px 6px; }
 @media (max-width: 760px) { .seatmore { grid-template-columns: 1fr; } }
+.pairwarn { margin: 6px 0 8px; padding: 7px 10px; border-left: 3px solid #D4A017; background: color-mix(in srgb, #D4A017 12%, var(--surface)); border-radius: 6px; font-size: 13px; line-height: 1.4; color: var(--fg); }
 .seatmore h4 { margin: 0 0 6px; font-size: 11px; text-transform: uppercase; letter-spacing: .06em; color: var(--fg-3); }
 .seatmore .cbcbox { grid-column: 1 / -1; border-top: 1px solid var(--line); padding-top: 10px; min-width: 0; } .seatmore .cbcbox:empty { display: none; }
 .cbc-badge { display: inline-block; margin-left: 8px; font-size: 11px; font-weight: 700; text-transform: none; letter-spacing: 0; padding: 1px 8px; border-radius: 999px; border: 1px solid var(--line); color: var(--fg-2); background: var(--surface-2); vertical-align: 1px; } .cbc-badge.off { color: var(--accent-ink); background: var(--accent); border-color: var(--accent); }
@@ -4525,6 +4526,16 @@ function projectBooth(cid, b) {
 }
 function projEnrolRatio(cid) { const c = idx.contestById.get(LIVE.election + '|' + cid), c22 = idx.contestById.get('vic2022|' + cid); return c && c.enrolment && c22 && c22.enrolment ? Math.max(0.85, Math.min(1.25, c.enrolment / c22.enrolment)) : 1; }
 // the whole electorate: pools -> projected first preferences for this year's candidates -> preference model
+// when our model's final two isn't the pair the VEC is counting, the projected VEC-pair figure needs to say so (Williamstown, 29 Nov 2026)
+function vecPairNote(cid, pr) {
+  if (!pr || pr.method === 'official' || !PREF || HTV[LIVE.election] === undefined || HTV[HTV_BASE] === undefined) return null;
+  const m = modelledTcp(LIVE.election, cid); if (!m || !m.pair || m.pair.length !== 2) return null;
+  const id = (x) => x && x.cand ? x.cand.candidate_id : null; const ids = new Set(pr.pair.map(id));
+  if (m.pair.every(x => ids.has(id(x)))) return null;
+  if (id(m.pair[0]) === id(pr.pair[0])) return null; // same winner, different runner-up: leave the box alone
+  const nm = (x) => `${x.cand ? candName(x.cand) : x.party} (${PARTY_NAME[x.party] || x.party})`;
+  return h('div', { class: 'pairwarn' }, `⚑ The VEC is counting this pair, but our model expects a different final two: ${nm(m.pair[0])} ${pct(m.pair[0].share)} v ${nm(m.pair[1])} ${pct(m.pair[1].share)}. See the count by count below.`);
+}
 function projectSeat(cid) {
   if (PROJ.seats.has(cid) && PROJ.at === (LIVE.fetchedAt || 'none')) return PROJ.seats.get(cid);
   const eid = LIVE.election; const lc = LIVE.latest && LIVE.latest.contests[cid]; projEngine();
@@ -4860,7 +4871,9 @@ function renderContestDetail2026(cid) {
     if (cands.some(x => x.fp_total)) { candBlock(); candShown = true; }
     const pr = liveProjection(cid);
     if (pr) {
-      root.append(h('h3', {}, pr.method === 'official' ? 'Final two' : pr.method === 'projected' ? 'Projected two-candidate result' : 'Two-candidate count so far'));
+      const pw = vecPairNote(cid, pr);
+      root.append(h('h3', {}, pr.method === 'official' ? 'Final two' : pw ? 'The VEC\u2019s pair, projected' : pr.method === 'projected' ? 'Projected two-candidate result' : 'Two-candidate count so far'));
+      if (pw) root.append(pw);
       for (const x of pr.pair) root.append(h('div', { style: 'margin:4px 0' }, h('div', { class: 'row', style: 'justify-content:space-between;gap:8px;align-items:baseline' }, h('span', { class: 'chip' }, h('i', { style: `background:${partyColor(x.party)}` }), x.cand ? x.cand.surname : x.party), h('span', { class: 'mono' }, `${x.votes != null ? fmt(x.votes) + ' · ' : ''}${pct(x.share)}`)), h('div', { class: 'bar' }, h('b', { style: `width:${(100 * x.share).toFixed(1)}%;background:${partyColor(x.party)}` }))));
       root.append(h('div', { class: 'hint' }, pr.method === 'projected' ? `${PARTY_NAME[pr.baseParty]} had ${pct(pr.base)} after preferences in 2022; the ${pts(pr.swing)} pt swing is measured at ${pr.booths} matched booth${pr.booths === 1 ? '' : 's'}. Counted so far: ${pr.countedPair.map(x => `${x.cand ? x.cand.surname : x.party} ${pct(x.share)}`).join(' v ')}.` : pr.method === 'official' ? 'From the VEC distribution of preferences.' : 'The VEC\'s count so far (a different final pair from 2022, so no simple swing projection).'));
     }
@@ -5390,6 +5403,8 @@ function seatLive(cid) { const lc = LIVE.latest && LIVE.latest.contests && LIVE.
 function seatResultsFill(box, cid) {
   box.innerHTML = '';
   { const bd = document.querySelector('#view-seat .shead .badges'); if (bd) { const nb = seatNightBadges(cid).filter(Boolean); if (nb.length) { bd.querySelectorAll('.badge.night').forEach(x => x.remove()); bd.prepend(...nb); } } }
+  // the status badges above use the Atlas projection, which needs the booth census too: without it they fall back to the VEC's pair (Williamstown showed 'Labor retain · called')
+  if (!DEMOG_BOOTH) ensureDemogBooth().then(() => { if (box.isConnected && SEAT_RES.cid === cid) seatResultsFill(box, cid); });
   const eid = LIVE.election, lc = seatLive(cid); if (!lc) return;
   const by = lc.counted.by_type || {}; const parts = Object.entries(by).filter(([, n]) => n).sort((a, b) => b[1] - a[1]).map(([k, n]) => `${k === 'ordinary' ? 'election day' : k.replaceAll('_', ' ')} ${fmt(n)}`);
   const g = countProgress(cid);
@@ -5405,7 +5420,8 @@ function seatResultsFill(box, cid) {
       h('div', { class: 'bar' }, h('b', { style: `width:${(100 * x.fp_votes / ft).toFixed(1)}%;background:${partyColor(x.party)}` })))),
     lc.informal != null ? h('div', { class: 'hint' }, `${fmt(lc.informal)} informal (${pct(lc.informal / (ft + lc.informal))})`) : ''));
   const pr = liveProjection(cid);
-  if (pr) grid.append(h('div', { class: 'box' }, h('h3', {}, pr.method === 'official' ? 'Final two' : pr.method === 'projected' ? 'Projected two-candidate result' : 'Two-candidate count so far'),
+  const pw2 = vecPairNote(cid, pr);
+  if (pr) grid.append(h('div', { class: 'box' }, h('h3', {}, pr.method === 'official' ? 'Final two' : pw2 ? 'The VEC\u2019s pair, projected' : pr.method === 'projected' ? 'Projected two-candidate result' : 'Two-candidate count so far'), pw2 || '',
     ...pr.pair.map(x => h('div', { style: 'margin:6px 0' },
       h('div', { class: 'row', style: 'justify-content:space-between;gap:8px;align-items:baseline' }, h('span', { class: 'chip' }, h('i', { style: `background:${partyColor(x.party)}` }), x.cand ? x.cand.surname : x.party), h('span', { class: 'mono' }, `${x.votes != null ? fmt(x.votes) + ' · ' : ''}${pct(x.share)}`)),
       h('div', { class: 'bar' }, h('b', { style: `width:${(100 * x.share).toFixed(1)}%;background:${partyColor(x.party)}` })))),

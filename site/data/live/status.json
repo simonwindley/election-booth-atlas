@@ -1,12 +1,11 @@
 {
- "fetched_at": "2026-11-29T14:06:50+00:00",
- "seconds": 1023.1,
- "fetches": 274,
+ "fetched_at": "2026-11-29T14:23:30+00:00",
+ "seconds": 939.4,
+ "fetches": 277,
  "errors": [
-  "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Frankston-District-results/Frankston-2CP-results-by-voting-centre",
-  "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Morwell-District-results",
-  "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Mulgrave-District-results",
-  "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Thomastown-District-results/Thomastown-District-results-by-voting-centre"
+  "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Lara-District-results/Lara-2CP-results-by-voting-centre",
+  "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Laverton-District-results",
+  "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Richmond-District-results/Richmond-2CP-results-by-voting-centre"
  ],
  "districts": 88,
  "changed_booths": 0,
