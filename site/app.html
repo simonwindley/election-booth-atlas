@@ -382,9 +382,14 @@ tr.detail-row td div + div { margin-top: 2px; }
 @media (max-width: 760px) { .seatmore { grid-template-columns: 1fr; } }
 .pairwarn { margin: 6px 0 8px; padding: 7px 10px; border-left: 3px solid #D4A017; background: color-mix(in srgb, #D4A017 12%, var(--surface)); border-radius: 6px; font-size: 13px; line-height: 1.4; color: var(--fg); }
 .seatmore h4 { margin: 0 0 6px; font-size: 11px; text-transform: uppercase; letter-spacing: .06em; color: var(--fg-3); }
-.seatmore .cbcbox { grid-column: 1 / -1; border-top: 1px solid var(--line); padding-top: 10px; min-width: 0; } .seatmore .cbcbox:empty { display: none; }
+.seatmore .side { min-width: 0; display: flex; flex-direction: column; gap: 14px; } .seatmore .cbcbox { min-width: 0; } .seatmore .cbcbox:empty { display: none; }
+.seatmore .cbcbox .cbc > .hint { display: none; } .seatmore .cbcbox .cbc-cap { font-size: 12.5px; min-height: 2.6em; margin: 6px 0 4px; } .seatmore .cbcbox .cbc-cols { --cbc-h: 150px; }
+.seatmore .cbcbox .cbc-row { margin: 1px 0; font-size: 12px; } .seatmore .cbcbox .cbc-track { height: 10px; } .seatmore .cbcbox .cbc-flows { margin-top: 8px; padding-top: 4px; } .seatmore .cbcbox .cbc-flows > summary { font-size: 13px; }
+.facts.cnd { font-size: 13px; color: var(--fg-2); border-top: 1px solid var(--line); padding-top: 10px; } .facts.cnd > div { margin-top: 3px; } .facts.cnd b { color: var(--fg); }
+.cnall { display: grid; grid-template-columns: minmax(80px, 1fr) auto; gap: 10px; align-items: center; } .cnall .t { height: 8px; background: var(--surface-2); border-radius: 3px; overflow: hidden; } .cnall .t i { display: block; height: 100%; background: var(--accent); }
+.cnparts { font-size: 12px; color: var(--fg-3); font-variant-numeric: tabular-nums; }
 .cbc-badge { display: inline-block; margin-left: 8px; font-size: 11px; font-weight: 700; text-transform: none; letter-spacing: 0; padding: 1px 8px; border-radius: 999px; border: 1px solid var(--line); color: var(--fg-2); background: var(--surface-2); vertical-align: 1px; } .cbc-badge.off { color: var(--accent-ink); background: var(--accent); border-color: var(--accent); }
-@media (max-width: 760px) { #dash-table .detail-row .seatmore { position: sticky; left: 0; width: calc(100vw - 80px); box-sizing: border-box; grid-template-columns: minmax(0, 1fr); } .cbc-badge { margin: 4px 0 0; } }
+@media (max-width: 760px) { #dash-table .detail-row .seatmore { position: sticky; left: 0; width: calc(100vw - 94px); box-sizing: border-box; grid-template-columns: minmax(0, 1fr); } .cbc-badge { margin: 4px 0 0; } }
 .fpr { display: grid; grid-template-columns: minmax(110px, 170px) 1fr 54px 46px; align-items: center; gap: 8px; font-size: 13px; margin-top: 4px; color: var(--fg); }
 .fpr .t { height: 10px; background: var(--surface-2); border-radius: 3px; overflow: hidden; } .fpr .t i { display: block; height: 100%; }
 .fpr b { text-align: right; font-variant-numeric: tabular-nums; } .fpr small { text-align: right; font-size: 11px; color: var(--fg-3); font-variant-numeric: tabular-nums; }
@@ -844,12 +849,12 @@ table.data td { padding: 7px 8px; border-bottom-color: var(--surface-2); }
           <div class="seg" id="seg-layer"><button data-v="dots" aria-pressed="true">Dots</button><button data-v="catch" aria-pressed="false">Catchments</button></div>
           <div class="evc-checks" id="evc-checks" hidden><label class="check"><input type="checkbox" id="chk-day" checked> Election-day booths</label><label class="check"><input type="checkbox" id="chk-evc" checked> Early voting centres</label></div></div>
         <div class="field"><label for="sel-metric">Colour by</label>
-          <div class="seg" id="seg-quick" style="margin-bottom:6px"><button data-v="tcpwin" aria-pressed="true" title="Who is ahead after preferences: the Atlas estimate from the count so far">After prefs</button><button data-v="primary" aria-pressed="false" title="Who is ahead on first preferences">Primary</button><button data-v="projwin" aria-pressed="false" title="The Atlas projection: the count so far plus the uncounted votes projected, then preferences">Projection</button></div>
+          <div class="seg" id="seg-quick" style="margin-bottom:6px"><button data-v="tcpwin" aria-pressed="true" title="Who is ahead after preferences: the Atlas estimate from the count so far">After prefs</button><button data-v="primary" aria-pressed="false" title="Who is ahead on first preferences">Primary</button><button data-v="projwin" aria-pressed="false" title="Who is ahead after preferences: the Atlas projection, the count so far plus the votes still to come, then preferences">Projection</button><button data-v="called" aria-pressed="false" hidden title="Seats the Atlas projection has called or the VEC has declared">Called</button></div>
           <select id="sel-metric">
             <optgroup label="Election night 2026" id="og-live">
-              <option value="projwin">Projected winner (Atlas projection)</option>
+              <option value="projwin">Winner after preferences (Atlas projection)</option>
               <option value="called">Called and declared seats</option>
-              <option value="proj">Party's projected share after preferences (2CP)</option>
+              <option value="proj">Party share after preferences (2CP, Atlas projection)</option>
             </optgroup>
             <optgroup label="Who's ahead" id="og-ahead">
               <option value="tcpwin" selected data-live="Leader after preferences, count so far (Atlas estimate)">Winner after preferences</option>
@@ -2397,12 +2402,23 @@ function stripValue(r) {
   else if (r.leader && r.ps.formal) return { party: r.leader, strength: r.ps[r.leader].share, lo: 0.25, hi: 0.55 };
   return r.held ? { party: r.held, strength: 0, hollow: true } : null;
 }
+// the projection v the count so far through the model: how many seats would have a different leader without the votes still to come (checked live)
+function projSameNote(rows) {
+  if (dash.strip !== 'proj' || !PREF) return '';
+  let n = 0, diff = [];
+  for (const r of rows) { const P = r.proj; if (!P || !P.tcp || r.status === 'declared') continue; const m = r.model || (r.model = modelledTcp(r.c.election_id, r.cid)); if (!m || !m.pair.length) continue; n++;
+    const a = P.tcp.pair[0].cand, b = m.pair[0].cand; if (a && b && a.candidate_id !== b.candidate_id) diff.push(r.name); }
+  if (!n) return '';
+  return diff.length ? `On the count so far alone, without the votes still to come, ${diff.length} seat${diff.length === 1 ? ' has' : 's have'} a different leader (${diff.slice(0, 4).join(', ')}${diff.length > 4 ? ', …' : ''}). ` : 'On the count so far alone, without the votes still to come, every seat has the same leader. ';
+}
 function renderStrip(rows, eid) {
   const live = eid === LIVE.election, strip = el('dash-strip'), tip = el('strip-tip'); strip.innerHTML = ''; tip.hidden = true;
   // 2026 while counting: Primary / VEC two-candidate / Modelled preferences; once every seat has its declared distribution the modelled mode folds away
   const allDeclared = live && rows.length > 0 && rows.every(r => { const pr = liveProjection(r.cid); return pr && pr.method === 'official'; });
   { const counting = live && !allDeclared; const L = counting ? { primary: 'Primary', tcp: 'VEC two-candidate', model: 'Atlas estimate (count so far)', proj: 'Atlas projection' } : { primary: 'Primary leader', tcp: 'After preferences', model: 'Modelled' };
-    for (const b of el('strip-mode').querySelectorAll('button')) { b.textContent = L[b.dataset.v] || b.textContent; if (b.dataset.v === 'model') b.hidden = !counting; if (b.dataset.v === 'proj') b.hidden = !counting; }
+    for (const b of el('strip-mode').querySelectorAll('button')) { b.textContent = L[b.dataset.v] || b.textContent; if (b.dataset.v === 'model') b.hidden = true; if (b.dataset.v === 'proj') b.hidden = !counting; }
+    // the count-so-far estimate folded into the projection (30 Nov 2026: same leader in all 88 seats); it stays in each seat's tooltip
+    if (counting && dash.strip === 'model') { dash.strip = 'proj'; for (const b of el('strip-mode').querySelectorAll('button')) b.setAttribute('aria-pressed', b.dataset.v === 'proj'); }
     if (!counting && (dash.strip === 'proj' || dash.strip === 'model')) { dash.strip = 'tcp'; for (const b of el('strip-mode').querySelectorAll('button')) b.setAttribute('aria-pressed', b.dataset.v === 'tcp'); } }
   const items = rows.map(r => ({ r, v: stripValue(r) })).filter(x => x.v);
   const rank = (x) => { const i = STRIP_ORDER.indexOf(x.v.party); return i < 0 ? 4 : i; };
@@ -2429,7 +2445,8 @@ function renderStrip(rows, eid) {
       tip.innerHTML = ''; tip.append(h('div', {}, h('strong', {}, r.name)), h('div', { class: 'k' }, `${r.heldLabel && r.held ? 'held by ' + r.heldLabel : r.heldLabel || ''}${live ? ' · ' + STATUS_LABEL[r.status] : ''}`), r.robust ? h('div', { class: 'k' }, '⚑ Final two not settled: ' + r.robust.replace(/^the final two is uncertain, but /, '')) : r.pairRisk ? h('div', { class: 'k' }, 'Pair at risk: ' + r.pairRisk) : '');
       if (dash.strip === 'proj') {
         const P = r.proj; if (P && P.tcp) { for (const c of P.tcp.pair) tip.append(h('div', { class: 'row' }, h('span', { class: 'chip' }, h('i', { style: `background:${partyColor(grpParty(c.party))}` }), `${candName(c.cand)} (${PARTY_NAME[c.party] || c.party})`), h('b', {}, '≈' + pct(c.share))));
-          tip.append(h('div', { class: 'k' }, `${Math.round(100 * P.countedShare)}% of the expected vote counted (${P.boothsCounted}/${P.boothsListed} booths)` + (r.disagree ? ' · ' + r.disagree.join('; ') : ''))); }
+          tip.append(h('div', { class: 'k' }, `${Math.round(100 * P.countedShare)}% of the expected vote counted (${P.boothsCounted}/${P.boothsListed} booths)` + (r.disagree ? ' · ' + r.disagree.join('; ') : '')));
+          { const m = r.model || (r.model = PREF ? modelledTcp(r.c.election_id, r.cid) : null); if (m && m.pair.length === 2) tip.append(h('div', { class: 'k' }, `count so far: ${m.pair.map(c => `${candName(c.cand)} ${pct(c.share)}`).join(' v ')}`)); } }
         else if (r.status === 'declared' && r.winner) tip.append(h('div', { class: 'k' }, `declared: ${candName(r.winner.cand)} ${pct(r.share)}`));
         else tip.append(h('div', { class: 'k' }, 'nothing counted yet'));
       } else if (dash.strip === 'model') {
@@ -2459,7 +2476,7 @@ function renderStrip(rows, eid) {
   const noCount = rows.filter(r => r.status === 'nocount').length;
   const tot = live ? liveTotals() : null, earlyPc = tot && tot.earlyReg ? Math.round(100 * (tot.byType.early || 0) / tot.earlyReg) : null;
   const stripShort = live && rows.some(r => r.status !== 'declared') ? 'Seats line up by party, strongest at the outer ends; within each party, undecided seats sit nearest the middle. First side past the majority line wins. '
-    + (noCount ? `${noCount} seat${noCount === 1 ? '' : 's'} with nothing counted yet. ` : `Every seat now has votes counted${earlyPc != null ? `; about ${earlyPc}% of early votes are in` : ''}, and postal votes keep arriving until 4 December, so the picture can still move. `) : '';
+    + (noCount ? `${noCount} seat${noCount === 1 ? '' : 's'} with nothing counted yet. ` : `Every seat now has votes counted${earlyPc != null ? `; about ${earlyPc}% of early votes are in` : ''}, and postal votes keep arriving until 4 December, so the picture can still move. `) + projSameNote(rows) : '';
   const stripLong = (dash.strip === 'proj'
     ? `One box per seat, coloured by the party the Atlas projection has winning; the deeper the colour, the larger its projected two-candidate share: the votes counted so far as they stand, plus the votes still to come (early and postal votes sized from the VEC's own 2026 figures; any booths not yet in, from 2022) leaning the way the count is swinging (electorate, nearby, state, by vote type), all through the preference model. The fill is the projected share; the border is the call: plain for called or declared, dashed for leaning, dotted for in doubt (not enough counted for the margin, or the count so far or the VEC's pair reads differently)${noCount ? ', hollow and dashed where nothing is counted yet' : ''}. Hover for the projected pair and how much of the expected vote is in.`
     : dash.strip === 'model'
@@ -2526,9 +2543,14 @@ function renderDashTableLive(list, rows, eid) {
     // the count by count, folded into the row: the VEC's distribution where it's out, otherwise the model; built the first time the row opens
     let detailRow = null, cbFilled = false;
     const fillReplay = (play) => { const box = detailRow && detailRow.querySelector('.cbcbox'); if (!box) return;
-      if (!cbFilled) { cbFilled = true; const w = PREF && !PREF.missing ? countByCount(eid, r.cid) : null, off = officialCounts(eid, r.cid), src = off ? (off.source === 'indicative' ? 'ind' : 'off') : 'mod';
-        box.append(h('h4', {}, 'Count by count', w ? h('span', { class: 'cbc-badge' + (src === 'mod' ? '' : ' off') }, src === 'off' ? 'VEC official count' : src === 'ind' ? 'VEC indicative count' : 'Modelled · tuned to real preference flows') : ''),
-          w || h('div', { class: 'hint' }, 'The replay appears once there are first preferences to run through.')); }
+      if (!cbFilled) { cbFilled = true;
+        // in the dashboard's narrow column: columns (a fixed height, however many candidates), opened at the final count; the seat page keeps its own view
+        if (!CBC_STATE.has(eid + '|' + r.cid)) CBC_STATE.set(eid + '|' + r.cid, { k: 0, view: 'cols' });
+        const w = PREF && !PREF.missing ? countByCount(eid, r.cid) : null, off = officialCounts(eid, r.cid), src = off ? (off.source === 'indicative' ? 'ind' : 'off') : 'mod';
+        const about = w && [...w.children].find(x => x.classList && x.classList.contains('hint'));
+        box.append(h('h4', {}, 'Count by count', w ? h('span', { class: 'cbc-badge' + (src === 'mod' ? '' : ' off'), title: about ? about.textContent : '' }, src === 'off' ? 'VEC official count' : src === 'ind' ? 'VEC indicative count' : 'Modelled · tuned to real preference flows') : ''),
+          w || h('div', { class: 'hint' }, 'The replay appears once there are first preferences to run through.'));
+        if (w && !play) { const rg = w.querySelector('.cbc-range'); if (rg && rg.value === '0') { rg.value = rg.max; rg.dispatchEvent(new Event('input')); } } }
       if (play) { box.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); const pb = [...box.querySelectorAll('button')].find(b => /^(Play|Replay)$/.test(b.textContent.trim())); if (pb) setTimeout(() => pb.click(), 400); } };
     const replayBtn = h('button', { class: 'map-btn replay-btn', title: `Replay the count in ${r.name}, preference by preference`, onclick: (ev) => { ev.stopPropagation(); if (detailRow && detailRow.hidden) { const mb = ev.currentTarget.closest('tr').querySelector('.more-btn'); if (mb) mb.click(); } fillReplay(true); } }, '▶ Replay');
     more.addEventListener('click', () => { if (detailRow && !detailRow.hidden) fillReplay(false); });
@@ -2551,28 +2573,26 @@ function renderDashTableLive(list, rows, eid) {
         h('div', { class: 't' }, h('i', { style: `width:${(100 * sh / (mx || 1)).toFixed(1)}%;background:${partyColor(gp)}` })), h('b', {}, pct(sh)), h('small', {}, was != null ? pts(sh - was) : ''))); }
     else fpBox.append(h('div', { class: 'hint' }, 'No first preferences counted yet.'));
     if (tot) fpBox.append(h('div', { class: 'hint', style: 'margin-top:6px;font-size:11px' }, `${fmt(tot)} formal votes counted. Right: change on the party's 2022 primary here.`));
-    const facts = h('div', { class: 'facts' }, h('h4', {}, 'What\'s counted'));
-    if (g) {   // one row per kind of vote, as a proportion where there's something to measure against
-      const row = (label, n, of, txt, cls) => h('div', { class: 'cnr' + (cls ? ' ' + cls : '') }, h('span', {}, label), h('div', { class: 't' }, h('i', { style: `width:${of ? Math.min(100, 100 * n / of).toFixed(1) : 0}%` })), h('span', {}, txt));
-      const frac = (n, of, unit) => of ? `${fmt(n)}/${fmt(of)}${unit ? ' ' + unit : ''} · ${Math.round(100 * n / of)}%` : `${fmt(n)}${unit ? ' ' + unit : ''}`;
-      facts.append(row('Election-day booths', g.boothsReported, g.boothsListed, frac(g.boothsReported, g.boothsListed)));
-      if (g.earlyListed > 1) facts.append(row('Early voting centres', g.earlyReported, g.earlyListed, frac(g.earlyReported, g.earlyListed)));
-      else facts.append(row('Early votes', g.earlyVotes, g.earlyReg, g.earlyReg ? frac(g.earlyVotes, g.earlyReg, 'cast') : (g.earlyVotes ? fmt(g.earlyVotes) : 'none yet')));
-      const pBase = g.postalRet || g.postalReg;
-      facts.append(row('Postal votes', g.postal || 0, pBase, pBase ? `${fmt(g.postal || 0)} of ${fmt(pBase)} ${g.postalRet ? 'returned' : g.postalReg ? 'applications' : 'in 2022'} · ${Math.round(100 * (g.postal || 0) / pBase)}%` : fmt(g.postal || 0)));
-      if (g.absent) facts.append(row('Absent votes', g.absent, 0, fmt(g.absent)));
-      facts.append(row('Two-candidate count', g.tcpOrd, g.boothsListed, g.tcpBooths ? frac(g.tcpOrd, g.boothsListed, 'booths') : g.anyTcp ? 'electorate total only' : 'not started'));
-      if (r.countedShare != null && r.basis === 'projection') facts.append(row('All votes', r.countedShare, 1, `about ${Math.round(100 * r.countedShare)}% of the expected vote`, 'all'));
-      else if (g.pctEnrol != null) facts.append(row('All votes', g.pctEnrol / 100, 1, `${g.pctEnrol}% of enrolment`, 'all'));
+    const facts = h('div', { class: 'facts cnd' }, h('h4', {}, 'What\'s counted'));
+    if (g) {   // one compact line: the overall share as a bar, the parts as text
+      const fr = (n, of) => of ? `${fmt(n)}/${fmt(of)}` : fmt(n);
+      const all = r.countedShare != null && r.basis === 'projection' ? r.countedShare : g.pctEnrol != null ? g.pctEnrol / 100 : null;
+      const allTxt = r.countedShare != null && r.basis === 'projection' ? `about ${Math.round(100 * r.countedShare)}% of the expected vote` : g.pctEnrol != null ? `${g.pctEnrol}% of enrolment` : '';
+      if (all != null) facts.append(h('div', { class: 'cnall' }, h('div', { class: 't' }, h('i', { style: `width:${Math.min(100, 100 * all).toFixed(1)}%` })), h('b', {}, allTxt)));
+      const pBase = g.postalRet || g.postalReg, parts = [`booths ${fr(g.boothsReported, g.boothsListed)}`];
+      parts.push(g.earlyListed > 1 ? `early centres ${fr(g.earlyReported, g.earlyListed)}` : `early votes ${g.earlyReg ? fr(g.earlyVotes, g.earlyReg) : fmt(g.earlyVotes || 0)}`);
+      parts.push(`postal ${pBase ? fr(g.postal || 0, pBase) + (g.postalRet ? ' returned' : g.postalReg ? ' applied' : '') : fmt(g.postal || 0)}`);
+      if (g.absent) parts.push(`absent ${fmt(g.absent)}`);
+      parts.push(`two-candidate ${g.tcpBooths ? fr(g.tcpOrd, g.boothsListed) + ' booths' : g.anyTcp ? 'electorate total' : 'not started'}`);
+      facts.append(h('div', { class: 'cnparts' }, parts.join(' · ')));
     }
-    facts.append(h('div', { style: 'height:8px' }));
     if (r.margin != null && KEY.head !== 'Margin') facts.append(h('div', {}, h('b', {}, 'Margin: '), `${(100 * r.margin).toFixed(1)}%`));
     if (r.swing != null) facts.append(h('div', {}, h('b', {}, 'Swing: '), `${pts(r.swing)}% to ${PARTY_NAME[wp] || wp} on the two-candidate vote, against 2022`));
     if (r.pairRisk) facts.append(h('div', {}, h('b', {}, 'Pair at risk: '), r.pairRisk));
     if (r.disagree) facts.append(h('div', {}, h('b', {}, 'Not called: '), r.disagree.join('; ')));
     if (r.robust) facts.append(h('div', {}, h('b', {}, 'Called: '), r.robust));
     facts.append(h('div', {}, h('b', {}, 'Status: '), STATUS_LABEL[r.status] + (r.updated ? ` · updated ${fmtTime(r.updated)}` : '')));
-    detailRow = h('tr', { class: 'detail-row', hidden: true }, h('td', { colspan: 6 }, h('div', { class: 'seatmore' }, fpBox, facts, h('div', { class: 'cbcbox' }))));
+    detailRow = h('tr', { class: 'detail-row', hidden: true }, h('td', { colspan: 6 }, h('div', { class: 'seatmore' }, h('div', { class: 'side' }, fpBox, facts), h('div', { class: 'cbcbox' }))));
     tb.append(detailRow);
   }
   el('dash-table').innerHTML = ''; el('dash-table').append(list.length ? t : h('div', { class: 'empty' }, dash.status === 'watching' ? 'No seats in your atlas yet. Tap the little globe beside a seat to add it.' : 'No seats match.'));
@@ -4577,7 +4597,8 @@ function projectSeat(cid) {
 function projMetricContest(cid, p) {
   const P = projectSeat(cid); if (!P || !P.tcp) return { cat: null, strength: 0, label: 'Projected', text: 'no projection (no candidates or model)' };
   const top = P.tcp.pair[0], cat = grpParty(top.party); const how = `${Math.round(100 * P.countedShare)}% of the expected vote counted (${P.boothsCounted}/${P.boothsListed} booths)`;
-  if (state.metric === 'projwin') return { cat, strength: top.share, label: 'Projected winner', text: `${candName(top.cand)} ≈${pct(top.share)} · ${how}` };
+  const m = PREF ? modelledTcp(LIVE.election, cid) : null, sofar = m && m.pair.length === 2 ? ` · count so far: ${candName(m.pair[0].cand)} ${pct(m.pair[0].share)}` : '';
+  if (state.metric === 'projwin') return { cat, strength: top.share, label: 'Winner after preferences (projected)', text: `${candName(top.cand)} ≈${pct(top.share)} · ${how}${sofar}` };
   const mine = P.tcp.pair.find(x => grpParty(x.party) === p); return mine ? { v: mine.share, label: `${PARTY_NAME[p]} projected 2CP`, text: `≈${pct(mine.share)} · ${how}` } : { v: null, label: 'Projected 2CP', text: `${PARTY_NAME[p]} not in the projected final two · ${how}` };
 }
 function projMetricBooth(bid, p) {
@@ -4783,7 +4804,7 @@ async function pollLive(manual) {
     const changed = j.fetched_at !== LIVE.fetchedAt;
     LIVE.latest = j; LIVE.fetchedAt = j.fetched_at; LIVE.available = true; LIVE.error = null; projReset();
     if (state.election === LIVE.election) syncModelOptions();   // the election-night layers appear once there is a count
-    if (!LIVE.nightDefault) { LIVE.nightDefault = true; if (!LIVE.userTouched && !selected) { state.election = LIVE.election; state.metric = 'tcpwin'; el('sel-election').value = state.election; el('sel-metric').value = 'tcpwin'; syncModelOptions(); el('f-party').hidden = true; if (state.unit !== 'booth') setUnit('booth'); else if (mapReady) renderMap(); } }
+    if (!LIVE.nightDefault) { LIVE.nightDefault = true; if (!LIVE.userTouched && !selected) { state.election = LIVE.election; state.metric = 'projwin'; el('sel-election').value = state.election; el('sel-metric').value = 'projwin'; syncModelOptions(); el('f-party').hidden = true; if (state.unit !== 'booth') setUnit('booth'); else if (mapReady) renderMap(); } }
     if (changed) {
       rebuildLiveTables(j); buildIndexes(); refreshSql(); venueRows = null;
       if (state.election === LIVE.election && mapReady) renderMap();
@@ -5807,7 +5828,7 @@ const METRIC_HINT = {
   swing: 'How the chosen party\'s first-preference share moved against the last election.', tcpswing: 'How the chosen party\'s share after preferences (2CP) moved against the last election.', gap: 'The chosen party\'s first-preference share here, minus its share at the same place in an election you pick (set it below). Positive: it did better this time.',
   senate: 'The party\'s Senate (upper house) vote at the same booths.', earlyday: 'The chosen party\'s first-preference share among each electorate\'s early votes, minus its share at the electorate\'s election-day booths, counted so far. Shown by electorate.', census: 'A 2021 Census measure of the people who live around each booth or in each electorate.',
   live_tcp: 'Atlas estimate: the first preferences counted so far, run through the preference model, for the final two. Changes as booths come in.', live_tcpwin: 'Atlas estimate: who is ahead once the votes counted so far are run through the preference model. Changes as booths come in.',
-  projwin: 'Atlas projection: what the finished count looks like, from what is counted plus what is expected from the booths and votes still to come. Changes as the night goes on.', proj: 'Atlas projection of each party\'s final share after preferences.', called: 'Only seats the Atlas projection has called or the VEC has declared are coloured; striped where a seat has changed hands. The most cautious view of the night.' };
+  projwin: 'Atlas projection: what the finished count looks like, from what is counted plus what is expected from the booths and votes still to come. Changes as the count goes on; hover a seat for the count so far on its own.', proj: 'Atlas projection of each party\'s final share after preferences.', called: 'Only seats the Atlas projection has called or the VEC has declared are coloured; striped where a seat has changed hands. The most cautious view of the night.' };
 function metricHint() { const live = state.election === LIVE.election; const k = live && (state.metric === 'tcp' || state.metric === 'tcpwin') ? 'live_' + state.metric : state.metric; const t = METRIC_HINT[k] || ''; const box = el('metric-hint'); box.innerHTML = ''; box.append(t, /Atlas/.test(t) ? h('span', {}, ' ', h('a', { href: '#prefs', onclick: (ev) => { ev.preventDefault(); showView('prefs'); } }, 'How the Atlas model works')) : ''); }
 function syncVtype() {
   const f = el('f-vtype'); if (!f) return; const night = state.election === LIVE.election && LIVE.available, booth = state.unit === 'booth';
@@ -5821,11 +5842,17 @@ function syncVtype() {
 }
 function syncModelOptions() { const live = state.election === LIVE.election, night = live && LIVE.available; el('og-live').hidden = !night;
   { const sm = el('sel-metric'), v = sm.value, tw = sm.querySelector('option[value="tcpwin"]'), pr = sm.querySelector('option[value="primary"]'), pj = sm.querySelector('option[value="proj"]'), live = el('og-live'), ahead = el('og-ahead');
-    if (night) { if (tw.parentElement !== live) live.prepend(tw); if (pr.parentElement !== live) live.insertBefore(pr, pj); }   // on election night: count-so-far leader first, first-preference leader just above the party projection
+    if (night) { const pw = sm.querySelector('option[value="projwin"]'), cd = sm.querySelector('option[value="called"]'); if (tw.parentElement !== live) live.prepend(tw); for (const o of [pw, pr, cd, pj]) live.append(o); }   // 2026 count: after preferences (the projection), first preferences, called seats, then one party's projected share; the count-so-far options are folded away
     else { if (tw.parentElement !== ahead) ahead.prepend(tw); if (pr.parentElement !== ahead) ahead.append(pr); }
     ahead.hidden = !ahead.querySelector('option'); sm.value = v; }
- for (const o of el('sel-metric').options) { if (['projwin', 'proj', 'called', 'earlyday'].includes(o.value)) o.hidden = !night; if (o.dataset.live) { if (!o.dataset.base) o.dataset.base = o.textContent; o.textContent = live ? o.dataset.live : o.dataset.base; } } if (!night && ['projwin', 'proj', 'called', 'earlyday'].includes(state.metric)) { state.metric = 'share'; el('sel-metric').value = 'share'; el('f-party').hidden = false; } metricHint(); syncQuick(); syncVtype(); }
-function syncQuick() { const q = el('seg-quick'); if (!q) return; const v = el('sel-metric').value; for (const b of q.querySelectorAll('button')) { b.setAttribute('aria-pressed', b.dataset.v === v); if (b.dataset.v === 'projwin') b.hidden = el('og-live').hidden; } }
+ for (const o of el('sel-metric').options) { if (['projwin', 'proj', 'called', 'earlyday'].includes(o.value)) o.hidden = !night; if (['tcpwin', 'tcp'].includes(o.value)) o.hidden = night; if (o.dataset.live) { if (!o.dataset.base) o.dataset.base = o.textContent; o.textContent = live ? o.dataset.live : o.dataset.base; } } if (!night && ['projwin', 'proj', 'called', 'earlyday'].includes(state.metric)) { state.metric = state.metric === 'projwin' ? 'tcpwin' : state.metric === 'proj' ? 'tcp' : 'share'; el('sel-metric').value = state.metric; el('f-party').hidden = state.metric === 'tcpwin'; }
+  if (night && (state.metric === 'tcpwin' || state.metric === 'tcp')) { state.metric = state.metric === 'tcpwin' ? 'projwin' : 'proj'; el('sel-metric').value = state.metric; if (mapReady) renderMap(); } metricHint(); syncQuick(); syncVtype(); }
+function syncQuick() { const q = el('seg-quick'); if (!q) return; const v = el('sel-metric').value, night = !el('og-live').hidden;
+  const bt = (k) => q.querySelector(`button[data-v="${k}"]`), tw = bt('tcpwin'), pw = bt('projwin'), pr = bt('primary'), cd = bt('called');
+  // while the 2026 count is on, 'After prefs' is the projection (the count-so-far view folded into it)
+  if (tw) tw.hidden = night; if (pw) { pw.hidden = !night; pw.textContent = 'After prefs'; } if (cd) cd.hidden = !night;
+  if (night && pw && q.firstElementChild !== pw) q.prepend(pw); if (!night && tw && q.firstElementChild !== tw) q.prepend(tw); if (cd && pr && night) q.append(cd);
+  for (const b of q.querySelectorAll('button')) b.setAttribute('aria-pressed', b.dataset.v === v); }
 // v2: the election picker on the dashboard — State / Federal / By-elections, then a button per election (4 x 2)
 const YP = { kind: null };
 function yearPicker(eid) {
@@ -5996,7 +6023,7 @@ async function boot() {
     for (const [k, f] of [['dash-status', 'status'], ['dash-party', 'party'], ['dash-held', 'held'], ['dash-sort', 'sort']]) el(k).addEventListener('change', (e) => { dash[f] = e.target.value; renderDashTable(); }); updateWatchOpt();
     el('dash-q').addEventListener('input', (e) => { dash.q = e.target.value; renderDashTable(); });
     try { dash.strip = localStorage.getItem('atlas.strip') || 'primary'; } catch (e) {}
-    if (Date.now() >= POLLS_CLOSE && !LIVE.userTouched && !selected && !location.hash.includes('/')) { LIVE.nightDefault = true; state.election = LIVE.election; state.metric = 'tcpwin'; state.unit = 'booth'; el('sel-election').value = state.election; el('sel-metric').value = 'tcpwin'; for (const o of el('seg-unit').querySelectorAll('button')) o.setAttribute('aria-pressed', o.dataset.v === 'booth'); el('f-party').hidden = true; syncModelOptions(); }   // election night: open on the 2026 booths, coloured by who is ahead after preferences (seat calls are on the Dashboard and the Called seats layer)
+    if (Date.now() >= POLLS_CLOSE && !LIVE.userTouched && !selected && !location.hash.includes('/')) { LIVE.nightDefault = true; state.election = LIVE.election; state.metric = 'projwin'; state.unit = 'booth'; el('sel-election').value = state.election; el('sel-metric').value = 'projwin'; for (const o of el('seg-unit').querySelectorAll('button')) o.setAttribute('aria-pressed', o.dataset.v === 'booth'); el('f-party').hidden = true; syncModelOptions(); }   // election night: open on the 2026 booths, coloured by who is ahead after preferences (seat calls are on the Dashboard and the Called seats layer)
     for (const b of el('strip-mode').querySelectorAll('button')) { b.setAttribute('aria-pressed', b.dataset.v === dash.strip); b.addEventListener('click', () => { dash.strip = b.dataset.v; for (const o of el('strip-mode').querySelectorAll('button')) o.setAttribute('aria-pressed', o === b); try { localStorage.setItem('atlas.strip', dash.strip); } catch (e) {} renderStrip(dashRows(state.election), state.election); }); }
     fillElectionSelect(el('cmp-a'), ids); fillElectionSelect(el('cmp-b'), ids); el('cmp-a').value = 'fed2022'; el('cmp-b').value = 'vic2022';
     el('sel-election').addEventListener('change', (e) => { LIVE.userTouched = true; setElection(e.target.value); });
