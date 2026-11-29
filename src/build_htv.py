@@ -38,7 +38,13 @@ def main(eid):
     seen = set()
     for reg, e in sorted(cards.items(), key=lambda kv: int(kv[0]) if kv[0].isdigit() else 0):
         for cid, r in e['contests'].items():
-            if r.get('status') != 'complete' or not r.get('owner'):
+            if r.get('status') != 'complete':
+                continue
+            if not r.get('owner') and r.get('order'):
+                # party cards whose registrant name the parser didn't match to a party code (The Greens, One Nation Victoria, Family First...):
+                # the card's own candidate is the one numbered 1 (before this, 725 complete 2026 cards were dropped here)
+                r = dict(r, owner=r['order'][0], party=r.get('party') or cands.get(r['order'][0], {}).get('party'))
+            if not r.get('owner'):
                 continue
             key = (cid, r['owner'], tuple(r['order']))
             if key in seen:

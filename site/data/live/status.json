@@ -1,11 +1,8 @@
 {
- "fetched_at": "2026-11-29T15:31:34+00:00",
- "seconds": 987.4,
- "fetches": 280,
- "errors": [
-  "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Narracan-District-results/Narracan-District-results-by-voting-centre",
-  "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Werribee-District-results/Werribee-District-results-by-voting-centre"
- ],
+ "fetched_at": "2026-11-29T16:02:24+00:00",
+ "seconds": 867.6,
+ "fetches": 282,
+ "errors": [],
  "districts": 88,
  "changed_booths": 0,
  "changed_contests": 0,
