@@ -27,7 +27,12 @@ def main(eid):
     cards = json.load(open(os.path.join(ROOT, f'raw/htv/cards_{eid}.json')))['cards']
     man = os.path.join(ROOT, f'raw/htv/cards_{eid}_manual.json')   # cards read by eye; a parsed card for the same registration wins
     if os.path.exists(man):
-        for reg, e in json.load(open(man))['cards'].items(): cards.setdefault(reg, e)
+        for reg, e in json.load(open(man))['cards'].items():
+            # a card read by eye and marked open (no preferences past 1) overrides a parse of the same PDF, which can read numbers that aren't there
+            if any(r.get('status') == 'open' for r in e.get('contests', {}).values()) and reg in cards:
+                cards[reg] = e
+            else:
+                cards.setdefault(reg, e)
     c = json.load(gzip.open(os.path.join(ROOT, 'site/data/candidates.json.gz')))
     cands = {r[2]: dict(zip(c['cols'], r)) for r in c['rows'] if r[0] == eid}
     if eid == 'vic2026' and not cands:
@@ -36,15 +41,32 @@ def main(eid):
         cands = {k['candidate_id']: dict(candidate_id=k['candidate_id'], contest_id=cid, surname=k.get('surname'), party=k.get('party')) for cid, ct in L['contests'].items() for k in ct['candidates']}
     out_cards = defaultdict(list)
     seen = set()
+    # each registration's party: the party of the candidate numbered 1 in most of the districts its card covers
+    from collections import Counter
+    reg_party, dropped = {}, Counter()
+    for reg, e in cards.items():
+        firsts = Counter(cands.get(r['order'][0], {}).get('party') for r in e.get('contests', {}).values() if r.get('status') == 'complete' and r.get('order'))
+        firsts.pop(None, None)
+        if firsts:
+            p, n = firsts.most_common(1)[0]
+            if n >= 0.6 * sum(firsts.values()): reg_party[reg] = p
     for reg, e in sorted(cards.items(), key=lambda kv: int(kv[0]) if kv[0].isdigit() else 0):
         for cid, r in e['contests'].items():
             if r.get('status') != 'complete':
                 continue
             if not r.get('owner') and r.get('order'):
                 # party cards whose registrant name the parser didn't match to a party code (The Greens, One Nation Victoria, Family First...):
-                # the card's own candidate is the one numbered 1 (before this, 725 complete 2026 cards were dropped here)
-                r = dict(r, owner=r['order'][0], party=r.get('party') or cands.get(r['order'][0], {}).get('party'))
+                # the card's own candidate is the one numbered 1, provided that candidate is from the party that registered the card
+                # (its usual number-1 party across the districts it covers); a misread that puts someone else first is dropped
+                first = cands.get(r['order'][0], {}).get('party')
+                if not first or first != reg_party.get(reg):
+                    dropped['misread'] += 1
+                    continue
+                r = dict(r, owner=r['order'][0], party=first)
             if not r.get('owner'):
+                continue
+            if r['order'] and r['order'][0] != r['owner']:
+                dropped['owner_not_first'] += 1
                 continue
             key = (cid, r['owner'], tuple(r['order']))
             if key in seen:
@@ -130,6 +152,7 @@ def main(eid):
         out['seat'] = dict(seat)
     json.dump(out, open(os.path.join(ROOT, f'site/data/htv_{eid}.json'), 'w'), separators=(',', ':'))
     print(f"{out['n_cards']} card orders in {out['n_seats']} seats; parties with a typical order: {list(party_order)}")
+    print('dropped:', dict(dropped))
     for p, lst in party_order.items():
         print(f'  {p:4} ' + ' > '.join(x['party'] for x in lst[:8]))
 
