@@ -1,6 +1,116 @@
-{"note": "Cards read by eye from the PDF or a screenshot when the download or parse was blocked (29 Nov 2026). Same shape as parse_htv output; method 'manual'.",
+{
+ "note": "Cards read by eye from the PDF or a screenshot when the download or parse was blocked (29 Nov 2026). Same shape as parse_htv output; method 'manual'.",
  "cards": {
-  "1487": {"registrant": "The West Party", "kind": "party", "registered": "", "contests": {"vic-williamstown": {"order": ["vic-williamstown-6","vic-williamstown-8","vic-williamstown-2","vic-williamstown-5","vic-williamstown-3","vic-williamstown-1","vic-williamstown-9","vic-williamstown-7","vic-williamstown-4"], "status": "complete", "owner": "vic-williamstown-6", "party": "OTH", "method": "manual"}}},
-  "494": {"registrant": "Family First", "kind": "party", "registered": "", "contests": {"vic-williamstown": {"order": ["vic-williamstown-3","vic-williamstown-4","vic-williamstown-5","vic-williamstown-9","vic-williamstown-8","vic-williamstown-6","vic-williamstown-7","vic-williamstown-2","vic-williamstown-1"], "status": "complete", "owner": "vic-williamstown-3", "party": "FFP", "method": "manual"}}},
-  "833": {"registrant": "BRIFFA, Tony", "kind": "independent", "registered": "", "contests": {"vic-williamstown": {"order": [], "status": "open", "owner": "vic-williamstown-8", "party": "IND", "method": "manual", "note": "card offers four alternative orders (Labor, Greens, One Nation; Liberal candidate disendorsed): no single recommendation"}}}
- }}
+  "1487": {
+   "registrant": "The West Party",
+   "kind": "party",
+   "registered": "",
+   "contests": {
+    "vic-williamstown": {
+     "order": [
+      "vic-williamstown-6",
+      "vic-williamstown-8",
+      "vic-williamstown-2",
+      "vic-williamstown-5",
+      "vic-williamstown-3",
+      "vic-williamstown-1",
+      "vic-williamstown-9",
+      "vic-williamstown-7",
+      "vic-williamstown-4"
+     ],
+     "status": "complete",
+     "owner": "vic-williamstown-6",
+     "party": "OTH",
+     "method": "manual"
+    }
+   }
+  },
+  "494": {
+   "registrant": "Family First",
+   "kind": "party",
+   "registered": "",
+   "contests": {
+    "vic-williamstown": {
+     "order": [
+      "vic-williamstown-3",
+      "vic-williamstown-4",
+      "vic-williamstown-5",
+      "vic-williamstown-9",
+      "vic-williamstown-8",
+      "vic-williamstown-6",
+      "vic-williamstown-7",
+      "vic-williamstown-2",
+      "vic-williamstown-1"
+     ],
+     "status": "complete",
+     "owner": "vic-williamstown-3",
+     "party": "FFP",
+     "method": "manual"
+    }
+   }
+  },
+  "833": {
+   "registrant": "BRIFFA, Tony",
+   "kind": "independent",
+   "registered": "",
+   "contests": {
+    "vic-williamstown": {
+     "order": [],
+     "status": "open",
+     "owner": "vic-williamstown-8",
+     "party": "IND",
+     "method": "manual",
+     "note": "card offers four alternative orders (Labor, Greens, One Nation; Liberal candidate disendorsed): no single recommendation"
+    }
+   }
+  },
+  "1241": {
+   "registrant": "Victorian Socialists",
+   "kind": "party",
+   "registered": "",
+   "contests": {
+    "vic-williamstown": {
+     "order": [
+      "vic-williamstown-1",
+      "vic-williamstown-2",
+      "vic-williamstown-7",
+      "vic-williamstown-8",
+      "vic-williamstown-6",
+      "vic-williamstown-5",
+      "vic-williamstown-9",
+      "vic-williamstown-3",
+      "vic-williamstown-4"
+     ],
+     "status": "complete",
+     "owner": "vic-williamstown-1",
+     "party": "VSP",
+     "method": "manual"
+    }
+   }
+  },
+  "921": {
+   "registrant": "One Nation Victoria",
+   "kind": "party",
+   "registered": "",
+   "contests": {
+    "vic-williamstown": {
+     "order": [
+      "vic-williamstown-4",
+      "vic-williamstown-3",
+      "vic-williamstown-9",
+      "vic-williamstown-6",
+      "vic-williamstown-5",
+      "vic-williamstown-7",
+      "vic-williamstown-8",
+      "vic-williamstown-2",
+      "vic-williamstown-1"
+     ],
+     "status": "complete",
+     "owner": "vic-williamstown-4",
+     "party": "ONP",
+     "method": "manual"
+    }
+   }
+  }
+ }
+}
