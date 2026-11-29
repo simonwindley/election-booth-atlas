@@ -4830,6 +4830,7 @@ async function pollLive(manual) {
     if (!LIVE.nightDefault) { LIVE.nightDefault = true; if (!LIVE.userTouched && !selected) { state.election = LIVE.election; state.metric = 'projwin'; el('sel-election').value = state.election; el('sel-metric').value = 'projwin'; syncModelOptions(); el('f-party').hidden = true; if (state.unit !== 'booth') setUnit('booth'); else if (mapReady) renderMap(); } }
     if (changed) {
       rebuildLiveTables(j); buildIndexes(); refreshSql(); venueRows = null;
+      projReset();   // anything projected above ran on the old tables; the cache is keyed only by the feed time, so clear it now the tables match the feed
       if (state.election === LIVE.election && mapReady) renderMap();
       if (selected && selected.election === LIVE.election) { if (selected.booth) renderDetail(LIVE.election, selected.booth); else if (selected.contest) renderContestDetail(LIVE.election, selected.contest); }
       status(`live feed updated ${fmtTime(j.fetched_at)}`);
