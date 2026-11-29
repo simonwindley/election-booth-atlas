@@ -1,0 +1,494 @@
+{
+"method": "2021 Census SA1 adult citizens (Tot - 0-14 - 0.6*15-19, x citizen share) x SA1 area shares in 2022 Vic districts (d) and 2024 federal divisions (f24); share of each district's electors in each division",
+"districts": {
+"vic-bayswater": {
+"fed-197": 0.99981
+},
+"vic-caulfield": {
+"fed-322": 0.64349,
+"fed-214": 0.34894,
+"fed-221": 0.00538,
+"fed-205": 0.00187
+},
+"vic-warrandyte": {
+"fed-229": 0.46877,
+"fed-209": 0.36731,
+"fed-204": 0.12075,
+"fed-220": 0.04317
+},
+"vic-melton": {
+"fed-326": 0.96587,
+"fed-309": 0.03413
+},
+"vic-narre-warren-north": {
+"fed-201": 0.99438,
+"fed-216": 0.00544
+},
+"vic-prahran": {
+"fed-228": 0.4717,
+"fed-322": 0.43691,
+"fed-221": 0.0914
+},
+"vic-ashwood": {
+"fed-205": 0.99999
+},
+"vic-glen-waverley": {
+"fed-205": 0.58918,
+"fed-209": 0.40966,
+"fed-197": 0.0005
+},
+"vic-carrum": {
+"fed-210": 0.89168,
+"fed-216": 0.09734,
+"fed-219": 0.01098
+},
+"vic-eildon": {
+"fed-204": 0.49453,
+"fed-218": 0.3862,
+"fed-226": 0.10052,
+"fed-220": 0.01811
+},
+"vic-bellarine": {
+"fed-328": 1.0
+},
+"vic-ringwood": {
+"fed-209": 0.91723,
+"fed-197": 0.07977,
+"fed-229": 0.003
+},
+"vic-box-hill": {
+"fed-229": 0.86396,
+"fed-205": 0.13303,
+"fed-209": 0.00297
+},
+"vic-cranbourne": {
+"fed-216": 0.99829,
+"fed-223": 0.00127
+},
+"vic-sydenham": {
+"fed-309": 0.85467,
+"fed-326": 0.14526
+},
+"vic-euroa": {
+"fed-324": 0.57728,
+"fed-218": 0.31764,
+"fed-200": 0.09071,
+"fed-226": 0.01437
+},
+"vic-shepparton": {
+"fed-324": 0.99912,
+"fed-218": 0.00088
+},
+"vic-murray-plains": {
+"fed-324": 0.49497,
+"fed-224": 0.44721,
+"fed-200": 0.05782
+},
+"vic-bulleen": {
+"fed-229": 0.99897,
+"fed-220": 0.00087
+},
+"vic-mill-park": {
+"fed-232": 0.99951
+},
+"vic-benambra": {
+"fed-218": 0.99998
+},
+"vic-tarneit": {
+"fed-222": 0.99857,
+"fed-212": 0.00143
+},
+"vic-rowville": {
+"fed-197": 0.99865,
+"fed-204": 0.00062
+},
+"vic-mornington": {
+"fed-211": 0.92451,
+"fed-210": 0.07549
+},
+"vic-morwell": {
+"fed-213": 0.76086,
+"fed-323": 0.23914
+},
+"vic-lowan": {
+"fed-224": 0.62978,
+"fed-233": 0.37022
+},
+"vic-hastings": {
+"fed-211": 0.62718,
+"fed-210": 0.37276
+},
+"vic-croydon": {
+"fed-209": 0.69171,
+"fed-204": 0.18627,
+"fed-197": 0.12202
+},
+"vic-brunswick": {
+"fed-234": 0.99551,
+"fed-225": 0.00152,
+"fed-320": 0.0015,
+"fed-228": 0.00147
+},
+"vic-ovens-valley": {
+"fed-218": 0.69132,
+"fed-324": 0.30868
+},
+"vic-sandringham": {
+"fed-214": 0.8304,
+"fed-219": 0.1696
+},
+"vic-kalkallo": {
+"fed-203": 0.73741,
+"fed-226": 0.26113,
+"fed-232": 0.00138
+},
+"vic-nepean": {
+"fed-211": 1.0
+},
+"vic-dandenong": {
+"fed-201": 0.51019,
+"fed-219": 0.48878,
+"fed-217": 0.00072
+},
+"vic-oakleigh": {
+"fed-217": 0.99701,
+"fed-205": 0.00277
+},
+"vic-evelyn": {
+"fed-204": 0.99985
+},
+"vic-melbourne": {
+"fed-228": 0.85762,
+"fed-225": 0.13869,
+"fed-234": 0.00172,
+"fed-322": 0.00156
+},
+"vic-narre-warren-south": {
+"fed-216": 0.6684,
+"fed-201": 0.33045,
+"fed-223": 0.00115
+},
+"vic-mulgrave": {
+"fed-217": 0.68431,
+"fed-201": 0.1801,
+"fed-205": 0.13406,
+"fed-219": 0.00121
+},
+"vic-bendigo-west": {
+"fed-200": 0.99433,
+"fed-224": 0.00567
+},
+"vic-ivanhoe": {
+"fed-220": 0.9974,
+"fed-320": 0.00206
+},
+"vic-south-barwon": {
+"fed-328": 0.60178,
+"fed-208": 0.3749,
+"fed-233": 0.02332
+},
+"vic-geelong": {
+"fed-208": 0.9667,
+"fed-328": 0.0333
+},
+"vic-greenvale": {
+"fed-203": 0.99878,
+"fed-225": 0.00109
+},
+"vic-kew": {
+"fed-221": 0.9423,
+"fed-229": 0.0543,
+"fed-228": 0.00251,
+"fed-320": 0.00069
+},
+"vic-bentleigh": {
+"fed-214": 0.55427,
+"fed-217": 0.33898,
+"fed-219": 0.10676
+},
+"vic-preston": {
+"fed-320": 0.99853,
+"fed-234": 0.00058,
+"fed-232": 0.0005
+},
+"vic-lara": {
+"fed-208": 1.0
+},
+"vic-niddrie": {
+"fed-225": 0.83174,
+"fed-309": 0.1628,
+"fed-321": 0.00376,
+"fed-326": 0.00171
+},
+"vic-sunbury": {
+"fed-326": 0.72421,
+"fed-225": 0.22978,
+"fed-203": 0.04597
+},
+"vic-kororoit": {
+"fed-309": 0.99579,
+"fed-321": 0.00373
+},
+"vic-south-west-coast": {
+"fed-233": 1.0
+},
+"vic-thomastown": {
+"fed-232": 0.99821,
+"fed-320": 0.00173
+},
+"vic-werribee": {
+"fed-222": 0.98867,
+"fed-208": 0.01065,
+"fed-326": 0.00067
+},
+"vic-bendigo-east": {
+"fed-200": 0.98542,
+"fed-224": 0.01458
+},
+"vic-mildura": {
+"fed-224": 1.0
+},
+"vic-narracan": {
+"fed-323": 0.85714,
+"fed-223": 0.14193,
+"fed-213": 0.00091
+},
+"vic-mordialloc": {
+"fed-219": 0.91284,
+"fed-210": 0.08716
+},
+"vic-brighton": {
+"fed-214": 0.77117,
+"fed-322": 0.22883
+},
+"vic-monbulk": {
+"fed-204": 0.58243,
+"fed-197": 0.23034,
+"fed-223": 0.18723
+},
+"vic-eltham": {
+"fed-220": 0.78137,
+"fed-226": 0.21824
+},
+"vic-wendouree": {
+"fed-198": 1.0
+},
+"vic-richmond": {
+"fed-228": 0.89734,
+"fed-320": 0.09366,
+"fed-234": 0.0063,
+"fed-221": 0.0027
+},
+"vic-northcote": {
+"fed-320": 0.99719,
+"fed-220": 0.00118,
+"fed-234": 0.00103,
+"fed-221": 0.0006
+},
+"vic-laverton": {
+"fed-321": 0.54813,
+"fed-212": 0.44545,
+"fed-222": 0.006
+},
+"vic-st-albans": {
+"fed-321": 0.84368,
+"fed-309": 0.15577,
+"fed-225": 0.00055
+},
+"vic-broadmeadows": {
+"fed-234": 0.49757,
+"fed-203": 0.30104,
+"fed-225": 0.14877,
+"fed-232": 0.05196,
+"fed-320": 0.00066
+},
+"vic-gippsland-east": {
+"fed-213": 0.99998
+},
+"vic-eureka": {
+"fed-198": 0.60698,
+"fed-326": 0.36897,
+"fed-233": 0.02171,
+"fed-208": 0.00234
+},
+"vic-malvern": {
+"fed-221": 0.52809,
+"fed-205": 0.46906,
+"fed-228": 0.00144,
+"fed-322": 0.00086,
+"fed-217": 0.00055
+},
+"vic-polwarth": {
+"fed-233": 0.66791,
+"fed-328": 0.33209
+},
+"vic-footscray": {
+"fed-321": 0.99845,
+"fed-225": 0.00136
+},
+"vic-hawthorn": {
+"fed-221": 0.89773,
+"fed-205": 0.09685,
+"fed-229": 0.00484,
+"fed-228": 0.00058
+},
+"vic-yan-yean": {
+"fed-226": 0.96308,
+"fed-232": 0.03573,
+"fed-218": 0.00074
+},
+"vic-point-cook": {
+"fed-212": 0.96456,
+"fed-222": 0.03544
+},
+"vic-frankston": {
+"fed-210": 0.99983
+},
+"vic-berwick": {
+"fed-223": 0.59984,
+"fed-201": 0.39954,
+"fed-216": 0.00062
+},
+"vic-essendon": {
+"fed-225": 0.99294,
+"fed-234": 0.0044,
+"fed-228": 0.00246
+},
+"vic-pascoe-vale": {
+"fed-234": 0.9009,
+"fed-320": 0.05761,
+"fed-225": 0.04149
+},
+"vic-ripon": {
+"fed-198": 0.42029,
+"fed-224": 0.36916,
+"fed-233": 0.20663,
+"fed-200": 0.00392
+},
+"vic-pakenham": {
+"fed-223": 1.0
+},
+"vic-williamstown": {
+"fed-212": 0.88506,
+"fed-321": 0.11494
+},
+"vic-bass": {
+"fed-323": 0.64562,
+"fed-216": 0.23013,
+"fed-223": 0.1241
+},
+"vic-clarinda": {
+"fed-219": 0.67641,
+"fed-217": 0.32359
+},
+"vic-gippsland-south": {
+"fed-213": 0.52986,
+"fed-323": 0.47014
+},
+"vic-albert-park": {
+"fed-322": 0.99823,
+"fed-228": 0.00177
+},
+"vic-bundoora": {
+"fed-220": 0.63005,
+"fed-232": 0.23121,
+"fed-320": 0.13825
+},
+"vic-macedon": {
+"fed-226": 0.62202,
+"fed-200": 0.20412,
+"fed-198": 0.15118,
+"fed-326": 0.02268
+}
+},
+"electors": {
+"vic-bayswater": 48853,
+"vic-caulfield": 47109,
+"vic-warrandyte": 49246,
+"vic-melton": 47230,
+"vic-narre-warren-north": 50606,
+"vic-prahran": 47370,
+"vic-ashwood": 50169,
+"vic-glen-waverley": 49653,
+"vic-carrum": 49477,
+"vic-eildon": 47283,
+"vic-bellarine": 51069,
+"vic-ringwood": 51819,
+"vic-box-hill": 50332,
+"vic-cranbourne": 49412,
+"vic-sydenham": 50726,
+"vic-euroa": 47624,
+"vic-shepparton": 48314,
+"vic-murray-plains": 45579,
+"vic-bulleen": 49105,
+"vic-mill-park": 44698,
+"vic-benambra": 46976,
+"vic-tarneit": 47783,
+"vic-rowville": 48606,
+"vic-mornington": 46169,
+"vic-morwell": 49839,
+"vic-lowan": 49205,
+"vic-hastings": 47055,
+"vic-croydon": 51415,
+"vic-brunswick": 50153,
+"vic-ovens-valley": 45276,
+"vic-sandringham": 44112,
+"vic-kalkallo": 50090,
+"vic-nepean": 46103,
+"vic-dandenong": 49092,
+"vic-oakleigh": 52265,
+"vic-evelyn": 48554,
+"vic-melbourne": 55261,
+"vic-narre-warren-south": 51332,
+"vic-mulgrave": 46383,
+"vic-bendigo-west": 45090,
+"vic-ivanhoe": 45625,
+"vic-south-barwon": 49413,
+"vic-geelong": 50637,
+"vic-greenvale": 47470,
+"vic-kew": 48615,
+"vic-bentleigh": 49977,
+"vic-preston": 49174,
+"vic-lara": 46427,
+"vic-niddrie": 49575,
+"vic-sunbury": 43923,
+"vic-kororoit": 48742,
+"vic-south-west-coast": 49694,
+"vic-thomastown": 46074,
+"vic-werribee": 47505,
+"vic-bendigo-east": 50043,
+"vic-mildura": 45689,
+"vic-narracan": 47512,
+"vic-mordialloc": 49199,
+"vic-brighton": 45383,
+"vic-monbulk": 46540,
+"vic-eltham": 47521,
+"vic-wendouree": 48143,
+"vic-richmond": 48102,
+"vic-northcote": 48821,
+"vic-laverton": 48071,
+"vic-st-albans": 44284,
+"vic-broadmeadows": 46305,
+"vic-gippsland-east": 46177,
+"vic-eureka": 51641,
+"vic-malvern": 44751,
+"vic-polwarth": 49505,
+"vic-footscray": 47666,
+"vic-hawthorn": 48454,
+"vic-yan-yean": 44970,
+"vic-point-cook": 49800,
+"vic-frankston": 46583,
+"vic-berwick": 48867,
+"vic-essendon": 48473,
+"vic-pascoe-vale": 47486,
+"vic-ripon": 48587,
+"vic-pakenham": 46020,
+"vic-williamstown": 44629,
+"vic-bass": 46058,
+"vic-clarinda": 47404,
+"vic-gippsland-south": 46436,
+"vic-albert-park": 46083,
+"vic-bundoora": 46832,
+"vic-macedon": 45236
+}
+}

@@ -1714,7 +1714,7 @@ function expectBlock(eid, b) {
     : D.candidates.filter(x => x.election_id === eid && x.contest_id === b.contest_id).map(x => ({ id: x.candidate_id, party: x.party, cand: x }));
   if (cl.length >= 2) {
     if (!PREF || HTV[eid] === undefined || HTV[HTV_BASE] === undefined) Promise.all([ensurePref(), ensureHtv(eid), ensureHtv(HTV_BASE)]).then(() => { if (selected && selected.election === eid && selected.booth === b.booth_id) renderDetail(eid, b.booth_id); });
-    const pw = prefWeights(eid);
+    const pw = prefWeights(eid, b.contest_id);
     if (pw) {
       const nG = {}; for (const c of cl) { const g = grpParty(c.party); nG[g] = (nG[g] || 0) + 1; }
       const fps = cl.map(c => { const g = grpParty(c.party); const sh = Math.max(0, (here[g] ? here[g].share : 0) + (use && use.sw[g] ? use.sw[g] : 0)); return { ...c, votes: here.formal * sh / nG[g] }; }).filter(c => c.votes > 0);
@@ -4006,10 +4006,19 @@ const modelParty = (p) => (PREF && PREF.parties.includes(p)) ? p : 'OTH';
 const CALIB_2026 = (() => { const c = { ONP: { LIB: 3, NAT: 3 }, LIB: { GRN: 2.5, ONP: 2 }, NAT: { GRN: 2.5, ONP: 2 } }; for (const x of ['ALP', 'GRN', 'VSP', 'AJP', 'LCP', 'IND', 'OTH', 'SAP', 'DHJ']) c[x] = Object.assign(c[x] || {}, { ONP: 0.3 }); return c; })();
 let CAL_W = null, CAL_SRC = null;
 function calibrated(W) { if (CAL_SRC === W && CAL_W) return CAL_W; const out = {}; for (const [s, row] of Object.entries(W)) { out[s] = { ...row }; const m = CALIB_2026[s]; if (m) for (const [d, f] of Object.entries(m)) if (out[s][d] != null) out[s][d] *= f; } CAL_SRC = W; CAL_W = out; return out; }
-function prefWeights(eid) {
+// 2026 local adjustment, refitted 29 November against all 88 of the VEC's two-candidate counts (including the 37 seats where it counts a different pair from the model):
+// Liberal and National voters choosing between Labor and One Nation put Labor ahead more often where more people speak a language other than English at home
+// (2021 Census, by district). Their flow to One Nation is scaled by exp(-0.3 z), z = the district's share, standardised (mean 26%, sd 18%): x1.45 in the least, x0.52 in the most.
+// Cross-validated (4-fold) average error against those counts: 1.30 points before, 1.24 after; Labor v One Nation counts 2.1 -> 1.3. A plain refit of the global flows did not beat the existing calibration out of sample.
+const LANG_LA22 = {"vic-albert-park":0.277,"vic-ashwood":0.403,"vic-bass":0.089,"vic-bayswater":0.27,"vic-bellarine":0.047,"vic-benambra":0.053,"vic-bendigo-east":0.066,"vic-bendigo-west":0.057,"vic-bentleigh":0.321,"vic-berwick":0.349,"vic-box-hill":0.414,"vic-brighton":0.169,"vic-broadmeadows":0.539,"vic-brunswick":0.213,"vic-bulleen":0.512,"vic-bundoora":0.315,"vic-carrum":0.198,"vic-caulfield":0.258,"vic-clarinda":0.496,"vic-cranbourne":0.383,"vic-croydon":0.167,"vic-dandenong":0.615,"vic-eildon":0.037,"vic-eltham":0.105,"vic-essendon":0.254,"vic-eureka":0.065,"vic-euroa":0.047,"vic-evelyn":0.087,"vic-footscray":0.352,"vic-frankston":0.11,"vic-geelong":0.095,"vic-gippsland-east":0.037,"vic-gippsland-south":0.041,"vic-glen-waverley":0.526,"vic-greenvale":0.564,"vic-hastings":0.045,"vic-hawthorn":0.229,"vic-ivanhoe":0.253,"vic-kalkallo":0.527,"vic-kew":0.367,"vic-kororoit":0.555,"vic-lara":0.191,"vic-laverton":0.616,"vic-lowan":0.042,"vic-macedon":0.048,"vic-malvern":0.214,"vic-melbourne":0.473,"vic-melton":0.307,"vic-mildura":0.13,"vic-mill-park":0.421,"vic-monbulk":0.07,"vic-mordialloc":0.262,"vic-mornington":0.056,"vic-morwell":0.069,"vic-mulgrave":0.597,"vic-murray-plains":0.054,"vic-narracan":0.047,"vic-narre-warren-north":0.427,"vic-narre-warren-south":0.473,"vic-nepean":0.064,"vic-niddrie":0.31,"vic-northcote":0.22,"vic-oakleigh":0.466,"vic-ovens-valley":0.059,"vic-pakenham":0.248,"vic-pascoe-vale":0.318,"vic-point-cook":0.458,"vic-polwarth":0.046,"vic-prahran":0.255,"vic-preston":0.395,"vic-richmond":0.217,"vic-ringwood":0.295,"vic-ripon":0.041,"vic-rowville":0.343,"vic-sandringham":0.146,"vic-shepparton":0.163,"vic-south-barwon":0.121,"vic-south-west-coast":0.039,"vic-st-albans":0.649,"vic-sunbury":0.172,"vic-sydenham":0.447,"vic-tarneit":0.536,"vic-thomastown":0.63,"vic-warrandyte":0.305,"vic-wendouree":0.073,"vic-werribee":0.366,"vic-williamstown":0.231,"vic-yan-yean":0.251};
+const LOCAL_2026 = { beta: -0.3, mu: 0.26, sd: 0.181 }; const LOCAL_W = new Map();
+function localW(W, cid) { const x = LANG_LA22[cid]; if (x == null) return W; const k = cid; const hit = LOCAL_W.get(k); if (hit && hit.src === W) return hit.W;
+  const f = Math.exp(LOCAL_2026.beta * (x - LOCAL_2026.mu) / LOCAL_2026.sd); const out = { ...W }; for (const s of ['LIB', 'NAT']) if (W[s] && W[s].ONP != null) out[s] = { ...W[s], ONP: W[s].ONP * f };
+  LOCAL_W.set(k, { src: W, W: out }); return out; }
+function prefWeights(eid, cid) {
   if (!PREF || PREF.missing) return null;
   const B26 = (PREF.blend_2026.onp_adjusted && PREF.blend_2026.onp_adjusted.weights) || PREF.blend_2026.weights;   // One Nation flows measured in every state and federal count (src.onp_flows)
-  if (eid === LIVE.election) return { W: calibrated(B26), label: 'flows fitted on the 2022 state count and the 2025 federal count (earlier elections at lower weight), with One Nation\'s flows from every state and federal count since 2015, recalibrated against the VEC\'s own 2026 two-candidate counts' };
+  if (eid === LIVE.election) return { W: cid ? localW(calibrated(B26), cid) : calibrated(B26), label: 'flows fitted on the 2022 state count and the 2025 federal count (earlier elections at lower weight), with One Nation\'s flows from every state and federal count since 2015, recalibrated against the VEC\'s own 2026 two-candidate counts (Coalition flows to One Nation adjusted by district)' };
   if (eid.startsWith('vicby')) return { W: B26, label: 'flows fitted on the 2022 state count and the 2025 federal count (earlier elections at lower weight), with One Nation\'s flows from every state and federal count since 2015' };
   if (eid === 'vic2022' && PREF.validation.weights) return { W: PREF.validation.weights, label: 'flows fitted on the 2018 state and 2019 federal counts (out of sample)' };
   const prev = PREV[eid]; const pe = prev && PREF.per_election[prev];
@@ -4090,7 +4099,7 @@ function firstPrefs(eid, cid) {
 // useCards: apply the seat's registered how-to-vote cards (when loaded) on top of the fitted flows
 // the same model, run on only the vote types switched on under Vote type (2026 live)
 function modelledTcpVt(cid) {
-  const eid = LIVE.election, pw = prefWeights(eid), lc = LIVE.latest && LIVE.latest.contests[cid]; if (!pw || !lc) return null;
+  const eid = LIVE.election, pw = prefWeights(eid, cid), lc = LIVE.latest && LIVE.latest.contests[cid]; if (!pw || !lc) return null;
   const want = new Set(Object.keys(VT_TYPE).filter(k => state.vt[k]).map(k => VT_TYPE[k])), tally = {};
   for (const b of Object.values(lc.booths || {})) { if (!want.has(b.type) || !b.reported || !b.fp) continue; for (const [k, v] of Object.entries(b.fp)) tally[k] = (tally[k] || 0) + (v || 0); }
   const fps = lc.candidates.filter(c => tally[c.candidate_id] > 0).map(c => ({ id: c.candidate_id, party: c.party, votes: tally[c.candidate_id], cand: idx.candById.get(eid + '|' + c.candidate_id) || c }));
@@ -4101,7 +4110,7 @@ function modelledTcpVt(cid) {
   return { pair, formal: fps.reduce((a, f) => a + f.votes, 0) };
 }
 function modelledTcp(eid, cid, keepIds, useCards = true) {
-  const pw = prefWeights(eid); if (!pw) return null; const fps = firstPrefs(eid, cid); if (fps.length < 3) return null;
+  const pw = prefWeights(eid, cid); if (!pw) return null; const fps = firstPrefs(eid, cid); if (fps.length < 3) return null;
   const cards = useCards ? seatCards(eid, cid) : null;
   // the fitted flows already carry the effect of the cards they were fitted with, so a card only moves a pile where it differs from that election's typical card:
   // 2026 flows are fitted mostly on 2022 (the 2022 typical orderings are backed out); 2022 is run on 2018 flows (the 2018 orderings: the same, bar the Liberal Labor/Greens swap)
@@ -4388,7 +4397,7 @@ function liveModelMetric(cid, p) {
 // the same for one booth: that booth's first preferences through the flows and the seat's cards
 function modelledTcpBooth(cid, bid) {
   const lc = LIVE.latest && LIVE.latest.contests[cid]; const b = lc && lc.booths[bid]; if (!b || !b.fp) return null;
-  const pw = prefWeights(LIVE.election); if (!pw) return null;
+  const pw = prefWeights(LIVE.election, cid); if (!pw) return null;
   const fps = Object.entries(b.fp).filter(([, v]) => v > 0).map(([id, v]) => { const c = lc.candidates.find(x => x.candidate_id === id); return { id, party: c ? c.party : 'OTH', votes: v, cand: idx.candById.get(LIVE.election + '|' + id) || c }; });
   if (fps.length < 3) return null;
   const base = HTV[HTV_BASE]; const cards = seatCards(LIVE.election, cid);
@@ -4539,7 +4548,7 @@ function projectSeat(cid) {
   // groups with projected votes but no candidate this year (e.g. no One Nation candidate): give them to OTH / IND candidates, else drop
   const formal = fps.reduce((a, f) => a + f.votes, 0);
   let tcp = null;
-  if (fps.length >= 2 && PREF) { const pw = prefWeights(eid); const cards = seatCards(eid, cid); const base = HTV[HTV_BASE];
+  if (fps.length >= 2 && PREF) { const pw = prefWeights(eid, cid); const cards = seatCards(eid, cid); const base = HTV[HTV_BASE];
     const sim = fps.length > 2 ? simulateCount(fps, pw.W, null, { cards, pairwise: cards && base ? base.pairwise : null, adj: BALLOT && BALLOT.model, adjScale: adjScaleSeat(cid) }) : { final: new Map(fps.map(f => [f.id, f.votes])), ladder: [], cardsUsed: 0 };
     const t = [...sim.final.values()].reduce((a, v) => a + v, 0); if (t) tcp = { pair: [...sim.final.entries()].map(([id, v]) => { const c = fps.find(f => f.id === id); return { cand: c.cand, party: c.party, votes: Math.round(v), share: v / t }; }).sort((a, b) => b.votes - a.votes), ladder: sim.ladder, cardsUsed: sim.cardsUsed, fp: fps, label: pw.label }; }
   // hybrid two-candidate figure: where the VEC's indicative count is between the same two candidates the model's exclusions produce, its counted
@@ -4554,7 +4563,7 @@ function projectSeat(cid) {
         for (const id of ids) tcpVotes[id] += b.tcp[id]; for (const [cnd, v] of Object.entries(b.fp || {})) if (restFp[cnd] != null) restFp[cnd] = Math.max(0, restFp[cnd] - v); }
       const tcpTot = ids.reduce((a, id) => a + tcpVotes[id], 0);
       if (tcpTot > 0 && tcpBooths) { const rest = fps.map(f => ({ ...f, votes: restFp[f.id] })).filter(f => f.votes > 0); let split = {}; for (const id of ids) split[id] = 0;
-        if (rest.length >= 2) { const pw = prefWeights(eid); const cards = seatCards(eid, cid); const base = HTV[HTV_BASE]; const sim = rest.length > 2 ? simulateCount(rest, pw.W, new Set(ids), { cards, pairwise: cards && base ? base.pairwise : null, adj: BALLOT && BALLOT.model, adjScale: adjScaleSeat(cid) }) : { final: new Map(rest.map(f => [f.id, f.votes])) }; for (const id of ids) split[id] = sim.final.get(id) || 0; }
+        if (rest.length >= 2) { const pw = prefWeights(eid, cid); const cards = seatCards(eid, cid); const base = HTV[HTV_BASE]; const sim = rest.length > 2 ? simulateCount(rest, pw.W, new Set(ids), { cards, pairwise: cards && base ? base.pairwise : null, adj: BALLOT && BALLOT.model, adjScale: adjScaleSeat(cid) }) : { final: new Map(rest.map(f => [f.id, f.votes])) }; for (const id of ids) split[id] = sim.final.get(id) || 0; }
         const all = ids.map(id => tcpVotes[id] + split[id]); const t = all[0] + all[1];
         if (t > 0) { const pair = ids.map((id, i) => { const c = fps.find(f => f.id === id); return { cand: c.cand, party: c.party, votes: Math.round(all[i]), share: all[i] / t }; }).sort((x, y) => y.votes - x.votes);
           hybrid = { pair, tcpBooths, tcpVotes: tcpTot, restVotes: t - tcpTot, modelPair: tcp.pair }; } }
@@ -4577,7 +4586,7 @@ function projMetricBooth(bid, p) {
   const cands = D.candidates.filter(x => x.election_id === LIVE.election && x.contest_id === b.contest_id); const byG = {}; for (const c of cands) (byG[grpParty(c.party)] = byG[grpParty(c.party)] || []).push(c);
   const fps = []; for (const g of PROJ_GROUPS) { const list = byG[g]; if (!list || !P.shares[g]) continue; const cnt = list.map(c => c.fp_total || 0); const cs = cnt.reduce((a, v) => a + v, 0); list.forEach((c, i) => fps.push({ id: c.candidate_id, party: c.party, votes: P.votes * P.shares[g] * (cs ? cnt[i] / cs : 1 / list.length), cand: c })); }
   if (fps.length < 2 || !PREF) return { v: null, cat: null, label: 'Projected', text: 'no candidates yet' };
-  const pw = prefWeights(LIVE.election); const cards = seatCards(LIVE.election, b.contest_id); const base = HTV[HTV_BASE];
+  const pw = prefWeights(LIVE.election, b.contest_id); const cards = seatCards(LIVE.election, b.contest_id); const base = HTV[HTV_BASE];
   const sim = fps.length > 2 ? simulateCount(fps, pw.W, null, { cards, pairwise: cards && base ? base.pairwise : null, adj: BALLOT && BALLOT.model, adjScale: adjScaleVenue(b.venue_id) }) : { final: new Map(fps.map(f => [f.id, f.votes])) };
   const t = [...sim.final.values()].reduce((a, v) => a + v, 0); const pair = [...sim.final.entries()].map(([id, v]) => { const c = fps.find(f => f.id === id); return { cand: c.cand, party: c.party, share: v / t }; }).sort((a, b_) => b_.share - a.share);
   let how = P.counted ? 'counted, through the preference model' : `projected: 2022 here + swing from ${P.swing.basis}`;
