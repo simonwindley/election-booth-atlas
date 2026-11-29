@@ -21,7 +21,7 @@ vis = (f'<div class="row2"><div class="pn"><div class="ct">2025 federal election
        f'<div class="pn"><div class="ct">2026 state vote, re-cut<span>{cnt(w26)}</span></div>{m26}</div></div>'
        f'{legend([(PN[p], COL[p]) for p in ORD])}'
        f'<div class="row2"><div class="pn"><div class="ct">Closest on the re-cut<span>after preferences, our model</span></div>{cl}</div>'
-       f'<div class="pn k"><div class="kk"><b>How:</b> each election-day booth is placed in the federal division it sits in ({100 * bv / (bv + sv):.0f}% of votes). Early, postal and other votes are shared across divisions by where each district\'s voters live (2021 census).</div>'
+       f'<div class="pn k"><div class="kk"><b>How:</b> each election-day booth is placed in the federal division it sits in ({100 * bv / (bv + sv):.0f}% of votes). Early, postal and other votes are shared by where each district\'s voters live (2021 census), each piece taking its own booths\' lean. Sharing them evenly instead changes no winner.</div>'
        f'<div class="kk"><b>Then:</b> each division\'s first preferences go through the same preference model as our seat projections.</div>'
        f'<div class="kk"><b>Not a forecast:</b> different election, different candidates, no sitting MPs. It shows where the state vote sits, nothing more.</div></div></div>'
        f'<div class="fine">VEC first preferences to {TS} Melbourne time, counted so far. Federal divisions on 2024 boundaries; 2025 results from the AEC. Independents in each division counted as one candidate. Estimates, not an official count.</div>')

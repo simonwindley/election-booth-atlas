@@ -3,7 +3,7 @@ const { chromium } = createRequire(import.meta.url)('playwright');
 const b = await chromium.launch(); const p = await b.newPage(); const errs = []; p.on('pageerror', e => errs.push(e.message));
 await p.goto('http://localhost:8765/index_fed.html?debug#dash', { waitUntil: 'networkidle' }); await p.waitForTimeout(14000);
 const data = JSON.parse(fs.readFileSync('/mnt/user-data/uploads/Election Analyser/site/data/live/latest.json'));
-const fed = JSON.parse(fs.readFileSync('fed/fed_fp.json'));
+const M = process.argv[2] || ''; const fed = JSON.parse(fs.readFileSync(M ? 'fed/fed_fp_' + M + '.json' : 'fed/fed_fp.json'));
 const r = await p.evaluate(async ([d, fed]) => { window.__atlas.loadLive(d); const F = window.__fed; await F.ensurePref(); const W = F.prefWeights(F.LIVE.election || 'vic2026').W;
   const out = {};
   for (const [id, v] of Object.entries(fed.divisions)) {
@@ -12,6 +12,6 @@ const r = await p.evaluate(async ([d, fed]) => { window.__atlas.loadLive(d); con
     out[id] = { name: v.name, tcp: [...final].map(([k, n]) => [k, +(100 * n / tot).toFixed(1)]).sort((a, b) => b[1] - a[1]) };
   }
   return out; }, [data, fed]);
-fs.writeFileSync('fed/fed_tcp.json', JSON.stringify(r, null, 1)); console.log('errors', errs.slice(0, 3));
-for (const [k, v] of Object.entries(r).sort((a, b) => a[1].name.localeCompare(b[1].name))) console.log(v.name.padEnd(14), v.tcp.map(x => x.join(' ')).join(' v '));
+fs.writeFileSync(M ? 'fed/fed_tcp_' + M + '.json' : 'fed/fed_tcp.json', JSON.stringify(r, null, 1)); console.log('errors', errs.slice(0, 3));
+
 await b.close();

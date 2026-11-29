@@ -101,13 +101,34 @@ def load(event, year, raw, out, states='VIC'):
                              'votes': int(getattr(r, col))})
     fp_votes = pd.concat([fp_votes, pd.DataFrame(rows)], ignore_index=True)
 
-    # --- TCP by booth (AEC gives ordinary booths; declaration TCP is in the by-vote-type TPP only)
+    # --- TCP by booth (polling places, from the by-polling-place file)
     t = tcp.copy()
     tcp_votes = pd.DataFrame({
         'election_id': eid, 'contest_id': 'fed-' + t.DivisionID,
         'booth_id': 'fed-' + t.PollingPlaceID, 'candidate_id': t.CandidateID,
         'votes': pd.to_numeric(t.OrdinaryVotes),
     })
+    # --- TCP for declaration votes (absent, provisional, declaration pre-poll, postal) on the synthetic division booths.
+    # The by-polling-place file has polling places only; without these rows a division's two-candidate total misses
+    # every declaration vote (about a quarter of all votes in 2025), and the leader on polling-place votes can lose
+    # (Wills and Goldstein, 2025). Source: HouseTcpByCandidateByVoteTypeDownload-<event>.csv.
+    tvt_path = f'{raw}/HouseTcpByCandidateByVoteTypeDownload-{event}.csv'
+    if os.path.exists(tvt_path):
+        tvt = rd(tvt_path); tvt = tvt[tvt.StateAb.isin(ST)]
+        rows = []
+        for r in tvt.itertuples(index=False):
+            for col, bt in VOTE_TYPES.items():
+                if bt:
+                    rows.append({'election_id': eid, 'contest_id': 'fed-' + r.DivisionID,
+                                 'booth_id': f'fed-{r.DivisionID}-{bt}', 'candidate_id': r.CandidateID,
+                                 'votes': int(getattr(r, col))})
+        tcp_votes = pd.concat([tcp_votes, pd.DataFrame(rows)], ignore_index=True)
+        # check: per candidate, polling places + declaration rows = the AEC's TotalVotes
+        tot = tcp_votes.groupby('candidate_id').votes.sum()
+        bad = [(r.DivisionNm, r.Surname, int(tot.get(r.CandidateID, 0)), int(r.TotalVotes)) for r in tvt.itertuples(index=False) if int(tot.get(r.CandidateID, 0)) != int(r.TotalVotes)]
+        print(f'{eid} tcp declaration rows: {len(rows)}; candidates not summing to the AEC total: {len(bad)}', bad[:5])
+    else:
+        print(f'{eid} WARNING: no {tvt_path}; two-candidate totals will miss declaration votes')
 
     # --- distribution of preferences
     d = dop[dop.CalculationType.isin(['Preference Count', 'Transfer Count'])].copy()

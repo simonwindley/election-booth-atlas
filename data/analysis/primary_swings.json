@@ -285,7 +285,7 @@
    "primaries": 36,
    "two_party": 34,
    "primaries_member": 36,
-   "two_party_member": 32,
+   "two_party_member": 33,
    "seats": 39,
    "misses": [
     {
@@ -333,18 +333,18 @@
    "primaries": 220,
    "two_party": 214,
    "primaries_member": 220,
-   "two_party_member": 213,
+   "two_party_member": 214,
    "seats": 252
   }
  },
  "outlook_2026": {
   "polls": {
-   "ALP": 22.7,
-   "COAL": 29.9,
+   "ALP": 21.5,
+   "COAL": 31.7,
    "GRN": 14.4,
-   "ONP": 22.6,
-   "IND": 3.4,
-   "OTH": 7.1
+   "ONP": 22.0,
+   "IND": 3.3,
+   "OTH": 7.0
   },
   "polls_2022_baseline": {
    "ALP": 37.0,
@@ -354,8 +354,8 @@
    "IND": 5.5,
    "OTH": 11.6
   },
-  "polls_n": 9,
-  "polls_to": "2026-11-07",
+  "polls_n": 17,
+  "polls_to": "2026-11-26",
   "flows_used": "blend_2026.onp_adjusted (src.onp_flows)",
   "onp_compression_b": 0.67,
   "statewide_2022": {
@@ -367,26 +367,26 @@
    "ONP": 0.28
   },
   "statewide_target": {
-   "ALP": 22.32,
-   "COAL": 30.09,
-   "GRN": 14.39,
-   "IND": 2.6,
-   "OTH": 7.66,
-   "ONP": 22.56
+   "ALP": 21.19,
+   "COAL": 31.82,
+   "GRN": 14.44,
+   "IND": 2.57,
+   "OTH": 7.6,
+   "ONP": 22.0
   },
   "winners": {
    "GRN": 6,
-   "ALP": 31,
+   "COAL": 44,
    "ONP": 12,
-   "COAL": 38,
+   "ALP": 25,
    "IND": 1
   },
   "final_twos": {
-   "COAL v GRN": 8,
-   "ALP v COAL": 29,
+   "COAL v GRN": 10,
+   "ALP v COAL": 36,
    "COAL v ONP": 16,
-   "ALP v ONP": 26,
-   "ALP v GRN": 6,
+   "ALP v GRN": 4,
+   "ALP v ONP": 19,
    "COAL v IND": 1,
    "IND v ONP": 1,
    "ALP v IND": 1
@@ -403,23 +403,23 @@
      "GRN",
      "LIB"
     ],
-    "winner_share": 0.5728,
+    "winner_share": 0.5596,
     "winner": "GRN",
     "p_win": {
-     "ALP": 0.486,
-     "GRN": 0.467,
-     "COAL": 0.045,
+     "GRN": 0.531,
+     "ALP": 0.388,
+     "COAL": 0.08,
      "ONP": 0.001
     },
     "primaries": {
-     "LIB": 0.2711,
-     "GRN": 0.2556,
-     "ALP": 0.2547,
-     "ONP": 0.139,
-     "IND": 0.0427,
-     "OTH": 0.0368
+     "LIB": 0.2892,
+     "GRN": 0.2554,
+     "ALP": 0.2418,
+     "ONP": 0.1351,
+     "IND": 0.0423,
+     "OTH": 0.0362
     },
-    "two_party_winner": "ALP"
+    "two_party_winner": "COAL"
    },
    {
     "seat": "Ashwood",
@@ -429,22 +429,22 @@
     "onp_lc_2022": 0.0072,
     "onp_geo": 0.0163,
     "final_two": [
-     "ALP",
-     "LIB"
+     "LIB",
+     "ALP"
     ],
-    "winner_share": 0.512,
-    "winner": "ALP",
+    "winner_share": 0.5035,
+    "winner": "LIB",
     "p_win": {
-     "ALP": 0.539,
-     "COAL": 0.431,
-     "GRN": 0.029
+     "COAL": 0.567,
+     "ALP": 0.4,
+     "GRN": 0.033
     },
     "primaries": {
-     "LIB": 0.3619,
-     "ALP": 0.2783,
-     "GRN": 0.1946,
-     "ONP": 0.1341,
-     "OTH": 0.0311
+     "LIB": 0.3798,
+     "ALP": 0.2646,
+     "GRN": 0.1948,
+     "ONP": 0.1303,
+     "OTH": 0.0305
     },
     "two_party_winner": "COAL"
    },
@@ -459,20 +459,20 @@
      "ONP",
      "LIB"
     ],
-    "winner_share": 0.5124,
+    "winner_share": 0.5039,
     "winner": "ONP",
     "p_win": {
-     "ONP": 0.605,
-     "COAL": 0.393,
-     "ALP": 0.003
+     "ONP": 0.549,
+     "COAL": 0.449,
+     "ALP": 0.002
     },
     "primaries": {
-     "ONP": 0.3485,
-     "LIB": 0.2358,
-     "ALP": 0.1401,
-     "NAT": 0.104,
-     "GRN": 0.0952,
-     "OTH": 0.0764
+     "ONP": 0.341,
+     "LIB": 0.2465,
+     "ALP": 0.1316,
+     "NAT": 0.1087,
+     "GRN": 0.096,
+     "OTH": 0.0761
     },
     "two_party_winner": "COAL"
    },
@@ -487,20 +487,19 @@
      "LIB",
      "ALP"
     ],
-    "winner_share": 0.5785,
+    "winner_share": 0.5923,
     "winner": "LIB",
     "p_win": {
-     "COAL": 0.924,
-     "ALP": 0.038,
-     "ONP": 0.037,
-     "GRN": 0.001
+     "COAL": 0.961,
+     "ALP": 0.02,
+     "ONP": 0.019
     },
     "primaries": {
-     "LIB": 0.3655,
-     "ALP": 0.2429,
-     "ONP": 0.226,
-     "GRN": 0.1066,
-     "OTH": 0.059
+     "LIB": 0.3833,
+     "ALP": 0.2306,
+     "ONP": 0.2202,
+     "GRN": 0.1073,
+     "OTH": 0.0585
     },
     "two_party_winner": "COAL"
    },
@@ -515,20 +514,20 @@
      "LIB",
      "ALP"
     ],
-    "winner_share": 0.5052,
+    "winner_share": 0.5188,
     "winner": "LIB",
     "p_win": {
-     "ALP": 0.477,
-     "COAL": 0.435,
-     "ONP": 0.084,
-     "GRN": 0.004
+     "COAL": 0.579,
+     "ALP": 0.355,
+     "ONP": 0.064,
+     "GRN": 0.003
     },
     "primaries": {
-     "LIB": 0.2963,
-     "ALP": 0.2953,
-     "ONP": 0.2148,
-     "GRN": 0.1492,
-     "OTH": 0.0443
+     "LIB": 0.3138,
+     "ALP": 0.283,
+     "ONP": 0.2093,
+     "GRN": 0.15,
+     "OTH": 0.0439
     },
     "two_party_winner": "COAL"
    },
@@ -543,18 +542,18 @@
      "LIB",
      "ONP"
     ],
-    "winner_share": 0.5606,
+    "winner_share": 0.5577,
     "winner": "LIB",
     "p_win": {
-     "COAL": 0.797,
-     "ONP": 0.203
+     "COAL": 0.841,
+     "ONP": 0.16
     },
     "primaries": {
-     "LIB": 0.4421,
-     "ONP": 0.3538,
-     "ALP": 0.0722,
-     "GRN": 0.0691,
-     "OTH": 0.0628
+     "LIB": 0.4557,
+     "ONP": 0.3461,
+     "GRN": 0.0698,
+     "ALP": 0.0659,
+     "OTH": 0.0625
     }
    },
    {
@@ -565,25 +564,24 @@
     "onp_lc_2022": 0.0417,
     "onp_geo": 0.0548,
     "final_two": [
-     "ALP",
-     "ONP"
+     "LIB",
+     "ALP"
     ],
-    "winner_share": 0.5157,
-    "winner": "ALP",
+    "winner_share": 0.5052,
+    "winner": "LIB",
     "p_win": {
-     "ALP": 0.524,
-     "ONP": 0.317,
-     "COAL": 0.159,
-     "GRN": 0.001
+     "ALP": 0.41,
+     "ONP": 0.299,
+     "COAL": 0.29
     },
     "primaries": {
-     "ALP": 0.3152,
-     "ONP": 0.2723,
-     "LIB": 0.2523,
-     "GRN": 0.1264,
-     "OTH": 0.0339
+     "ALP": 0.3014,
+     "LIB": 0.272,
+     "ONP": 0.2657,
+     "GRN": 0.1274,
+     "OTH": 0.0335
     },
-    "two_party_winner": "ALP"
+    "two_party_winner": "COAL"
    },
    {
     "seat": "Bendigo West",
@@ -593,23 +591,23 @@
     "onp_lc_2022": 0.0312,
     "onp_geo": 0.0555,
     "final_two": [
-     "ONP",
+     "LIB",
      "ALP"
     ],
-    "winner_share": 0.5053,
-    "winner": "ONP",
+    "winner_share": 0.5262,
+    "winner": "LIB",
     "p_win": {
-     "ONP": 0.38,
-     "ALP": 0.344,
-     "COAL": 0.27,
-     "GRN": 0.006
+     "COAL": 0.404,
+     "ONP": 0.336,
+     "ALP": 0.254,
+     "GRN": 0.007
     },
     "primaries": {
-     "ONP": 0.2741,
-     "ALP": 0.2694,
-     "LIB": 0.2597,
-     "GRN": 0.1438,
-     "OTH": 0.053
+     "LIB": 0.2779,
+     "ONP": 0.2675,
+     "ALP": 0.2572,
+     "GRN": 0.1448,
+     "OTH": 0.0527
     },
     "two_party_winner": "ALP"
    },
@@ -624,20 +622,20 @@
      "LIB",
      "ALP"
     ],
-    "winner_share": 0.5083,
+    "winner_share": 0.5236,
     "winner": "LIB",
     "p_win": {
-     "ALP": 0.526,
-     "COAL": 0.472,
-     "GRN": 0.001,
+     "COAL": 0.6,
+     "ALP": 0.398,
+     "GRN": 0.002,
      "ONP": 0.001
     },
     "primaries": {
-     "LIB": 0.3482,
-     "ALP": 0.3204,
-     "ONP": 0.1597,
-     "GRN": 0.1481,
-     "OTH": 0.0236
+     "LIB": 0.3666,
+     "ALP": 0.3062,
+     "ONP": 0.1553,
+     "GRN": 0.1487,
+     "OTH": 0.0232
     },
     "two_party_winner": "COAL"
    },
@@ -652,20 +650,20 @@
      "LIB",
      "ALP"
     ],
-    "winner_share": 0.6062,
+    "winner_share": 0.6184,
     "winner": "LIB",
     "p_win": {
-     "COAL": 0.969,
-     "ONP": 0.017,
-     "ALP": 0.013,
-     "GRN": 0.002
+     "COAL": 0.985,
+     "ONP": 0.008,
+     "ALP": 0.006,
+     "GRN": 0.001
     },
     "primaries": {
-     "LIB": 0.3918,
-     "ONP": 0.2289,
-     "ALP": 0.208,
-     "GRN": 0.1208,
-     "OTH": 0.0504
+     "LIB": 0.4081,
+     "ONP": 0.2231,
+     "ALP": 0.1975,
+     "GRN": 0.1214,
+     "OTH": 0.0499
     },
     "two_party_winner": "COAL"
    },
@@ -680,20 +678,20 @@
      "ALP",
      "LIB"
     ],
-    "winner_share": 0.5275,
+    "winner_share": 0.5115,
     "winner": "ALP",
     "p_win": {
-     "ALP": 0.674,
-     "COAL": 0.289,
-     "GRN": 0.036,
+     "ALP": 0.543,
+     "COAL": 0.414,
+     "GRN": 0.042,
      "ONP": 0.001
     },
     "primaries": {
-     "LIB": 0.342,
-     "ALP": 0.2895,
-     "GRN": 0.1893,
-     "ONP": 0.1285,
-     "OTH": 0.0507
+     "LIB": 0.3603,
+     "ALP": 0.2753,
+     "GRN": 0.1894,
+     "ONP": 0.1249,
+     "OTH": 0.05
     },
     "two_party_winner": "COAL"
    },
@@ -708,19 +706,18 @@
      "LIB",
      "GRN"
     ],
-    "winner_share": 0.6007,
+    "winner_share": 0.6116,
     "winner": "LIB",
     "p_win": {
-     "COAL": 0.997,
-     "GRN": 0.003,
-     "ALP": 0.001
+     "COAL": 0.999,
+     "GRN": 0.001
     },
     "primaries": {
-     "LIB": 0.4826,
-     "GRN": 0.1894,
-     "ALP": 0.1584,
-     "ONP": 0.129,
-     "OTH": 0.0406
+     "LIB": 0.4977,
+     "GRN": 0.1893,
+     "ALP": 0.1478,
+     "ONP": 0.1253,
+     "OTH": 0.0399
     },
     "two_party_winner": "COAL"
    },
@@ -733,22 +730,22 @@
     "onp_geo": 0.0308,
     "final_two": [
      "ALP",
-     "ONP"
+     "LIB"
     ],
-    "winner_share": 0.5709,
+    "winner_share": 0.5459,
     "winner": "ALP",
     "p_win": {
-     "ALP": 0.93,
-     "ONP": 0.037,
-     "COAL": 0.032,
+     "ALP": 0.875,
+     "COAL": 0.082,
+     "ONP": 0.043,
      "GRN": 0.001
     },
     "primaries": {
-     "ALP": 0.3383,
-     "LIB": 0.2031,
-     "ONP": 0.1904,
-     "OTH": 0.1459,
-     "GRN": 0.1223
+     "ALP": 0.3243,
+     "LIB": 0.2223,
+     "ONP": 0.1854,
+     "OTH": 0.1451,
+     "GRN": 0.1229
     },
     "two_party_winner": "ALP"
    },
@@ -763,17 +760,17 @@
      "GRN",
      "ALP"
     ],
-    "winner_share": 0.6637,
+    "winner_share": 0.6678,
     "winner": "GRN",
     "p_win": {
      "GRN": 1.0
     },
     "primaries": {
-     "GRN": 0.5177,
-     "ALP": 0.191,
-     "OTH": 0.1245,
-     "ONP": 0.0971,
-     "LIB": 0.0697
+     "GRN": 0.5138,
+     "ALP": 0.178,
+     "OTH": 0.1227,
+     "ONP": 0.0943,
+     "LIB": 0.0912
     }
    },
    {
@@ -787,18 +784,18 @@
      "LIB",
      "ALP"
     ],
-    "winner_share": 0.6243,
+    "winner_share": 0.6369,
     "winner": "LIB",
     "p_win": {
-     "COAL": 0.993,
-     "ALP": 0.007
+     "COAL": 0.997,
+     "ALP": 0.004
     },
     "primaries": {
-     "LIB": 0.4506,
-     "ALP": 0.1992,
-     "ONP": 0.1704,
-     "GRN": 0.139,
-     "OTH": 0.0407
+     "LIB": 0.4666,
+     "ALP": 0.1881,
+     "ONP": 0.1657,
+     "GRN": 0.1394,
+     "OTH": 0.0402
     },
     "two_party_winner": "COAL"
    },
@@ -813,20 +810,20 @@
      "ALP",
      "LIB"
     ],
-    "winner_share": 0.5421,
+    "winner_share": 0.5272,
     "winner": "ALP",
     "p_win": {
-     "ALP": 0.842,
-     "COAL": 0.097,
+     "ALP": 0.765,
+     "COAL": 0.171,
      "ONP": 0.057,
-     "GRN": 0.004
+     "GRN": 0.006
     },
     "primaries": {
-     "ALP": 0.3219,
-     "LIB": 0.2402,
-     "ONP": 0.2067,
-     "GRN": 0.1669,
-     "OTH": 0.0643
+     "ALP": 0.3083,
+     "LIB": 0.2589,
+     "ONP": 0.2013,
+     "GRN": 0.1677,
+     "OTH": 0.0638
     },
     "two_party_winner": "ALP"
    },
@@ -838,22 +835,23 @@
     "onp_lc_2022": 0.019,
     "onp_geo": 0.0542,
     "final_two": [
-     "ALP",
-     "ONP"
+     "LIB",
+     "ALP"
     ],
-    "winner_share": 0.5163,
-    "winner": "ALP",
+    "winner_share": 0.5059,
+    "winner": "LIB",
     "p_win": {
-     "ALP": 0.498,
-     "ONP": 0.297,
-     "COAL": 0.205
+     "ALP": 0.405,
+     "COAL": 0.324,
+     "ONP": 0.271,
+     "GRN": 0.001
     },
     "primaries": {
-     "ALP": 0.3211,
-     "ONP": 0.2625,
-     "LIB": 0.2552,
-     "GRN": 0.103,
-     "OTH": 0.0582
+     "ALP": 0.3087,
+     "LIB": 0.2732,
+     "ONP": 0.2562,
+     "GRN": 0.104,
+     "OTH": 0.0579
     },
     "two_party_winner": "COAL"
    },
@@ -868,19 +866,19 @@
      "LIB",
      "GRN"
     ],
-    "winner_share": 0.572,
+    "winner_share": 0.5835,
     "winner": "LIB",
     "p_win": {
-     "COAL": 0.971,
-     "GRN": 0.015,
-     "ALP": 0.013
+     "COAL": 0.989,
+     "GRN": 0.006,
+     "ALP": 0.005
     },
     "primaries": {
-     "LIB": 0.4601,
-     "GRN": 0.2106,
-     "ALP": 0.1812,
-     "ONP": 0.1218,
-     "OTH": 0.0262
+     "LIB": 0.4758,
+     "GRN": 0.2104,
+     "ALP": 0.1699,
+     "ONP": 0.1183,
+     "OTH": 0.0256
     },
     "two_party_winner": "COAL"
    },
@@ -895,24 +893,23 @@
      "ALP",
      "LIB"
     ],
-    "winner_share": 0.5214,
+    "winner_share": 0.5062,
     "winner": "ALP",
     "p_win": {
-     "ALP": 0.68,
-     "COAL": 0.244,
-     "ONP": 0.074,
-     "IND": 0.001,
+     "ALP": 0.56,
+     "COAL": 0.376,
+     "ONP": 0.063,
      "GRN": 0.001
     },
     "primaries": {
-     "ALP": 0.3076,
-     "LIB": 0.2533,
-     "ONP": 0.1929,
-     "GRN": 0.1152,
-     "IND": 0.0669,
-     "OTH": 0.0641
+     "ALP": 0.2939,
+     "LIB": 0.2722,
+     "ONP": 0.1878,
+     "GRN": 0.1158,
+     "IND": 0.0668,
+     "OTH": 0.0635
     },
-    "two_party_winner": "ALP"
+    "two_party_winner": "COAL"
    },
    {
     "seat": "Cranbourne",
@@ -925,19 +922,19 @@
      "ONP",
      "ALP"
     ],
-    "winner_share": 0.5125,
+    "winner_share": 0.5175,
     "winner": "ONP",
     "p_win": {
-     "ONP": 0.523,
-     "ALP": 0.352,
-     "COAL": 0.124
+     "ONP": 0.512,
+     "ALP": 0.28,
+     "COAL": 0.207
     },
     "primaries": {
-     "ALP": 0.2846,
-     "ONP": 0.2782,
-     "LIB": 0.2195,
-     "OTH": 0.136,
-     "GRN": 0.0817
+     "ALP": 0.2728,
+     "ONP": 0.2716,
+     "LIB": 0.2374,
+     "OTH": 0.1356,
+     "GRN": 0.0825
     },
     "two_party_winner": "COAL"
    },
@@ -952,20 +949,20 @@
      "LIB",
      "ALP"
     ],
-    "winner_share": 0.5829,
+    "winner_share": 0.5955,
     "winner": "LIB",
     "p_win": {
-     "COAL": 0.897,
-     "ONP": 0.054,
-     "ALP": 0.045,
-     "GRN": 0.004
+     "COAL": 0.944,
+     "ONP": 0.028,
+     "ALP": 0.026,
+     "GRN": 0.003
     },
     "primaries": {
-     "LIB": 0.3516,
-     "ONP": 0.228,
-     "ALP": 0.2054,
-     "GRN": 0.1383,
-     "OTH": 0.0767
+     "LIB": 0.3685,
+     "ONP": 0.2222,
+     "ALP": 0.1944,
+     "GRN": 0.1388,
+     "OTH": 0.0761
     },
     "two_party_winner": "COAL"
    },
@@ -980,19 +977,19 @@
      "ALP",
      "ONP"
     ],
-    "winner_share": 0.576,
+    "winner_share": 0.569,
     "winner": "ALP",
     "p_win": {
-     "ALP": 0.945,
-     "ONP": 0.052,
-     "COAL": 0.003
+     "ALP": 0.919,
+     "ONP": 0.066,
+     "COAL": 0.015
     },
     "primaries": {
-     "ALP": 0.377,
-     "ONP": 0.2263,
-     "LIB": 0.1733,
-     "GRN": 0.1151,
-     "OTH": 0.1084
+     "ALP": 0.3626,
+     "ONP": 0.2206,
+     "LIB": 0.1929,
+     "GRN": 0.116,
+     "OTH": 0.1079
     },
     "two_party_winner": "ALP"
    },
@@ -1007,18 +1004,18 @@
      "LIB",
      "ONP"
     ],
-    "winner_share": 0.5693,
+    "winner_share": 0.5791,
     "winner": "LIB",
     "p_win": {
-     "COAL": 0.84,
-     "ONP": 0.16
+     "COAL": 0.884,
+     "ONP": 0.116
     },
     "primaries": {
-     "LIB": 0.3749,
-     "ONP": 0.3011,
-     "ALP": 0.1436,
-     "GRN": 0.122,
-     "OTH": 0.0584
+     "LIB": 0.3898,
+     "ONP": 0.2942,
+     "ALP": 0.1353,
+     "GRN": 0.1227,
+     "OTH": 0.058
     },
     "two_party_winner": "COAL"
    },
@@ -1033,20 +1030,20 @@
      "LIB",
      "ALP"
     ],
-    "winner_share": 0.508,
+    "winner_share": 0.5225,
     "winner": "LIB",
     "p_win": {
-     "ALP": 0.535,
-     "COAL": 0.442,
-     "ONP": 0.015,
-     "GRN": 0.009
+     "COAL": 0.55,
+     "ALP": 0.43,
+     "GRN": 0.013,
+     "ONP": 0.006
     },
     "primaries": {
-     "LIB": 0.323,
-     "ALP": 0.294,
-     "ONP": 0.1823,
-     "GRN": 0.1696,
-     "OTH": 0.0311
+     "LIB": 0.341,
+     "ALP": 0.2808,
+     "ONP": 0.1774,
+     "GRN": 0.1702,
+     "OTH": 0.0306
     },
     "two_party_winner": "COAL"
    },
@@ -1061,20 +1058,20 @@
      "ALP",
      "LIB"
     ],
-    "winner_share": 0.5446,
+    "winner_share": 0.5283,
     "winner": "ALP",
     "p_win": {
-     "ALP": 0.564,
-     "COAL": 0.262,
-     "GRN": 0.153,
-     "ONP": 0.021
+     "ALP": 0.449,
+     "COAL": 0.361,
+     "GRN": 0.175,
+     "ONP": 0.015
     },
     "primaries": {
-     "LIB": 0.2768,
-     "ALP": 0.2496,
-     "GRN": 0.2011,
-     "ONP": 0.1674,
-     "OTH": 0.1051
+     "LIB": 0.2961,
+     "ALP": 0.2356,
+     "GRN": 0.2014,
+     "ONP": 0.1628,
+     "OTH": 0.1041
     },
     "two_party_winner": "ALP"
    },
@@ -1089,20 +1086,20 @@
      "ONP",
      "ALP"
     ],
-    "winner_share": 0.5343,
+    "winner_share": 0.5384,
     "winner": "ONP",
     "p_win": {
-     "ONP": 0.55,
-     "COAL": 0.269,
-     "ALP": 0.18,
-     "GRN": 0.002
+     "ONP": 0.487,
+     "COAL": 0.384,
+     "ALP": 0.127,
+     "GRN": 0.003
     },
     "primaries": {
-     "ONP": 0.2934,
-     "LIB": 0.2529,
-     "ALP": 0.2396,
-     "GRN": 0.1269,
-     "OTH": 0.0872
+     "ONP": 0.2866,
+     "LIB": 0.2697,
+     "ALP": 0.2291,
+     "GRN": 0.1278,
+     "OTH": 0.0869
     },
     "two_party_winner": "COAL"
    },
@@ -1117,19 +1114,19 @@
      "NAT",
      "ONP"
     ],
-    "winner_share": 0.5605,
+    "winner_share": 0.5683,
     "winner": "NAT",
     "p_win": {
-     "COAL": 0.776,
-     "ONP": 0.224
+     "COAL": 0.825,
+     "ONP": 0.175
     },
     "primaries": {
-     "ONP": 0.3373,
-     "NAT": 0.2332,
-     "LIB": 0.1754,
-     "ALP": 0.139,
-     "GRN": 0.0653,
-     "OTH": 0.0498
+     "ONP": 0.33,
+     "NAT": 0.2417,
+     "LIB": 0.1812,
+     "ALP": 0.1315,
+     "GRN": 0.066,
+     "OTH": 0.0496
     },
     "two_party_winner": "COAL"
    },
@@ -1144,19 +1141,20 @@
      "LIB",
      "ONP"
     ],
-    "winner_share": 0.5989,
+    "winner_share": 0.6086,
     "winner": "LIB",
     "p_win": {
-     "COAL": 0.947,
-     "ONP": 0.049,
-     "ALP": 0.004
+     "COAL": 0.969,
+     "ONP": 0.029,
+     "ALP": 0.002,
+     "GRN": 0.001
     },
     "primaries": {
-     "LIB": 0.3896,
-     "ONP": 0.2642,
-     "ALP": 0.1779,
-     "GRN": 0.1116,
-     "OTH": 0.0566
+     "LIB": 0.4052,
+     "ONP": 0.2578,
+     "ALP": 0.1684,
+     "GRN": 0.1123,
+     "OTH": 0.0562
     },
     "two_party_winner": "COAL"
    },
@@ -1171,19 +1169,19 @@
      "ALP",
      "GRN"
     ],
-    "winner_share": 0.5122,
+    "winner_share": 0.5167,
     "winner": "ALP",
     "p_win": {
-     "ALP": 0.696,
-     "GRN": 0.303,
+     "ALP": 0.625,
+     "GRN": 0.375,
      "ONP": 0.001
     },
     "primaries": {
-     "ALP": 0.3054,
-     "GRN": 0.2829,
-     "LIB": 0.1458,
-     "ONP": 0.1396,
-     "OTH": 0.1263
+     "ALP": 0.2904,
+     "GRN": 0.2827,
+     "LIB": 0.1661,
+     "ONP": 0.1357,
+     "OTH": 0.1251
     }
    },
    {
@@ -1197,20 +1195,20 @@
      "ONP",
      "ALP"
     ],
-    "winner_share": 0.5061,
+    "winner_share": 0.5109,
     "winner": "ONP",
     "p_win": {
-     "ONP": 0.414,
-     "ALP": 0.371,
-     "COAL": 0.203,
-     "GRN": 0.011
+     "ONP": 0.392,
+     "COAL": 0.315,
+     "ALP": 0.282,
+     "GRN": 0.012
     },
     "primaries": {
-     "ONP": 0.2656,
-     "ALP": 0.2531,
-     "LIB": 0.2408,
-     "GRN": 0.1498,
-     "OTH": 0.0907
+     "ONP": 0.2592,
+     "LIB": 0.2581,
+     "ALP": 0.2418,
+     "GRN": 0.1506,
+     "OTH": 0.0902
     },
     "two_party_winner": "COAL"
    },
@@ -1225,20 +1223,20 @@
      "ALP",
      "ONP"
     ],
-    "winner_share": 0.5315,
+    "winner_share": 0.5261,
     "winner": "ALP",
     "p_win": {
-     "ALP": 0.699,
-     "ONP": 0.204,
-     "COAL": 0.081,
-     "GRN": 0.017
+     "ALP": 0.617,
+     "ONP": 0.211,
+     "COAL": 0.146,
+     "GRN": 0.025
     },
     "primaries": {
-     "ALP": 0.2943,
-     "ONP": 0.2542,
-     "LIB": 0.2235,
-     "GRN": 0.1785,
-     "OTH": 0.0495
+     "ALP": 0.2821,
+     "ONP": 0.248,
+     "LIB": 0.2413,
+     "GRN": 0.1794,
+     "OTH": 0.0491
     },
     "two_party_winner": "ALP"
    },
@@ -1253,18 +1251,18 @@
      "NAT",
      "ONP"
     ],
-    "winner_share": 0.5558,
+    "winner_share": 0.5655,
     "winner": "NAT",
     "p_win": {
-     "COAL": 0.844,
-     "ONP": 0.156
+     "COAL": 0.872,
+     "ONP": 0.128
     },
     "primaries": {
-     "NAT": 0.4337,
-     "ONP": 0.3689,
-     "GRN": 0.0728,
-     "OTH": 0.0668,
-     "ALP": 0.0578
+     "NAT": 0.447,
+     "ONP": 0.3611,
+     "GRN": 0.0735,
+     "OTH": 0.0665,
+     "ALP": 0.052
     },
     "two_party_winner": "COAL"
    },
@@ -1279,18 +1277,18 @@
      "NAT",
      "ONP"
     ],
-    "winner_share": 0.5835,
+    "winner_share": 0.5925,
     "winner": "NAT",
     "p_win": {
-     "COAL": 0.88,
-     "ONP": 0.119
+     "COAL": 0.907,
+     "ONP": 0.093
     },
     "primaries": {
-     "NAT": 0.4117,
-     "ONP": 0.346,
-     "ALP": 0.1047,
-     "GRN": 0.0925,
-     "OTH": 0.0452
+     "NAT": 0.4255,
+     "ONP": 0.3385,
+     "ALP": 0.0979,
+     "GRN": 0.0932,
+     "OTH": 0.0449
     },
     "two_party_winner": "COAL"
    },
@@ -1305,20 +1303,20 @@
      "LIB",
      "ALP"
     ],
-    "winner_share": 0.5423,
+    "winner_share": 0.5568,
     "winner": "LIB",
     "p_win": {
-     "COAL": 0.769,
-     "ALP": 0.229,
+     "COAL": 0.846,
+     "ALP": 0.153,
      "GRN": 0.001,
      "ONP": 0.001
     },
     "primaries": {
-     "LIB": 0.3786,
-     "ALP": 0.2847,
-     "ONP": 0.1453,
-     "GRN": 0.1323,
-     "OTH": 0.0591
+     "LIB": 0.396,
+     "ALP": 0.2715,
+     "ONP": 0.1413,
+     "GRN": 0.1327,
+     "OTH": 0.0584
     },
     "two_party_winner": "COAL"
    },
@@ -1333,20 +1331,20 @@
      "ALP",
      "LIB"
     ],
-    "winner_share": 0.5226,
+    "winner_share": 0.5079,
     "winner": "ALP",
     "p_win": {
-     "ALP": 0.698,
-     "COAL": 0.175,
-     "ONP": 0.126,
+     "ALP": 0.562,
+     "COAL": 0.312,
+     "ONP": 0.125,
      "GRN": 0.001
     },
     "primaries": {
-     "ALP": 0.3071,
-     "LIB": 0.2319,
-     "ONP": 0.2014,
-     "OTH": 0.1649,
-     "GRN": 0.0946
+     "ALP": 0.294,
+     "LIB": 0.2506,
+     "ONP": 0.1961,
+     "OTH": 0.1641,
+     "GRN": 0.0952
     },
     "two_party_winner": "COAL"
    },
@@ -1361,19 +1359,19 @@
      "LIB",
      "ALP"
     ],
-    "winner_share": 0.5626,
+    "winner_share": 0.5733,
     "winner": "LIB",
     "p_win": {
-     "COAL": 0.582,
-     "ONP": 0.355,
-     "ALP": 0.063
+     "COAL": 0.685,
+     "ONP": 0.274,
+     "ALP": 0.041
     },
     "primaries": {
-     "LIB": 0.3016,
-     "ONP": 0.2922,
-     "ALP": 0.2349,
-     "GRN": 0.1094,
-     "OTH": 0.0619
+     "LIB": 0.3169,
+     "ONP": 0.2856,
+     "ALP": 0.2258,
+     "GRN": 0.1102,
+     "OTH": 0.0616
     },
     "two_party_winner": "COAL"
    },
@@ -1388,17 +1386,17 @@
      "LIB",
      "GRN"
     ],
-    "winner_share": 0.6377,
+    "winner_share": 0.6482,
     "winner": "LIB",
     "p_win": {
      "COAL": 1.0
     },
     "primaries": {
-     "LIB": 0.5424,
-     "GRN": 0.1731,
-     "ALP": 0.1596,
-     "ONP": 0.1006,
-     "OTH": 0.0243
+     "LIB": 0.5567,
+     "GRN": 0.173,
+     "ALP": 0.149,
+     "ONP": 0.0977,
+     "OTH": 0.0237
     }
    },
    {
@@ -1412,20 +1410,20 @@
      "ALP",
      "LIB"
     ],
-    "winner_share": 0.5716,
+    "winner_share": 0.5555,
     "winner": "ALP",
     "p_win": {
-     "ALP": 0.784,
-     "GRN": 0.165,
-     "COAL": 0.051,
+     "ALP": 0.691,
+     "GRN": 0.213,
+     "COAL": 0.096,
      "ONP": 0.001
     },
     "primaries": {
-     "ALP": 0.2991,
-     "LIB": 0.2924,
-     "GRN": 0.2436,
-     "ONP": 0.1417,
-     "OTH": 0.0233
+     "LIB": 0.311,
+     "ALP": 0.2848,
+     "GRN": 0.2437,
+     "ONP": 0.1377,
+     "OTH": 0.0228
     },
     "two_party_winner": "ALP"
    },
@@ -1440,19 +1438,19 @@
      "ALP",
      "ONP"
     ],
-    "winner_share": 0.565,
+    "winner_share": 0.558,
     "winner": "ALP",
     "p_win": {
-     "ALP": 0.901,
-     "ONP": 0.082,
-     "COAL": 0.017
+     "ALP": 0.86,
+     "ONP": 0.103,
+     "COAL": 0.037
     },
     "primaries": {
-     "ALP": 0.3761,
-     "ONP": 0.2264,
-     "LIB": 0.1927,
-     "OTH": 0.1182,
-     "GRN": 0.0867
+     "ALP": 0.3618,
+     "ONP": 0.2206,
+     "LIB": 0.2123,
+     "OTH": 0.1178,
+     "GRN": 0.0875
     },
     "two_party_winner": "ALP"
    },
@@ -1467,20 +1465,19 @@
      "LIB",
      "IND"
     ],
-    "winner_share": 0.5245,
+    "winner_share": 0.5319,
     "winner": "LIB",
     "p_win": {
-     "COAL": 0.745,
-     "IND": 0.255,
-     "ALP": 0.001
+     "COAL": 0.819,
+     "IND": 0.181
     },
     "primaries": {
-     "LIB": 0.4195,
-     "IND": 0.2266,
-     "ALP": 0.1181,
-     "ONP": 0.1159,
-     "GRN": 0.1131,
-     "OTH": 0.0067
+     "LIB": 0.4339,
+     "IND": 0.2255,
+     "GRN": 0.113,
+     "ONP": 0.1126,
+     "ALP": 0.1087,
+     "OTH": 0.0063
     }
    },
    {
@@ -1494,19 +1491,19 @@
      "ALP",
      "ONP"
     ],
-    "winner_share": 0.5229,
+    "winner_share": 0.517,
     "winner": "ALP",
     "p_win": {
-     "ALP": 0.638,
-     "ONP": 0.292,
-     "COAL": 0.07
+     "ALP": 0.551,
+     "ONP": 0.305,
+     "COAL": 0.143
     },
     "primaries": {
-     "ALP": 0.2977,
-     "ONP": 0.2312,
-     "LIB": 0.2013,
-     "OTH": 0.1734,
-     "GRN": 0.0965
+     "ALP": 0.2852,
+     "ONP": 0.2254,
+     "LIB": 0.2196,
+     "OTH": 0.1727,
+     "GRN": 0.0972
     },
     "two_party_winner": "ALP"
    },
@@ -1521,20 +1518,20 @@
      "ALP",
      "ONP"
     ],
-    "winner_share": 0.5196,
+    "winner_share": 0.515,
     "winner": "ALP",
     "p_win": {
-     "ALP": 0.693,
-     "ONP": 0.303,
-     "COAL": 0.003,
+     "ALP": 0.633,
+     "ONP": 0.354,
+     "COAL": 0.013,
      "GRN": 0.001
     },
     "primaries": {
-     "ALP": 0.32,
-     "ONP": 0.2968,
-     "LIB": 0.157,
-     "GRN": 0.1326,
-     "OTH": 0.0936
+     "ALP": 0.3084,
+     "ONP": 0.29,
+     "LIB": 0.1745,
+     "GRN": 0.1337,
+     "OTH": 0.0934
     },
     "two_party_winner": "ALP"
    },
@@ -1549,20 +1546,20 @@
      "ALP",
      "LIB"
     ],
-    "winner_share": 0.5682,
+    "winner_share": 0.5518,
     "winner": "ALP",
     "p_win": {
-     "ALP": 0.958,
-     "COAL": 0.025,
-     "ONP": 0.017,
-     "GRN": 0.001
+     "ALP": 0.912,
+     "COAL": 0.062,
+     "ONP": 0.022,
+     "GRN": 0.003
     },
     "primaries": {
-     "ALP": 0.3275,
-     "LIB": 0.1942,
-     "OTH": 0.1714,
-     "ONP": 0.1698,
-     "GRN": 0.137
+     "ALP": 0.3127,
+     "LIB": 0.2142,
+     "OTH": 0.1703,
+     "ONP": 0.1652,
+     "GRN": 0.1375
     },
     "two_party_winner": "ALP"
    },
@@ -1577,18 +1574,18 @@
      "NAT",
      "ONP"
     ],
-    "winner_share": 0.6158,
+    "winner_share": 0.6246,
     "winner": "NAT",
     "p_win": {
-     "COAL": 0.965,
-     "ONP": 0.035
+     "COAL": 0.98,
+     "ONP": 0.021
     },
     "primaries": {
-     "NAT": 0.4693,
-     "ONP": 0.3225,
-     "ALP": 0.0832,
-     "GRN": 0.0743,
-     "OTH": 0.0508
+     "NAT": 0.4827,
+     "ONP": 0.3153,
+     "ALP": 0.0766,
+     "GRN": 0.0749,
+     "OTH": 0.0505
     },
     "two_party_winner": "COAL"
    },
@@ -1603,20 +1600,20 @@
      "LIB",
      "ALP"
     ],
-    "winner_share": 0.5224,
+    "winner_share": 0.5369,
     "winner": "LIB",
     "p_win": {
-     "COAL": 0.413,
-     "ALP": 0.295,
-     "ONP": 0.275,
-     "GRN": 0.017
+     "COAL": 0.544,
+     "ONP": 0.224,
+     "ALP": 0.212,
+     "GRN": 0.019
     },
     "primaries": {
-     "LIB": 0.2834,
-     "ONP": 0.2544,
-     "ALP": 0.2536,
-     "GRN": 0.1689,
-     "OTH": 0.0396
+     "LIB": 0.3023,
+     "ONP": 0.2481,
+     "ALP": 0.2407,
+     "GRN": 0.1697,
+     "OTH": 0.0392
     },
     "two_party_winner": "COAL"
    },
@@ -1631,18 +1628,18 @@
      "LIB",
      "GRN"
     ],
-    "winner_share": 0.605,
+    "winner_share": 0.616,
     "winner": "LIB",
     "p_win": {
      "COAL": 1.0,
      "GRN": 0.001
     },
     "primaries": {
-     "LIB": 0.5015,
-     "GRN": 0.2032,
-     "ALP": 0.1588,
-     "ONP": 0.1248,
-     "OTH": 0.0117
+     "LIB": 0.5167,
+     "GRN": 0.2029,
+     "ALP": 0.148,
+     "ONP": 0.1212,
+     "OTH": 0.0112
     },
     "two_party_winner": "COAL"
    },
@@ -1655,19 +1652,19 @@
     "onp_geo": 0.0138,
     "final_two": [
      "GRN",
-     "ALP"
+     "LIB"
     ],
-    "winner_share": 0.6116,
+    "winner_share": 0.6984,
     "winner": "GRN",
     "p_win": {
      "GRN": 1.0
     },
     "primaries": {
-     "GRN": 0.4427,
-     "ALP": 0.1973,
-     "LIB": 0.1424,
-     "ONP": 0.1217,
-     "OTH": 0.0958
+     "GRN": 0.4406,
+     "ALP": 0.1849,
+     "LIB": 0.1618,
+     "ONP": 0.1182,
+     "OTH": 0.0946
     }
    },
    {
@@ -1681,20 +1678,20 @@
      "ONP",
      "ALP"
     ],
-    "winner_share": 0.5514,
+    "winner_share": 0.5561,
     "winner": "ONP",
     "p_win": {
-     "ONP": 0.696,
-     "COAL": 0.157,
-     "ALP": 0.146,
+     "ONP": 0.64,
+     "COAL": 0.247,
+     "ALP": 0.111,
      "GRN": 0.001
     },
     "primaries": {
-     "ONP": 0.2926,
-     "ALP": 0.2254,
-     "LIB": 0.2145,
-     "OTH": 0.1902,
-     "GRN": 0.0772
+     "ONP": 0.2858,
+     "LIB": 0.2325,
+     "ALP": 0.2141,
+     "OTH": 0.1897,
+     "GRN": 0.078
     },
     "two_party_winner": "COAL"
    },
@@ -1709,20 +1706,20 @@
      "ONP",
      "IND"
     ],
-    "winner_share": 0.5334,
+    "winner_share": 0.5306,
     "winner": "ONP",
     "p_win": {
-     "ONP": 0.617,
-     "IND": 0.231,
-     "COAL": 0.152
+     "ONP": 0.588,
+     "IND": 0.234,
+     "COAL": 0.178
     },
     "primaries": {
-     "ONP": 0.3356,
-     "IND": 0.2582,
-     "NAT": 0.1592,
-     "LIB": 0.1579,
-     "OTH": 0.0529,
-     "GRN": 0.0361
+     "ONP": 0.3285,
+     "IND": 0.2568,
+     "NAT": 0.1646,
+     "LIB": 0.1619,
+     "OTH": 0.0521,
+     "GRN": 0.0362
     }
    },
    {
@@ -1733,24 +1730,24 @@
     "onp_lc_2022": 0.0232,
     "onp_geo": 0.0543,
     "final_two": [
-     "ALP",
-     "ONP"
+     "ONP",
+     "ALP"
     ],
-    "winner_share": 0.5039,
-    "winner": "ALP",
+    "winner_share": 0.5019,
+    "winner": "ONP",
     "p_win": {
-     "ALP": 0.486,
-     "ONP": 0.415,
-     "COAL": 0.099
+     "ONP": 0.413,
+     "ALP": 0.4,
+     "COAL": 0.186
     },
     "primaries": {
-     "ALP": 0.296,
-     "ONP": 0.2709,
-     "LIB": 0.2139,
-     "OTH": 0.1161,
-     "GRN": 0.1032
+     "ALP": 0.283,
+     "ONP": 0.2644,
+     "LIB": 0.2328,
+     "OTH": 0.1157,
+     "GRN": 0.1041
     },
-    "two_party_winner": "ALP"
+    "two_party_winner": "COAL"
    },
    {
     "seat": "Monbulk",
@@ -1763,20 +1760,20 @@
      "LIB",
      "ALP"
     ],
-    "winner_share": 0.5082,
+    "winner_share": 0.5209,
     "winner": "LIB",
     "p_win": {
-     "ALP": 0.42,
-     "COAL": 0.276,
-     "ONP": 0.255,
-     "GRN": 0.049
+     "COAL": 0.388,
+     "ALP": 0.339,
+     "ONP": 0.221,
+     "GRN": 0.053
     },
     "primaries": {
-     "LIB": 0.2531,
-     "ALP": 0.2393,
-     "ONP": 0.2348,
-     "GRN": 0.1781,
-     "OTH": 0.0947
+     "LIB": 0.27,
+     "ONP": 0.2289,
+     "ALP": 0.2283,
+     "GRN": 0.1787,
+     "OTH": 0.094
     },
     "two_party_winner": "COAL"
    },
@@ -1788,22 +1785,23 @@
     "onp_lc_2022": 0.0103,
     "onp_geo": 0.0295,
     "final_two": [
-     "ALP",
-     "LIB"
+     "LIB",
+     "ALP"
     ],
-    "winner_share": 0.5062,
-    "winner": "ALP",
+    "winner_share": 0.5088,
+    "winner": "LIB",
     "p_win": {
-     "ALP": 0.613,
-     "COAL": 0.364,
-     "ONP": 0.022
+     "COAL": 0.501,
+     "ALP": 0.482,
+     "ONP": 0.015,
+     "GRN": 0.002
     },
     "primaries": {
-     "ALP": 0.3192,
-     "LIB": 0.3057,
-     "ONP": 0.1889,
-     "GRN": 0.1458,
-     "OTH": 0.0403
+     "LIB": 0.3242,
+     "ALP": 0.3055,
+     "ONP": 0.1839,
+     "GRN": 0.1465,
+     "OTH": 0.0398
     },
     "two_party_winner": "COAL"
    },
@@ -1818,19 +1816,17 @@
      "LIB",
      "ONP"
     ],
-    "winner_share": 0.6665,
+    "winner_share": 0.6754,
     "winner": "LIB",
     "p_win": {
-     "COAL": 0.999,
-     "ALP": 0.001,
-     "ONP": 0.001
+     "COAL": 1.0
     },
     "primaries": {
-     "LIB": 0.4873,
-     "ONP": 0.217,
-     "ALP": 0.1485,
-     "GRN": 0.1033,
-     "OTH": 0.0439
+     "LIB": 0.502,
+     "ONP": 0.2114,
+     "ALP": 0.1394,
+     "GRN": 0.1038,
+     "OTH": 0.0434
     }
    },
    {
@@ -1844,20 +1840,20 @@
      "NAT",
      "ONP"
     ],
-    "winner_share": 0.5137,
+    "winner_share": 0.5218,
     "winner": "NAT",
     "p_win": {
-     "ONP": 0.511,
-     "COAL": 0.488,
+     "COAL": 0.541,
+     "ONP": 0.458,
      "ALP": 0.001
     },
     "primaries": {
-     "ONP": 0.37,
-     "NAT": 0.1739,
-     "ALP": 0.1592,
-     "LIB": 0.1581,
-     "OTH": 0.0791,
-     "GRN": 0.0597
+     "ONP": 0.3625,
+     "NAT": 0.1828,
+     "LIB": 0.1642,
+     "ALP": 0.1513,
+     "OTH": 0.0789,
+     "GRN": 0.0604
     },
     "two_party_winner": "COAL"
    },
@@ -1872,23 +1868,23 @@
      "IND",
      "ALP"
     ],
-    "winner_share": 0.5051,
+    "winner_share": 0.5152,
     "winner": "IND",
     "p_win": {
-     "ALP": 0.601,
-     "IND": 0.342,
-     "ONP": 0.057,
-     "COAL": 0.002
+     "ALP": 0.5,
+     "IND": 0.425,
+     "ONP": 0.069,
+     "COAL": 0.006
     },
     "primaries": {
-     "ALP": 0.3337,
-     "ONP": 0.2063,
-     "IND": 0.1961,
-     "LIB": 0.129,
-     "GRN": 0.0842,
-     "OTH": 0.0508
+     "ALP": 0.3191,
+     "ONP": 0.2009,
+     "IND": 0.1963,
+     "LIB": 0.1486,
+     "GRN": 0.0848,
+     "OTH": 0.0503
     },
-    "two_party_winner": "ALP"
+    "two_party_winner": "COAL"
    },
    {
     "seat": "Murray Plains",
@@ -1901,18 +1897,18 @@
      "NAT",
      "ONP"
     ],
-    "winner_share": 0.5745,
+    "winner_share": 0.5838,
     "winner": "NAT",
     "p_win": {
-     "COAL": 0.837,
-     "ONP": 0.163
+     "COAL": 0.866,
+     "ONP": 0.135
     },
     "primaries": {
-     "NAT": 0.4376,
-     "ONP": 0.3655,
-     "ALP": 0.0725,
-     "OTH": 0.069,
-     "GRN": 0.0554
+     "NAT": 0.4513,
+     "ONP": 0.3577,
+     "OTH": 0.0687,
+     "ALP": 0.0663,
+     "GRN": 0.056
     },
     "two_party_winner": "COAL"
    },
@@ -1927,17 +1923,17 @@
      "LIB",
      "ONP"
     ],
-    "winner_share": 0.5941,
+    "winner_share": 0.602,
     "winner": "LIB",
     "p_win": {
-     "COAL": 0.985,
-     "ONP": 0.015
+     "COAL": 0.991,
+     "ONP": 0.009
     },
     "primaries": {
-     "LIB": 0.4364,
-     "ONP": 0.222,
-     "OTH": 0.2023,
-     "GRN": 0.1394
+     "LIB": 0.4461,
+     "ONP": 0.2165,
+     "OTH": 0.1991,
+     "GRN": 0.1383
     }
    },
    {
@@ -1951,19 +1947,19 @@
      "ALP",
      "ONP"
     ],
-    "winner_share": 0.5129,
+    "winner_share": 0.5076,
     "winner": "ALP",
     "p_win": {
-     "ALP": 0.548,
-     "ONP": 0.345,
-     "COAL": 0.106
+     "ALP": 0.47,
+     "ONP": 0.348,
+     "COAL": 0.181
     },
     "primaries": {
-     "ALP": 0.3103,
-     "ONP": 0.2605,
-     "LIB": 0.2217,
-     "OTH": 0.1133,
-     "GRN": 0.0942
+     "ALP": 0.2983,
+     "ONP": 0.2542,
+     "LIB": 0.2395,
+     "OTH": 0.1129,
+     "GRN": 0.095
     },
     "two_party_winner": "COAL"
    },
@@ -1978,19 +1974,19 @@
      "ONP",
      "ALP"
     ],
-    "winner_share": 0.5025,
+    "winner_share": 0.5082,
     "winner": "ONP",
     "p_win": {
-     "ONP": 0.4,
-     "ALP": 0.398,
-     "COAL": 0.203
+     "ONP": 0.361,
+     "COAL": 0.328,
+     "ALP": 0.311
     },
     "primaries": {
-     "ALP": 0.2869,
-     "ONP": 0.2627,
-     "LIB": 0.2437,
-     "OTH": 0.1102,
-     "GRN": 0.0966
+     "ALP": 0.2741,
+     "LIB": 0.2624,
+     "ONP": 0.2562,
+     "OTH": 0.1098,
+     "GRN": 0.0975
     },
     "two_party_winner": "COAL"
    },
@@ -2005,19 +2001,19 @@
      "LIB",
      "ALP"
     ],
-    "winner_share": 0.6294,
+    "winner_share": 0.6412,
     "winner": "LIB",
     "p_win": {
-     "COAL": 0.985,
-     "ONP": 0.012,
-     "ALP": 0.003
+     "COAL": 0.994,
+     "ONP": 0.005,
+     "ALP": 0.001
     },
     "primaries": {
-     "LIB": 0.4102,
-     "ONP": 0.2382,
-     "ALP": 0.1874,
-     "GRN": 0.1128,
-     "OTH": 0.0515
+     "LIB": 0.4261,
+     "ONP": 0.2322,
+     "ALP": 0.1773,
+     "GRN": 0.1134,
+     "OTH": 0.051
     },
     "two_party_winner": "COAL"
    },
@@ -2032,19 +2028,19 @@
      "LIB",
      "ALP"
     ],
-    "winner_share": 0.5219,
+    "winner_share": 0.5362,
     "winner": "LIB",
     "p_win": {
-     "COAL": 0.593,
-     "ALP": 0.306,
-     "ONP": 0.101
+     "COAL": 0.723,
+     "ALP": 0.206,
+     "ONP": 0.071
     },
     "primaries": {
-     "LIB": 0.3004,
-     "ALP": 0.285,
-     "ONP": 0.2098,
-     "GRN": 0.1053,
-     "OTH": 0.0994
+     "LIB": 0.3185,
+     "ALP": 0.2723,
+     "ONP": 0.2044,
+     "GRN": 0.1059,
+     "OTH": 0.0988
     },
     "two_party_winner": "COAL"
    },
@@ -2059,18 +2055,18 @@
      "GRN",
      "ALP"
     ],
-    "winner_share": 0.5428,
+    "winner_share": 0.5493,
     "winner": "GRN",
     "p_win": {
-     "GRN": 0.9,
-     "ALP": 0.1
+     "GRN": 0.929,
+     "ALP": 0.07
     },
     "primaries": {
-     "GRN": 0.3797,
-     "ALP": 0.2944,
-     "OTH": 0.1253,
-     "ONP": 0.1163,
-     "LIB": 0.0844
+     "GRN": 0.3785,
+     "ALP": 0.2791,
+     "OTH": 0.1239,
+     "ONP": 0.1129,
+     "LIB": 0.1056
     }
    },
    {
@@ -2084,20 +2080,20 @@
      "ALP",
      "LIB"
     ],
-    "winner_share": 0.5781,
+    "winner_share": 0.5623,
     "winner": "ALP",
     "p_win": {
-     "ALP": 0.873,
-     "COAL": 0.081,
-     "GRN": 0.034,
+     "ALP": 0.799,
+     "COAL": 0.133,
+     "GRN": 0.056,
      "ONP": 0.013
     },
     "primaries": {
-     "ALP": 0.3123,
-     "LIB": 0.2677,
-     "GRN": 0.2095,
-     "ONP": 0.1756,
-     "OTH": 0.0349
+     "ALP": 0.2984,
+     "LIB": 0.2864,
+     "GRN": 0.2101,
+     "ONP": 0.1708,
+     "OTH": 0.0343
     },
     "two_party_winner": "ALP"
    },
@@ -2112,18 +2108,18 @@
      "NAT",
      "ONP"
     ],
-    "winner_share": 0.5662,
+    "winner_share": 0.5757,
     "winner": "NAT",
     "p_win": {
-     "COAL": 0.882,
-     "ONP": 0.117
+     "COAL": 0.913,
+     "ONP": 0.087
     },
     "primaries": {
-     "NAT": 0.3914,
-     "ONP": 0.3259,
-     "OTH": 0.1025,
-     "GRN": 0.097,
-     "ALP": 0.0832
+     "NAT": 0.4052,
+     "ONP": 0.3187,
+     "OTH": 0.102,
+     "GRN": 0.0976,
+     "ALP": 0.0765
     },
     "two_party_winner": "COAL"
    },
@@ -2138,19 +2134,19 @@
      "LIB",
      "ONP"
     ],
-    "winner_share": 0.5537,
+    "winner_share": 0.564,
     "winner": "LIB",
     "p_win": {
-     "COAL": 0.75,
-     "ONP": 0.241,
-     "ALP": 0.009
+     "COAL": 0.832,
+     "ONP": 0.164,
+     "ALP": 0.004
     },
     "primaries": {
-     "LIB": 0.3344,
-     "ONP": 0.3029,
-     "ALP": 0.206,
-     "GRN": 0.0927,
-     "OTH": 0.064
+     "LIB": 0.3508,
+     "ONP": 0.2959,
+     "ALP": 0.1961,
+     "GRN": 0.0935,
+     "OTH": 0.0636
     },
     "two_party_winner": "COAL"
    },
@@ -2165,20 +2161,20 @@
      "ALP",
      "GRN"
     ],
-    "winner_share": 0.5046,
+    "winner_share": 0.5112,
     "winner": "ALP",
     "p_win": {
-     "ALP": 0.587,
-     "GRN": 0.408,
-     "COAL": 0.004,
-     "ONP": 0.002
+     "ALP": 0.5,
+     "GRN": 0.491,
+     "COAL": 0.006,
+     "ONP": 0.003
     },
     "primaries": {
-     "ALP": 0.28,
      "GRN": 0.2745,
-     "LIB": 0.1793,
-     "ONP": 0.1687,
-     "OTH": 0.0975
+     "ALP": 0.2669,
+     "LIB": 0.198,
+     "ONP": 0.1641,
+     "OTH": 0.0966
     }
    },
    {
@@ -2190,22 +2186,22 @@
     "onp_geo": 0.039,
     "final_two": [
      "ALP",
-     "ONP"
+     "LIB"
     ],
-    "winner_share": 0.5258,
+    "winner_share": 0.5051,
     "winner": "ALP",
     "p_win": {
-     "ALP": 0.628,
-     "ONP": 0.224,
-     "COAL": 0.147,
-     "GRN": 0.001
+     "ALP": 0.527,
+     "COAL": 0.256,
+     "ONP": 0.215,
+     "GRN": 0.002
     },
     "primaries": {
-     "ALP": 0.291,
-     "LIB": 0.2207,
-     "ONP": 0.2169,
-     "OTH": 0.168,
-     "GRN": 0.1035
+     "ALP": 0.2784,
+     "LIB": 0.239,
+     "ONP": 0.2114,
+     "OTH": 0.1672,
+     "GRN": 0.1041
     },
     "two_party_winner": "COAL"
    },
@@ -2220,20 +2216,20 @@
      "LIB",
      "GRN"
     ],
-    "winner_share": 0.5922,
+    "winner_share": 0.6009,
     "winner": "LIB",
     "p_win": {
-     "COAL": 0.87,
-     "ONP": 0.103,
-     "ALP": 0.014,
-     "GRN": 0.013
+     "COAL": 0.918,
+     "ONP": 0.066,
+     "GRN": 0.009,
+     "ALP": 0.007
     },
     "primaries": {
-     "LIB": 0.3622,
-     "ONP": 0.2593,
-     "GRN": 0.1832,
-     "ALP": 0.1605,
-     "OTH": 0.0348
+     "LIB": 0.3774,
+     "ONP": 0.253,
+     "GRN": 0.1838,
+     "ALP": 0.1514,
+     "OTH": 0.0344
     },
     "two_party_winner": "COAL"
    },
@@ -2248,18 +2244,18 @@
      "GRN",
      "LIB"
     ],
-    "winner_share": 0.6223,
+    "winner_share": 0.6092,
     "winner": "GRN",
     "p_win": {
-     "GRN": 0.997,
-     "COAL": 0.004
+     "GRN": 0.993,
+     "COAL": 0.007
     },
     "primaries": {
-     "GRN": 0.4281,
-     "LIB": 0.2755,
-     "ALP": 0.161,
-     "ONP": 0.1169,
-     "OTH": 0.0185
+     "GRN": 0.4261,
+     "LIB": 0.2926,
+     "ALP": 0.1498,
+     "ONP": 0.1135,
+     "OTH": 0.0179
     }
    },
    {
@@ -2273,20 +2269,20 @@
      "ALP",
      "ONP"
     ],
-    "winner_share": 0.6306,
+    "winner_share": 0.6255,
     "winner": "ALP",
     "p_win": {
-     "ALP": 0.943,
-     "GRN": 0.046,
-     "ONP": 0.006,
-     "COAL": 0.004
+     "ALP": 0.896,
+     "GRN": 0.081,
+     "COAL": 0.013,
+     "ONP": 0.01
     },
     "primaries": {
-     "ALP": 0.3075,
-     "GRN": 0.215,
-     "ONP": 0.1793,
-     "LIB": 0.1601,
-     "OTH": 0.1381
+     "ALP": 0.2938,
+     "GRN": 0.2153,
+     "LIB": 0.1794,
+     "ONP": 0.1745,
+     "OTH": 0.1371
     }
    },
    {
@@ -2298,19 +2294,19 @@
     "onp_geo": 0.0094,
     "final_two": [
      "GRN",
-     "ALP"
+     "LIB"
     ],
-    "winner_share": 0.6076,
+    "winner_share": 0.7039,
     "winner": "GRN",
     "p_win": {
      "GRN": 1.0
     },
     "primaries": {
-     "GRN": 0.4509,
-     "ALP": 0.2139,
-     "LIB": 0.1534,
-     "ONP": 0.0926,
-     "OTH": 0.0893
+     "GRN": 0.4488,
+     "ALP": 0.201,
+     "LIB": 0.1724,
+     "ONP": 0.0898,
+     "OTH": 0.088
     }
    },
    {
@@ -2324,20 +2320,20 @@
      "ALP",
      "LIB"
     ],
-    "winner_share": 0.5283,
+    "winner_share": 0.5132,
     "winner": "ALP",
     "p_win": {
-     "ALP": 0.539,
-     "COAL": 0.364,
-     "GRN": 0.089,
-     "ONP": 0.007
+     "COAL": 0.464,
+     "ALP": 0.43,
+     "GRN": 0.102,
+     "ONP": 0.004
     },
     "primaries": {
-     "LIB": 0.3114,
-     "ALP": 0.2572,
-     "GRN": 0.1959,
-     "ONP": 0.1585,
-     "OTH": 0.077
+     "LIB": 0.3293,
+     "ALP": 0.2442,
+     "GRN": 0.1961,
+     "ONP": 0.1541,
+     "OTH": 0.0763
     },
     "two_party_winner": "COAL"
    },
@@ -2352,19 +2348,19 @@
      "ONP",
      "ALP"
     ],
-    "winner_share": 0.5579,
+    "winner_share": 0.561,
     "winner": "ONP",
     "p_win": {
-     "ONP": 0.554,
-     "COAL": 0.368,
-     "ALP": 0.077
+     "ONP": 0.476,
+     "COAL": 0.472,
+     "ALP": 0.052
     },
     "primaries": {
-     "ONP": 0.3115,
-     "LIB": 0.2695,
-     "ALP": 0.2431,
-     "OTH": 0.1008,
-     "GRN": 0.075
+     "ONP": 0.3046,
+     "LIB": 0.285,
+     "ALP": 0.234,
+     "OTH": 0.1006,
+     "GRN": 0.0758
     },
     "two_party_winner": "COAL"
    },
@@ -2379,20 +2375,19 @@
      "LIB",
      "ALP"
     ],
-    "winner_share": 0.5917,
+    "winner_share": 0.605,
     "winner": "LIB",
     "p_win": {
-     "COAL": 0.97,
-     "ALP": 0.022,
-     "ONP": 0.007,
-     "GRN": 0.001
+     "COAL": 0.987,
+     "ALP": 0.011,
+     "ONP": 0.003
     },
     "primaries": {
-     "LIB": 0.3927,
-     "ALP": 0.2356,
-     "ONP": 0.2124,
-     "GRN": 0.1123,
-     "OTH": 0.047
+     "LIB": 0.4098,
+     "ALP": 0.2239,
+     "ONP": 0.2068,
+     "GRN": 0.1129,
+     "OTH": 0.0465
     },
     "two_party_winner": "COAL"
    },
@@ -2407,19 +2402,19 @@
      "LIB",
      "GRN"
     ],
-    "winner_share": 0.5942,
+    "winner_share": 0.6049,
     "winner": "LIB",
     "p_win": {
-     "COAL": 0.997,
-     "ALP": 0.002,
-     "GRN": 0.001
+     "COAL": 0.999,
+     "GRN": 0.001,
+     "ALP": 0.001
     },
     "primaries": {
-     "LIB": 0.4695,
+     "LIB": 0.4846,
      "GRN": 0.192,
-     "ALP": 0.1594,
-     "ONP": 0.1456,
-     "OTH": 0.0336
+     "ALP": 0.1489,
+     "ONP": 0.1415,
+     "OTH": 0.033
     },
     "two_party_winner": "COAL"
    },
@@ -2434,19 +2429,19 @@
      "NAT",
      "ONP"
     ],
-    "winner_share": 0.581,
+    "winner_share": 0.5888,
     "winner": "NAT",
     "p_win": {
-     "COAL": 0.906,
-     "ONP": 0.093
+     "COAL": 0.929,
+     "ONP": 0.071
     },
     "primaries": {
-     "ONP": 0.3365,
-     "NAT": 0.3299,
-     "LIB": 0.2119,
-     "GRN": 0.0503,
-     "OTH": 0.0486,
-     "ALP": 0.0229
+     "NAT": 0.3373,
+     "ONP": 0.3292,
+     "LIB": 0.2166,
+     "GRN": 0.0508,
+     "OTH": 0.0483,
+     "ALP": 0.0179
     }
    },
    {
@@ -2460,20 +2455,20 @@
      "LIB",
      "ALP"
     ],
-    "winner_share": 0.514,
+    "winner_share": 0.5285,
     "winner": "LIB",
     "p_win": {
-     "COAL": 0.435,
-     "ALP": 0.396,
-     "ONP": 0.155,
-     "GRN": 0.015
+     "COAL": 0.569,
+     "ALP": 0.3,
+     "ONP": 0.117,
+     "GRN": 0.014
     },
     "primaries": {
-     "LIB": 0.2849,
-     "ALP": 0.263,
-     "ONP": 0.2217,
-     "GRN": 0.1609,
-     "OTH": 0.0696
+     "LIB": 0.3034,
+     "ALP": 0.25,
+     "ONP": 0.216,
+     "GRN": 0.1616,
+     "OTH": 0.069
     },
     "two_party_winner": "COAL"
    },
@@ -2488,18 +2483,18 @@
      "LIB",
      "ONP"
     ],
-    "winner_share": 0.5902,
+    "winner_share": 0.5997,
     "winner": "LIB",
     "p_win": {
-     "COAL": 0.94,
-     "ONP": 0.06
+     "COAL": 0.958,
+     "ONP": 0.042
     },
     "primaries": {
-     "LIB": 0.4085,
-     "ONP": 0.2748,
-     "ALP": 0.1181,
-     "OTH": 0.1163,
-     "GRN": 0.0823
+     "LIB": 0.4232,
+     "ONP": 0.2683,
+     "OTH": 0.1156,
+     "ALP": 0.1101,
+     "GRN": 0.0828
     },
     "two_party_winner": "COAL"
    },
@@ -2512,21 +2507,21 @@
     "onp_geo": 0.0381,
     "final_two": [
      "ALP",
-     "ONP"
+     "LIB"
     ],
-    "winner_share": 0.5225,
+    "winner_share": 0.5011,
     "winner": "ALP",
     "p_win": {
-     "ALP": 0.598,
-     "ONP": 0.237,
-     "COAL": 0.165
+     "ALP": 0.492,
+     "COAL": 0.281,
+     "ONP": 0.226
     },
     "primaries": {
-     "ALP": 0.2861,
-     "LIB": 0.2225,
-     "ONP": 0.2174,
-     "OTH": 0.1714,
-     "GRN": 0.1025
+     "ALP": 0.2732,
+     "LIB": 0.2412,
+     "ONP": 0.2119,
+     "OTH": 0.1706,
+     "GRN": 0.1032
     },
     "two_party_winner": "COAL"
    },
@@ -2541,19 +2536,19 @@
      "ONP",
      "ALP"
     ],
-    "winner_share": 0.5279,
+    "winner_share": 0.5325,
     "winner": "ONP",
     "p_win": {
-     "ONP": 0.49,
-     "COAL": 0.324,
-     "ALP": 0.186
+     "COAL": 0.451,
+     "ONP": 0.416,
+     "ALP": 0.134
     },
     "primaries": {
-     "ONP": 0.2842,
-     "ALP": 0.2655,
-     "LIB": 0.2625,
-     "OTH": 0.0974,
-     "GRN": 0.0903
+     "LIB": 0.2797,
+     "ONP": 0.2776,
+     "ALP": 0.2544,
+     "OTH": 0.0971,
+     "GRN": 0.0911
     },
     "two_party_winner": "COAL"
    },
@@ -2568,19 +2563,20 @@
      "ONP",
      "ALP"
     ],
-    "winner_share": 0.529,
+    "winner_share": 0.5344,
     "winner": "ONP",
     "p_win": {
-     "ONP": 0.493,
-     "COAL": 0.325,
-     "ALP": 0.182
+     "COAL": 0.469,
+     "ONP": 0.416,
+     "ALP": 0.115,
+     "GRN": 0.001
     },
     "primaries": {
-     "ONP": 0.2636,
-     "LIB": 0.2475,
-     "ALP": 0.2427,
-     "OTH": 0.157,
-     "GRN": 0.0892
+     "LIB": 0.2661,
+     "ONP": 0.2571,
+     "ALP": 0.2304,
+     "OTH": 0.1564,
+     "GRN": 0.0899
     },
     "two_party_winner": "COAL"
    },
@@ -2595,22 +2591,22 @@
      "ALP",
      "ONP"
     ],
-    "winner_share": 0.5306,
+    "winner_share": 0.5248,
     "winner": "ALP",
     "p_win": {
-     "ALP": 0.68,
-     "ONP": 0.22,
-     "COAL": 0.1,
+     "ALP": 0.583,
+     "ONP": 0.226,
+     "COAL": 0.192,
      "GRN": 0.001
     },
     "primaries": {
-     "ALP": 0.3166,
-     "ONP": 0.2351,
-     "LIB": 0.222,
-     "OTH": 0.1233,
-     "GRN": 0.103
+     "ALP": 0.304,
+     "LIB": 0.2402,
+     "ONP": 0.2292,
+     "OTH": 0.1228,
+     "GRN": 0.1038
     },
-    "two_party_winner": "ALP"
+    "two_party_winner": "COAL"
    },
    {
     "seat": "Thomastown",
@@ -2623,19 +2619,19 @@
      "ALP",
      "ONP"
     ],
-    "winner_share": 0.5543,
+    "winner_share": 0.5476,
     "winner": "ALP",
     "p_win": {
-     "ALP": 0.858,
-     "ONP": 0.108,
-     "COAL": 0.034
+     "ALP": 0.799,
+     "ONP": 0.126,
+     "COAL": 0.075
     },
     "primaries": {
-     "ALP": 0.3499,
-     "ONP": 0.2267,
-     "LIB": 0.1993,
-     "OTH": 0.1233,
-     "GRN": 0.1008
+     "ALP": 0.336,
+     "ONP": 0.221,
+     "LIB": 0.2185,
+     "OTH": 0.1228,
+     "GRN": 0.1016
     },
     "two_party_winner": "ALP"
    },
@@ -2650,20 +2646,19 @@
      "LIB",
      "ALP"
     ],
-    "winner_share": 0.6123,
+    "winner_share": 0.6249,
     "winner": "LIB",
     "p_win": {
-     "COAL": 0.985,
-     "ALP": 0.013,
-     "GRN": 0.002,
-     "ONP": 0.001
+     "COAL": 0.993,
+     "ALP": 0.006,
+     "GRN": 0.001
     },
     "primaries": {
-     "LIB": 0.428,
-     "ALP": 0.2028,
-     "ONP": 0.1896,
-     "GRN": 0.1497,
-     "OTH": 0.0299
+     "LIB": 0.4442,
+     "ALP": 0.1918,
+     "ONP": 0.1845,
+     "GRN": 0.1501,
+     "OTH": 0.0294
     },
     "two_party_winner": "COAL"
    },
@@ -2678,20 +2673,20 @@
      "ALP",
      "LIB"
     ],
-    "winner_share": 0.5144,
+    "winner_share": 0.5003,
     "winner": "ALP",
     "p_win": {
-     "ALP": 0.594,
-     "ONP": 0.213,
-     "COAL": 0.193,
+     "ALP": 0.497,
+     "COAL": 0.299,
+     "ONP": 0.203,
      "GRN": 0.001
     },
     "primaries": {
-     "ALP": 0.3072,
-     "LIB": 0.2518,
-     "ONP": 0.2392,
-     "GRN": 0.1328,
-     "OTH": 0.069
+     "ALP": 0.2945,
+     "LIB": 0.27,
+     "ONP": 0.2332,
+     "GRN": 0.1336,
+     "OTH": 0.0686
     },
     "two_party_winner": "ALP"
    },
@@ -2703,24 +2698,25 @@
     "onp_lc_2022": 0.0217,
     "onp_geo": 0.0552,
     "final_two": [
-     "ALP",
-     "ONP"
+     "ONP",
+     "ALP"
     ],
-    "winner_share": 0.5011,
-    "winner": "ALP",
+    "winner_share": 0.5044,
+    "winner": "ONP",
     "p_win": {
-     "ALP": 0.467,
-     "ONP": 0.431,
-     "COAL": 0.102
+     "ONP": 0.428,
+     "ALP": 0.374,
+     "COAL": 0.197,
+     "GRN": 0.001
     },
     "primaries": {
-     "ALP": 0.292,
-     "ONP": 0.269,
-     "LIB": 0.2192,
-     "OTH": 0.1199,
-     "GRN": 0.0998
+     "ALP": 0.2796,
+     "ONP": 0.2625,
+     "LIB": 0.2377,
+     "OTH": 0.1195,
+     "GRN": 0.1007
     },
-    "two_party_winner": "ALP"
+    "two_party_winner": "COAL"
    },
    {
     "seat": "Williamstown",
@@ -2733,20 +2729,20 @@
      "ALP",
      "LIB"
     ],
-    "winner_share": 0.5265,
+    "winner_share": 0.5531,
     "winner": "ALP",
     "p_win": {
-     "ALP": 0.735,
-     "COAL": 0.157,
-     "GRN": 0.066,
-     "ONP": 0.043
+     "ALP": 0.637,
+     "COAL": 0.239,
+     "GRN": 0.085,
+     "ONP": 0.038
     },
     "primaries": {
-     "ALP": 0.2741,
-     "LIB": 0.2461,
-     "GRN": 0.1927,
-     "ONP": 0.1819,
-     "OTH": 0.1053
+     "LIB": 0.2646,
+     "ALP": 0.2609,
+     "GRN": 0.1931,
+     "ONP": 0.177,
+     "OTH": 0.1045
     },
     "two_party_winner": "ALP"
    },
@@ -2758,46 +2754,46 @@
     "onp_lc_2022": 0.0223,
     "onp_geo": 0.0564,
     "final_two": [
-     "ONP",
+     "LIB",
      "ALP"
     ],
-    "winner_share": 0.5245,
-    "winner": "ONP",
+    "winner_share": 0.5492,
+    "winner": "LIB",
     "p_win": {
-     "COAL": 0.441,
-     "ONP": 0.386,
-     "ALP": 0.173
+     "COAL": 0.573,
+     "ONP": 0.316,
+     "ALP": 0.112
     },
     "primaries": {
-     "LIB": 0.2734,
-     "ONP": 0.2638,
-     "ALP": 0.2579,
-     "OTH": 0.1176,
-     "GRN": 0.0873
+     "LIB": 0.2904,
+     "ONP": 0.2574,
+     "ALP": 0.2471,
+     "OTH": 0.1171,
+     "GRN": 0.088
     },
     "two_party_winner": "COAL"
    }
   ],
   "simulated_seats": {
    "ALP": {
-    "median": 29,
-    "lo": 18,
-    "hi": 39
+    "median": 24,
+    "lo": 14,
+    "hi": 35
    },
    "COAL": {
-    "median": 37,
-    "lo": 29,
-    "hi": 47
+    "median": 43,
+    "lo": 33,
+    "hi": 54
    },
    "GRN": {
-    "median": 6,
+    "median": 7,
     "lo": 5,
-    "hi": 9
+    "hi": 10
    },
    "ONP": {
-    "median": 14,
-    "lo": 7,
-    "hi": 21
+    "median": 12,
+    "lo": 6,
+    "hi": 19
    },
    "IND": {
     "median": 1,
@@ -2808,58 +2804,58 @@
   "sensitivity_coalition_to_onp": {
    "coalition_to_onp_55pct": {
     "GRN": 6,
-    "ALP": 38,
-    "COAL": 39,
-    "ONP": 3,
+    "COAL": 45,
+    "ALP": 30,
+    "ONP": 5,
     "IND": 2
    },
    "coalition_to_onp_65pct": {
     "GRN": 6,
-    "ALP": 31,
+    "COAL": 44,
     "ONP": 12,
-    "COAL": 38,
+    "ALP": 25,
     "IND": 1
    },
    "coalition_to_onp_75pct": {
     "GRN": 6,
-    "ALP": 22,
-    "ONP": 22,
-    "COAL": 37,
+    "COAL": 44,
+    "ONP": 17,
+    "ALP": 20,
     "IND": 1
    },
    "onp_spread_b0.5": {
-    "GRN": 6,
-    "ALP": 32,
-    "COAL": 41,
-    "ONP": 8,
+    "GRN": 7,
+    "COAL": 48,
+    "ALP": 26,
+    "ONP": 6,
     "IND": 1
    },
    "onp_spread_b0.67": {
     "GRN": 6,
-    "ALP": 33,
-    "ONP": 11,
-    "COAL": 37,
+    "COAL": 46,
+    "ALP": 26,
+    "ONP": 9,
     "IND": 1
    },
    "onp_spread_b0.85": {
     "GRN": 6,
-    "ALP": 31,
-    "ONP": 15,
-    "COAL": 35,
+    "COAL": 40,
+    "ONP": 16,
+    "ALP": 25,
     "IND": 1
    },
    "onp_spread_b1.0": {
     "GRN": 6,
-    "ALP": 31,
-    "ONP": 16,
-    "COAL": 34,
+    "COAL": 37,
+    "ONP": 17,
+    "ALP": 27,
     "IND": 1
    }
   },
-  "two_party_swing_from_polls_pts": -10.2,
+  "two_party_swing_from_polls_pts": -12.6,
   "two_party_seats": {
-   "ALP": 22,
-   "COAL": 51
+   "COAL": 58,
+   "ALP": 15
   },
   "assumptions": [
    "One Nation stands in every seat (check against the 2026 ballot draw)",
@@ -2868,5 +2864,5 @@
    "Independents keep their 2022 vote scaled by the statewide change; new independents are not known until nominations"
   ]
  },
- "generated": "2026-11-09"
+ "generated": "2026-11-29"
 }

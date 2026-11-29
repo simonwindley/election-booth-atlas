@@ -229,14 +229,14 @@
  },
  "vote_by_closeness": {
   "returning_close_last_time": {
-   "pts": 0.54,
-   "lo": -0.39,
-   "hi": 1.46
+   "pts": 0.55,
+   "lo": -0.33,
+   "hi": 1.44
   },
   "returning_not_close": {
-   "pts": -0.12,
-   "lo": -1.17,
-   "hi": 0.91
+   "pts": -0.15,
+   "lo": -1.21,
+   "hi": 0.9
   }
  },
  "former_members": {
@@ -345,31 +345,31 @@
  "winning": {
   "n": 726,
   "wins": 62,
-  "per_pt_deficit": -0.663,
-  "per_pt_swing": 0.627,
-  "returning_odds_ratio": 0.74,
+  "per_pt_deficit": -0.654,
+  "per_pt_swing": 0.614,
+  "returning_odds_ratio": 0.73,
   "returning_ci": [
-   0.31,
-   1.7
+   0.3,
+   1.72
   ],
-  "returning_worth_pts": -0.45,
-  "open_odds_ratio": 2.35,
+  "returning_worth_pts": -0.48,
+  "open_odds_ratio": 2.29,
   "open_ci": [
-   0.77,
-   6.42
+   0.78,
+   6.04
   ]
  },
  "win_rates": [
   {
    "type": "new",
    "opp": "member",
-   "n": 173,
+   "n": 172,
    "won": 36
   },
   {
    "type": "new",
    "opp": "open",
-   "n": 26,
+   "n": 25,
    "won": 4
   },
   {
@@ -3832,8 +3832,8 @@
    "member_party": "ALP",
    "former_member": false,
    "redrawn": false,
-   "deficit": 0.0398,
-   "swing": -0.0528
+   "deficit": 0.0348,
+   "swing": -0.0517
   },
   {
    "level": "federal",
@@ -3872,8 +3872,8 @@
    "member_party": "ALP",
    "former_member": false,
    "redrawn": false,
-   "deficit": 0.0898,
-   "swing": -0.0528
+   "deficit": 0.0819,
+   "swing": -0.0517
   },
   {
    "level": "federal",
@@ -3969,8 +3969,8 @@
    "member_party": "ALP",
    "former_member": false,
    "redrawn": false,
-   "deficit": 0.1546,
-   "swing": -0.0528
+   "deficit": 0.149,
+   "swing": -0.0517
   },
   {
    "level": "federal",
@@ -4066,8 +4066,8 @@
    "member_party": "ALP",
    "former_member": false,
    "redrawn": false,
-   "deficit": 0.0886,
-   "swing": -0.0528
+   "deficit": 0.0879,
+   "swing": -0.0517
   },
   {
    "level": "federal",
@@ -4258,8 +4258,8 @@
    "member_party": "ALP",
    "former_member": true,
    "redrawn": true,
-   "deficit": -0.0069,
-   "swing": -0.0113
+   "deficit": -0.0067,
+   "swing": -0.0074
   },
   {
    "level": "federal",
@@ -4317,8 +4317,8 @@
    "member_party": "COAL",
    "former_member": false,
    "redrawn": true,
-   "deficit": 0.0864,
-   "swing": 0.0113
+   "deficit": 0.0861,
+   "swing": 0.0074
   },
   {
    "level": "federal",
@@ -4376,8 +4376,8 @@
    "member_party": "COAL",
    "former_member": false,
    "redrawn": true,
-   "deficit": -0.0401,
-   "swing": 0.0113
+   "deficit": -0.0416,
+   "swing": 0.0074
   },
   {
    "level": "federal",
@@ -4416,8 +4416,8 @@
    "member_party": "COAL",
    "former_member": false,
    "redrawn": true,
-   "deficit": 0.0453,
-   "swing": 0.0113
+   "deficit": 0.0474,
+   "swing": 0.0074
   },
   {
    "level": "federal",
@@ -4570,8 +4570,8 @@
    "member_party": "ALP",
    "former_member": false,
    "redrawn": true,
-   "deficit": 0.2323,
-   "swing": -0.0113
+   "deficit": 0.233,
+   "swing": -0.0074
   },
   {
    "level": "federal",
@@ -4610,8 +4610,8 @@
    "member_party": "COAL",
    "former_member": false,
    "redrawn": false,
-   "deficit": 0.0154,
-   "swing": -0.0546
+   "deficit": 0.0176,
+   "swing": -0.0543
   },
   {
    "level": "federal",
@@ -4707,8 +4707,8 @@
    "member_party": "ALP",
    "former_member": false,
    "redrawn": false,
-   "deficit": 0.0649,
-   "swing": 0.0546
+   "deficit": 0.0611,
+   "swing": 0.0543
   },
   {
    "level": "federal",
@@ -4728,8 +4728,8 @@
    "member_party": "ALP",
    "former_member": false,
    "redrawn": false,
-   "deficit": 0.0077,
-   "swing": 0.0546
+   "deficit": 0.0041,
+   "swing": 0.0543
   },
   {
    "level": "federal",
@@ -4787,8 +4787,8 @@
    "member_party": "ALP",
    "former_member": false,
    "redrawn": false,
-   "deficit": 0.2452,
-   "swing": 0.0546
+   "deficit": 0.239,
+   "swing": 0.0543
   },
   {
    "level": "federal",
@@ -4827,8 +4827,8 @@
    "member_party": "ALP",
    "former_member": false,
    "redrawn": false,
-   "deficit": 0.1398,
-   "swing": 0.0546
+   "deficit": 0.1323,
+   "swing": 0.0543
   },
   {
    "level": "federal",
@@ -4848,8 +4848,8 @@
    "member_party": "ALP",
    "former_member": false,
    "redrawn": false,
-   "deficit": 0.1445,
-   "swing": 0.0546
+   "deficit": 0.135,
+   "swing": 0.0543
   },
   {
    "level": "federal",
@@ -4907,8 +4907,8 @@
    "member_party": "ALP",
    "former_member": true,
    "redrawn": false,
-   "deficit": 0.0161,
-   "swing": 0.0546
+   "deficit": 0.0091,
+   "swing": 0.0543
   },
   {
    "level": "federal",
@@ -4985,8 +4985,8 @@
    "member_party": "ALP",
    "former_member": false,
    "redrawn": false,
-   "deficit": 0.0885,
-   "swing": 0.0546
+   "deficit": 0.0756,
+   "swing": 0.0543
   },
   {
    "level": "federal",
@@ -5272,8 +5272,8 @@
    "member_party": "ALP",
    "former_member": false,
    "redrawn": false,
-   "deficit": 0.0411,
-   "swing": -0.0177
+   "deficit": 0.0386,
+   "swing": -0.0163
   },
   {
    "level": "federal",
@@ -5407,8 +5407,8 @@
    "member_party": "ALP",
    "former_member": false,
    "redrawn": false,
-   "deficit": 0.12,
-   "swing": -0.0177
+   "deficit": 0.1139,
+   "swing": -0.0163
   },
   {
    "level": "federal",
@@ -5523,8 +5523,8 @@
    "member_party": "COAL",
    "former_member": false,
    "redrawn": false,
-   "deficit": 0.0986,
-   "swing": 0.0177
+   "deficit": 0.1007,
+   "swing": 0.0163
   },
   {
    "level": "federal",
@@ -5544,8 +5544,8 @@
    "member_party": "COAL",
    "former_member": false,
    "redrawn": true,
-   "deficit": 0.0016,
-   "swing": 0.0127
+   "deficit": 0.0012,
+   "swing": 0.01
   },
   {
    "level": "federal",
@@ -5565,8 +5565,8 @@
    "member_party": "COAL",
    "former_member": false,
    "redrawn": true,
-   "deficit": -0.011,
-   "swing": 0.0127
+   "deficit": -0.0091,
+   "swing": 0.01
   },
   {
    "level": "federal",
@@ -5605,8 +5605,8 @@
    "member_party": "ALP",
    "former_member": false,
    "redrawn": true,
-   "deficit": 0.0434,
-   "swing": -0.0127
+   "deficit": 0.042,
+   "swing": -0.01
   },
   {
    "level": "federal",
@@ -5645,8 +5645,8 @@
    "member_party": "COAL",
    "former_member": false,
    "redrawn": true,
-   "deficit": 0.0282,
-   "swing": 0.0127
+   "deficit": 0.0294,
+   "swing": 0.01
   },
   {
    "level": "federal",
@@ -5666,8 +5666,8 @@
    "member_party": "ALP",
    "former_member": false,
    "redrawn": true,
-   "deficit": 0.1457,
-   "swing": -0.0127
+   "deficit": 0.1439,
+   "swing": -0.01
   },
   {
    "level": "federal",
@@ -5763,8 +5763,8 @@
    "member_party": "COAL",
    "former_member": false,
    "redrawn": true,
-   "deficit": 0.0457,
-   "swing": 0.0155
+   "deficit": 0.0464,
+   "swing": 0.0118
   },
   {
    "level": "federal",
@@ -5898,8 +5898,8 @@
    "member_party": "COAL",
    "former_member": false,
    "redrawn": true,
-   "deficit": 0.1549,
-   "swing": 0.0155
+   "deficit": 0.1562,
+   "swing": 0.0118
   },
   {
    "level": "federal",
@@ -5938,8 +5938,8 @@
    "member_party": "COAL",
    "former_member": false,
    "redrawn": true,
-   "deficit": 0.0691,
-   "swing": 0.0155
+   "deficit": 0.0701,
+   "swing": 0.0118
   },
   {
    "level": "federal",
@@ -5978,8 +5978,8 @@
    "member_party": "COAL",
    "former_member": false,
    "redrawn": true,
-   "deficit": 0.1946,
-   "swing": 0.0155
+   "deficit": 0.2,
+   "swing": 0.0118
   },
   {
    "level": "federal",
@@ -6113,8 +6113,8 @@
    "member_party": "COAL",
    "former_member": false,
    "redrawn": true,
-   "deficit": 0.0036,
-   "swing": 0.0224
+   "deficit": 0.0008,
+   "swing": 0.0153
   },
   {
    "level": "federal",
@@ -6210,8 +6210,8 @@
    "member_party": "ALP",
    "former_member": false,
    "redrawn": true,
-   "deficit": 0.0961,
-   "swing": -0.0224
+   "deficit": 0.0998,
+   "swing": -0.0153
   },
   {
    "level": "federal",
