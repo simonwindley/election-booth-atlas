@@ -797,6 +797,24 @@ details.wc[open] > summary, details.lfd[open] > summary { margin-bottom: 8px; }
 details.lfd .lf-h { display: none; } details.wc .tablewrap { margin-top: 10px !important; }
 details.more-note { margin-top: 8px; } details.more-note > summary { cursor: pointer; color: var(--accent); font-size: 13px; }
 table.data th.pcol, table.data td.pcol { text-align: left; }
+#dash-state .tally-key, .dh-seats .tally-key { font-size: 14px; gap: 8px 16px; } #dash-state .tally-key .chip b, .dh-seats .tally-key .chip b { font-weight: 800; font-size: 19px; line-height: 1; margin-left: 1px; } #dash-state .tally-key .chip .lean, .dh-seats .tally-key .chip .lean { color: var(--fg-3); font-size: 13px; margin-left: 4px; } #dash-state .tally-key, .dh-seats .tally-key { align-items: baseline; } #dash-state .tally, .dh-seats .tally { height: 22px; }
+.dh-seats h3 { margin: 0 0 4px; font-size: 18px; } .dh-seats .tally-key .hint { font-size: 13px; }
+#dash-state table.data th:first-child { width: 17%; } #dash-state table.data th.pcol { width: 22%; }
+#dash-head .dh-title { min-width: 0; flex: 1 1 320px; } #dash-head .dh-title .live-pill { display: flex; width: fit-content; max-width: 100%; }
+.dh-right { display: flex; flex-direction: column; align-items: flex-end; gap: 14px; position: relative; z-index: 1; }
+.dh-right > .fd-dcard { flex: none; width: 440px; max-width: 100%; padding: 8px; gap: 12px; }
+@media (min-width: 1101px) { #dash-head > .row:first-child { flex-wrap: nowrap !important; } #dash-head .dh-title { flex: 1 1 auto; min-width: 0; } .dh-right { flex: 0 0 auto; } }
+.dh-right > .fd-dcard .fd-img { width: 96px; aspect-ratio: 4 / 5; min-height: 0; align-self: flex-start; background: #F6F2EA; }
+.dh-right > .fd-dcard .fd-img img { object-fit: contain; }
+.dh-right > .fd-dcard .fd-txt { font-size: 14px; line-height: 1.4; -webkit-line-clamp: 3; }
+.dh-seats { margin-top: 14px; background: var(--surface); border-radius: 14px; padding: 10px 16px 8px; }
+.dh-seats .tally-wrap { padding-top: 16px; } .dh-seats .tally { height: 22px; border-radius: 6px; }
+.tk-big { display: flex; flex-wrap: wrap; gap: 6px 22px; align-items: flex-end; margin-bottom: 6px; }
+.tk-big .tk { display: flex; flex-direction: column; align-items: center; text-align: center; line-height: 1.1; min-width: 44px; }
+.tk-big .tk b { font-family: var(--font-display); font-weight: 800; font-size: 22px; line-height: 1; font-variant-numeric: tabular-nums; }
+.tk-big .tk b small { font-size: 12px; font-weight: 700; margin-left: 3px; opacity: .7; }
+.tk-big .tk span { font-size: 12px; color: var(--fg-2); margin-top: 2px; white-space: nowrap; } .tk-big .tk.open b { color: var(--fg-3); }
+@media (max-width: 640px) { .tk-big { gap: 6px 16px; } .tk-big .tk b { font-size: 20px; } }
 @media (max-width: 640px) { #dash-head .stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px 10px; } #dash-head .stats .stat { border: 0 !important; padding: 0 !important; } #dash-head .stats .stat .v { font-size: 22px; } .live-pill { border-radius: 16px; } }
 </style>
 
@@ -2404,7 +2422,7 @@ function renderDash() {
   const head = el('dash-head'); head.innerHTML = '';
   const compact = live && LIVE.available;   // on the night and after: a compact head, so the seats are near the top
   const titleCol = h('div', { class: 'dh-title' }, h('h2', { class: 'dash-title' }, e.name + (eid.startsWith('fed') ? ' · Victoria' : '')), h('div', { class: 'hint' }, fmtDay(e.date) + (prevE ? ` · compared with ${prevE.name}` : '')));
-  head.append(h('div', { class: 'row', style: 'justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:16px' }, titleCol, yearPicker(eid)));
+  head.append(h('div', { class: 'row', style: 'justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:16px' }, titleCol, compact ? h('div', { class: 'dh-right' }, yearPicker(eid)) : yearPicker(eid)));
   sel.hidden = true; head.append(sel);
   // lower or upper house (state general elections)
   const hasLc = /^vic\d{4}$/.test(eid);
@@ -2419,7 +2437,7 @@ function renderDash() {
   if (live) {
     if (!LIVE.available) { const kd = (LIVE.meta && LIVE.meta.key_dates) || {}; const today = new Date(); const days = (iso) => Math.ceil((new Date(iso + 'T00:00:00') - today) / 86400000); const closed = Date.now() >= POLLS_CLOSE;
       head.append(h('div', { style: 'margin-top:10px;display:flex;flex-wrap:wrap;gap:10px;align-items:center' }, h('span', { class: 'pre-badge' }, h('span', { class: closed ? 'pulse' : 'pulse off' }), closed ? 'Polls have closed' : 'Pre-election preview'), countdownBlock()), closed ? voteTypeTable(t) : ''); { const el2 = earlyLines(null); if (el2.length && !closed) head.append(h('div', { class: 'early-now', style: 'margin-top:10px' }, ...el2)); } }
-    else head.append(h('div', { class: 'live-pill' }, h('span', { class: 'pulse' }), h('strong', {}, `Live · ${fmtTime(LIVE.fetchedAt)}`),
+    else titleCol.append(h('div', { class: 'live-pill' }, h('span', { class: 'pulse' }), h('strong', {}, `Live · ${fmtTime(LIVE.fetchedAt)}`),
       h('span', { class: 'lp-t' }, t.votes ? `${fmt(t.votes)} votes counted${t.enrol ? `, ${Math.round(100 * t.votes / t.enrol)}% of enrolment` : ''}` : 'counting under way'),
       h('button', { type: 'button', class: 'lp-btn', onclick: () => pollLive(true).then(renderDash) }, 'Refresh'),
       h('a', { class: 'lp-jump', href: '#dash-table', onclick: (ev) => { ev.preventDefault(); const pn = el('dash-table').closest('.panel'); if (pn) pn.scrollIntoView({ behavior: 'smooth', block: 'start' }); } }, 'Seat by seat ↓')));
@@ -2465,7 +2483,10 @@ function renderDash() {
   if (total > placed) bar.append(h('b', { class: 'open', style: `width:${100 * (total - placed) / total}%`, title: `${total - placed} ${pre ? 'vacant' : 'not yet called'}` }));
   for (const p of ['ONP', 'COAL']) { seg(p, seatsLean[p], true); seg(p, seatsNow[p], false); }
   if (majority) wrap.append(h('div', { class: 'maj', style: `left:${100 * majority / total}%` }, h('span', {}, `majority ${majority}`)));
-  st.append(wrap, h('div', { class: 'tally-key' }, ...order.filter(p => seatsNow[p] || seatsLean[p]).map(p => h('span', { class: 'chip' }, h('i', { style: `background:${partyColor(p)}` }), `${PARTY_NAME[p]} ${seatsNow[p] || 0}${seatsLean[p] ? ' (+' + seatsLean[p] + ' leaning)' : ''}`)), pre ? h('span', { class: 'hint' }, 'as held going in') : live && doubt + (total - counting) ? h('span', { class: 'hint' }, `${total - (declared + called)} not yet called`) : ''));
+  st.append(wrap, h('div', { class: 'tally-key' }, ...order.filter(p => seatsNow[p] || seatsLean[p]).map(p => h('span', { class: 'chip' }, h('i', { style: `background:${partyColor(p)}` }), `${PARTY_NAME[p]} `, h('b', { style: `color:${partyColor(p)}` }, String(seatsNow[p] || 0)), seatsLean[p] ? h('span', { class: 'lean' }, ` +${seatsLean[p]} leaning`) : '')), pre ? h('span', { class: 'hint' }, 'as held going in') : live && doubt + (total - counting) ? h('span', { class: 'hint' }, `${total - (declared + called)} not yet called`) : ''));
+  { const hs = live && LIVE.available ? el('dash-head').querySelector(':scope > .stats') : null, ttl = st.parentElement && st.parentElement.querySelector(':scope > h3');
+    if (hs) { const k = st.querySelector('.tally-key'); hs.before(h('div', { class: 'dh-seats' }, h('h3', {}, 'Statewide'), wrap, k)); }   // on the night: the chamber first, in the head
+    if (ttl) ttl.textContent = hs ? 'Party by party' : 'Statewide'; }
   const baseLabel = live ? 'who held each seat going in' : (prevE ? 'the ' + prevE.name.replace('Victorian ', '') + ' result' : '–');
   const partial = prevEid && countedCids.size && countedCids.size < total;
   const tbl = h('table', { class: 'data', style: 'margin-top:12px' }, h('thead', {}, h('tr', {}, h('th', {}, 'Party'), h('th', { class: 'pcol' }, pre ? `${prevE ? prevE.name.replace('Victorian state election ', '') : ''} primary` : 'Primary'), h('th', { class: 'num' }, prevE && !pre ? 'Change' : ''), h('th', { class: 'num' }, pre ? 'Seats going in' : live ? 'Seats called' : 'Seats'), live && !pre ? h('th', { class: 'num' }, 'Leaning') : '', prevEid ? h('th', { class: 'num', title: 'gains less losses among the seats decided so far, against ' + baseLabel }, 'Net') : '', h('th', { class: 'num' }, 'Votes'))));
@@ -6197,8 +6218,9 @@ function feedInit() {
     const head = el('dash-head'), house = head && head.querySelector(':scope > .house'), row = house && house.nextElementSibling;
     if (!LIVE.available && house && row && !row.classList.contains('early-now') && !row.classList.contains('stats')) {
       row.append(dashTick); const g = h('div', { class: 'fd-hg' }); house.before(g); g.append(h('div', { class: 'fd-hgl' }, house, row), dashCard);
-    } else if (head) { const lr = [...head.children].find(x => x.querySelector && x.querySelector(':scope > .pulse')) || head.querySelector('.pre-badge')?.parentNode || head.children[1]; if (lr) lr.after(dashTick);
+    } else if (head) { const lr = head.querySelector('.live-pill') || [...head.children].find(x => x.querySelector && x.querySelector(':scope > .pulse')) || head.querySelector('.pre-badge')?.parentNode || head.children[1]; if (lr) lr.after(dashTick);
       // on the night: the latest post as a full card beside the vote-type table (wide screens); the one-line ticker stays for narrow ones
+      const dr = head.querySelector('.dh-right'); if (dr) { dr.append(dashCard); dashTick.classList.add('fd-tick-wide-hide'); }
       const vt = [...head.children].find(x => x.classList && x.classList.contains('tablewrap'));
       if (vt) { const row = h('div', { class: 'fd-vrow' }); vt.before(row); row.append(vt, dashCard); dashTick.classList.add('fd-tick-wide-hide'); } }
   } catch (e) {} return r; };
