@@ -784,6 +784,20 @@ table.data td { padding: 7px 8px; border-bottom-color: var(--surface-2); }
 .watch-btn.big .wl { font-family: var(--font-body, inherit); font-size: 14px; font-weight: 600; color: var(--fg-2); letter-spacing: 0; }
 .watch-btn.big.on { border-color: var(--accent, #3E7A75); }
 .watch-btn.big.on .wl { color: var(--fg); }
+
+/* dashboard head, condensed on the night */
+#dash-head .dh-title .house { margin-top: 14px; }
+.live-pill { margin-top: 12px; display: inline-flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; background: color-mix(in srgb, var(--grn) 13%, var(--surface)); border: 1px solid color-mix(in srgb, var(--grn) 38%, transparent); border-radius: 999px; padding: 4px 6px 4px 12px; font-size: 14px; }
+.live-pill .pulse { margin-right: 0; } .live-pill .lp-t { color: var(--fg-2); }
+.live-pill .lp-btn { border: 0; background: var(--surface); border-radius: 999px; padding: 3px 10px; font: inherit; font-size: 13px; font-weight: 600; color: var(--accent); cursor: pointer; }
+.live-pill .lp-jump { font-weight: 700; font-size: 13px; color: #fff; background: var(--accent); border-radius: 999px; padding: 3px 11px; text-decoration: none; }
+details.wc, details.lfd { margin-top: 10px; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 8px 14px; }
+details.wc > summary, details.lfd > summary { cursor: pointer; font-size: 14px; }
+details.wc[open] > summary, details.lfd[open] > summary { margin-bottom: 8px; }
+details.lfd .lf-h { display: none; } details.wc .tablewrap { margin-top: 10px !important; }
+details.more-note { margin-top: 8px; } details.more-note > summary { cursor: pointer; color: var(--accent); font-size: 13px; }
+table.data th.pcol, table.data td.pcol { text-align: left; }
+@media (max-width: 640px) { #dash-head .stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px 10px; } #dash-head .stats .stat { border: 0 !important; padding: 0 !important; } #dash-head .stats .stat .v { font-size: 22px; } .live-pill { border-radius: 16px; } }
 </style>
 
 </head>
@@ -2338,6 +2352,7 @@ async function renderDashLc(eid) {
 // dashboard, election night: the latest counts to come in, newest first, from the poller's change log (several changes in one seat at one fetch are one line),
 // each with where the seat's Atlas projection now stands and, once this page has seen an earlier feed, how far it moved
 const DASH_FEED = { open: false, log: new Map(), changes: null, changesAt: null, loading: false };
+function keepOpen(d, key) { try { if (localStorage.getItem(key) === '1') d.open = true; } catch (e) {} d.addEventListener('toggle', () => { try { localStorage.setItem(key, d.open ? '1' : '0'); } catch (e) {} }); return d; }   // a fold that remembers being open
 function latestCounts(rows) {
   if (!LIVE.latest || !LIVE.latest.contests) return null;
   const at = LIVE.fetchedAt || '';
@@ -2387,15 +2402,15 @@ function renderDash() {
   const total = rows.length, majority = eid.startsWith('vic') && total >= 80 ? 45 : null;
   // ---- header
   const head = el('dash-head'); head.innerHTML = '';
-  head.append(h('div', { class: 'row', style: 'justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:16px' },
-    h('div', {}, h('h2', { class: 'dash-title' }, e.name + (eid.startsWith('fed') ? ' · Victoria' : '')), h('div', { class: 'hint' }, fmtDay(e.date) + (prevE ? ` · compared with ${prevE.name}` : ''))),
-    yearPicker(eid)));
+  const compact = live && LIVE.available;   // on the night and after: a compact head, so the seats are near the top
+  const titleCol = h('div', { class: 'dh-title' }, h('h2', { class: 'dash-title' }, e.name + (eid.startsWith('fed') ? ' · Victoria' : '')), h('div', { class: 'hint' }, fmtDay(e.date) + (prevE ? ` · compared with ${prevE.name}` : '')));
+  head.append(h('div', { class: 'row', style: 'justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:16px' }, titleCol, yearPicker(eid)));
   sel.hidden = true; head.append(sel);
   // lower or upper house (state general elections)
   const hasLc = /^vic\d{4}$/.test(eid);
   if (!hasLc) DASH.house = 'la';
   el('view-dash').classList.toggle('lc', DASH.house === 'lc');
-  if (hasLc) head.append(h('div', { class: 'house', role: 'group', 'aria-label': 'House' }, ...[['la', 'Lower house', 'Legislative Assembly · 88 seats'], ['lc', 'Upper house', 'Legislative Council · 40 seats']].map(([k, t, sub]) => h('button', { type: 'button', 'aria-pressed': String(DASH.house === k), onclick: () => { DASH.house = k; renderDash(); } }, h('strong', {}, t), h('small', {}, sub)))));
+  if (hasLc) (compact ? titleCol : head).append(h('div', { class: 'house', role: 'group', 'aria-label': 'House' }, ...[['la', 'Lower house', 'Legislative Assembly · 88 seats'], ['lc', 'Upper house', 'Legislative Council · 40 seats']].map(([k, t, sub]) => h('button', { type: 'button', 'aria-pressed': String(DASH.house === k), onclick: () => { DASH.house = k; renderDash(); } }, h('strong', {}, t), h('small', {}, sub)))));
   if (DASH.house === 'lc') { renderDashLc(eid); return; }
   const declared = rows.filter(r => r.status === 'declared').length, called = rows.filter(r => r.status === 'called').length, doubt = rows.filter(r => r.status === 'doubt' || r.status === 'leaning').length, counting = rows.filter(r => r.status !== 'nocount').length;
   const gains = rows.filter(r => r.changed).length, changing = rows.filter(r => r.changing).length;
@@ -2404,21 +2419,31 @@ function renderDash() {
   if (live) {
     if (!LIVE.available) { const kd = (LIVE.meta && LIVE.meta.key_dates) || {}; const today = new Date(); const days = (iso) => Math.ceil((new Date(iso + 'T00:00:00') - today) / 86400000); const closed = Date.now() >= POLLS_CLOSE;
       head.append(h('div', { style: 'margin-top:10px;display:flex;flex-wrap:wrap;gap:10px;align-items:center' }, h('span', { class: 'pre-badge' }, h('span', { class: closed ? 'pulse' : 'pulse off' }), closed ? 'Polls have closed' : 'Pre-election preview'), countdownBlock()), closed ? voteTypeTable(t) : ''); { const el2 = earlyLines(null); if (el2.length && !closed) head.append(h('div', { class: 'early-now', style: 'margin-top:10px' }, ...el2)); } }
-    else head.append(h('div', { style: 'margin-top:10px' }, h('span', { class: 'pulse' }), h('strong', {}, `Live · ${fmtTime(LIVE.fetchedAt)}`), h('span', { class: 'hint' }, ` · ${totalsText(t)}`),
-      h('span', { style: 'margin-left:10px' }, h('button', { class: 'btn', onclick: () => pollLive(true).then(renderDash) }, 'Refresh now'))), voteTypeTable(t));
+    else head.append(h('div', { class: 'live-pill' }, h('span', { class: 'pulse' }), h('strong', {}, `Live · ${fmtTime(LIVE.fetchedAt)}`),
+      h('span', { class: 'lp-t' }, t.votes ? `${fmt(t.votes)} votes counted${t.enrol ? `, ${Math.round(100 * t.votes / t.enrol)}% of enrolment` : ''}` : 'counting under way'),
+      h('button', { type: 'button', class: 'lp-btn', onclick: () => pollLive(true).then(renderDash) }, 'Refresh'),
+      h('a', { class: 'lp-jump', href: '#dash-table', onclick: (ev) => { ev.preventDefault(); const pn = el('dash-table').closest('.panel'); if (pn) pn.scrollIntoView({ behavior: 'smooth', block: 'start' }); } }, 'Seat by seat ↓')));
   }
-  head.append(h('div', { class: 'stats', style: 'margin-top:12px' },
+  const keyStats = [
     stat(`${declared + called}${total ? ' / ' + total : ''}`, live ? 'seats called or declared' : 'seats declared'),
     live ? stat(String(doubt), 'in doubt or leaning') : '',
     stat(String(gains), live ? 'seats changing hands' : 'seats changed hands'), live && changing ? stat(String(changing), 'more leaning to a change') : '',
-    majority ? stat(String(majority), 'for a majority') : '',
+    majority ? stat(String(majority), 'for a majority') : ''];
+  const countStats = [
     stat(fmt(cur.formal), live ? 'formal votes counted' : 'formal votes'), cur.formal ? stat(pct(cur.informal / (cur.formal + cur.informal)), 'informal') : '',
     live && cur.enrolment && cur.formal ? stat(pct((cur.formal + cur.informal) / cur.enrolment), 'of enrolment counted') : '',
     live ? stat(`${fmt(t.reported)} / ${fmt(t.booths)}`, 'election-day booths reported') : '',
     live ? (t.earlyListed > 88 ? stat(`${t.earlyRep} / ${t.earlyListed}`, 'early voting centres in') : stat(t.earlyReg ? `${fmt(t.earlyVotes)} / ${fmt(t.earlyReg)}` : fmt(t.earlyVotes), `early votes counted${t.earlyReg ? ', of those cast' : ''}`)) : '',
     live ? stat((t.postalRet || t.postalReg) ? `${fmt(t.byType.postal || 0)} / ${fmt(t.postalRet || t.postalReg)}` : fmt(t.byType.postal), `postal votes counted${t.postalRet ? ', of those returned so far' : t.postalReg ? ', of applications' : ''}${t.postalRet && t.postalReg ? ' (' + fmt(t.postalReg) + ' applications; more arrive until 4 December)' : ''}`) : '',
-    live ? stat(fmt(D.candidates.filter(x => x.election_id === eid && x.contest_id.startsWith('vic-')).length), (LIVE.daily && LIVE.daily.candidates && LIVE.daily.candidates.districts ? 'nominated' : 'declared') + ' lower-house candidates') : ''));
-  if (live && LIVE.available) { const lc = latestCounts(rows); if (lc) head.append(lc); }
+    live ? stat(fmt(D.candidates.filter(x => x.election_id === eid && x.contest_id.startsWith('vic-')).length), (LIVE.daily && LIVE.daily.candidates && LIVE.daily.candidates.districts ? 'nominated' : 'declared') + ' lower-house candidates') : ''];
+  if (compact) {
+    head.append(h('div', { class: 'stats', style: 'margin-top:12px' }, ...keyStats));
+    const pc = (n, of) => of ? ` · ${Math.round(100 * n / of)}%` : '';
+    head.append(keepOpen(h('details', { class: 'wc' }, h('summary', {}, h('strong', {}, 'What\u2019s counted'),
+      h('span', { class: 'hint' }, ` · booths ${fmt(t.reported)} / ${fmt(t.booths)} · early votes${pc(t.byType.early || 0, t.earlyReg)} · postal votes${pc(t.byType.postal || 0, t.postalRet || t.postalReg)} · ${fmt(cur.formal)} formal votes`)),
+      h('div', { class: 'hint', style: 'margin:2px 0 10px' }, totalsText(t)), h('div', { class: 'stats' }, ...countStats), voteTypeTable(t)), 'eba_wc_open'));
+  } else head.append(h('div', { class: 'stats', style: 'margin-top:12px' }, ...keyStats, ...countStats));
+  if (live && LIVE.available) { const lc = latestCounts(rows); if (lc) { const f = lc.querySelector('.lf-row'); head.append(keepOpen(h('details', { class: 'lfd' }, h('summary', {}, h('strong', {}, 'Latest counts'), f ? h('span', { class: 'hint' }, ' · ' + [...f.children].map(x => x.textContent.trim()).filter(Boolean).join(' · ')) : ''), lc), 'eba_lf_open')); } }
   // ---- statewide
   const st = el('dash-state'); st.innerHTML = '';
   const countedCids = new Set(rows.filter(r => r.ps.formal).map(r => r.cid));
@@ -2443,7 +2468,7 @@ function renderDash() {
   st.append(wrap, h('div', { class: 'tally-key' }, ...order.filter(p => seatsNow[p] || seatsLean[p]).map(p => h('span', { class: 'chip' }, h('i', { style: `background:${partyColor(p)}` }), `${PARTY_NAME[p]} ${seatsNow[p] || 0}${seatsLean[p] ? ' (+' + seatsLean[p] + ' leaning)' : ''}`)), pre ? h('span', { class: 'hint' }, 'as held going in') : live && doubt + (total - counting) ? h('span', { class: 'hint' }, `${total - (declared + called)} not yet called`) : ''));
   const baseLabel = live ? 'who held each seat going in' : (prevE ? 'the ' + prevE.name.replace('Victorian ', '') + ' result' : '–');
   const partial = prevEid && countedCids.size && countedCids.size < total;
-  const tbl = h('table', { class: 'data', style: 'margin-top:12px' }, h('thead', {}, h('tr', {}, h('th', {}, 'Party'), h('th', { class: 'num' }, pre ? `${prevE ? prevE.name.replace('Victorian state election ', '') : ''} primary` : 'Primary'), h('th', { class: 'num' }, prevE && !pre ? 'Change' : ''), h('th', { class: 'num' }, pre ? 'Seats going in' : live ? 'Seats called' : 'Seats'), live && !pre ? h('th', { class: 'num' }, 'Leaning') : '', prevEid ? h('th', { class: 'num', title: 'gains less losses among the seats decided so far, against ' + baseLabel }, 'Net') : '', h('th', { class: 'num' }, 'Votes'))));
+  const tbl = h('table', { class: 'data', style: 'margin-top:12px' }, h('thead', {}, h('tr', {}, h('th', {}, 'Party'), h('th', { class: 'pcol' }, pre ? `${prevE ? prevE.name.replace('Victorian state election ', '') : ''} primary` : 'Primary'), h('th', { class: 'num' }, prevE && !pre ? 'Change' : ''), h('th', { class: 'num' }, pre ? 'Seats going in' : live ? 'Seats called' : 'Seats'), live && !pre ? h('th', { class: 'num' }, 'Leaning') : '', prevEid ? h('th', { class: 'num', title: 'gains less losses among the seats decided so far, against ' + baseLabel }, 'Net') : '', h('th', { class: 'num' }, 'Votes'))));
   const tb = h('tbody'); tbl.append(tb);
   const rankBy = (p) => pre ? (prev && prev[p] ? prev[p].share : 0) : (now[p] ? now[p].share : 0);
   const ranked = PARTIES.filter(p => p !== 'OTH').sort((a, b) => rankBy(b) - rankBy(a)).concat(PARTIES.includes('OTH') ? ['OTH'] : []);   // largest primary first, Other last
@@ -2452,15 +2477,15 @@ function renderDash() {
     if (!now[p] && !seatsNow[p] && !seatsBase[p] && !((pre || (live && pollsClosed)) && prev && prev[p])) continue;
     const dSeats = (seatsNow[p] || 0) - (seatsBase[p] || 0);
     tb.append(h('tr', {}, h('td', {}, h('span', { class: 'chip' }, h('i', { style: `background:${partyColor(p)}` }), PARTY_NAME[p])),
-      h('td', { class: 'num' }, pre ? (was != null ? pct(was) : '–') : now.formal ? pct(sh) : (live ? '0.0%' : '–'), h('span', { class: 'bar pbar' }, h('b', { style: `width:${Math.min(100, 100 * (pre ? (was || 0) : sh) / 0.5)}%;background:${partyColor(p)}` }))),
+      h('td', { class: 'num pcol' }, pre ? (was != null ? pct(was) : '–') : now.formal ? pct(sh) : (live ? '0.0%' : '–'), h('span', { class: 'bar pbar' }, h('b', { style: `width:${Math.min(100, 100 * (pre ? (was || 0) : sh) / 0.5)}%;background:${partyColor(p)}` }))),
       h('td', { class: 'num' }, pre ? '' : was != null && now.formal ? pts(sh - was) : (live ? '–' : '–')),
       h('td', { class: 'num' }, String(seatsNow[p] || 0)), live && !pre ? h('td', { class: 'num' }, seatsLean[p] ? String(seatsLean[p]) : '') : '',
       prevEid ? h('td', { class: 'num' }, pre ? '' : seatsBase[p] || seatsNow[p] ? (dSeats > 0 ? '+' : '') + dSeats : '–') : '',
       h('td', { class: 'num' }, pre ? (prev && prev[p] ? fmt(prev[p].votes) : '–') : now[p] ? fmt(now[p].votes) : (live ? '0' : '–'))));
   }
-  st.append(tbl, h('div', { class: 'hint', style: 'margin-top:6px' }, `${pre ? `No votes yet: the primary vote and votes are the ${prevE ? prevE.name : 'previous'} result, as a baseline; they switch to the live count the moment the first booth reports. ` : ''}Primary vote over every vote type${partial ? `, in the ${countedCids.size} electorates counting so far; the change is against the same electorates at the previous election` : prevE ? '; change in points against ' + prevE.name : ''}. ` +
+  st.append(tbl, h('details', { class: 'more-note' }, h('summary', {}, 'How seats are called, and what these columns mean'), h('div', { class: 'hint', style: 'margin-top:4px' }, `${pre ? `No votes yet: the primary vote and votes are the ${prevE ? prevE.name : 'previous'} result, as a baseline; they switch to the live count the moment the first booth reports. ` : ''}Primary vote over every vote type${partial ? `, in the ${countedCids.size} electorates counting so far; the change is against the same electorates at the previous election` : prevE ? '; change in points against ' + prevE.name : ''}. ` +
     (live ? 'Seats are called here on the Atlas projection (counted pools plus the projected rest, through the preference model; where the VEC\'s two-candidate count is between the same two, its counted preferences are used as they are and the model splits only the rest) when its margin clears a bar that tightens as the expected vote comes in: 8 pts with 15% of it counted, 6 pts with 30%, 4 pts with 60%, 2.5 pts with 85% (the model\'s own two-candidate error averages 1.6 pts, so the bar never drops below it); leaning at half those; declared when the VEC publishes the distribution or names the member. A seat stays in doubt while the model on the count so far or the VEC\'s pair has a different final two, or the last candidate excluded in the modelled count was within reach of the runner-up, unless the same candidate wins every plausible final two (the model run to each pair, and the VEC count where it includes them) by the call margin: then it is called and marked "final two not settled"; it can lean but not be called while either has the other candidate of the same pair ahead (the projection anticipates the outstanding vote, the others do not), and falls back to doubt if the VEC count still disagrees with 85% in. The call is this page\'s, not the VEC\'s. Net seats: gains less losses among the seats decided so far, against who held each seat going in.' :
-      'Net seats: against the party\'s total at the previous election. Gains in the seat table are against the winner of the same-named seat last time; redistributions are not allowed for, so a new seat shows as a gain.')));
+      'Net seats: against the party\'s total at the previous election. Gains in the seat table are against the winner of the same-named seat last time; redistributions are not allowed for, so a new seat shows as a gain.'))));
   // ---- seat table
   el('dash-2026').style.display = eid === 'vic2026' ? 'contents' : 'none'; if (eid === 'vic2026') render2026();
   renderStrip(rows, eid);
