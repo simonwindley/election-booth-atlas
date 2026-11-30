@@ -1,0 +1,425 @@
+{
+ "tally": {
+  "LIB": 64,
+  "NAT": 11,
+  "ALP": 4,
+  "GRN": 8,
+  "ONP": 1
+ },
+ "status": {
+  "doubt": 11,
+  "called": 66,
+  "leaning": 11
+ },
+ "vic-melton": {
+  "name": "Melton",
+  "status": "doubt",
+  "fp": [
+   [
+    "Katselis",
+    "ONP",
+    29.5
+   ],
+   [
+    "Bingham",
+    "LIB",
+    27.3
+   ],
+   [
+    "Borg",
+    "ALP",
+    20.9
+   ],
+   [
+    "Levchenkova",
+    "GRN",
+    11
+   ],
+   [
+    "Legro",
+    "OTH",
+    3.3
+   ],
+   [
+    "Kelly",
+    "VSP",
+    2
+   ],
+   [
+    "West",
+    "FFP",
+    2
+   ],
+   [
+    "Faruq",
+    "IND",
+    1.3
+   ],
+   [
+    "Adin-James",
+    "AJP",
+    1.2
+   ],
+   [
+    "Fraser",
+    "IND",
+    1.2
+   ],
+   [
+    "Perera",
+    "IND",
+    0.3
+   ]
+  ],
+  "proj": [
+   [
+    "Bingham",
+    "LIB",
+    61.8
+   ],
+   [
+    "Borg",
+    "ALP",
+    38.2
+   ]
+  ],
+  "countedShare": 73,
+  "vec": [
+   [
+    "Katselis",
+    "ONP",
+    56
+   ],
+   [
+    "Borg",
+    "ALP",
+    44
+   ]
+  ],
+  "vecTv": 6627,
+  "three": [
+   [
+    "Borg",
+    33.1,
+    17088.811984990094
+   ],
+   [
+    "Bingham",
+    34.8,
+    17951.87938082026
+   ],
+   [
+    "Katselis",
+    32.2,
+    16618.308634189645
+   ]
+  ],
+  "scen": [
+   [
+    [
+     "Bingham",
+     "LIB",
+     62.8
+    ],
+    [
+     "Katselis",
+     "ONP",
+     37.2
+    ]
+   ],
+   [
+    [
+     "Katselis",
+     "ONP",
+     54.4
+    ],
+    [
+     "Borg",
+     "ALP",
+     45.6
+    ]
+   ],
+   [
+    [
+     "Bingham",
+     "LIB",
+     61.3
+    ],
+    [
+     "Borg",
+     "ALP",
+     38.7
+    ]
+   ]
+  ],
+  "label": "flows fitted on the 2022 state count and the 2025 federal count (earlier elections at lower weight), with One Nation's flows from every state and federal count since 2015, recalibrated against the VEC's own 2026 two-candidate counts (Coalition flows to One Nation adjusted by district)",
+  "tilt": {
+   "d": 0.3,
+   "w": 0.3985685932519396
+  },
+  "hybrid": null
+ },
+ "vic-albert-park": {
+  "name": "Albert Park",
+  "status": "doubt",
+  "fp": [
+   [
+    "Cook",
+    "LIB",
+    38.7
+   ],
+   [
+    "Semmens",
+    "GRN",
+    22.2
+   ],
+   [
+    "Taylor",
+    "ALP",
+    17.8
+   ],
+   [
+    "Lindrum",
+    "ONP",
+    9.8
+   ],
+   [
+    "Dragwidge",
+    "IND",
+    5.7
+   ],
+   [
+    "Bolger",
+    "VSP",
+    3.9
+   ],
+   [
+    "King",
+    "IND",
+    2
+   ]
+  ],
+  "proj": [
+   [
+    "Cook",
+    "LIB",
+    51.4
+   ],
+   [
+    "Semmens",
+    "GRN",
+    48.6
+   ]
+  ],
+  "countedShare": 74,
+  "vec": [
+   [
+    "Semmens",
+    "GRN",
+    51.5
+   ],
+   [
+    "Cook",
+    "LIB",
+    48.5
+   ]
+  ],
+  "vecTv": 5577,
+  "three": [
+   [
+    "Taylor",
+    21.7,
+    9960.37603433916
+   ],
+   [
+    "Cook",
+    48.6,
+    22305.54124184258
+   ],
+   [
+    "Semmens",
+    29.7,
+    13615.683031565908
+   ]
+  ],
+  "scen": [
+   [
+    [
+     "Cook",
+     "LIB",
+     52.3
+    ],
+    [
+     "Semmens",
+     "GRN",
+     47.7
+    ]
+   ],
+   [
+    [
+     "Cook",
+     "LIB",
+     57
+    ],
+    [
+     "Taylor",
+     "ALP",
+     43
+    ]
+   ],
+   [
+    [
+     "Semmens",
+     "GRN",
+     55
+    ],
+    [
+     "Taylor",
+     "ALP",
+     45
+    ]
+   ]
+  ],
+  "label": "flows fitted on the 2022 state count and the 2025 federal count (earlier elections at lower weight), with One Nation's flows from every state and federal count since 2015, recalibrated against the VEC's own 2026 two-candidate counts (Coalition flows to One Nation adjusted by district)",
+  "tilt": null,
+  "hybrid": {
+   "tcpVotes": 5577,
+   "rest": 36663,
+   "corr": 5.6
+  }
+ },
+ "vic-dandenong": {
+  "name": "Dandenong",
+  "status": "leaning",
+  "fp": [
+   [
+    "Williams",
+    "ALP",
+    35.6
+   ],
+   [
+    "Billings",
+    "LIB",
+    25.4
+   ],
+   [
+    "Wright",
+    "ONP",
+    16.8
+   ],
+   [
+    "D'Arcy",
+    "GRN",
+    13.8
+   ],
+   [
+    "Mcmahon",
+    "VSP",
+    2.9
+   ],
+   [
+    "Harvey",
+    "FFP",
+    2.8
+   ],
+   [
+    "Khan",
+    "IND",
+    1.6
+   ],
+   [
+    "Forte",
+    "LDP",
+    1
+   ]
+  ],
+  "proj": [
+   [
+    "Williams",
+    "ALP",
+    52.5
+   ],
+   [
+    "Billings",
+    "LIB",
+    47.5
+   ]
+  ],
+  "countedShare": 74,
+  "vec": [
+   [
+    "Billings",
+    "LIB",
+    54.8
+   ],
+   [
+    "Williams",
+    "ALP",
+    45.2
+   ]
+  ],
+  "vecTv": 1859,
+  "three": [
+   [
+    "Williams",
+    49,
+    23351.898376703033
+   ],
+   [
+    "Billings",
+    31.1,
+    14798.04180818074
+   ],
+   [
+    "Wright",
+    19.9,
+    9496.059815116228
+   ]
+  ],
+  "scen": [
+   [
+    [
+     "Williams",
+     "ALP",
+     53.4
+    ],
+    [
+     "Billings",
+     "LIB",
+     46.6
+    ]
+   ],
+   [
+    [
+     "Williams",
+     "ALP",
+     61
+    ],
+    [
+     "Wright",
+     "ONP",
+     39
+    ]
+   ],
+   [
+    [
+     "Billings",
+     "LIB",
+     73
+    ],
+    [
+     "Wright",
+     "ONP",
+     27
+    ]
+   ]
+  ],
+  "label": "flows fitted on the 2022 state count and the 2025 federal count (earlier elections at lower weight), with One Nation's flows from every state and federal count since 2015, recalibrated against the VEC's own 2026 two-candidate counts (Coalition flows to One Nation adjusted by district)",
+  "tilt": null,
+  "hybrid": {
+   "tcpVotes": 1859,
+   "rest": 44343,
+   "corr": 2.4
+  }
+ }
+}

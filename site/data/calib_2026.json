@@ -1,0 +1,940 @@
+{
+ "fitted_at": "2026-11-30T06:21:10.497Z",
+ "data_fetched_at": "2026-11-30T06:17:19+00:00",
+ "label": "two-candidate counts",
+ "multipliers": {
+  "ONP": {
+   "LIB": 3,
+   "NAT": 3,
+   "GRN": 1.455,
+   "IND": 1.133
+  },
+  "LIB": {
+   "GRN": 3.016,
+   "ONP": 2.489
+  },
+  "NAT": {
+   "GRN": 3.016,
+   "ONP": 2.489
+  },
+  "ALP": {
+   "ONP": 0.265,
+   "LIB": 0.829,
+   "NAT": 0.829,
+   "IND": 0.969
+  },
+  "GRN": {
+   "ONP": 0.265,
+   "LIB": 1.133,
+   "NAT": 1.133,
+   "IND": 0.939
+  },
+  "VSP": {
+   "ONP": 0.3,
+   "LIB": 0.804,
+   "NAT": 0.804
+  },
+  "AJP": {
+   "ONP": 0.3,
+   "LIB": 0.804,
+   "NAT": 0.804
+  },
+  "LCP": {
+   "ONP": 0.3,
+   "LIB": 0.804,
+   "NAT": 0.804
+  },
+  "IND": {
+   "ONP": 0.273,
+   "LIB": 0.804,
+   "NAT": 0.804,
+   "GRN": 1.133
+  },
+  "OTH": {
+   "ONP": 0.273,
+   "LIB": 0.804,
+   "NAT": 0.804,
+   "GRN": 1.133
+  },
+  "SAP": {
+   "ONP": 0.273,
+   "LIB": 0.804,
+   "GRN": 1.133
+  },
+  "DHJ": {
+   "ONP": 0.273,
+   "LIB": 0.804,
+   "NAT": 0.804,
+   "GRN": 1.133
+  },
+  "FFP": {
+   "LIB": 1.098,
+   "NAT": 1.098
+  }
+ },
+ "local": {
+  "beta": -0.175,
+  "mu": 0.26,
+  "sd": 0.181
+ },
+ "diagnostics": {
+  "tcpSeats": 84,
+  "dopSeats": 0,
+  "lambda": 40,
+  "cv": {
+   "10": {
+    "refit": 1.2710568459869458,
+    "current": 1.259204544404977
+   },
+   "40": {
+    "refit": 1.2270813872051662,
+    "current": 1.259204544404977
+   },
+   "160": {
+    "refit": 1.23202212644552,
+    "current": 1.259204544404977
+   }
+  },
+  "beatsCurrentOutOfSample": true,
+  "current": {
+   "tcpMAE": 1.2592045444049766,
+   "tcpSeats": 84,
+   "dopStepMAE": null,
+   "dopFinalMAE": null,
+   "dopPairMiss": 0,
+   "dopSeats": 0
+  },
+  "refitInSample": {
+   "tcpMAE": 1.0933211196754553,
+   "tcpSeats": 84,
+   "dopStepMAE": null,
+   "dopFinalMAE": null,
+   "dopPairMiss": 0,
+   "dopSeats": 0
+  },
+  "startWarn": [],
+  "sanityMaxDiff": 8.881784197001252e-16,
+  "params": [
+   [
+    "ONP→Coalition",
+    3,
+    3
+   ],
+   [
+    "ONP→GRN",
+    1,
+    1.45
+   ],
+   [
+    "ONP→IND",
+    1,
+    1.13
+   ],
+   [
+    "Coalition→GRN",
+    2.5,
+    3.02
+   ],
+   [
+    "Coalition→ONP",
+    2,
+    2.49
+   ],
+   [
+    "Coalition→IND",
+    1,
+    1
+   ],
+   [
+    "ALP→ONP",
+    0.3,
+    0.26
+   ],
+   [
+    "ALP→Coalition",
+    1,
+    0.83
+   ],
+   [
+    "ALP→IND",
+    1,
+    0.97
+   ],
+   [
+    "GRN→ONP",
+    0.3,
+    0.26
+   ],
+   [
+    "GRN→Coalition",
+    1,
+    1.13
+   ],
+   [
+    "GRN→IND",
+    1,
+    0.94
+   ],
+   [
+    "Left minors→ONP",
+    0.3,
+    0.3
+   ],
+   [
+    "Left minors→Coalition",
+    1,
+    0.8
+   ],
+   [
+    "IND/OTH→ONP",
+    0.3,
+    0.27
+   ],
+   [
+    "IND/OTH→Coalition",
+    1,
+    0.8
+   ],
+   [
+    "IND/OTH→GRN",
+    1,
+    1.13
+   ],
+   [
+    "FFP→ONP",
+    1,
+    1
+   ],
+   [
+    "FFP→Coalition",
+    1,
+    1.1
+   ]
+  ],
+  "beta": [
+   -0.3,
+   -0.17
+  ],
+  "headToHead": [
+   [
+    "ONP: LIB over ALP",
+    87,
+    87
+   ],
+   [
+    "ALP: LIB over ONP",
+    86,
+    85
+   ],
+   [
+    "GRN: LIB over ONP",
+    79,
+    83
+   ],
+   [
+    "LIB: GRN over ALP",
+    67,
+    71
+   ],
+   [
+    "LIB: ONP over ALP",
+    79,
+    82
+   ],
+   [
+    "GRN: ALP over LIB",
+    82,
+    80
+   ],
+   [
+    "ONP: IND over LIB",
+    25,
+    28
+   ],
+   [
+    "ALP: IND over LIB",
+    78,
+    81
+   ],
+   [
+    "FFP: ONP over LIB",
+    57,
+    54
+   ]
+  ],
+  "seats": [
+   {
+    "seat": "Albert Park",
+    "kind": "tcp",
+    "pair": "GRN-LIB",
+    "real": 51.5,
+    "current": 44.3,
+    "refit": 45.9
+   },
+   {
+    "seat": "Ashwood",
+    "kind": "tcp",
+    "pair": "ALP-LIB",
+    "real": 37.1,
+    "current": 37.6,
+    "refit": 37.6
+   },
+   {
+    "seat": "Bass",
+    "kind": "tcp",
+    "pair": "ONP-LIB",
+    "real": 36.6,
+    "current": 38.1,
+    "refit": 37.8
+   },
+   {
+    "seat": "Bayswater",
+    "kind": "tcp",
+    "pair": "ALP-LIB",
+    "real": 37.4,
+    "current": 38.6,
+    "refit": 38.5
+   },
+   {
+    "seat": "Bellarine",
+    "kind": "tcp",
+    "pair": "LIB-ALP",
+    "real": 56.6,
+    "current": 57.3,
+    "refit": 57.4
+   },
+   {
+    "seat": "Benambra",
+    "kind": "tcp",
+    "pair": "IND-LIB",
+    "real": 49.8,
+    "current": 46.8,
+    "refit": 47.4
+   },
+   {
+    "seat": "Bendigo East",
+    "kind": "tcp",
+    "pair": "NAT-ALP",
+    "real": 66.9,
+    "current": 67.4,
+    "refit": 67.4
+   },
+   {
+    "seat": "Bendigo West",
+    "kind": "tcp",
+    "pair": "NAT-ALP",
+    "real": 54.7,
+    "current": 56.6,
+    "refit": 56.7
+   },
+   {
+    "seat": "Bentleigh",
+    "kind": "tcp",
+    "pair": "LIB-ALP",
+    "real": 62.1,
+    "current": 62.5,
+    "refit": 62.6
+   },
+   {
+    "seat": "Berwick",
+    "kind": "tcp",
+    "pair": "ALP-LIB",
+    "real": 27.7,
+    "current": 30.4,
+    "refit": 30.2
+   },
+   {
+    "seat": "Box Hill",
+    "kind": "tcp",
+    "pair": "LIB-ALP",
+    "real": 61,
+    "current": 60.1,
+    "refit": 60.1
+   },
+   {
+    "seat": "Brighton",
+    "kind": "tcp",
+    "pair": "LIB-GRN",
+    "real": 62.2,
+    "current": 61.9,
+    "refit": 61
+   },
+   {
+    "seat": "Broadmeadows",
+    "kind": "tcp",
+    "pair": "LIB-ALP",
+    "real": 43.5,
+    "current": 45.2,
+    "refit": 44.7
+   },
+   {
+    "seat": "Brunswick",
+    "kind": "tcp",
+    "pair": "GRN-ALP",
+    "real": 73.8,
+    "current": 72.6,
+    "refit": 73.5
+   },
+   {
+    "seat": "Bulleen",
+    "kind": "tcp",
+    "pair": "LIB-ALP",
+    "real": 68.5,
+    "current": 71,
+    "refit": 71
+   },
+   {
+    "seat": "Bundoora",
+    "kind": "tcp",
+    "pair": "LIB-ALP",
+    "real": 55.7,
+    "current": 56.7,
+    "refit": 56.7
+   },
+   {
+    "seat": "Carrum",
+    "kind": "tcp",
+    "pair": "ALP-LIB",
+    "real": 39.1,
+    "current": 39.9,
+    "refit": 40.1
+   },
+   {
+    "seat": "Caulfield",
+    "kind": "tcp",
+    "pair": "GRN-LIB",
+    "real": 32.7,
+    "current": 33.9,
+    "refit": 34.8
+   },
+   {
+    "seat": "Clarinda",
+    "kind": "tcp",
+    "pair": "ALP-LIB",
+    "real": 46.3,
+    "current": 45.9,
+    "refit": 46
+   },
+   {
+    "seat": "Cranbourne",
+    "kind": "tcp",
+    "pair": "LIB-ALP",
+    "real": 59.3,
+    "current": 57.9,
+    "refit": 57.9
+   },
+   {
+    "seat": "Croydon",
+    "kind": "tcp",
+    "pair": "ALP-LIB",
+    "real": 36.9,
+    "current": 36.1,
+    "refit": 36.1
+   },
+   {
+    "seat": "Dandenong",
+    "kind": "tcp",
+    "pair": "LIB-ALP",
+    "real": 54.8,
+    "current": 52.3,
+    "refit": 52.4
+   },
+   {
+    "seat": "Eildon",
+    "kind": "tcp",
+    "pair": "LIB-ONP",
+    "real": 63.9,
+    "current": 62,
+    "refit": 62.1
+   },
+   {
+    "seat": "Eltham",
+    "kind": "tcp",
+    "pair": "LIB-GRN",
+    "real": 56.8,
+    "current": 62,
+    "refit": 60.5
+   },
+   {
+    "seat": "Essendon",
+    "kind": "tcp",
+    "pair": "LIB-ALP",
+    "real": 52.5,
+    "current": 55.9,
+    "refit": 55.3
+   },
+   {
+    "seat": "Eureka",
+    "kind": "tcp",
+    "pair": "ALP-LIB",
+    "real": 38,
+    "current": 39.1,
+    "refit": 39.2
+   },
+   {
+    "seat": "Euroa",
+    "kind": "tcp",
+    "pair": "NAT-ONP",
+    "real": 64.3,
+    "current": 64.3,
+    "refit": 64.2
+   },
+   {
+    "seat": "Footscray",
+    "kind": "tcp",
+    "pair": "ALP-GRN",
+    "real": 38.7,
+    "current": 41.4,
+    "refit": 39.6
+   },
+   {
+    "seat": "Frankston",
+    "kind": "tcp",
+    "pair": "ALP-LIB",
+    "real": 43,
+    "current": 43.3,
+    "refit": 43.6
+   },
+   {
+    "seat": "Geelong",
+    "kind": "tcp",
+    "pair": "LIB-ALP",
+    "real": 56.3,
+    "current": 57.7,
+    "refit": 58
+   },
+   {
+    "seat": "Gippsland East",
+    "kind": "tcp",
+    "pair": "NAT-ONP",
+    "real": 58.8,
+    "current": 58.7,
+    "refit": 58.7
+   },
+   {
+    "seat": "Gippsland South",
+    "kind": "tcp",
+    "pair": "NAT-ONP",
+    "real": 62.7,
+    "current": 62.7,
+    "refit": 62.7
+   },
+   {
+    "seat": "Glen Waverley",
+    "kind": "tcp",
+    "pair": "LIB-ALP",
+    "real": 63.9,
+    "current": 63.2,
+    "refit": 63.3
+   },
+   {
+    "seat": "Greenvale",
+    "kind": "tcp",
+    "pair": "ALP-ONP",
+    "real": 60.2,
+    "current": 62.4,
+    "refit": 60.7
+   },
+   {
+    "seat": "Hastings",
+    "kind": "tcp",
+    "pair": "ALP-LIB",
+    "real": 34.6,
+    "current": 35.8,
+    "refit": 35.9
+   },
+   {
+    "seat": "Hawthorn",
+    "kind": "tcp",
+    "pair": "IND-LIB",
+    "real": 43.1,
+    "current": 43.4,
+    "refit": 43.6
+   },
+   {
+    "seat": "Kalkallo",
+    "kind": "tcp",
+    "pair": "ALP-LIB",
+    "real": 33.5,
+    "current": 34.6,
+    "refit": 34.6
+   },
+   {
+    "seat": "Kew",
+    "kind": "tcp",
+    "pair": "IND-LIB",
+    "real": 36.4,
+    "current": 37.2,
+    "refit": 37.4
+   },
+   {
+    "seat": "Kororoit",
+    "kind": "tcp",
+    "pair": "LIB-ALP",
+    "real": 52.8,
+    "current": 54.4,
+    "refit": 54.2
+   },
+   {
+    "seat": "Lara",
+    "kind": "tcp",
+    "pair": "ONP-ALP",
+    "real": 51.6,
+    "current": 50.3,
+    "refit": 50.6
+   },
+   {
+    "seat": "Laverton",
+    "kind": "tcp",
+    "pair": "ALP-LIB",
+    "real": 53.4,
+    "current": 53.3,
+    "refit": 53.4
+   },
+   {
+    "seat": "Lowan",
+    "kind": "tcp",
+    "pair": "NAT-ONP",
+    "real": 61.3,
+    "current": 61.6,
+    "refit": 61.8
+   },
+   {
+    "seat": "Macedon",
+    "kind": "tcp",
+    "pair": "ALP-LIB",
+    "real": 39.5,
+    "current": 38.7,
+    "refit": 39.1
+   },
+   {
+    "seat": "Malvern",
+    "kind": "tcp",
+    "pair": "GRN-LIB",
+    "real": 34.4,
+    "current": 29.9,
+    "refit": 31.1
+   },
+   {
+    "seat": "Melbourne",
+    "kind": "tcp",
+    "pair": "GRN-LIB",
+    "real": 52.3,
+    "current": 52.6,
+    "refit": 53.9
+   },
+   {
+    "seat": "Melton",
+    "kind": "tcp",
+    "pair": "ONP-ALP",
+    "real": 56,
+    "current": 55,
+    "refit": 55.8
+   },
+   {
+    "seat": "Mildura",
+    "kind": "tcp",
+    "pair": "ONP-NAT",
+    "real": 43.5,
+    "current": 43.2,
+    "refit": 43
+   },
+   {
+    "seat": "Mill Park",
+    "kind": "tcp",
+    "pair": "ALP-LIB",
+    "real": 42.2,
+    "current": 41.4,
+    "refit": 41.4
+   },
+   {
+    "seat": "Monbulk",
+    "kind": "tcp",
+    "pair": "LIB-ALP",
+    "real": 52.7,
+    "current": 55.2,
+    "refit": 55.3
+   },
+   {
+    "seat": "Mordialloc",
+    "kind": "tcp",
+    "pair": "LIB-ALP",
+    "real": 61.8,
+    "current": 62.3,
+    "refit": 62.4
+   },
+   {
+    "seat": "Mornington",
+    "kind": "tcp",
+    "pair": "LIB-IND",
+    "real": 71.7,
+    "current": 71.1,
+    "refit": 70.6
+   },
+   {
+    "seat": "Morwell",
+    "kind": "tcp",
+    "pair": "NAT-ONP",
+    "real": 54.8,
+    "current": 54.7,
+    "refit": 54.9
+   },
+   {
+    "seat": "Murray Plains",
+    "kind": "tcp",
+    "pair": "NAT-ONP",
+    "real": 52,
+    "current": 52.1,
+    "refit": 52.2
+   },
+   {
+    "seat": "Narracan",
+    "kind": "tcp",
+    "pair": "LIB-ONP",
+    "real": 53.9,
+    "current": 53.6,
+    "refit": 53.9
+   },
+   {
+    "seat": "Narre Warren North",
+    "kind": "tcp",
+    "pair": "LIB-ALP",
+    "real": 58.5,
+    "current": 57.7,
+    "refit": 57.8
+   },
+   {
+    "seat": "Narre Warren South",
+    "kind": "tcp",
+    "pair": "ALP-LIB",
+    "real": 47.7,
+    "current": 45.6,
+    "refit": 45.7
+   },
+   {
+    "seat": "Nepean",
+    "kind": "tcp",
+    "pair": "GRN-LIB",
+    "real": 31.3,
+    "current": 30.1,
+    "refit": 31.8
+   },
+   {
+    "seat": "Niddrie",
+    "kind": "tcp",
+    "pair": "ALP-LIB",
+    "real": 36.3,
+    "current": 37.1,
+    "refit": 37.2
+   },
+   {
+    "seat": "Northcote",
+    "kind": "tcp",
+    "pair": "GRN-ALP",
+    "real": 60,
+    "current": 58.3,
+    "refit": 59.6
+   },
+   {
+    "seat": "Oakleigh",
+    "kind": "tcp",
+    "pair": "ALP-LIB",
+    "real": 48,
+    "current": 47.9,
+    "refit": 47.7
+   },
+   {
+    "seat": "Ovens Valley",
+    "kind": "tcp",
+    "pair": "NAT-ONP",
+    "real": 63.5,
+    "current": 63.1,
+    "refit": 62.7
+   },
+   {
+    "seat": "Pakenham",
+    "kind": "tcp",
+    "pair": "LIB-ONP",
+    "real": 61.9,
+    "current": 61.6,
+    "refit": 61.8
+   },
+   {
+    "seat": "Pascoe Vale",
+    "kind": "tcp",
+    "pair": "ALP-GRN",
+    "real": 43.3,
+    "current": 44.3,
+    "refit": 42.4
+   },
+   {
+    "seat": "Point Cook",
+    "kind": "tcp",
+    "pair": "ALP-LIB",
+    "real": 43.2,
+    "current": 43.6,
+    "refit": 43.7
+   },
+   {
+    "seat": "Polwarth",
+    "kind": "tcp",
+    "pair": "LIB-GRN",
+    "real": 74.8,
+    "current": 74.3,
+    "refit": 73.2
+   },
+   {
+    "seat": "Prahran",
+    "kind": "tcp",
+    "pair": "GRN-LIB",
+    "real": 50.2,
+    "current": 49,
+    "refit": 50
+   },
+   {
+    "seat": "Preston",
+    "kind": "tcp",
+    "pair": "ALP-GRN",
+    "real": 43.1,
+    "current": 47.5,
+    "refit": 45.4
+   },
+   {
+    "seat": "Richmond",
+    "kind": "tcp",
+    "pair": "ALP-GRN",
+    "real": 39.7,
+    "current": 40.5,
+    "refit": 38.9
+   },
+   {
+    "seat": "Ringwood",
+    "kind": "tcp",
+    "pair": "ALP-LIB",
+    "real": 40,
+    "current": 39.7,
+    "refit": 40
+   },
+   {
+    "seat": "Ripon",
+    "kind": "tcp",
+    "pair": "ONP-ALP",
+    "real": 64,
+    "current": 64.6,
+    "refit": 64.8
+   },
+   {
+    "seat": "Rowville",
+    "kind": "tcp",
+    "pair": "LIB-ALP",
+    "real": 72.9,
+    "current": 71.1,
+    "refit": 71.2
+   },
+   {
+    "seat": "Sandringham",
+    "kind": "tcp",
+    "pair": "LIB-ALP",
+    "real": 69.8,
+    "current": 69.3,
+    "refit": 69.4
+   },
+   {
+    "seat": "Shepparton",
+    "kind": "tcp",
+    "pair": "NAT-ONP",
+    "real": 64.2,
+    "current": 64.3,
+    "refit": 64.1
+   },
+   {
+    "seat": "South Barwon",
+    "kind": "tcp",
+    "pair": "ALP-LIB",
+    "real": 38.3,
+    "current": 41.9,
+    "refit": 41.9
+   },
+   {
+    "seat": "South-West Coast",
+    "kind": "tcp",
+    "pair": "ONP-LIB",
+    "real": 33.6,
+    "current": 34.1,
+    "refit": 33.7
+   },
+   {
+    "seat": "St Albans",
+    "kind": "tcp",
+    "pair": "ALP-LIB",
+    "real": 54.7,
+    "current": 53,
+    "refit": 53.3
+   },
+   {
+    "seat": "Sunbury",
+    "kind": "tcp",
+    "pair": "ONP-ALP",
+    "real": 60.8,
+    "current": 58.9,
+    "refit": 59.5
+   },
+   {
+    "seat": "Sydenham",
+    "kind": "tcp",
+    "pair": "ALP-LIB",
+    "real": 36.7,
+    "current": 38.9,
+    "refit": 39.2
+   },
+   {
+    "seat": "Tarneit",
+    "kind": "tcp",
+    "pair": "LIB-ALP",
+    "real": 54.6,
+    "current": 54.7,
+    "refit": 54.5
+   },
+   {
+    "seat": "Thomastown",
+    "kind": "tcp",
+    "pair": "LIB-ALP",
+    "real": 56.9,
+    "current": 57.6,
+    "refit": 57.7
+   },
+   {
+    "seat": "Warrandyte",
+    "kind": "tcp",
+    "pair": "LIB-ALP",
+    "real": 74.1,
+    "current": 72,
+    "refit": 72.2
+   },
+   {
+    "seat": "Wendouree",
+    "kind": "tcp",
+    "pair": "ALP-LIB",
+    "real": 44.6,
+    "current": 44.6,
+    "refit": 44.5
+   },
+   {
+    "seat": "Werribee",
+    "kind": "tcp",
+    "pair": "LIB-ALP",
+    "real": 55.9,
+    "current": 56.8,
+    "refit": 56.3
+   },
+   {
+    "seat": "Yan Yean",
+    "kind": "tcp",
+    "pair": "ALP-LIB",
+    "real": 36,
+    "current": 36.6,
+    "refit": 36.5
+   }
+  ]
+ }
+}
