@@ -2072,7 +2072,8 @@ function seatStatus(eid, cid) {
       const ids = new Set(out.proj.tcp.pair.map(x => x.cand && x.cand.candidate_id));
       const check = (q, what) => { if (!q || !q.pair[0].cand || !top.cand) return; const samePair = q.pair.length === 2 && q.pair.every(x => x.cand && ids.has(x.cand.candidate_id)); if (!samePair) { pairDiff = true; disagree.push(`${what} has a different final two`); } else if (q.pair[0].cand.candidate_id !== top.cand.candidate_id) disagree.push(`${what} has ${candName(q.pair[0].cand)} ahead`); };
       check(m, 'the model on the count so far'); check(pr, pr && pr.method === 'projected' ? `the 2022 result plus the swing in the VEC's two-candidate count` : `the VEC's two-candidate count`);
-      if (disagree.length) { out.disagree = disagree; if (pairDiff || (f >= 0.85 && pr && pr.pair[0].cand && top.cand && pr.pair[0].cand.candidate_id !== top.cand.candidate_id)) { if (out.status !== 'doubt') out.status = 'doubt'; } else if (out.status === 'called') out.status = 'leaning'; }
+      if (disagree.length) { out.disagree = disagree; const tcpCover = lc && lc.formal ? (lc.tcp_total || []).reduce((a, x) => a + (x.votes || 0), 0) / lc.formal : 0; out.tcpCover = tcpCover;
+      if (pairDiff || (f >= 0.85 && tcpCover >= 0.5 && pr && pr.pair[0].cand && top.cand && pr.pair[0].cand.candidate_id !== top.cand.candidate_id)) { if (out.status !== 'doubt') out.status = 'doubt'; } else if (out.status === 'called') out.status = 'leaning'; }
       // wrong-pair risk inside the model: the last excluded candidate was close to the runner-up when excluded
       const L = out.proj.tcp.ladder; if (L && L.length) { const last = L[L.length - 1]; const runner = out.proj.tcp.pair[1]; const recv = runner && runner.cand ? (last.to[runner.cand.candidate_id] || 0) : 0; const before = runner ? runner.votes - recv : 0; if (before > 0 && last.votes >= 0.9 * before) { out.pairRisk = `${candName(last.cand)} (${PARTY_NAME[last.rawParty] || last.rawParty}) was within ${(100 * (before - last.votes) / out.proj.formal).toFixed(1)} pts of ${candName(runner.cand)} at the last exclusion; the final two could be different`; if (out.status === 'called') out.status = 'leaning'; } }
       // the final two is uncertain, but does it matter? Run the model to every plausible final pair (the projection's, the model's on the count so far,
@@ -4658,6 +4659,19 @@ function projectBooth(cid, b) {
     else { const was = projSharesOf('vic2022', (contestIn('vic2022', cid, eid) || {}).contest_id || cid); const s = projSwing(cid, b); out = { counted: false, shares: projApply(was, s.sw), votes: Math.round(600 * enrolRatio), was, swing: s, newBooth: true }; } }
   PROJ.booths.set(key, out); return out;
 }
+// ballots expected in a seat: this year's enrolment (VEC) x the seat's 2022 turnout (votes cast / enrolled)
+function projAnchor(cid, lc, eid) { const c = idx.contestById.get(eid + '|' + cid), c22 = contestIn('vic2022', cid, eid); const enrol = (lc && lc.enrolment) || (c && c.enrolment);
+  if (!enrol || !c22 || !c22.enrolment || !c22.total_votes) return null; const turnout = c22.total_votes / c22.enrolment; return { ballots: enrol * turnout, enrol, turnout }; }
+// ballots counted so far of one vote type in a seat (formal + informal)
+function projBallots(lc, type) { let n = 0; if (lc && lc.booths) for (const b of Object.values(lc.booths)) if (b.type === type && b.reported) n += (b.informal || 0) + Object.values(b.fp || {}).reduce((a, v) => a + v, 0); return n; }
+// informal rate for a vote type: this seat's count once 300 ballots of that type are in, else the state's count of that type, else the seat's overall rate
+let PROJ_INF = { at: null, rates: null };
+function projInf(cid, lc, type) {
+  if (PROJ_INF.at !== (LIVE.fetchedAt || 'none')) { const agg = {}; for (const c of Object.values((LIVE.latest && LIVE.latest.contests) || {})) for (const b of Object.values(c.booths || {})) { if (!b.reported) continue; const f = Object.values(b.fp || {}).reduce((a, v) => a + v, 0); const a = agg[b.type] || (agg[b.type] = [0, 0]); a[0] += b.informal || 0; a[1] += f + (b.informal || 0); }
+    const rates = {}; for (const [t, [i, n]] of Object.entries(agg)) if (n >= 5000) rates[t] = i / n; PROJ_INF = { at: LIVE.fetchedAt || 'none', rates }; }
+  let i = 0, n = 0; if (lc && lc.booths) for (const b of Object.values(lc.booths)) if (b.type === type && b.reported) { i += b.informal || 0; n += (b.informal || 0) + Object.values(b.fp || {}).reduce((a, v) => a + v, 0); }
+  const r = n >= 300 ? i / n : PROJ_INF.rates[type] != null ? PROJ_INF.rates[type] : lc && lc.total_votes ? (lc.informal || 0) / lc.total_votes : 0.05;
+  return Math.max(0, Math.min(0.3, r)); }
 function projEnrolRatio(cid) { const c = idx.contestById.get(LIVE.election + '|' + cid), c22 = idx.contestById.get('vic2022|' + cid); return c && c.enrolment && c22 && c22.enrolment ? Math.max(0.85, Math.min(1.25, c.enrolment / c22.enrolment)) : 1; }
 // the whole electorate: pools -> projected first preferences for this year's candidates -> preference model
 // when our model's final two isn't the pair the VEC is counting, the projected VEC-pair figure needs to say so (Williamstown, 29 Nov 2026)
@@ -4691,7 +4705,11 @@ function projectSeat(cid) {
   // election-day booths
   let nb = 0, nbc = 0;
   let ordNoTcp = 0;   // expected votes at election-day booths with no two-candidate count yet (the self-correction below treats these as like the counted booths)
-  for (const b of booths.filter(x => x.booth_type === 'ordinary')) { const p = projectBooth(cid, b); if (!p) continue; nb++; if (p.counted) nbc++; for (const g of PROJ_GROUPS) tot[g] += p.votes * p.shares[g]; expected += p.votes; if (p.counted) counted += p.votes; const lb = lc && lc.booths && lc.booths[b.booth_id]; if (!(lb && lb.tcp && Object.keys(lb.tcp).length)) ordNoTcp += p.votes; }
+  // votes still to come (all pools), by group, so they can be scaled to the roll below; and the postal votes already received but not yet counted
+  const outT = {}; for (const g of PROJ_GROUPS) outT[g] = 0; let outV = 0, outB = 0, floorB = 0;   // formal votes, and ballots (formal + informal at each pool's own informal rate)
+  // once every election-day booth the VEC lists for this seat has reported, booths it doesn't list won't report (Broadmeadows, 1 Dec 2026: 17 of 17 in, 5 more on our list)
+  const lcOrd = lc && lc.booths ? Object.values(lc.booths).filter(x => x.type === 'ordinary') : []; const ordAllIn = lcOrd.length > 0 && lcOrd.every(x => x.reported);
+  for (const b of booths.filter(x => x.booth_type === 'ordinary')) { if (ordAllIn && !b.reported) continue; const p = projectBooth(cid, b); if (!p) continue; nb++; if (p.counted) nbc++; for (const g of PROJ_GROUPS) tot[g] += p.votes * p.shares[g]; expected += p.votes; if (p.counted) counted += p.votes; else { outV += p.votes; outB += p.votes / (1 - projInf(cid, lc, 'ordinary')); for (const g of PROJ_GROUPS) outT[g] += p.votes * p.shares[g]; } const lb = lc && lc.booths && lc.booths[b.booth_id]; if (!(lb && lb.tcp && Object.keys(lb.tcp).length)) ordNoTcp += p.votes; }
   pools.push({ type: 'ordinary', label: 'Election-day booths', counted: nbc, listed: nb, votes: booths.filter(x => x.booth_type === 'ordinary' && x.reported).reduce((a, b) => a + projSharesOf(eid, b.booth_id).formal, 0) });
   // the other pools: 2022 size and shares for this electorate, shifted by the electorate's swing; the counted pool takes over as it comes in
   const c22 = contestIn('vic2022', cid, eid); const cid22 = c22 ? c22.contest_id : cid; const enrolRatio = projEnrolRatio(cid);
@@ -4711,8 +4729,18 @@ function projectSeat(cid) {
     const f = now.formal ? Math.min(1, now.formal / Math.max(1, size) / 0.33) : 0;
     const sh = {}; for (const g of PROJ_GROUPS) sh[g] = now.formal ? f * now[g] + (1 - f) * (projected ? projected[g] : now[g]) : (projected ? projected[g] : 0);
     for (const g of PROJ_GROUPS) tot[g] += total * sh[g]; expected += total; counted += now.formal;
+    const left = total - now.formal; outV += left; outB += left / (1 - projInf(cid, lc, type)); for (const g of PROJ_GROUPS) outT[g] += left * sh[g];
+    if (type === 'postal' && reg.postal_returned) floorB += Math.max(0, reg.postal_returned - projBallots(lc, 'postal'));
     pools.push({ type, label, counted: now.formal, listed: null, votes: now.formal, size: total, shares: sh, projected, was, typeSwing: ts || null, sized_by: type === 'early' && reg.early ? 'VEC early-voting statistics' : type === 'postal' && reg.postal_applications ? 'postal applications' : '2022' });
   }
+  // anchor to the roll (1 Dec 2026): the pool sizes above overshoot (median seat 93% of its roll formal, against 84% in 2022), so the ballots still to come
+  // are scaled to this year's enrolment (VEC) x the seat's 2022 turnout, less the ballots counted so far, never below the postals already received;
+  // each pool's ballots are its formal votes at its own informal rate (this seat's count by vote type, else the state's: postals ~3%, early ~5%, booths ~6%)
+  let anchor = null; const anc = projAnchor(cid, lc, eid);
+  if (anc && outB > 0) { const countedB = lc && lc.total_votes ? lc.total_votes : counted; const wantB = Math.max(floorB, anc.ballots - countedB); const k = Math.max(0.25, Math.min(1.2, wantB / outB));
+    for (const g of PROJ_GROUPS) tot[g] -= (1 - k) * outT[g]; expected = counted + outV * k;
+    for (const q of pools) if (q.size != null) q.size = Math.round(q.counted + (q.size - q.counted) * k);
+    anchor = { ...anc, k, before: counted + outV, floorBallots: floorB, countedBallots: countedB }; }
   // projected first preferences by candidate: each group's votes split among its candidates by the counted proportions (or equally)
   const cands = D.candidates.filter(x => x.election_id === eid && x.contest_id === cid); const byG = {}; for (const c of cands) (byG[grpParty(c.party)] = byG[grpParty(c.party)] || []).push(c);
   const fps = [];
@@ -4791,7 +4819,7 @@ function projectSeat(cid) {
       if (t > 0) { const pair = [...fin.final.entries()].map(([id, v]) => { const c = fps.find(f => f.id === id); return { cand: c.cand, party: c.party, votes: Math.round(v), share: v / t }; }).sort((x, y) => y.votes - x.votes);
         const T3 = three.reduce((a, f) => a + f.votes, 0);
         hybrid3 = { pair, booths: n3, counted: cTot, three: three.map(f => ({ cand: f.cand, party: f.party, votes: Math.round(f.votes), share: f.votes / T3 })).sort((x, y) => y.votes - x.votes), excluded: fin.ladder.length ? fin.ladder[fin.ladder.length - 1] : null, corr, modelPair: tcp.pair, printed: t3.printed }; } } }
-  const out = { cid, pools, fps, formal, tcp: hybrid ? { ...tcp, pair: hybrid.pair, hybrid } : hybrid3 ? { ...tcp, pair: hybrid3.pair, hybrid3 } : tcp, counted, expected, countedShare: expected ? counted / expected : 0, seatSwing, boothsCounted: nbc, boothsListed: nb, cands };
+  const out = { cid, pools, fps, formal, tcp: hybrid ? { ...tcp, pair: hybrid.pair, hybrid } : hybrid3 ? { ...tcp, pair: hybrid3.pair, hybrid3 } : tcp, counted, expected, countedShare: expected ? counted / expected : 0, anchor, seatSwing, boothsCounted: nbc, boothsListed: nb, cands };
   PROJ.seats.set(cid, out); return out;
 }
 // map metrics
