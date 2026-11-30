@@ -193,7 +193,9 @@ body.mapfull .bench .detail { position: fixed; left: 0; right: 0; bottom: 0; hei
 .legend > div { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 14px; }
 .legend h4 { margin: 0; white-space: nowrap; }
 .legend .lg-more { margin-left: auto; } .legend .lg-more summary { cursor: pointer; color: var(--accent); font-size: 12px; white-space: nowrap; } .legend .lg-more[open] { flex-basis: 100%; margin-left: 0; max-height: 32vh; overflow: auto; } .legend .lg-more .hint { margin-top: 4px; max-width: 760px; }
-.legend .rampbox { width: 180px; } .legend .ramp-labels { margin-top: 2px; }
+.legend .rampbox { width: 180px; }
+.legend { padding-right: 34px; } .legend .lg-min { position: absolute; top: 3px; right: 4px; border: 0; background: transparent; color: var(--fg-2); font: inherit; font-size: 18px; line-height: 1; padding: 2px 7px; cursor: pointer; border-radius: 8px; } .legend .lg-min:hover { background: var(--surface-2); }
+.legend.min { right: auto; padding: 0; } .legend.min > :not(.lg-min) { display: none !important; } .legend.min .lg-min { position: static; font-size: 12px; font-weight: 600; color: var(--accent); padding: 6px 12px; } .legend .ramp-labels { margin-top: 2px; }
 .ramp { height: 10px; border-radius: 3px; border: 1px solid var(--line); }
 .ramp-labels { display: flex; justify-content: space-between; color: var(--fg-2); font-variant-numeric: tabular-nums; margin-top: 3px; font-family: var(--font-mono); font-size: 11px; }
 .swatches { display: flex; flex-wrap: wrap; gap: 4px 12px; }
@@ -1495,6 +1497,10 @@ function renderEvcDetail(name) {
     h('tbody', {}, ...L.seats.map(x => h('tr', { class: 'clickable', onclick: () => selectContest(LIVE.election, x.cid, true) }, h('td', {}, x.name), h('td', { class: 'num' }, x.reported ? fmt(x.votes) : '–'), h('td', {}, x.lead ? h('span', { class: 'chip' }, h('i', { style: `background:${partyColor(x.lead[0])}` }), `${PARTY_SHORT[x.lead[0]] || x.lead[0]} ${pct(x.lead[1])}`) : h('span', { class: 'hint' }, 'not counted'))))))));
   root.append(h('p', { class: 'hint', style: 'margin-top:8px' }, 'Early votes are counted by the electorate each voter is enrolled in, so a centre reports a separate result for every electorate whose voters used it. Location from the VEC venues spreadsheet.'));
 }
+const LEGEND_KEY = 'eba_legend_min';
+function legendMinBtn(lg) { let b = lg.querySelector('.lg-min'); if (!b) { b = h('button', { type: 'button', class: 'lg-min', onclick: () => { const on = !lg.classList.contains('min'); try { localStorage.setItem(LEGEND_KEY, on ? '1' : '0'); } catch (e) {} legendMinSync(lg); } }); lg.append(b); } legendMinSync(lg); }
+function legendMinSync(lg) { let on = false; try { on = localStorage.getItem(LEGEND_KEY) === '1'; } catch (e) {} lg.classList.toggle('min', on); const b = lg.querySelector('.lg-min'); if (b) { b.textContent = on ? 'Show key' : '\u2212'; b.title = on ? 'Show the map key' : 'Hide the map key'; b.setAttribute('aria-label', b.title); b.setAttribute('aria-expanded', String(!on)); } }
+function setLegend(node) { const lg = el('legend'); if (!lg) return; lg.innerHTML = ''; lg.append(node); legendMinBtn(lg); }
 function evcLegend(on) { const lg = el('legend'); if (!lg) return; let k = lg.querySelector('.evc-key'); if (!on) { if (k) k.remove(); return; }
   if (!k) { k = h('div', { class: 'evc-key' }, h('span', { class: 'evc-sw' }), h('span', {}, h('b', {}, 'Squares: early voting centres'), ' · coloured by who leads the early votes counted there (white: not counted yet); circles: election-day booths')); lg.append(k); } }
 async function evcFeatures() {
@@ -1566,7 +1572,7 @@ async function renderMap() {
   if (eid === LIVE.election) legend.append(liveLegendNote(byContest));
   if (vtApplies() && !vtAll()) legend.prepend(h('div', { class: 'hint', style: 'font-weight:600;color:var(--fg)' }, `Vote type: ${vtLabel()} votes only`));
   { const hints = [...legend.querySelectorAll('.hint')].filter(x => !x.closest('.lg-more')); if (hints.length) { const d = h('details', { class: 'lg-more' }, h('summary', {}, 'About this layer')); for (const x of hints) d.append(x); legend.append(d); } }
-  el('legend').innerHTML = ''; el('legend').append(legend);
+  setLegend(legend);
   if (byContest) {
     const fc = await loadGz('boundary_' + BOUND_FOR[eid], 'geojson');
     if (state.metric === 'called') { const byId = new Map(vals.map(x => [x.c.contest_id, x])); for (const f of fc.features) { const x = byId.get(f.properties.contest_id); f.properties.stripe = x && x.m.gain && x.m.from ? 'stripe-' + x.m.from : 'stripe-none'; } } else for (const f of fc.features) f.properties.stripe = 'stripe-none';
@@ -2033,7 +2039,7 @@ function seatStatus(eid, cid) {
       const m = out.model || (out.model = modelledTcp(eid, cid)); const disagree = []; let pairDiff = false;
       const ids = new Set(out.proj.tcp.pair.map(x => x.cand && x.cand.candidate_id));
       const check = (q, what) => { if (!q || !q.pair[0].cand || !top.cand) return; const samePair = q.pair.length === 2 && q.pair.every(x => x.cand && ids.has(x.cand.candidate_id)); if (!samePair) { pairDiff = true; disagree.push(`${what} has a different final two`); } else if (q.pair[0].cand.candidate_id !== top.cand.candidate_id) disagree.push(`${what} has ${candName(q.pair[0].cand)} ahead`); };
-      check(m, 'the model on the count so far'); check(pr, `the VEC's two-candidate ${pr && pr.method === 'projected' ? 'projection' : 'count'}`);
+      check(m, 'the model on the count so far'); check(pr, pr && pr.method === 'projected' ? `the 2022 result plus the swing in the VEC's two-candidate count` : `the VEC's two-candidate count`);
       if (disagree.length) { out.disagree = disagree; if (pairDiff || (f >= 0.85 && pr && pr.pair[0].cand && top.cand && pr.pair[0].cand.candidate_id !== top.cand.candidate_id)) { if (out.status !== 'doubt') out.status = 'doubt'; } else if (out.status === 'called') out.status = 'leaning'; }
       // wrong-pair risk inside the model: the last excluded candidate was close to the runner-up when excluded
       const L = out.proj.tcp.ladder; if (L && L.length) { const last = L[L.length - 1]; const runner = out.proj.tcp.pair[1]; const recv = runner && runner.cand ? (last.to[runner.cand.candidate_id] || 0) : 0; const before = runner ? runner.votes - recv : 0; if (before > 0 && last.votes >= 0.9 * before) { out.pairRisk = `${candName(last.cand)} (${PARTY_NAME[last.rawParty] || last.rawParty}) was within ${(100 * (before - last.votes) / out.proj.formal).toFixed(1)} pts of ${candName(runner.cand)} at the last exclusion; the final two could be different`; if (out.status === 'called') out.status = 'leaning'; } }
@@ -3819,7 +3825,7 @@ async function renderLcMap() {
   if (!bset) {
     map.getSource('contests').setData({ type: 'FeatureCollection', features: [] }); map.setLayoutProperty('contest-fill', 'visibility', 'none'); map.setLayoutProperty('contest-line', 'visibility', 'none'); map.setLayoutProperty('contest-stripes', 'visibility', 'none');
     legend.append(h('h4', {}, 'Upper house'), h('div', { class: 'hint' }, 'No upper-house contest for this election.'));
-    el('legend').innerHTML = ''; el('legend').append(legend); el('map-loading').hidden = true; return;
+    setLegend(legend); el('map-loading').hidden = true; return;
   }
   const fc = await loadGz('boundary_' + bset, 'geojson');
   map.getSource('contests').setData(fc);
@@ -3845,7 +3851,7 @@ async function renderLcMap() {
   if (have) { legend.append(h('div', { class: 'swatches' }, ...PARTIES.map(p => h('div', { class: 'swatch' }, h('i', { style: `background:${partyColor(p)}` }), PARTY_NAME[p]))), h('div', { class: 'hint', style: 'margin-top:6px' }, 'Five dots per region, in the order the count filled the seats. Fill: the party with the largest share of the region vote (deeper = larger). Click a region for the full result, quota and preference flows.')); }
   else if (eid === LIVE.election && LIVE.lc) { legend.innerHTML = ''; legend.append(h('h4', {}, 'Legislative Council: the count so far'), h('div', { class: 'swatches' }, ...LC_FAM.map(p => h('div', { class: 'swatch' }, h('i', { style: `background:${partyColor(p)}` }), PARTY_NAME[p]))), h('div', { class: 'hint', style: 'margin-top:6px' }, `Fill: the party with the largest share of the first preferences counted so far in the region (deeper = larger). Counted to ${fmtTime(LIVE.lc.fetched_at)}. Hover a region for its quotas; click for the count by group.`)); }
   else legend.append(h('div', { class: 'hint' }, `No upper-house results loaded for ${idx.electionById.get(eid).name} yet; regions shown for reference.`));
-  el('legend').innerHTML = ''; el('legend').append(legend);
+  setLegend(legend);
   map.setFilter('contest-sel', ['==', 'contest_id', selected && selected.region && selected.election === eid ? selected.region : '']);
   el('map-loading').hidden = true;
 }
@@ -3960,7 +3966,7 @@ async function renderSenateMap(eid) {
   const sens = (SEN.senators.get(eid) || []).slice().sort((a, b) => a.order_elected - b.order_elected);
   if (sens.length) legend.append(h('div', { style: 'display:flex;gap:4px;margin:4px 0 6px;flex-wrap:wrap' }, ...sens.map(r => h('span', { class: 'chip', title: `${r.given_name} ${r.surname} (${r.party_name}), elected ${r.order_elected}` }, h('i', { style: `background:${partyColor(r.party)}` }), r.surname))), h('div', { class: 'hint' }, `${sens.length} senators elected for Victoria, in order.`));
   legend.append(h('div', { class: 'swatches' }, ...PARTIES.map(p => h('div', { class: 'swatch' }, h('i', { style: `background:${partyColor(p)}` }), PARTY_NAME[p]))), h('div', { class: 'hint', style: 'margin-top:6px' }, have ? 'Fill: party with the largest Senate primary vote counted at the division\'s booths (election day and pre-poll). Click a division for its Senate groups and how they compare with the House vote.' : 'No Senate booth data for this election.'));
-  el('legend').innerHTML = ''; el('legend').append(legend);
+  setLegend(legend);
   map.setFilter('contest-sel', ['==', 'contest_id', selected && selected.region && selected.election === eid ? selected.region : '']);
   el('map-loading').hidden = true;
 }
@@ -5508,9 +5514,10 @@ async function flyToContest(eid, cid) {
   if (!map) return; try { const fc = await loadGz('boundary_' + BOUND_FOR[eid], 'geojson'); const f = (fc.features || []).find(x => x.properties.contest_id === cid); if (!f) return;
     map.resize(); map.fitBounds(bboxOf(f.geometry), { padding: { top: 40, bottom: 120, left: 40, right: 60 }, maxZoom: 13, duration: 700 }); } catch (e) { /* the selection still works without the fly */ }
 }
-function seatOnMap(cid) { setUnit('booth'); setElection('vic2022'); if (state.metric !== 'tcpwin') { el('sel-metric').value = 'tcpwin'; el('sel-metric').dispatchEvent(new Event('change')); } showView('map'); const oc = contestIn('vic2022', cid, LIVE.election);
-  if (oc) setTimeout(() => { selectContest('vic2022', oc.contest_id, false); flyToContest('vic2022', oc.contest_id); }, 400); }
-function regionOnMap(rid) { setUnit('lc'); setElection('vic2022'); showView('map'); setTimeout(() => selectRegion('vic2022', rid, true), 500); }
+function seatOnMap(cid) { const now = !!seatLive(cid), eid = now ? LIVE.election : 'vic2022', metric = now ? 'projwin' : 'tcpwin';   // once 2026 results are in, show them; before that, the last election
+  setUnit('booth'); setElection(eid); if (state.metric !== metric) { el('sel-metric').value = metric; el('sel-metric').dispatchEvent(new Event('change')); } showView('map'); const oc = now ? { contest_id: cid } : contestIn('vic2022', cid, LIVE.election);
+  if (oc) setTimeout(() => { selectContest(eid, oc.contest_id, false); flyToContest(eid, oc.contest_id); }, 400); }
+function regionOnMap(rid) { const lr = LIVE.lc && LIVE.lc.regions && LIVE.lc.regions[rid], eid = lr && lr.formal ? LIVE.election : 'vic2022'; setUnit('lc'); setElection(eid); showView('map'); setTimeout(() => selectRegion(eid, rid, true), 500); }
 const mapCta = (label, go) => { const ic = h('span', { 'aria-hidden': 'true', style: 'display:inline-flex' }); ic.innerHTML = '<svg viewBox="0 0 24 24" width="18" height="18"><path d="M9 3 3 5.5v15.5l6-2.5 6 2.5 6-2.5V3l-6 2.5L9 3zm0 2.2 6 2.5v11.1l-6-2.5V5.2z" fill="currentColor"/></svg>'; return h('button', { class: 'cta mapcta', onclick: go }, ic, label); };
 /* ---------- seat page: results on the night (from the live feed), with the count by count ---------- */
 const SEAT_RES = { cid: null, box: null };
