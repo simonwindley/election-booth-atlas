@@ -839,6 +839,11 @@ table.data th.pcol, table.data td.pcol { text-align: left; }
 .lcp-step button { height: 36px; min-width: 36px; border-radius: 8px; border: 1px solid var(--line); background: var(--surface); font-size: 16px; cursor: pointer; }
 .lcp-step input[type=range] { flex: 1; min-width: 140px; }
 .lcp-step .what { flex-basis: 100%; font-weight: 600; }
+.lcp-step button.play { background: var(--fg); color: #fff; border-color: var(--fg); }
+.lcp-replay-row > td { background: var(--surface-2, #F7F4EE); padding: 10px 12px 4px !important; }
+.lcp-replay-h { font-weight: 800; margin-bottom: 2px; }
+.lcp-replay .lcp-bars { margin-bottom: 4px; }
+.lcp-replay-btn { white-space: nowrap; }
 .lcp-ab { display: grid; grid-template-columns: minmax(120px, 210px) 1fr 46px; gap: 3px 10px; align-items: center; font-size: 14px; }
 .lcp-ab .bar { display: flex; height: 14px; border-radius: 4px; overflow: hidden; background: var(--surface-2, #EEE9DF); }
 .lcp-ab .bar i { display: block; height: 100%; }
@@ -2261,16 +2266,51 @@ function lcProjPanel() {
   const tb = h('tbody'); t.append(tb);
   for (const [rid, reg] of regions) {
     const five = lcpFive(rid), con = lcpContest(rid);
-    tb.append(h('tr', { class: 'clickable', onclick: () => openRegion(rid) }, h('td', {}, h('a', { href: '#region/' + rid.replace(/^vicr-/, ''), onclick: (ev) => { ev.preventDefault(); openRegion(rid); } }, reg.name)),
+    let rr = null;
+    const rbtn = h('button', { type: 'button', class: 'map-btn replay-btn lcp-replay-btn', title: `Replay our projected count in ${reg.name}, step by step`, onclick: (ev) => { ev.stopPropagation();
+      if (rr && rr.isConnected) { rr.remove(); rr = null; rbtn.textContent = '▶ Replay'; return; }
+      const st = lcStepper(rid, true); if (!st) return; rbtn.textContent = '✕ Close';
+      rr = h('tr', { class: 'lcp-replay-row' }, h('td', { colspan: '3' }, h('div', { class: 'lcp-replay' }, h('div', { class: 'lcp-replay-h' }, `${reg.name}: our projected count, step by step`), ...st.nodes)));
+      ev.currentTarget.closest('tr').after(rr); } }, '▶ Replay');
+    tb.append(h('tr', { class: 'clickable', onclick: () => openRegion(rid) }, h('td', {}, h('a', { href: '#region/' + rid.replace(/^vicr-/, ''), onclick: (ev) => { ev.preventDefault(); openRegion(rid); } }, reg.name), h('div', { style: 'margin-top:6px' }, rbtn)),
       h('td', {}, h('div', { class: 'lcp-five' }, ...five.map(s => h('span', { class: 'chip ' + lcpTier(s.ch), title: `${s.who || ''} (${lcpName(rid, s.k)}): ${Math.round(100 * s.ch)}%` }, h('i', { style: `background:${lcpColor(rid, s.k)}` }), lcpShort(rid, s.k))))),
       h('td', {}, (() => { const last = five.slice().sort((a, b) => a.ch - b.ch)[0]; const list = con.slice(); if (last && !list.some(c => c.k === last.k && c.n === last.n) && list.length) list.unshift({ k: last.k, n: last.n, ch: last.ch });
         return list.length ? list.sort((a, b) => b.ch - a.ch).slice(0, 3).map(c => `${lcpShort(rid, c.k)}${c.n > 1 ? ` (${['', '', '2nd', '3rd', '4th'][c.n]} seat)` : ''} ${Math.round(100 * c.ch)}%`).join(' v ') : h('span', { class: 'hint' }, 'all five likely'); })())));
   }
   return h('div', { class: 'panel' }, h('h3', {}, 'Our projection: the Council'),
     h('div', { class: 'hint' }, `Who we expect to fill the 40 seats once the preferences are counted, region by region. ${lcpWhen()}.`), counts,
-    h('div', { class: 'strip-panel lcstrip', style: 'margin:6px 0 10px' }, strip, tip), h('p', { class: 'hint', style: 'margin:2px 0 10px' }, 'Solid: likely (90%+). Pale: leaning (60–90%). Hatched: a toss-up. Ranges: seats likely to seats with at least a 10% chance. Hover a seat for who; click for the region.'),
+    h('div', { class: 'strip-panel lcstrip', style: 'margin:6px 0 10px' }, strip, tip), h('p', { class: 'hint', style: 'margin:2px 0 10px' }, 'Solid: likely (90%+). Pale: leaning (60–90%). Hatched: a toss-up. Ranges: seats likely to seats with at least a 10% chance. Hover a seat for who; click for the region. ▶ Replay: our projected count for a region, step by step.'),
     h('div', { class: 'tablewrap' }, t),
     h('p', { class: 'hint', style: 'margin-top:8px' }, 'How: the count so far, plus the votes still to come (early, postal and absent votes, read from how they differ in the lower house in the same region), then a full count of five seats with real Senate ballots from the same region standing in for each party\'s voters, translated onto this ballot. Voters who copy their party\'s card follow its 2026 upper-house card; a few number straight across from column A. Chances come from re-running the count with the uncertain parts varied. An estimate, not a result: the VEC counts upper-house preferences over the next two weeks.'));
+}
+// the projected count, step by step (region pages, and the Dashboard's Replay); autoplay: start playing at once
+function lcStepper(rid, autoplay) {
+  const j = LCPROJ.j, R = j && j.regions[rid], B = R && R.base; if (!B || !B.snaps || B.snaps.length < 2) return null;
+  const steps = B.steps, snaps = B.snaps; let i = 0, timer = null;
+  const keys = Object.keys(snaps[0].q).sort((a, b) => snaps[0].q[b] - snaps[0].q[a]);
+  const nameOf = (k) => lcpName(rid, k);
+  const what = h('div', { class: 'what' }), bars = h('div', { class: 'lcp-bars' }), rng = h('input', { type: 'range', min: '0', max: String(snaps.length - 1), value: '0', 'aria-label': 'Count step' });
+  const elec = (n) => { const e = {}; for (const k of snaps[n].el) e[k] = (e[k] || 0) + 1; return e; };
+  const playBtn = h('button', { type: 'button', class: 'play', 'aria-label': 'Play the count' }, '▶');
+  const stop = () => { if (timer) { clearInterval(timer); timer = null; } playBtn.textContent = '▶'; playBtn.setAttribute('aria-label', 'Play the count'); };
+  const draw = () => { rng.value = String(i); const S = snaps[i], E = elec(i);
+    what.textContent = i === 0 ? 'Projected first preferences, in quotas (a quota is a sixth of the formal vote, plus one).' : (() => { const [a, k, q] = steps[i - 1]; const nm = nameOf(k); const was = snaps[i - 1].el.filter(x => x === k).length;
+      return `Step ${i} of ${snaps.length - 1}: ` + (a === 'quota' ? `${nm} reaches a quota (${q.toFixed(2)}): seat ${was + 1} for the group; the surplus stays with its next candidate` : a === 'fill' ? `${nm} takes the last seat with ${q.toFixed(2)} quotas` : was ? `${nm}'s next candidate is excluded on ${q.toFixed(2)} quotas; those votes move on` : `${nm} excluded on ${q.toFixed(2)} quotas; its votes move on`); })();
+    bars.innerHTML = '';
+    for (const k of keys) { const q = S.q[k], e = E[k] || 0, out2 = q == null && !e;
+      bars.append(h('span', { class: e ? 'el' : out2 ? 'out' : '' }, nameOf(k) + (e ? ` ✓${e > 1 ? '×' + e : ''}` : '')),
+        h('div', { class: 'bar' }, h('i', { style: `width:${Math.min(100, 100 * ((q || 0)) / 3)}%;background:${lcpColor(rid, k)}` })),
+        h('span', { class: 'n' }, q != null ? q.toFixed(2) : e ? 'elected' : '')); }
+    bars.append(h('span', { class: 'hint' }, 'Exhausted'), h('div', { class: 'bar' }, h('i', { style: `width:${Math.min(100, 100 * S.ex / 3)}%;background:var(--fg-3)` })), h('span', { class: 'n' }, S.ex.toFixed(2))); };
+  const play = () => { stop(); if (i >= snaps.length - 1) i = 0; draw(); playBtn.textContent = '⏸'; playBtn.setAttribute('aria-label', 'Pause the count');
+    timer = setInterval(() => { if (!bars.isConnected) { stop(); return; } i++; draw(); if (i >= snaps.length - 1) stop(); }, 900); };
+  playBtn.addEventListener('click', () => { if (timer) stop(); else play(); });
+  rng.addEventListener('input', () => { stop(); i = +rng.value; draw(); });
+  const btn = (lab, f, aria) => h('button', { type: 'button', 'aria-label': aria, onclick: () => { stop(); i = Math.max(0, Math.min(snaps.length - 1, f(i))); draw(); } }, lab);
+  const nodes = [h('div', { class: 'lcp-step' }, btn('⏮', () => 0, 'First step'), btn('‹', x => x - 1, 'Previous step'), playBtn, rng, btn('›', x => x + 1, 'Next step'), btn('⏭', () => snaps.length - 1, 'Last step'), what), bars,
+    h('p', { class: 'hint' }, 'Votes in quotas at each step of our projected count (the middle scenario). Each third of a bar is one quota. A group that fills a seat keeps any surplus for its next candidate; votes that run out of numbered preferences exhaust.')];
+  draw(); if (autoplay) setTimeout(play, 500);
+  return { nodes, play, stop };
 }
 // region page: the projection section
 function lcProjNodes(rid) {
@@ -2297,27 +2337,7 @@ function lcProjNodes(rid) {
     if (trs.length) out.push(h('h3', {}, 'Votes still to come'), h('div', { class: 'tablewrap' }, h('table', { class: 'data' }, h('thead', {}, h('tr', {}, h('th', {}, ''), h('th', { class: 'num' }, 'Counted'), h('th', { class: 'num' }, 'Still to come'), h('th', {}, 'Read as'))), h('tbody', {}, ...trs))),
       h('p', { class: 'hint' }, `About ${fmt(inf.final)} formal votes expected in all. Still to come: expected from the lower-house count and the VEC's early and postal figures, less what the upper house has counted.`)); }
   // the count stepper
-  if (B.snaps && B.snaps.length > 1) {
-    const steps = B.steps, snaps = B.snaps; let i = 0;
-    const keys = Object.keys(snaps[0].q).sort((a, b) => snaps[0].q[b] - snaps[0].q[a]);
-    const nameOf = (k) => lcpName(rid, k);
-    const what = h('div', { class: 'what' }), bars = h('div', { class: 'lcp-bars' }), rng = h('input', { type: 'range', min: '0', max: String(snaps.length - 1), value: '0', 'aria-label': 'Count step' });
-    const elec = (n) => { const e = {}; for (const k of snaps[n].el) e[k] = (e[k] || 0) + 1; return e; };
-    const draw = () => { rng.value = String(i); const S = snaps[i], E = elec(i);
-      what.textContent = i === 0 ? 'Projected first preferences, in quotas (a quota is a sixth of the formal vote, plus one).' : (() => { const [a, k, q] = steps[i - 1]; const nm = nameOf(k); const was = snaps[i - 1].el.filter(x => x === k).length;
-        return `Step ${i}: ` + (a === 'quota' ? `${nm} reaches a quota (${q.toFixed(2)}): seat ${was + 1} for the group; the surplus stays with its next candidate` : a === 'fill' ? `${nm} takes the last seat with ${q.toFixed(2)} quotas` : was ? `${nm}'s next candidate is excluded on ${q.toFixed(2)} quotas; those votes move on` : `${nm} excluded on ${q.toFixed(2)} quotas; its votes move on`); })();
-      bars.innerHTML = '';
-      for (const k of keys) { const q = S.q[k], e = E[k] || 0, out2 = q == null && !e;
-        bars.append(h('span', { class: e ? 'el' : out2 ? 'out' : '' }, nameOf(k) + (e ? ` ✓${e > 1 ? '×' + e : ''}` : '')),
-          h('div', { class: 'bar' }, h('i', { style: `width:${Math.min(100, 100 * ((q || 0)) / 3)}%;background:${lcpColor(rid, k)}` })),
-          h('span', { class: 'n' }, q != null ? q.toFixed(2) : e ? 'elected' : '')); }
-      bars.append(h('span', { class: 'hint' }, 'Exhausted'), h('div', { class: 'bar' }, h('i', { style: `width:${Math.min(100, 100 * S.ex / 3)}%;background:var(--fg-3)` })), h('span', { class: 'n' }, S.ex.toFixed(2))); };
-    rng.addEventListener('input', () => { i = +rng.value; draw(); });
-    const btn = (lab, f, aria) => h('button', { type: 'button', 'aria-label': aria, onclick: () => { i = Math.max(0, Math.min(snaps.length - 1, f(i))); draw(); } }, lab);
-    out.push(h('h3', {}, 'The projected count, step by step'), h('div', { class: 'lcp-step' }, btn('⏮', () => 0, 'First step'), btn('‹', x => x - 1, 'Previous step'), rng, btn('›', x => x + 1, 'Next step'), btn('⏭', () => snaps.length - 1, 'Last step'), what), bars,
-      h('p', { class: 'hint' }, 'Votes in quotas at each step of our projected count (the middle scenario). Each third of a bar is one quota. A group that fills a seat keeps any surplus for its next candidate; votes that run out of numbered preferences exhaust.'));
-    draw();
-  }
+  { const st = lcStepper(rid); if (st) out.push(h('h3', {}, 'The projected count, step by step'), ...st.nodes); }
   // upper v lower, and above v below the line
   if (L) {
     const ulBox = h('div'); out.push(ulBox); let tries = 0;
