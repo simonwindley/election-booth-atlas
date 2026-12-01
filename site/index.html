@@ -839,6 +839,14 @@ table.data th.pcol, table.data td.pcol { text-align: left; }
 .lcp-step button { height: 36px; min-width: 36px; border-radius: 8px; border: 1px solid var(--line); background: var(--surface); font-size: 16px; cursor: pointer; }
 .lcp-step input[type=range] { flex: 1; min-width: 140px; }
 .lcp-step .what { flex-basis: 100%; font-weight: 600; }
+.lcbooth { margin: 6px 0 12px; padding-bottom: 10px; border-bottom: 1px solid var(--line); }
+.lcb-rows { display: flex; flex-direction: column; gap: 5px; margin: 4px 0 6px; } .lcb-row { display: grid; grid-template-columns: 92px 1fr 118px; gap: 8px; align-items: center; font-size: 13px; }
+.lcb-n { display: flex; align-items: center; gap: 6px; white-space: nowrap; overflow: hidden; } .lcb-n i { width: 9px; height: 9px; border-radius: 50%; flex: none; }
+.lcb-row .bar { position: relative; height: 10px; margin: 0; } .lcb-row .bar b { display: block; height: 100%; border-radius: 3px; } .lcb-lo { position: absolute; top: -3px; bottom: -3px; width: 2px; background: var(--fg); }
+.lcb-v { white-space: nowrap; font-weight: 700; text-align: right; font-variant-numeric: tabular-nums; } .lcb-v small { font-weight: 400; color: var(--fg-3); }
+.lcbooth-reg { display: flex; flex-direction: column; gap: 8px; margin-top: 10px; }
+.lcbooth-reg .btn { align-self: flex-start; }
+.lcdetail-proj { margin: 6px 0 14px; padding-bottom: 10px; border-bottom: 1px solid var(--line); }
 .lcc-seats { display: flex; gap: 8px; margin: 2px 0 10px; }
 .lcc-seat { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; align-items: center; gap: 4px; font-size: 11.5px; color: var(--fg-3); }
 .lcc-seat i { display: block; width: 100%; max-width: 64px; height: 26px; border-radius: 5px; border: 1.5px dashed var(--line); background: var(--surface); transition: background .5s ease, border-color .5s ease, transform .4s ease; }
@@ -1857,6 +1865,25 @@ function expectBlock(eid, b) {
   }
   return box;
 }
+// a booth's upper-house figures, for its side panel when an upper-house layer is on
+function lcBoothBlock(eid, bid) {
+  if (!(typeof curHouse === 'function' && curHouse() === 'lc')) return null;
+  const by = lcBooths(eid), o = by && by.get(bid); if (!o || !o.formal) return null;
+  const ps = partyShares(eid, bid), FAMS = ['COAL', 'ALP', 'GRN', 'ONP', 'VSP', 'OTH'];
+  const lo = (f) => { if (!ps || !ps.formal) return null; let v = 0; for (const q of PARTIES) if (ps[q] && (q === f || (f === 'OTH' && q === 'IND'))) v += ps[q].votes; return v / ps.formal; };
+  const rows = FAMS.filter(f => o.f[f]).sort((a, b) => o.f[b] - o.f[a]);
+  const box = h('div', { class: 'lcbooth' }, h('h3', {}, 'Upper house at this booth'),
+    h('div', { class: 'lcb-rows' }, ...rows.map(f => { const u = o.f[f] / o.formal, l = lo(f);
+      return h('div', { class: 'lcb-row', title: `${pct(u)} upper house${l != null ? `, ${pct(l)} lower house` : ''}` }, h('span', { class: 'lcb-n' }, h('i', { style: `background:${partyColor(f)}` }), PARTY_NAME[f] === 'Other' ? 'Others' : PARTY_NAME[f]),
+        h('div', { class: 'bar' }, h('b', { style: `width:${Math.min(100, 100 * u / 0.6).toFixed(1)}%;background:${partyColor(f)}` }), l != null ? h('i', { class: 'lcb-lo', style: `left:${Math.min(100, 100 * l / 0.6).toFixed(1)}%` }) : ''),
+        h('span', { class: 'lcb-v' }, pct(u), l != null ? h('small', {}, ` lower ${pct(l, 0)}`) : '')); })),
+    h('div', { class: 'hint' }, `${fmt(o.formal)} upper-house votes counted here, above and below the line. The tick and the small figure: the lower house at the same booth.`));
+  const rid = o.rid, reg = rid && LCX.regions && LCX.regions[rid];
+  if (reg && eid === LIVE.election && LCPROJ.j && LCPROJ.j.regions[rid]) { const sq = lcFiveSquares(rid, 16);
+    box.append(h('div', { class: 'lcbooth-reg' }, h('div', {}, h('strong', {}, `${reg.name} Region`), h('span', { class: 'hint' }, ': our projected five')), sq || '',
+      h('button', { type: 'button', class: 'btn seatlink', onclick: () => { setUnit('lc'); selectRegion(eid, rid, true); } }, 'Its projected count, step by step →'))); }
+  return box;
+}
 function renderDetail(eid, bid) {
   const b = idx.boothsByKey.get(eid + '|' + bid); const c = idx.contestById.get(eid + '|' + b.contest_id); const e = idx.electionById.get(eid);
   if (eid === LIVE.election && isFresh(eid, bid) && markSeen('b|' + bid, b.updated_at)) setTimeout(() => { try { renderMap(); renderLiveBox(); } catch (err) {} }, 0);
@@ -1868,6 +1895,7 @@ function renderDetail(eid, bid) {
     if (b.booth_type === 'ordinary') { const xb = expectBlock(eid, b); if (xb) root.append(xb); }
   } else if (eid === LIVE.election && b.reported) root.append(h('div', { class: 'hint', style: 'margin:4px 0' }, `Figures first seen ${fmtTime(b.first_seen)}, last changed ${fmtTime(b.updated_at)}.`));
   if (BALLOT_B && b.venue_id && BALLOT_B.score[b.venue_id] != null && b.booth_type === 'ordinary') { const sc = BALLOT_B.score[b.venue_id]; root.append(h('div', { class: 'hint', style: 'margin:2px 0 6px' }, `Ballot-order voting: this venue's census profile predicts a position-1 bonus ${Math.abs(sc).toFixed(1)} pts ${sc >= 0 ? 'above' : 'below'} the average Victorian booth (${sc >= 0.4 ? 'younger, more multilingual' : sc <= -0.4 ? 'older, more English-speaking' : 'about average'}); the model scales its ballot-adjacency term ×${adjScaleVenue(b.venue_id).toFixed(2)} here. `, h('a', { href: '#prefs', onclick: (ev) => { ev.preventDefault(); showView('prefs'); } }, 'How this is measured'))); }
+  { const lb = lcBoothBlock(eid, bid); if (lb) root.append(lb); }
   // candidate table
   const fp = D.fp.filter(f => f.election_id === eid && f.booth_id === bid);
   const formal = fp.filter(f => f.candidate_id !== 'INFORMAL').reduce((a, f) => a + f.votes, 0);
@@ -2528,8 +2556,10 @@ function toggleLcDetail(grid, card, rid, dots) {
   let last = card; for (const c of grid.querySelectorAll('.lccard')) if (c.offsetTop === card.offsetTop) last = c;
   const L = lcLive(rid); if (!L) return;
   const seats = [...(dots ? dots.querySelectorAll('i') : [])].map(i => ({ t: i.title, part: i.classList.contains('part'), col: i.style.background })).filter(x => x.t);
+  const st = LCPROJ.j ? lcStepper(rid) : null;
   const d = h('div', { class: 'lcdetail', 'data-rid': rid },
     h('div', { class: 'lcdh' }, h('strong', {}, `${L.r.name} Region`), h('span', { class: 'hint' }, 'the count so far'), h('button', { type: 'button', class: 'map-btn', onclick: () => openRegion(rid) }, 'Region page →'), h('button', { type: 'button', class: 'more-btn', title: 'Close', onclick: () => toggleLcDetail(grid, card, rid) }, '✕')),
+    st ? h('div', { class: 'lcdetail-proj' }, h('h4', {}, 'Our projected count, step by step'), h('div', { class: 'hint', style: 'margin:-2px 0 6px' }, `${lcpWhen()}. Press Play to watch the five seats fill.`), ...st.nodes) : '',
     seats.length ? h('div', { class: 'lcseatlist' }, h('h4', {}, 'Five seats, on first-preference quotas so far'), ...seats.map(x => h('div', { class: x.part ? 'part' : '' }, h('i', { style: `background:${x.col}` }), x.t))) : '',
     ...lcLiveNodes(rid));
   last.after(d);
