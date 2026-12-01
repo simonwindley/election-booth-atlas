@@ -4706,7 +4706,7 @@ function projectSeat(cid) {
   let nb = 0, nbc = 0;
   let ordNoTcp = 0;   // expected votes at election-day booths with no two-candidate count yet (the self-correction below treats these as like the counted booths)
   // votes still to come (all pools), by group, so they can be scaled to the roll below; and the postal votes already received but not yet counted
-  const outT = {}; for (const g of PROJ_GROUPS) outT[g] = 0; let outV = 0, outB = 0, floorB = 0;   // formal votes, and ballots (formal + informal at each pool's own informal rate)
+  const outT = {}; for (const g of PROJ_GROUPS) outT[g] = 0; let outV = 0, outB = 0, floorB = 0, fixedB = 0;   // formal votes, and ballots (formal + informal at each pool's own informal rate)
   // once every election-day booth the VEC lists for this seat has reported, booths it doesn't list won't report (Broadmeadows, 1 Dec 2026: 17 of 17 in, 5 more on our list)
   const lcOrd = lc && lc.booths ? Object.values(lc.booths).filter(x => x.type === 'ordinary') : []; const ordAllIn = lcOrd.length > 0 && lcOrd.every(x => x.reported);
   for (const b of booths.filter(x => x.booth_type === 'ordinary')) { if (ordAllIn && !b.reported) continue; const p = projectBooth(cid, b); if (!p) continue; nb++; if (p.counted) nbc++; for (const g of PROJ_GROUPS) tot[g] += p.votes * p.shares[g]; expected += p.votes; if (p.counted) counted += p.votes; else { outV += p.votes; outB += p.votes / (1 - projInf(cid, lc, 'ordinary')); for (const g of PROJ_GROUPS) outT[g] += p.votes * p.shares[g]; } const lb = lc && lc.booths && lc.booths[b.booth_id]; if (!(lb && lb.tcp && Object.keys(lb.tcp).length)) ordNoTcp += p.votes; }
@@ -4724,23 +4724,25 @@ function projectSeat(cid) {
     for (const r of booths.filter(x => x.booth_type === type && x.reported)) { const q = projSharesOf(eid, r.booth_id); if (!q.formal) continue; for (const g of PROJ_GROUPS) now[g] = (now[g] * now.formal + q[g] * q.formal) / (now.formal + q.formal); now.formal += q.formal; }
     const ts = projEngine().typeSwing[type]; const swT = {}; for (const g of PROJ_GROUPS) swT[g] = seatSwing.sw[g] + (ts ? ts.diff[g] : 0);   // the electorate's swing plus the state's vote-type differential
     const projected = was.formal ? projApply(was, swT) : null;
+    const fixed = type === 'early' && reg.early > 0;   // early votes: the VEC's own count of early ballots cast, less those counted, so held as they are (not scaled to the roll)
+    if (fixed) size = Math.round(now.formal + Math.max(0, reg.early - projBallots(lc, 'early')) * (1 - projInf(cid, lc, 'early')));
     const total = Math.max(size, now.formal); if (!total) continue;
     // counted fraction: the counted pool is a sample of the rest of it; trust it fully once a third is in
     const f = now.formal ? Math.min(1, now.formal / Math.max(1, size) / 0.33) : 0;
     const sh = {}; for (const g of PROJ_GROUPS) sh[g] = now.formal ? f * now[g] + (1 - f) * (projected ? projected[g] : now[g]) : (projected ? projected[g] : 0);
     for (const g of PROJ_GROUPS) tot[g] += total * sh[g]; expected += total; counted += now.formal;
-    const left = total - now.formal; outV += left; outB += left / (1 - projInf(cid, lc, type)); for (const g of PROJ_GROUPS) outT[g] += left * sh[g];
+    const left = total - now.formal; if (fixed) fixedB += left / (1 - projInf(cid, lc, type)); else { outV += left; outB += left / (1 - projInf(cid, lc, type)); for (const g of PROJ_GROUPS) outT[g] += left * sh[g]; }
     if (type === 'postal' && reg.postal_returned) floorB += Math.max(0, reg.postal_returned - projBallots(lc, 'postal'));
-    pools.push({ type, label, counted: now.formal, listed: null, votes: now.formal, size: total, shares: sh, projected, was, typeSwing: ts || null, sized_by: type === 'early' && reg.early ? 'VEC early-voting statistics' : type === 'postal' && reg.postal_applications ? 'postal applications' : '2022' });
+    pools.push({ type, label, fixed, counted: now.formal, listed: null, votes: now.formal, size: total, shares: sh, projected, was, typeSwing: ts || null, sized_by: type === 'early' && reg.early ? 'VEC early-voting statistics' : type === 'postal' && reg.postal_applications ? 'postal applications' : '2022' });
   }
   // anchor to the roll (1 Dec 2026): the pool sizes above overshoot (median seat 93% of its roll formal, against 84% in 2022), so the ballots still to come
   // are scaled to this year's enrolment (VEC) x the seat's 2022 turnout, less the ballots counted so far, never below the postals already received;
   // each pool's ballots are its formal votes at its own informal rate (this seat's count by vote type, else the state's: postals ~3%, early ~5%, booths ~6%)
   let anchor = null; const anc = projAnchor(cid, lc, eid);
-  if (anc && outB > 0) { const countedB = lc && lc.total_votes ? lc.total_votes : counted; const wantB = Math.max(floorB, anc.ballots - countedB); const k = Math.max(0.25, Math.min(1.2, wantB / outB));
-    for (const g of PROJ_GROUPS) tot[g] -= (1 - k) * outT[g]; expected = counted + outV * k;
-    for (const q of pools) if (q.size != null) q.size = Math.round(q.counted + (q.size - q.counted) * k);
-    anchor = { ...anc, k, before: counted + outV, floorBallots: floorB, countedBallots: countedB }; }
+  if (anc && outB > 0) { const countedB = lc && lc.total_votes ? lc.total_votes : counted; const wantB = Math.max(floorB, anc.ballots - countedB - fixedB); const k = Math.max(0.25, Math.min(1.2, wantB / outB));
+    for (const g of PROJ_GROUPS) tot[g] -= (1 - k) * outT[g]; expected -= (1 - k) * outV;
+    for (const q of pools) if (q.size != null && !q.fixed) q.size = Math.round(q.counted + (q.size - q.counted) * k);
+    anchor = { ...anc, k, floorBallots: floorB, earlyBallotsLeft: fixedB, countedBallots: countedB }; }
   // projected first preferences by candidate: each group's votes split among its candidates by the counted proportions (or equally)
   const cands = D.candidates.filter(x => x.election_id === eid && x.contest_id === cid); const byG = {}; for (const c of cands) (byG[grpParty(c.party)] = byG[grpParty(c.party)] || []).push(c);
   const fps = [];
