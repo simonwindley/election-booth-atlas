@@ -1,0 +1,918 @@
+{
+ "cards": {
+  "vicr-eastern-victoria|Animal Justice Party": {
+   "registration": "1314",
+   "kind": "order",
+   "order": [
+    "F",
+    "K",
+    "D",
+    "J",
+    "G"
+   ],
+   "parties": [
+    "AJP",
+    "GRN",
+    "LCP",
+    "OTH",
+    "ALP"
+   ],
+   "score": 7
+  },
+  "vicr-eastern-victoria|Australian Labor Party": {
+   "registration": "249",
+   "kind": "order",
+   "order": [
+    "G",
+    "F",
+    "D",
+    "K",
+    "I",
+    "C"
+   ],
+   "parties": [
+    "ALP",
+    "AJP",
+    "LCP",
+    "GRN",
+    "SFF",
+    "LIB"
+   ],
+   "score": 9
+  },
+  "vicr-eastern-victoria|Labour DLP": {
+   "registration": "1425",
+   "kind": "partial",
+   "order": [
+    "E",
+    "I",
+    "H"
+   ],
+   "parties": [
+    "DLP",
+    "SFF",
+    "SAP"
+   ],
+   "score": 6
+  },
+  "vicr-eastern-victoria|The Greens": {
+   "registration": "1190",
+   "kind": "partial",
+   "order": [
+    "K",
+    "D",
+    "G"
+   ],
+   "parties": [
+    "GRN",
+    "LCP",
+    "ALP"
+   ],
+   "score": 6
+  },
+  "vicr-eastern-victoria|The Nationals": {
+   "registration": "1562",
+   "kind": "order",
+   "order": [
+    "C",
+    "E",
+    "B"
+   ],
+   "parties": [
+    "LIB",
+    "DLP",
+    "ONP"
+   ],
+   "score": 6
+  },
+  "vicr-north-eastern-metropolitan|Australian Labor Party": {
+   "registration": "50",
+   "kind": "order",
+   "order": [
+    "C",
+    "A",
+    "K",
+    "B",
+    "L",
+    "H"
+   ],
+   "parties": [
+    "ALP",
+    "LCP",
+    "GRN",
+    "VSP",
+    "DEM",
+    "LIB"
+   ],
+   "score": 9
+  },
+  "vicr-north-eastern-metropolitan|Family First": {
+   "registration": "524",
+   "kind": "order",
+   "order": [
+    "F",
+    "I",
+    "G",
+    "E",
+    "H",
+    "C"
+   ],
+   "parties": [
+    "FFP",
+    "LDP",
+    "ONP",
+    "DLP",
+    "LIB",
+    "ALP"
+   ],
+   "score": 9
+  },
+  "vicr-north-eastern-metropolitan|Labour DLP": {
+   "registration": "1429",
+   "kind": "partial",
+   "order": [
+    "I",
+    "G",
+    "H"
+   ],
+   "parties": [
+    "LDP",
+    "ONP",
+    "LIB"
+   ],
+   "score": 3
+  },
+  "vicr-north-eastern-metropolitan|Libertarian (formerly Liberal Democrats)": {
+   "registration": "1040",
+   "kind": "order",
+   "order": [
+    "I",
+    "E",
+    "F",
+    "G",
+    "H"
+   ],
+   "parties": [
+    "LDP",
+    "DLP",
+    "FFP",
+    "ONP",
+    "LIB"
+   ],
+   "score": 8
+  },
+  "vicr-north-eastern-metropolitan|One Nation Victoria": {
+   "registration": "856",
+   "kind": "order",
+   "order": [
+    "G",
+    "F",
+    "I",
+    "E",
+    "H"
+   ],
+   "parties": [
+    "ONP",
+    "FFP",
+    "LDP",
+    "DLP",
+    "LIB"
+   ],
+   "score": 8
+  },
+  "vicr-north-eastern-metropolitan|Victorian Socialists": {
+   "registration": "1028",
+   "kind": "partial",
+   "order": [
+    "K",
+    "C"
+   ],
+   "parties": [
+    "GRN",
+    "ALP"
+   ],
+   "score": 3
+  },
+  "vicr-northern-metropolitan|Australian Labor Party": {
+   "registration": "402",
+   "kind": "order",
+   "order": [
+    "K",
+    "L",
+    "A",
+    "D",
+    "I",
+    "C"
+   ],
+   "parties": [
+    "ALP",
+    "VSP",
+    "LCP",
+    "GRN",
+    "DEM",
+    "LIB"
+   ],
+   "score": 9
+  },
+  "vicr-northern-metropolitan|Family First": {
+   "registration": "526",
+   "kind": "order",
+   "order": [
+    "M",
+    "E",
+    "H",
+    "C",
+    "K"
+   ],
+   "parties": [
+    "FFP",
+    "ONP",
+    "DLP",
+    "LIB",
+    "ALP"
+   ],
+   "score": 8
+  },
+  "vicr-northern-metropolitan|Labour DLP": {
+   "registration": "1423",
+   "kind": "order",
+   "order": [
+    "H",
+    "C",
+    "E",
+    "M",
+    "F"
+   ],
+   "parties": [
+    "DLP",
+    "LIB",
+    "ONP",
+    "FFP",
+    "SAP"
+   ],
+   "score": 7
+  },
+  "vicr-northern-metropolitan|Liberal": {
+   "registration": "1327",
+   "kind": "partial",
+   "order": [
+    "M",
+    "F"
+   ],
+   "parties": [
+    "FFP",
+    "SAP"
+   ],
+   "score": 0
+  },
+  "vicr-northern-metropolitan|Victorian Socialists": {
+   "registration": "1027",
+   "kind": "partial",
+   "order": [
+    "L"
+   ],
+   "parties": [
+    "VSP"
+   ],
+   "score": 6
+  },
+  "vicr-northern-metropolitan|Darebin Climate Action Now": {
+   "registration": "1650",
+   "kind": "partial",
+   "order": [
+    "K"
+   ],
+   "parties": [
+    "ALP"
+   ],
+   "score": 3
+  },
+  "vicr-northern-metropolitan|Muslim Votes Matter": {
+   "registration": "1671",
+   "kind": "order",
+   "order": [
+    "J",
+    "D",
+    "G",
+    "L",
+    "K"
+   ],
+   "parties": [
+    "OTH",
+    "GRN",
+    "OTH",
+    "VSP",
+    "ALP"
+   ],
+   "score": 4
+  },
+  "vicr-northern-metropolitan|Turning Point Australia": {
+   "registration": "1612",
+   "kind": "order",
+   "order": [
+    "E",
+    "M",
+    "H",
+    "C",
+    "F"
+   ],
+   "parties": [
+    "ONP",
+    "FFP",
+    "DLP",
+    "LIB",
+    "SAP"
+   ],
+   "score": 0
+  },
+  "vicr-northern-victoria|Australian Labor Party": {
+   "registration": "367",
+   "kind": "order",
+   "order": [
+    "C",
+    "I",
+    "L",
+    "K",
+    "E",
+    "J"
+   ],
+   "parties": [
+    "ALP",
+    "AJP",
+    "LCP",
+    "GRN",
+    "SFF",
+    "LIB"
+   ],
+   "score": 9
+  },
+  "vicr-northern-victoria|Family First": {
+   "registration": "546",
+   "kind": "partial",
+   "order": [
+    "D",
+    "L",
+    "C"
+   ],
+   "parties": [
+    "FFP",
+    "LCP",
+    "ALP"
+   ],
+   "score": 5
+  },
+  "vicr-northern-victoria|Labour DLP": {
+   "registration": "1431",
+   "kind": "order",
+   "order": [
+    "F",
+    "J",
+    "E",
+    "H",
+    "D"
+   ],
+   "parties": [
+    "DLP",
+    "LIB",
+    "SFF",
+    "ONP",
+    "FFP"
+   ],
+   "score": 7
+  },
+  "vicr-northern-victoria|Liberal": {
+   "registration": "1327",
+   "kind": "partial",
+   "order": [
+    "J"
+   ],
+   "parties": [
+    "LIB"
+   ],
+   "score": 5
+  },
+  "vicr-northern-victoria|One Nation Victoria": {
+   "registration": "921",
+   "kind": "partial",
+   "order": [
+    "M",
+    "G",
+    "H"
+   ],
+   "parties": [
+    "VSP",
+    "SAP",
+    "ONP"
+   ],
+   "score": 3
+  },
+  "vicr-northern-victoria|The Nationals": {
+   "registration": "1562",
+   "kind": "partial",
+   "order": [
+    "C",
+    "J",
+    "G"
+   ],
+   "parties": [
+    "ALP",
+    "LIB",
+    "SAP"
+   ],
+   "score": 1
+  },
+  "vicr-south-eastern-metropolitan|Australian Labor Party": {
+   "registration": "66",
+   "kind": "order",
+   "order": [
+    "D",
+    "F",
+    "H",
+    "E",
+    "I",
+    "K"
+   ],
+   "parties": [
+    "ALP",
+    "LCP",
+    "GRN",
+    "VSP",
+    "LDP",
+    "LIB"
+   ],
+   "score": 9
+  },
+  "vicr-south-eastern-metropolitan|Labour DLP": {
+   "registration": "1438",
+   "kind": "order",
+   "order": [
+    "L",
+    "B",
+    "I",
+    "K",
+    "A"
+   ],
+   "parties": [
+    "DLP",
+    "OTH",
+    "LDP",
+    "LIB",
+    "ONP"
+   ],
+   "score": 7
+  },
+  "vicr-south-eastern-metropolitan|Liberal": {
+   "registration": "1327",
+   "kind": "partial",
+   "order": [
+    "J"
+   ],
+   "parties": [
+    "DEM"
+   ],
+   "score": 3
+  },
+  "vicr-south-eastern-metropolitan|Libertarian (formerly Liberal Democrats)": {
+   "registration": "1042",
+   "kind": "order",
+   "order": [
+    "I",
+    "A",
+    "K",
+    "G",
+    "F"
+   ],
+   "parties": [
+    "LDP",
+    "ONP",
+    "LIB",
+    "SAP",
+    "LCP"
+   ],
+   "score": 8
+  },
+  "vicr-south-eastern-metropolitan|One Nation Victoria": {
+   "registration": "907",
+   "kind": "order",
+   "order": [
+    "A",
+    "I",
+    "C",
+    "G",
+    "K"
+   ],
+   "parties": [
+    "ONP",
+    "LDP",
+    "ACP",
+    "SAP",
+    "LIB"
+   ],
+   "score": 8
+  },
+  "vicr-southern-metropolitan|Australian Labor Party": {
+   "registration": "74",
+   "kind": "order",
+   "order": [
+    "A",
+    "C",
+    "K",
+    "B",
+    "G",
+    "F"
+   ],
+   "parties": [
+    "ALP",
+    "LCP",
+    "GRN",
+    "DEM",
+    "VSP",
+    "LIB"
+   ],
+   "score": 9
+  },
+  "vicr-southern-metropolitan|Family First": {
+   "registration": "506",
+   "kind": "order",
+   "order": [
+    "E",
+    "D",
+    "I",
+    "F",
+    "A"
+   ],
+   "parties": [
+    "FFP",
+    "ONP",
+    "DLP",
+    "LIB",
+    "ALP"
+   ],
+   "score": 8
+  },
+  "vicr-southern-metropolitan|Labour DLP": {
+   "registration": "1421",
+   "kind": "order",
+   "order": [
+    "I",
+    "D",
+    "F",
+    "E",
+    "H"
+   ],
+   "parties": [
+    "DLP",
+    "ONP",
+    "LIB",
+    "FFP",
+    "SAP"
+   ],
+   "score": 7
+  },
+  "vicr-southern-metropolitan|Liberal": {
+   "registration": "1327",
+   "kind": "partial",
+   "order": [
+    "I"
+   ],
+   "parties": [
+    "DLP"
+   ],
+   "score": 3
+  },
+  "vicr-southern-metropolitan|One Nation Victoria": {
+   "registration": "874",
+   "kind": "order",
+   "order": [
+    "D",
+    "E",
+    "H",
+    "F",
+    "B"
+   ],
+   "parties": [
+    "ONP",
+    "FFP",
+    "SAP",
+    "LIB",
+    "DEM"
+   ],
+   "score": 8
+  },
+  "vicr-southern-metropolitan|Victorian Socialists": {
+   "registration": "299",
+   "kind": "order",
+   "order": [
+    "G",
+    "K",
+    "C"
+   ],
+   "parties": [
+    "VSP",
+    "GRN",
+    "LCP"
+   ],
+   "score": 6
+  },
+  "vicr-southern-metropolitan|LOWE, Melissa": {
+   "registration": "1153",
+   "kind": "open",
+   "order": [
+    "J"
+   ],
+   "parties": [
+    "OTH"
+   ],
+   "score": 10
+  },
+  "vicr-western-metropolitan|Australian Labor Party": {
+   "registration": "222",
+   "kind": "order",
+   "order": [
+    "E",
+    "D",
+    "B",
+    "I",
+    "H",
+    "C"
+   ],
+   "parties": [
+    "ALP",
+    "VSP",
+    "LCP",
+    "GRN",
+    "FFP",
+    "LIB"
+   ],
+   "score": 9
+  },
+  "vicr-western-metropolitan|Family First": {
+   "registration": "517",
+   "kind": "order",
+   "order": [
+    "H",
+    "K",
+    "A",
+    "C",
+    "E"
+   ],
+   "parties": [
+    "FFP",
+    "ONP",
+    "DLP",
+    "LIB",
+    "ALP"
+   ],
+   "score": 8
+  },
+  "vicr-western-metropolitan|Labour DLP": {
+   "registration": "1422",
+   "kind": "partial",
+   "order": [
+    "L",
+    "K",
+    "H"
+   ],
+   "parties": [
+    "OTH",
+    "ONP",
+    "FFP"
+   ],
+   "score": 3
+  },
+  "vicr-western-metropolitan|One Nation Victoria": {
+   "registration": "849",
+   "kind": "order",
+   "order": [
+    "K",
+    "H",
+    "G",
+    "C",
+    "L"
+   ],
+   "parties": [
+    "ONP",
+    "FFP",
+    "SAP",
+    "LIB",
+    "OTH"
+   ],
+   "score": 8
+  },
+  "vicr-western-metropolitan|The Greens": {
+   "registration": "986",
+   "kind": "partial",
+   "order": [
+    "D",
+    "F",
+    "L"
+   ],
+   "parties": [
+    "VSP",
+    "DEM",
+    "OTH"
+   ],
+   "score": 3
+  },
+  "vicr-western-metropolitan|The West Party": {
+   "registration": "1481",
+   "kind": "partial",
+   "order": [
+    "A",
+    "B",
+    "C",
+    "I"
+   ],
+   "parties": [
+    "DLP",
+    "LCP",
+    "LIB",
+    "GRN"
+   ],
+   "score": 4
+  },
+  "vicr-western-metropolitan|Victorian Socialists": {
+   "registration": "467",
+   "kind": "partial",
+   "order": [
+    "D",
+    "I",
+    "F",
+    "E"
+   ],
+   "parties": [
+    "VSP",
+    "GRN",
+    "DEM",
+    "ALP"
+   ],
+   "score": 4
+  },
+  "vicr-western-victoria|Labour DLP": {
+   "registration": "1424",
+   "kind": "partial",
+   "order": [
+    "F",
+    "I",
+    "K"
+   ],
+   "parties": [
+    "LIB",
+    "LDP",
+    "ONP"
+   ],
+   "score": 3
+  },
+  "vicr-western-victoria|Libertarian (formerly Liberal Democrats)": {
+   "registration": "1394",
+   "kind": "order",
+   "order": [
+    "I",
+    "N",
+    "M",
+    "L",
+    "K",
+    "F"
+   ],
+   "parties": [
+    "LDP",
+    "FFP",
+    "SFF",
+    "DLP",
+    "ONP",
+    "LIB"
+   ],
+   "score": 9
+  },
+  "vicr-western-victoria|Socialist Alliance": {
+   "registration": "43",
+   "kind": "partial",
+   "order": [
+    "J",
+    "G",
+    "H",
+    "D"
+   ],
+   "parties": [
+    "OTH",
+    "VSP",
+    "OTH",
+    "LCP"
+   ],
+   "score": 6
+  },
+  "vicr-western-victoria|The Greens": {
+   "registration": "1190",
+   "kind": "partial",
+   "order": [
+    "A",
+    "I",
+    "J"
+   ],
+   "parties": [
+    "GRN",
+    "LDP",
+    "OTH"
+   ],
+   "score": 5
+  },
+  "vicr-western-victoria|The Nationals": {
+   "registration": "1562",
+   "kind": "open",
+   "order": [
+    "N"
+   ],
+   "parties": [
+    "FFP"
+   ],
+   "score": 0
+  },
+  "vicr-western-victoria|Victorian Socialists": {
+   "registration": "1032",
+   "kind": "partial",
+   "order": [
+    "G",
+    "M",
+    "C"
+   ],
+   "parties": [
+    "VSP",
+    "SFF",
+    "ALP"
+   ],
+   "score": 2
+  }
+ },
+ "unread": [
+  "vicr-eastern-victoria|",
+  "vicr-eastern-victoria|Affordable Housing Now \u2013 Sustainable Australia Party",
+  "vicr-eastern-victoria|Legalise Cannabis Victoria",
+  "vicr-eastern-victoria|Liberal",
+  "vicr-eastern-victoria|One Nation Victoria",
+  "vicr-eastern-victoria|Shooters, Fishers and Farmers Party Victoria",
+  "vicr-eastern-victoria|Victorian Socialists",
+  "vicr-eastern-victoria|COXALL, Kate",
+  "vicr-eastern-victoria|PITT, Ant",
+  "vicr-north-eastern-metropolitan|Affordable Housing Now \u2013 Sustainable Australia Party",
+  "vicr-north-eastern-metropolitan|Australian Democrats",
+  "vicr-north-eastern-metropolitan|Legalise Cannabis Victoria",
+  "vicr-north-eastern-metropolitan|Liberal",
+  "vicr-north-eastern-metropolitan|The Greens",
+  "vicr-north-eastern-metropolitan|",
+  "vicr-north-eastern-metropolitan|Menzies for Climate Inc",
+  "vicr-north-eastern-metropolitan|Prue Cutts",
+  "vicr-north-eastern-metropolitan|Wai Man Raymond Chow",
+  "vicr-northern-metropolitan|",
+  "vicr-northern-metropolitan|Affordable Housing Now \u2013 Sustainable Australia Party",
+  "vicr-northern-metropolitan|Australian Democrats",
+  "vicr-northern-metropolitan|Legalise Cannabis Victoria",
+  "vicr-northern-metropolitan|One Nation Victoria",
+  "vicr-northern-metropolitan|Socialist Alliance",
+  "vicr-northern-metropolitan|The Greens",
+  "vicr-northern-metropolitan|HAWLI, Bassima",
+  "vicr-northern-metropolitan|PEACH, Morgan",
+  "vicr-northern-metropolitan|Climate One (Rob Bates)",
+  "vicr-northern-metropolitan|Muslim Votes matter",
+  "vicr-northern-metropolitan|MVM",
+  "vicr-northern-victoria|Affordable Housing Now \u2013 Sustainable Australia Party",
+  "vicr-northern-victoria|Animal Justice Party",
+  "vicr-northern-victoria|Citizens Party",
+  "vicr-northern-victoria|Legalise Cannabis Victoria",
+  "vicr-northern-victoria|Shooters, Fishers and Farmers Party Victoria",
+  "vicr-northern-victoria|The Greens",
+  "vicr-northern-victoria|Victorian Socialists",
+  "vicr-northern-victoria|Kate White",
+  "vicr-south-eastern-metropolitan|Affordable Housing Now \u2013 Sustainable Australia Party",
+  "vicr-south-eastern-metropolitan|Australian Democrats",
+  "vicr-south-eastern-metropolitan|Christian Alliance Party \u2013 Reform AU",
+  "vicr-south-eastern-metropolitan|Citizens Party",
+  "vicr-south-eastern-metropolitan|Legalise Cannabis Victoria",
+  "vicr-south-eastern-metropolitan|The Greens",
+  "vicr-south-eastern-metropolitan|Victorian Socialists",
+  "vicr-south-eastern-metropolitan|Muslim Votes Matter",
+  "vicr-southern-metropolitan|",
+  "vicr-southern-metropolitan|Affordable Housing Now \u2013 Sustainable Australia Party",
+  "vicr-southern-metropolitan|Legalise Cannabis Victoria",
+  "vicr-southern-metropolitan|The Greens",
+  "vicr-southern-metropolitan|Kooyong Climate Change Alliance",
+  "vicr-western-metropolitan|Affordable Housing Now \u2013 Sustainable Australia Party",
+  "vicr-western-metropolitan|Australian Democrats",
+  "vicr-western-metropolitan|Legalise Cannabis Victoria",
+  "vicr-western-metropolitan|Liberal",
+  "vicr-western-metropolitan|The Republican",
+  "vicr-western-metropolitan|RAIZADA, Rakesh",
+  "vicr-western-metropolitan|Maria Kerr",
+  "vicr-western-metropolitan|Muslim Votes Matter",
+  "vicr-western-metropolitan|Paul Lindemann",
+  "vicr-western-victoria|Affordable Housing Now \u2013 Sustainable Australia Party",
+  "vicr-western-victoria|Australian Democrats",
+  "vicr-western-victoria|Australian Labor Party",
+  "vicr-western-victoria|Family First",
+  "vicr-western-victoria|Legalise Cannabis Victoria",
+  "vicr-western-victoria|Liberal",
+  "vicr-western-victoria|One Nation Victoria",
+  "vicr-western-victoria|Shooters, Fishers and Farmers Party Victoria",
+  "vicr-western-victoria|The Republican",
+  "vicr-western-victoria|MORIARTY, Aleta"
+ ]
+}

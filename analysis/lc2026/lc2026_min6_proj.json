@@ -1,0 +1,386 @@
+{
+ "vicr-eastern-victoria": {
+  "name": "Eastern Victoria",
+  "elected": [
+   "LIB",
+   "ONP",
+   "LIB",
+   "ONP",
+   "ALP"
+  ],
+  "fp": {
+   "LIB": 0.3638,
+   "ONP": 0.2993,
+   "ALP": 0.1166,
+   "GRN": 0.1079,
+   "LCP": 0.0315,
+   "VSP": 0.0206,
+   "AJP": 0.0173,
+   "SFF": 0.0151,
+   "DLP": 0.0106,
+   "SAP": 0.0096,
+   "OTH:J": 0.0075
+  },
+  "last": [
+   [
+    "quota",
+    "ONP",
+    1.023
+   ],
+   [
+    "exclude",
+    "ONP",
+    0.023
+   ],
+   [
+    "exclude",
+    "LCP",
+    0.327
+   ],
+   [
+    "quota",
+    "ALP",
+    1.012
+   ]
+  ],
+  "exhausted": 0.006
+ },
+ "vicr-north-eastern-metropolitan": {
+  "name": "North-Eastern Metropolitan",
+  "elected": [
+   "LIB",
+   "LIB",
+   "ALP",
+   "GRN",
+   "ONP"
+  ],
+  "fp": {
+   "LIB": 0.4105,
+   "ALP": 0.1845,
+   "ONP": 0.1503,
+   "GRN": 0.1449,
+   "VSP": 0.0321,
+   "LCP": 0.0296,
+   "FFP": 0.0166,
+   "SAP": 0.0099,
+   "DLP": 0.0067,
+   "DEM": 0.0064,
+   "LDP": 0.0052,
+   "OTH:J": 0.0032
+  },
+  "last": [
+   [
+    "quota",
+    "GRN",
+    1.161
+   ],
+   [
+    "exclude",
+    "GRN",
+    0.161
+   ],
+   [
+    "exclude",
+    "LCP",
+    0.38
+   ],
+   [
+    "quota",
+    "ONP",
+    1.044
+   ]
+  ],
+  "exhausted": 0.018
+ },
+ "vicr-northern-metropolitan": {
+  "name": "Northern Metropolitan",
+  "elected": [
+   "LIB",
+   "GRN",
+   "ALP",
+   "GRN",
+   "ONP"
+  ],
+  "fp": {
+   "LIB": 0.2453,
+   "GRN": 0.2356,
+   "ALP": 0.1917,
+   "ONP": 0.1396,
+   "VSP": 0.0891,
+   "LCP": 0.0328,
+   "DLP": 0.0162,
+   "OTH:J": 0.0134,
+   "FFP": 0.0101,
+   "SAP": 0.0085,
+   "OTH:G": 0.0079,
+   "DEM": 0.0072,
+   "OTH:B": 0.0022,
+   "OTH:RAZOS, Peter": 0.0002
+  },
+  "last": [
+   [
+    "exclude",
+    "VSP",
+    0.62
+   ],
+   [
+    "quota",
+    "GRN",
+    1.337
+   ],
+   [
+    "exclude",
+    "GRN",
+    0.337
+   ],
+   [
+    "quota",
+    "ONP",
+    1.002
+   ]
+  ],
+  "exhausted": 0.032
+ },
+ "vicr-northern-victoria": {
+  "name": "Northern Victoria",
+  "elected": [
+   "LIB",
+   "ONP",
+   "LIB",
+   "ONP",
+   "ALP"
+  ],
+  "fp": {
+   "LIB": 0.3387,
+   "ONP": 0.3188,
+   "ALP": 0.1227,
+   "GRN": 0.0921,
+   "AJP": 0.0268,
+   "LCP": 0.0217,
+   "SFF": 0.02,
+   "FFP": 0.0173,
+   "VSP": 0.0148,
+   "SAP": 0.0095,
+   "OTH:B": 0.0061,
+   "ACP": 0.0059,
+   "DLP": 0.0049,
+   "OTH:McHUGH, Nick": 0.0005
+  },
+  "last": [
+   [
+    "exclude",
+    "FFP",
+    0.161
+   ],
+   [
+    "exclude",
+    "LCP",
+    0.227
+   ],
+   [
+    "exclude",
+    "AJP",
+    0.328
+   ],
+   [
+    "quota",
+    "ALP",
+    1.068
+   ]
+  ],
+  "exhausted": 0.012
+ },
+ "vicr-south-eastern-metropolitan": {
+  "name": "South-Eastern Metropolitan",
+  "elected": [
+   "LIB",
+   "ALP",
+   "ONP",
+   "LIB",
+   "GRN"
+  ],
+  "fp": {
+   "LIB": 0.3481,
+   "ALP": 0.2189,
+   "ONP": 0.2028,
+   "GRN": 0.1261,
+   "LCP": 0.0319,
+   "VSP": 0.0195,
+   "LDP": 0.0134,
+   "SAP": 0.0106,
+   "DLP": 0.0094,
+   "OTH:B": 0.009,
+   "DEM": 0.005,
+   "ACP": 0.0048,
+   "OTH:ABEYSINGHE, Susantha": 0.0006
+  },
+  "last": [
+   [
+    "exclude",
+    "VSP",
+    0.135
+   ],
+   [
+    "exclude",
+    "LIB",
+    0.14
+   ],
+   [
+    "exclude",
+    "LCP",
+    0.267
+   ],
+   [
+    "quota",
+    "GRN",
+    1.025
+   ]
+  ],
+  "exhausted": 0.003
+ },
+ "vicr-southern-metropolitan": {
+  "name": "Southern Metropolitan",
+  "elected": [
+   "LIB",
+   "LIB",
+   "GRN",
+   "ALP",
+   "LIB"
+  ],
+  "fp": {
+   "LIB": 0.4906,
+   "GRN": 0.1751,
+   "ALP": 0.1649,
+   "ONP": 0.0943,
+   "VSP": 0.0281,
+   "LCP": 0.0164,
+   "OTH:J": 0.0087,
+   "FFP": 0.007,
+   "DEM": 0.0063,
+   "SAP": 0.0061,
+   "DLP": 0.0024
+  },
+  "last": [
+   [
+    "exclude",
+    "OTH:J",
+    0.052
+   ],
+   [
+    "exclude",
+    "FFP",
+    0.063
+   ],
+   [
+    "exclude",
+    "GRN",
+    0.104
+   ],
+   [
+    "quota",
+    "LIB",
+    1.017
+   ]
+  ],
+  "exhausted": 0.001
+ },
+ "vicr-western-metropolitan": {
+  "name": "Western Metropolitan",
+  "elected": [
+   "LIB",
+   "ALP",
+   "ONP",
+   "GRN",
+   "LIB"
+  ],
+  "fp": {
+   "LIB": 0.288,
+   "ALP": 0.212,
+   "ONP": 0.1884,
+   "GRN": 0.1318,
+   "VSP": 0.0561,
+   "LCP": 0.0347,
+   "DLP": 0.0299,
+   "FFP": 0.0224,
+   "OTH:L": 0.0212,
+   "SAP": 0.0076,
+   "DEM": 0.005,
+   "OTH:J": 0.0026,
+   "OTH:RAIZADA, Rakesh": 0.0003
+  },
+  "last": [
+   [
+    "quota",
+    "GRN",
+    1.012
+   ],
+   [
+    "exclude",
+    "GRN",
+    0.012
+   ],
+   [
+    "exclude",
+    "VSP",
+    0.409
+   ],
+   [
+    "quota",
+    "LIB",
+    1.031
+   ]
+  ],
+  "exhausted": 0.011
+ },
+ "vicr-western-victoria": {
+  "name": "Western Victoria",
+  "elected": [
+   "LIB",
+   "ONP",
+   "ALP",
+   "GRN",
+   "LIB"
+  ],
+  "fp": {
+   "LIB": 0.3161,
+   "ONP": 0.2441,
+   "ALP": 0.168,
+   "GRN": 0.1512,
+   "LCP": 0.0343,
+   "FFP": 0.0162,
+   "SAP": 0.0139,
+   "VSP": 0.0138,
+   "SFF": 0.0131,
+   "OTH:H": 0.0083,
+   "DEM": 0.0053,
+   "LDP": 0.0053,
+   "DLP": 0.0049,
+   "OTH:J": 0.0041,
+   "OTH:O": 0.001,
+   "OTH:FISHER, Eve": 0.0005
+  },
+  "last": [
+   [
+    "exclude",
+    "GRN",
+    0.003
+   ],
+   [
+    "exclude",
+    "SAP",
+    0.103
+   ],
+   [
+    "exclude",
+    "FFP",
+    0.158
+   ],
+   [
+    "quota",
+    "LIB",
+    1.013
+   ]
+  ],
+  "exhausted": 0.003
+ }
+}

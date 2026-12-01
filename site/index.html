@@ -816,6 +816,33 @@ table.data th.pcol, table.data td.pcol { text-align: left; }
 .tk-big .tk span { font-size: 12px; color: var(--fg-2); margin-top: 2px; white-space: nowrap; } .tk-big .tk.open b { color: var(--fg-3); }
 @media (max-width: 640px) { .tk-big { gap: 6px 16px; } .tk-big .tk b { font-size: 20px; } }
 @media (max-width: 640px) { #dash-head .stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px 10px; } #dash-head .stats .stat { border: 0 !important; padding: 0 !important; } #dash-head .stats .stat .v { font-size: 22px; } .live-pill { border-radius: 16px; } }
+
+.lcp-strip .box.lean { opacity: .55; }
+.lcp-strip .box.toss { background-image: repeating-linear-gradient(45deg, rgba(255,255,255,.55) 0 3px, transparent 3px 7px) !important; opacity: .8; }
+.lcp-tally { display: flex; flex-wrap: wrap; gap: 6px 14px; margin: 4px 0 8px; font-size: 14px; }
+.lcp-tally b { font-size: 16px; }
+.lcp-tally small { color: var(--fg-3); }
+.lcp-five { display: flex; flex-wrap: wrap; gap: 4px 6px; }
+.lcp-five .chip { white-space: nowrap; }
+.lcp-five .chip.lean { opacity: .7; }
+.lcp-five .chip.toss { opacity: .55; border-style: dashed; }
+.lcp-ch { font-size: 12px; color: var(--fg-3); margin-left: 3px; }
+.lcp-bars { display: grid; grid-template-columns: minmax(120px, 210px) 1fr 52px; gap: 3px 10px; align-items: center; font-size: 14px; }
+.lcp-bars .bar { position: relative; height: 16px; background: var(--surface-2, #EEE9DF); border-radius: 4px; overflow: hidden; }
+.lcp-bars .bar i { position: absolute; left: 0; top: 0; bottom: 0; display: block; }
+.lcp-bars .bar i.now { opacity: .45; }
+.lcp-bars .bar::after { content: ''; position: absolute; inset: 0; background: repeating-linear-gradient(90deg, transparent 0, transparent calc(100% / 3 - 1px), var(--surface) calc(100% / 3 - 1px), var(--surface) calc(100% / 3)); pointer-events: none; }
+.lcp-bars .n { text-align: right; font-variant-numeric: tabular-nums; }
+.lcp-bars .el { font-weight: 700; }
+.lcp-bars .out { opacity: .45; text-decoration: line-through; }
+.lcp-step { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin: 10px 0; }
+.lcp-step button { height: 36px; min-width: 36px; border-radius: 8px; border: 1px solid var(--line); background: var(--surface); font-size: 16px; cursor: pointer; }
+.lcp-step input[type=range] { flex: 1; min-width: 140px; }
+.lcp-step .what { flex-basis: 100%; font-weight: 600; }
+.lcp-ab { display: grid; grid-template-columns: minmax(120px, 210px) 1fr 46px; gap: 3px 10px; align-items: center; font-size: 14px; }
+.lcp-ab .bar { display: flex; height: 14px; border-radius: 4px; overflow: hidden; background: var(--surface-2, #EEE9DF); }
+.lcp-ab .bar i { display: block; height: 100%; }
+@media (max-width: 640px) { .lcp-bars, .lcp-ab { grid-template-columns: minmax(90px, 130px) 1fr 44px; font-size: 13px; } }
 </style>
 
 </head>
@@ -900,6 +927,8 @@ table.data th.pcol, table.data td.pcol { text-align: left; }
     <div class="bench">
       <aside class="controls">
         <div class="field"><label for="sel-election">Election</label><select id="sel-election"></select></div>
+        <div class="field" id="f-house" hidden><label>House</label>
+          <div class="seg" id="seg-house" role="group" aria-label="House"><button type="button" data-v="la" aria-pressed="true">Lower house</button><button type="button" data-v="lc" aria-pressed="false">Upper house</button></div></div>
         <div class="field"><label>Show</label>
           <div class="seg" id="seg-unit"><button data-v="booth" aria-pressed="true">Booths</button><button data-v="contest" aria-pressed="false">Electorates</button><button data-v="lc" aria-pressed="false">Upper house</button></div></div>
         <div class="field"><label>Draw booths as</label>
@@ -927,6 +956,13 @@ table.data th.pcol, table.data td.pcol { text-align: left; }
             </optgroup>
             <optgroup label="Context">
               <option value="senate">Party Senate primary share (federal elections)</option>
+            </optgroup>
+            <optgroup label="Upper house (state elections)" id="og-lc">
+              <option value="lclead">Leader in the upper house</option>
+              <option value="lc">Party upper-house share</option>
+              <option value="lcgap">Party upper house minus lower house, same booths</option>
+            </optgroup>
+            <optgroup label="More context">
               <option value="census">Census indicator (2021)</option>
             </optgroup>
           </select><p class="hint" id="metric-hint" style="margin:4px 0 0"></p></div>
@@ -936,6 +972,7 @@ table.data th.pcol, table.data td.pcol { text-align: left; }
         <div class="field" id="f-census" hidden><label for="sel-census">Indicator</label><select id="sel-census"></select></div>
         <div class="field" id="f-party" hidden><label for="sel-party">Party to show</label>
           <div class="partybtns" id="party-btns" role="group" aria-label="Party to show"></div>
+          <select id="sel-sub" hidden aria-label="Which other party" style="margin-top:6px;width:100%"></select>
           <select id="sel-party" class="vh" aria-hidden="true" tabindex="-1">
             <option value="ALP">Labor</option><option value="COAL">Coalition</option><option value="GRN">Greens</option><option value="ONP">One Nation</option><option value="VSP">Socialists</option><option value="IND">Independents</option><option value="OTH">Others</option>
           </select></div>
@@ -1433,8 +1470,10 @@ function earlyDayShares(cid, p) {
 }
 function metricValueContest(cid) {
   const eid = state.election, p = state.party, ps = vtShares(eid, cid) || contestShares(eid, cid);
-  if (eid === LIVE.election && !LIVE.available && !['census', 'senate'].includes(state.metric)) return { v: null, cat: null, label: 'Before the count', text: 'counting starts at 6 pm on 28 November' };   // 2026 before election night: nothing to show, and nothing projected
+  if (eid === LIVE.election && !LIVE.available && !['census', 'senate', 'lc', 'lcgap', 'lclead'].includes(state.metric)) return { v: null, cat: null, label: 'Before the count', text: 'counting starts at 6 pm on 28 November' };   // 2026 before election night: nothing to show, and nothing projected
   if (state.metric === 'senate') { const ss = senateDivShares(eid, cid); return ss && ss.formal ? { v: ss[p] ? ss[p].share : 0, label: `${PARTY_NAME[p]} Senate primary`, text: pct(ss[p] ? ss[p].share : 0) } : { v: null, label: 'Senate', text: 'federal elections only' }; }
+  if (state.metric === 'lc' || state.metric === 'lcgap' || state.metric === 'lclead') return lcMetric(eid, D.booths.filter(b => b.election_id === eid && b.contest_id === cid && b.booth_type === 'ordinary').map(b => b.booth_id), 'electorate');
+  if (state.metric === 'share' && subOn()) { const v = subShareContest(eid, cid, state.sub); return { v: v == null ? null : v, label: `${subName(state.sub)} primary`, text: v == null ? '–' : pct(v) }; }
   if (state.metric === 'census') { const set = demogSet(eid), xid = demogId(state.census, set), xi = set && xid && set.ind.get(xid), d = demogFor(eid, cid); return xi && d && d[xid] != null ? { v: d[xid], label: xi.label, text: fmtInd(xi.kind, d[xid]) } : { v: null, label: 'Census', text: set ? 'no figure for this seat' : 'no census file for these boundaries' }; }
   if (state.metric === 'called') { if (eid !== LIVE.election) return { v: null, cat: null, label: 'Called', text: '2026 only' }; if (!PREF || !DEMOG_BOOTH || HTV[LIVE.election] === undefined || HTV[HTV_BASE] === undefined) { if (!projLoadKicked) { projLoadKicked = true; Promise.all([ensurePref(), ensureHtv(LIVE.election), ensureHtv(HTV_BASE), ensureDemogBooth()]).then(() => renderMap()); } } const r = seatStatus(eid, cid); const sure = r.status === 'called' || r.status === 'declared'; const gain = sure && r.changed; return { cat: sure ? r.wparty : null, strength: 1, label: sure ? (r.status === 'declared' ? 'Declared' : 'Called') : 'Not called', text: sure ? `${candName(r.winner.cand)} (${PARTY_NAME[r.winner.party] || r.winner.party})${gain ? `, ${PARTY_NAME[r.wparty]} gain from ${PARTY_NAME[r.held]}` : r.held ? ', held' : ''} · ${r.status === 'declared' ? 'declared by the VEC' : r.basis === 'projection' ? `projected ${pct(r.share)}, ${Math.round(100 * (r.countedShare || 0))}% in` : `VEC pair ${pct(r.share)} (model still loading)`}` : (r.status === 'nocount' ? 'no count yet' : `${STATUS_LABEL[r.status]}${r.winner ? ': ' + candName(r.winner.cand) + ' ' + pct(r.share) : ''}${r.disagree ? ' · ' + r.disagree.join('; ') : ''}`), called: sure, gain, from: gain ? r.held : null }; }
   if (state.metric === 'projwin' || state.metric === 'proj') { if (eid !== LIVE.election) return { v: null, cat: null, label: 'Projected', text: '2026 only' }; if (!PREF || !DEMOG_BOOTH || HTV[LIVE.election] === undefined || HTV[HTV_BASE] === undefined) { if (!projLoadKicked) { projLoadKicked = true; Promise.all([ensurePref(), ensureHtv(LIVE.election), ensureHtv(HTV_BASE), ensureDemogBooth()]).then(() => renderMap()); } return { v: null, cat: null, label: 'Projected', text: 'loading the model' }; } return projMetricContest(cid, p); }
@@ -1463,10 +1502,12 @@ function metricValueContest(cid) {
 function metricValue(bid) {
   const eid = state.election, p = state.party, ps = partyShares(eid, bid);
   if (state.metric === 'earlyday') return { v: null, label: 'Early v on the day', text: 'shown by electorate: choose Electorates above' };
-  if (eid === LIVE.election && !LIVE.available && !['census', 'senate'].includes(state.metric)) return { v: null, cat: null, label: 'Before the count', text: 'counting starts at 6 pm on 28 November' };   // 2026 before election night: nothing to show, and nothing projected
+  if (eid === LIVE.election && !LIVE.available && !['census', 'senate', 'lc', 'lcgap', 'lclead'].includes(state.metric)) return { v: null, cat: null, label: 'Before the count', text: 'counting starts at 6 pm on 28 November' };   // 2026 before election night: nothing to show, and nothing projected
   if (eid === LIVE.election && ['share', 'primary', 'swing', 'gap'].includes(state.metric)) { const bb = idx.boothsByKey.get(eid + '|' + bid); if (bb && !bb.reported) return { v: null, cat: null, label: 'Not counted yet', text: 'no figures from this booth yet' }; }   // an uncounted 2026 booth is not a 0% booth
   if (state.metric === 'senate') { const ss = senateShares(eid, bid); return ss && ss.formal ? { v: ss[p] ? ss[p].share : 0, label: `${PARTY_NAME[p]} Senate primary`, text: pct(ss[p] ? ss[p].share : 0) } : { v: null, label: 'Senate', text: eid.startsWith('fed') ? 'no Senate count at this booth' : 'federal elections only' }; }
+  if (state.metric === 'lc' || state.metric === 'lcgap' || state.metric === 'lclead') return lcMetric(eid, [bid], 'booth');
   if (state.metric === 'census') { const b = idx.boothsByKey.get(eid + '|' + bid) || {}; const B = DEMOG_BOOTH; const xi = B && B.ind.get(state.census); const d = demogBooth(b.venue_id); const v = d && xi ? d[state.census] : null; return { v: v == null ? null : v, label: xi ? xi.label : 'Census', text: !B ? 'loading' : !xi ? 'not available by booth' : v == null ? (b.booth_type !== 'ordinary' ? 'not an election-day booth' : 'no catchment for this venue') : fmtInd(xi.kind, v) }; }
+  if (state.metric === 'share' && subOn()) { const v = subShareBooth(eid, bid, state.sub); return { v: v == null ? null : v, label: `${subName(state.sub)} primary`, text: v == null ? '–' : pct(v) }; }
   if (state.metric === 'share') return { v: ps[p] ? ps[p].share : 0, label: `${PARTY_NAME[p]} primary`, text: pct(ps[p] ? ps[p].share : 0) };
   if (state.metric === 'primary') { let best = null; for (const q of PARTIES) if (ps[q] && (!best || ps[q].share > ps[best].share)) best = q; return { cat: best, strength: best ? ps[best].share : 0, label: 'Leads on primaries', text: best ? `${PARTY_NAME[best]} ${pct(ps[best].share)}` : '–' }; }
   if (state.metric === 'called') return { v: null, cat: null, label: 'Called', text: 'electorates only: switch to Electorates' };
@@ -1543,6 +1584,7 @@ async function evcFeatures() {
   return { type: 'FeatureCollection', features: feats };
 }
 async function renderMap() {
+  try { syncHouse(); } catch (e) { }
   if (el('evc-checks')) el('evc-checks').hidden = true;   // replaced by the Vote type buttons
   syncVtype();
   if (!mapReady) return;
@@ -1553,6 +1595,9 @@ async function renderMap() {
   if (state.unit === 'lc') return renderLcMap();
   clearLcMarkers();
   if (state.metric === 'senate') await ensureSenate();
+  if (state.metric === 'lc' || state.metric === 'lcgap' || state.metric === 'lclead') await ensureLcBooths(state.election);
+  if (state.party === 'OTH' && ['lc', 'lcgap'].includes(state.metric)) await Promise.all([ensureLcx(), ensureLc()]);
+  syncSub();
   if (state.metric === 'census') { await ensureDemog(); if (state.unit === 'booth') await ensureDemogBooth(); if (!state.census) state.census = 'income_and_expense_income'; fillCensusSelect(); }
   const eid = state.election, byContest = state.unit === 'contest';
   const booths = D.booths.filter(b => b.election_id === eid && b.booth_type === 'ordinary' && b.lat != null);
@@ -1566,6 +1611,17 @@ async function renderMap() {
     colorOf = (x) => x.m.called ? mix(css('--map-bg'), partyColor(x.m.cat), 0.9) : null;
     legend = h('div'); legend.append(h('h4', {}, 'Called seats'), h('div', { class: 'swatches' }, ...PARTIES.map(p => h('div', { class: 'swatch' }, h('i', { style: `background:${partyColor(p)}` }), PARTY_NAME[p]))),
       h('div', { class: 'hint', style: 'margin-top:6px' }, 'Coloured once the Atlas projection calls the seat or the VEC declares it; transparent until then. Striped where the seat has changed hands: the fill is the winner, the stripes are the party that held it going in. Hover a transparent seat for where it stands.'));
+  } else if (state.metric === 'lclead') {
+    const lo = 0.2, hi = 0.5;
+    colorOf = (x) => { if (!x.m.cat) return null; const t = Math.max(0, Math.min(1, ((x.m.strength || 0) - lo) / (hi - lo))); return mix(css('--map-bg'), partyColor(x.m.cat), 0.45 + 0.55 * t); };
+    legend = h('div'); legend.append(h('h4', {}, 'Leads the upper house'), h('div', { class: 'swatches' }, ...PARTIES.filter(q => q !== 'IND').map(q => h('div', { class: 'swatch' }, h('i', { style: `background:${partyColor(q)}` }), PARTY_NAME[q]))),
+      h('div', { class: 'hint', style: 'margin-top:6px' }, `The group with the most upper-house first preferences at each ${unitWord}, above and below the line together; deeper where it polled more (${pct(lo, 0)} to ${pct(hi, 0)}+). ${eid === LIVE.election ? 'Election-day votes counted so far; blank where the upper house isn\'t counted yet.' : 'Election-day votes.'}`));
+  } else if (state.metric === 'lcgap') {
+    const vs = vals.map(x => x.m.v).filter(v => v != null); const lim = Math.max(0.03, quantile(vs.map(Math.abs), 0.95) || 0.05);
+    colorOf = (x) => x.m.v == null ? null : divColor(state.party, x.m.v, lim);
+    const n = vs.length, up = vs.filter(v => v > 0).length;
+    legend = legendRamp(`${subOn() ? subName(state.sub) : PARTY_NAME[state.party]}: upper house minus lower house`, [NEG(), css('--surface-2'), partyColor(state.party)], [pts(-lim, 0) + ' pts', '0', pts(lim, 0) + ' pts'],
+      `${n ? `Higher in the upper house at ${up} of ${n} ${unitWord}s. ` : ''}The party's upper-house first preferences minus its lower-house first preferences, from the same voters at the same election-day booths${byContest ? ', added up across the electorate' : ''}. Upper house: all its groups, above and below the line. ${eid === LIVE.election ? 'Counted so far; blank where the upper house isn\'t counted yet.' : ''}`, null);
   } else if (state.metric === 'primary' || state.metric === 'tcpwin' || state.metric === 'projwin') {
     const lo = state.metric === 'primary' ? 0.25 : 0.5, hi = state.metric === 'primary' ? 0.55 : 0.75;   // share range mapped to colour depth
     colorOf = (x) => { if (!x.m.cat) return null; const t = Math.max(0, Math.min(1, ((x.m.strength || 0) - lo) / (hi - lo))); return mix(css('--map-bg'), partyColor(x.m.cat), (x.m.projected ? 0.3 : 0.45) + 0.55 * t); };
@@ -1590,10 +1646,10 @@ async function renderMap() {
     const n = vs.length, up = vs.filter(v => v > 0).length;
     legend = legendRamp(`${PARTY_NAME[state.party]} first preferences: early votes minus election-day booths`, [NEG(), css('--surface-2'), partyColor(state.party)], [pts(-lim, 0) + ' pts', '0', pts(lim, 0) + ' pts'],
       `${n ? `Higher among early votes in ${up} of ${n} electorates with early votes counted. ` : ''}Each electorate's early voting centres against its election-day booths, first preferences counted so far, in points. Coloured towards the party where its share was higher among early votes; blank until early votes are counted. Postal and absent votes are not included.`, byContest);
-  } else if (state.metric === 'share' || state.metric === 'tcp' || state.metric === 'senate') {
+  } else if (state.metric === 'share' || state.metric === 'tcp' || state.metric === 'senate' || state.metric === 'lc') {
     const vs = vals.map(x => x.m.v).filter(v => v != null); const max = quantile(vs, 0.98) || 0.5;
     colorOf = (x) => x.m.v == null ? null : seqColor(state.party, x.m.v, max);
-    legend = legendRamp(`${PARTY_NAME[state.party]} ${state.metric === 'tcp' ? 'two-candidate preferred' : state.metric === 'senate' ? 'Senate primary vote (above + below the line)' : 'primary vote'}`, [mix(css('--map-bg'), partyColor(state.party), 0.12), partyColor(state.party)], ['0%', pct(max, 0) + '+'], state.metric === 'tcp' ? `Hollow: not in the final two in that ${unitWord}` : state.metric === 'senate' ? (eid.startsWith('fed') ? 'Senate ballots counted at the booth; the House result for the same voters is under "Primary vote share".' : 'Senate results exist for federal elections only.') : '', byContest);
+    legend = legendRamp(`${subOn() && (state.metric === 'share' || state.metric === 'lc') ? subName(state.sub) : PARTY_NAME[state.party]} ${state.metric === 'tcp' ? 'two-candidate preferred' : state.metric === 'senate' ? 'Senate primary vote (above + below the line)' : state.metric === 'lc' ? 'upper-house primary vote (above + below the line)' : 'primary vote'}`, [mix(css('--map-bg'), partyColor(state.party), 0.12), partyColor(state.party)], ['0%', pct(max, 0) + '+'], state.metric === 'tcp' ? `Hollow: not in the final two in that ${unitWord}` : state.metric === 'senate' ? (eid.startsWith('fed') ? 'Senate ballots counted at the booth; the House result for the same voters is under "Primary vote share".' : 'Senate results exist for federal elections only.') : '', byContest);
   } else {
     const vs = vals.map(x => x.m.v).filter(v => v != null); const lim = Math.max(0.05, quantile(vs.map(Math.abs), 0.95) || 0.1);
     colorOf = (x) => x.m.v == null ? null : divColor(state.party, x.m.v, lim);
@@ -2145,6 +2201,146 @@ function countdownBlock() {
   return box;
 }
 const DASH = { house: 'la' };
+// ---- the upper-house projection (site/data/live/lc_proj.json, from analysis/lc2026/lcproj.py)
+const LCPROJ = { j: null, at: null, loading: null };
+async function pollLcProj() {
+  try { const r = await fetch(`${DATA}live/lc_proj.json?t=${Date.now()}`, { cache: 'no-store' }); if (!r.ok) return false;
+    const j = await r.json(); if (!j || !j.regions) return false; const ch = j.generated !== LCPROJ.at; LCPROJ.j = j; LCPROJ.at = j.generated; return ch; } catch (e) { return false; }
+}
+function ensureLcProj() { if (LCPROJ.j) return Promise.resolve(LCPROJ.j); if (!LCPROJ.loading) LCPROJ.loading = pollLcProj().then(() => LCPROJ.j); return LCPROJ.loading; }
+const lcpTitle = (w) => String(w || '').toLowerCase().replace(/(^|[\s\-'’])(\p{L})/gu, (m, a, b) => a + b.toUpperCase()).replace(/\bMc(\p{L})/gu, (m, b) => 'Mc' + b.toUpperCase());
+// a projection key (party code, or OTH:<letter>) -> the region's group in tonight's count
+function lcpGroup(rid, k) {
+  const r = LIVE.lc && LIVE.lc.regions && LIVE.lc.regions[rid]; if (!r) return null;
+  const g = r.groups.find(g => (g.party !== 'OTH' ? g.party : 'OTH:' + (g.letter || g.name)) === k); return g ? { ...g, fam: lcParty(g.name) } : null;
+}
+function lcpName(rid, k) { const g = lcpGroup(rid, k); return g ? niceParty(g.name).replace(/ Victoria$/, '').replace(/^Affordable Housing Now – /, '') : k.replace(/^OTH:/, 'Group '); }
+function lcpShort(rid, k) { const g = lcpGroup(rid, k); if (!g) return k; return { ALP: 'Labor', COAL: 'Coalition', GRN: 'Greens', ONP: 'One Nation', VSP: 'Socialists' }[g.fam] || lcpName(rid, k); }
+function lcpColor(rid, k) { const g = lcpGroup(rid, k); return partyColor(g ? g.fam : 'OTH'); }
+function lcpCand(rid, k, i) {   // the i-th candidate (0 = first) in that group's column
+  const g = lcpGroup(rid, k); const noms = (LCX.noms && LCX.noms.regions[rid]) || []; const n = g && g.letter && noms.find(y => y.letter === g.letter);
+  const c = n && n.candidates[i]; return c ? `${c.given} ${lcpTitle(c.surname)}` : null;
+}
+// the projected five, in the order elected, each with the chance its party wins at least that many seats
+function lcpFive(rid) {
+  const R = LCPROJ.j && LCPROJ.j.regions[rid]; if (!R || !R.base) return [];
+  const seen = {}; return R.base.elected.map(k => { const n = seen[k] = (seen[k] || 0) + 1; const ch = (R.chance[k] || [])[n - 1]; return { k, n, ch: ch == null ? 1 : ch, who: lcpCand(rid, k, n - 1) }; });
+}
+const lcpTier = (ch) => ch >= 0.9 ? 'likely' : ch >= 0.6 ? 'lean' : 'toss';
+// the region's undecided seats: groups whose next seat is between 5% and 95%
+function lcpContest(rid) {
+  const R = LCPROJ.j && LCPROJ.j.regions[rid]; if (!R) return [];
+  const out = []; for (const [k, v] of Object.entries(R.chance)) v.forEach((c, i) => { if (c > 0.04 && c < 0.96) out.push({ k, n: i + 1, ch: c }); });
+  return out.sort((a, b) => b.ch - a.ch);
+}
+function lcpWhen() { const j = LCPROJ.j; return j ? `Projection run ${fmtTime(j.generated)} on the count to ${fmtTime(j.lc_fetched)}` : ''; }
+function lcProjPanel() {
+  const j = LCPROJ.j; if (!j || !j.regions) return null;
+  const regions = Object.entries(LCX.regions).sort((a, b) => a[1].name.localeCompare(b[1].name)).filter(([rid]) => j.regions[rid] && j.regions[rid].base);
+  if (!regions.length) return null;
+  const FAMO = ['ALP', 'GRN', 'VSP', 'OTH', 'ONP', 'COAL'];
+  const items = [], tally = {}, lo = {}, hi = {};
+  for (const [rid, reg] of regions) {
+    for (const s of lcpFive(rid)) { const g = lcpGroup(rid, s.k), fam = g ? g.fam : 'OTH'; items.push({ ...s, rid, region: reg.name, fam, g }); tally[fam] = (tally[fam] || 0) + 1; }
+    const R = j.regions[rid]; for (const [k, v] of Object.entries(R.chance)) { const g = lcpGroup(rid, k), fam = g ? g.fam : 'OTH'; lo[fam] = (lo[fam] || 0) + v.filter(c => c >= 0.9).length; hi[fam] = (hi[fam] || 0) + v.filter(c => c >= 0.1).length; }
+  }
+  items.sort((a, b) => FAMO.indexOf(a.fam) - FAMO.indexOf(b.fam) || (FAMO.indexOf(a.fam) < 3 ? b.ch - a.ch : a.ch - b.ch));
+  const tip = h('div', { class: 'tip lcstrip-tip', hidden: true });
+  const strip = h('div', { class: 'strip lcp-strip', role: 'img', 'aria-label': `Projected Council: ${FAMO.filter(f => tally[f]).map(f => `${PARTY_NAME[f] || 'Others'} ${tally[f]}`).join(', ')}` });
+  const show = (it, ev) => { tip.innerHTML = '';
+    tip.append(h('div', {}, h('strong', {}, it.who || lcpName(it.rid, it.k))), h('div', { class: 'k' }, `${lcpName(it.rid, it.k)}, ${it.region} · seat ${it.n} for the group`), h('div', { class: 'k' }, `Chance: ${Math.round(100 * it.ch)}%${it.ch < 0.9 ? ' · in the running too: ' + lcpContest(it.rid).filter(c => c.k !== it.k).slice(0, 3).map(c => `${lcpShort(it.rid, c.k)} ${Math.round(100 * c.ch)}%`).join(', ') : ''}`));
+    tip.hidden = false; const pr = strip.parentElement.getBoundingClientRect(), r = ev.currentTarget.getBoundingClientRect();
+    tip.style.left = Math.max(0, Math.min(pr.width - 300, r.left - pr.left - 120)) + 'px'; tip.style.top = (r.bottom - pr.top + 6) + 'px'; };
+  for (const it of items) { const b = h('div', { class: 'box ' + lcpTier(it.ch), tabindex: '0', style: `background:${partyColor(it.fam)}`, 'aria-label': `${it.who || lcpName(it.rid, it.k)}, ${it.region}, ${Math.round(100 * it.ch)}%`, onclick: () => openRegion(it.rid) });
+    b.addEventListener('mouseenter', (ev) => show(it, ev)); b.addEventListener('focus', (ev) => show(it, ev)); b.addEventListener('mouseleave', () => { tip.hidden = true; }); b.addEventListener('blur', () => { tip.hidden = true; }); strip.append(b); }
+  if (items.length === 40) strip.append(h('div', { class: 'maj', style: `left:calc(${100 * 21 / 40}% - 1px)` }, h('span', { style: 'left:-24px' }, 'majority 21')));
+  const fams = FAMO.filter(f => tally[f] || hi[f]).sort((a, b) => (tally[b] || 0) - (tally[a] || 0));
+  const counts = h('div', { class: 'lcp-tally' }, ...fams.map(f => h('span', { class: 'chip' }, h('i', { style: `background:${partyColor(f)}` }), `${PARTY_NAME[f] === 'Other' ? 'Others' : PARTY_NAME[f]} `, h('b', {}, String(tally[f] || 0)), lo[f] !== hi[f] ? h('small', {}, ` (${lo[f] || 0}–${hi[f] || 0})`) : '')));
+  const t = h('table', { class: 'data' }, h('thead', {}, h('tr', {}, h('th', {}, 'Region'), h('th', {}, 'Projected five, in order elected'), h('th', {}, 'The last seat'))));
+  const tb = h('tbody'); t.append(tb);
+  for (const [rid, reg] of regions) {
+    const five = lcpFive(rid), con = lcpContest(rid);
+    tb.append(h('tr', { class: 'clickable', onclick: () => openRegion(rid) }, h('td', {}, h('a', { href: '#region/' + rid.replace(/^vicr-/, ''), onclick: (ev) => { ev.preventDefault(); openRegion(rid); } }, reg.name)),
+      h('td', {}, h('div', { class: 'lcp-five' }, ...five.map(s => h('span', { class: 'chip ' + lcpTier(s.ch), title: `${s.who || ''} (${lcpName(rid, s.k)}): ${Math.round(100 * s.ch)}%` }, h('i', { style: `background:${lcpColor(rid, s.k)}` }), lcpShort(rid, s.k))))),
+      h('td', {}, (() => { const last = five.slice().sort((a, b) => a.ch - b.ch)[0]; const list = con.slice(); if (last && !list.some(c => c.k === last.k && c.n === last.n) && list.length) list.unshift({ k: last.k, n: last.n, ch: last.ch });
+        return list.length ? list.sort((a, b) => b.ch - a.ch).slice(0, 3).map(c => `${lcpShort(rid, c.k)}${c.n > 1 ? ` (${['', '', '2nd', '3rd', '4th'][c.n]} seat)` : ''} ${Math.round(100 * c.ch)}%`).join(' v ') : h('span', { class: 'hint' }, 'all five likely'); })())));
+  }
+  return h('div', { class: 'panel' }, h('h3', {}, 'Our projection: the Council'),
+    h('div', { class: 'hint' }, `Who we expect to fill the 40 seats once the preferences are counted, region by region. ${lcpWhen()}.`), counts,
+    h('div', { class: 'strip-panel lcstrip', style: 'margin:6px 0 10px' }, strip, tip), h('p', { class: 'hint', style: 'margin:2px 0 10px' }, 'Solid: likely (90%+). Pale: leaning (60–90%). Hatched: a toss-up. Ranges: seats likely to seats with at least a 10% chance. Hover a seat for who; click for the region.'),
+    h('div', { class: 'tablewrap' }, t),
+    h('p', { class: 'hint', style: 'margin-top:8px' }, 'How: the count so far, plus the votes still to come (early, postal and absent votes, read from how they differ in the lower house in the same region), then a full count of five seats with real Senate ballots from the same region standing in for each party\'s voters, translated onto this ballot. Voters who copy their party\'s card follow its 2026 upper-house card; a few number straight across from column A. Chances come from re-running the count with the uncertain parts varied. An estimate, not a result: the VEC counts upper-house preferences over the next two weeks.'));
+}
+// region page: the projection section
+function lcProjNodes(rid) {
+  const j = LCPROJ.j, R = j && j.regions[rid]; if (!R || !R.base) return [];
+  const B = R.base, five = lcpFive(rid), out = [];
+  out.push(h('div', { class: 'hint' }, `${lcpWhen()}. Chances from ${R.runs} runs of the count.`));
+  out.push(h('h3', {}, 'The projected five'), h('div', { class: 'tablewrap' }, h('table', { class: 'data' }, h('tbody', {}, ...five.map((s, i) => h('tr', {}, h('td', { class: 'num', style: 'width:24px' }, i + 1),
+    h('td', {}, h('span', { class: 'chip ' + lcpTier(s.ch) }, h('i', { style: `background:${lcpColor(rid, s.k)}` }), s.who || lcpName(rid, s.k))), h('td', { class: 'hint' }, lcpName(rid, s.k)), h('td', { class: 'num' }, `${Math.round(100 * s.ch)}%`)))))));
+  // chances by party
+  const ch = Object.entries(R.chance).sort((a, b) => b[1].reduce((x, y) => x + y, 0) - a[1].reduce((x, y) => x + y, 0));
+  out.push(h('h3', {}, 'Seat chances by group'), h('div', { class: 'tablewrap' }, h('table', { class: 'data' }, h('thead', {}, h('tr', {}, h('th', {}, 'Group'), h('th', { class: 'num' }, '1 seat+'), h('th', { class: 'num' }, '2+'), h('th', { class: 'num' }, '3+'))),
+    h('tbody', {}, ...ch.map(([k, v]) => h('tr', {}, h('td', {}, h('span', { class: 'chip' }, h('i', { style: `background:${lcpColor(rid, k)}` }), lcpName(rid, k))), ...[0, 1, 2].map(i => h('td', { class: 'num' }, v[i] != null ? `${Math.round(100 * v[i])}%` : ''))))))),
+    h('p', { class: 'hint' }, 'The share of our runs of the count in which the group wins at least that many seats.'));
+  // first preferences: counted so far v projected final
+  const L = lcLive(rid);
+  if (L) { const rows = Object.entries(B.fp).filter(([k, v]) => v >= 0.004);
+    const nowSh = (k) => { const g = lcpGroup(rid, k); return g && L.r.formal ? (g.votes || 0) / L.r.formal : 0; };
+    out.push(h('h3', {}, 'First preferences: counted so far and projected'), h('div', { class: 'lcp-bars' }, ...rows.flatMap(([k, v]) => [h('span', {}, lcpName(rid, k)),
+      h('div', { class: 'bar', title: `${pct(nowSh(k))} counted so far; ${pct(v)} projected (${(6 * v).toFixed(2)} quotas)` }, h('i', { class: 'now', style: `width:${Math.min(100, 100 * nowSh(k) / 0.5)}%;background:${lcpColor(rid, k)}` }), h('i', { style: `width:${Math.min(100, 100 * v / 0.5)}%;height:6px;top:auto;bottom:0;background:${lcpColor(rid, k)}` })),
+      h('span', { class: 'n' }, pct(v))])),
+      h('p', { class: 'hint' }, 'Pale bar: the share counted so far. Thin bar and figure: our projected final share, once the votes still to come are in. Each third of the bar is one quota (16.7%).'));
+    const inf = B.info || {}; const T = { day: 'Election day', early: 'Early votes', postal: 'Postal votes', absent: 'Absent and provisional' };
+    const trs = Object.keys(T).filter(t => inf[t]).map(t => h('tr', {}, h('td', {}, T[t]), h('td', { class: 'num' }, fmt(inf[t].counted)), h('td', { class: 'num' }, fmt(inf[t].to_come)), h('td', { class: 'hint' }, inf[t].how === 'upper-house count' ? 'upper-house count' : 'election day + lower-house gap')));
+    if (trs.length) out.push(h('h3', {}, 'Votes still to come'), h('div', { class: 'tablewrap' }, h('table', { class: 'data' }, h('thead', {}, h('tr', {}, h('th', {}, ''), h('th', { class: 'num' }, 'Counted'), h('th', { class: 'num' }, 'Still to come'), h('th', {}, 'Read as'))), h('tbody', {}, ...trs))),
+      h('p', { class: 'hint' }, `About ${fmt(inf.final)} formal votes expected in all. Still to come: expected from the lower-house count and the VEC's early and postal figures, less what the upper house has counted.`)); }
+  // the count stepper
+  if (B.snaps && B.snaps.length > 1) {
+    const steps = B.steps, snaps = B.snaps; let i = 0;
+    const keys = Object.keys(snaps[0].q).sort((a, b) => snaps[0].q[b] - snaps[0].q[a]);
+    const nameOf = (k) => lcpName(rid, k);
+    const what = h('div', { class: 'what' }), bars = h('div', { class: 'lcp-bars' }), rng = h('input', { type: 'range', min: '0', max: String(snaps.length - 1), value: '0', 'aria-label': 'Count step' });
+    const elec = (n) => { const e = {}; for (const k of snaps[n].el) e[k] = (e[k] || 0) + 1; return e; };
+    const draw = () => { rng.value = String(i); const S = snaps[i], E = elec(i);
+      what.textContent = i === 0 ? 'Projected first preferences, in quotas (a quota is a sixth of the formal vote, plus one).' : (() => { const [a, k, q] = steps[i - 1]; const nm = nameOf(k); const was = snaps[i - 1].el.filter(x => x === k).length;
+        return `Step ${i}: ` + (a === 'quota' ? `${nm} reaches a quota (${q.toFixed(2)}): seat ${was + 1} for the group; the surplus stays with its next candidate` : a === 'fill' ? `${nm} takes the last seat with ${q.toFixed(2)} quotas` : was ? `${nm}'s next candidate is excluded on ${q.toFixed(2)} quotas; those votes move on` : `${nm} excluded on ${q.toFixed(2)} quotas; its votes move on`); })();
+      bars.innerHTML = '';
+      for (const k of keys) { const q = S.q[k], e = E[k] || 0, out2 = q == null && !e;
+        bars.append(h('span', { class: e ? 'el' : out2 ? 'out' : '' }, nameOf(k) + (e ? ` ✓${e > 1 ? '×' + e : ''}` : '')),
+          h('div', { class: 'bar' }, h('i', { style: `width:${Math.min(100, 100 * ((q || 0)) / 3)}%;background:${lcpColor(rid, k)}` })),
+          h('span', { class: 'n' }, q != null ? q.toFixed(2) : e ? 'elected' : '')); }
+      bars.append(h('span', { class: 'hint' }, 'Exhausted'), h('div', { class: 'bar' }, h('i', { style: `width:${Math.min(100, 100 * S.ex / 3)}%;background:var(--fg-3)` })), h('span', { class: 'n' }, S.ex.toFixed(2))); };
+    rng.addEventListener('input', () => { i = +rng.value; draw(); });
+    const btn = (lab, f, aria) => h('button', { type: 'button', 'aria-label': aria, onclick: () => { i = Math.max(0, Math.min(snaps.length - 1, f(i))); draw(); } }, lab);
+    out.push(h('h3', {}, 'The projected count, step by step'), h('div', { class: 'lcp-step' }, btn('⏮', () => 0, 'First step'), btn('‹', x => x - 1, 'Previous step'), rng, btn('›', x => x + 1, 'Next step'), btn('⏭', () => snaps.length - 1, 'Last step'), what), bars,
+      h('p', { class: 'hint' }, 'Votes in quotas at each step of our projected count (the middle scenario). Each third of a bar is one quota. A group that fills a seat keeps any surplus for its next candidate; votes that run out of numbered preferences exhaust.'));
+    draw();
+  }
+  // upper v lower, and above v below the line
+  if (L) {
+    const ulBox = h('div'); out.push(ulBox); let tries = 0;
+    const fillUL = () => { if (!ulBox.isConnected && tries > 0) return; tries++;
+      if (!(LIVE.latest && LIVE.latest.contests)) { if (tries < 40) setTimeout(fillUL, 1500); return; }
+      const la = {}; let laT = 0; const reg = LCX.regions[rid];
+      for (const cid of reg.districts) { const c = LIVE.latest.contests[cid]; if (!c) continue; const party = {}; for (const x of c.candidates || []) party[x.candidate_id] = x.party;
+        for (const b of Object.values(c.booths || {})) if (b.reported && b.fp) for (const [k, v] of Object.entries(b.fp)) { const p = party[k], f = p === 'LIB' || p === 'NAT' ? 'COAL' : ['ALP', 'GRN', 'ONP', 'VSP'].includes(p) ? p : 'OTH'; la[f] = (la[f] || 0) + v; laT += v; } }
+      if (!laT) return; const fams = ['COAL', 'ALP', 'GRN', 'ONP', 'VSP', 'OTH']; ulBox.innerHTML = '';
+      ulBox.append(h('h3', {}, 'Upper v lower house'), h('div', { class: 'tablewrap' }, h('table', { class: 'data' }, h('thead', {}, h('tr', {}, h('th', {}, ''), ...fams.map(f => h('th', { class: 'num' }, PARTY_NAME[f] === 'Other' ? 'Others' : PARTY_NAME[f])))),
+        h('tbody', {}, h('tr', {}, h('td', {}, 'Upper house'), ...fams.map(f => h('td', { class: 'num' }, pct(L.sh[f] || 0)))), h('tr', {}, h('td', {}, 'Lower house'), ...fams.map(f => h('td', { class: 'num' }, pct((la[f] || 0) / laT)))),
+          h('tr', {}, h('td', {}, 'Difference'), ...fams.map(f => { const d = (L.sh[f] || 0) - (la[f] || 0) / laT; return h('td', { class: 'num' }, `${d >= 0 ? '+' : '−'}${Math.abs(100 * d).toFixed(1)}`); }))))),
+        h('p', { class: 'hint' }, 'First preferences counted so far in each house, across the region\'s electorates. The two houses aren\'t counted to the same point yet (the lower house is further through its early votes), so part of the gap is timing. Booth by booth: the map, under Upper house.')); };
+    fillUL();
+    const gs = L.groups.filter(g => g.votes > 0 && g.atl != null);
+    if (gs.length) out.push(h('h3', {}, 'Above and below the line'), h('div', { class: 'lcp-ab' }, ...gs.flatMap(g => [h('span', {}, `${g.letter ? g.letter + '. ' : ''}${niceParty(g.name).replace(/ Victoria$/, '')}`),
+      h('div', { class: 'bar', title: `${fmt(g.atl)} above the line, ${fmt(g.btl)} below` }, h('i', { style: `width:${100 * g.atl / g.votes}%;background:${partyColor(g.fam)}` }), h('i', { style: `width:${100 * g.btl / g.votes}%;background:${partyColor(g.fam)};opacity:.4` })),
+      h('span', { class: 'n' }, pct(g.btl / g.votes, 0))])),
+      h('p', { class: 'hint' }, `Solid: votes above the line for the group. Pale, and the figure: below the line, numbering its candidates. Overall ${pct(gs.reduce((a, g) => a + g.btl, 0) / gs.reduce((a, g) => a + g.votes, 0))} of votes counted so far are below the line.`));
+  }
+  if (B.follow) { const f = Object.entries(B.follow).filter(([k]) => k !== 'donkey' && B.follow[k] >= 0.03).sort((a, b) => b[1] - a[1]);
+    out.push(h('p', { class: 'hint', style: 'margin-top:12px' }, `Card-following in the projection (each party's share of voters who copy its how-to-vote card exactly, from the 2025 Senate in this region): ${f.map(([k, v]) => `${lcpShort(rid, k)} ${Math.round(100 * v)}%`).join(', ')}. Numbering straight across from column A: ${pct(B.follow.donkey || 0, 1)} of votes.`)); }
+  return out;
+}
 // ---- the upper-house count tonight (site/data/live/lc_latest.json, from the same VEC sweep): first preferences by group per region
 async function pollLc() {
   try {
@@ -2330,10 +2526,10 @@ function lcLivePanel() {
 async function renderDashLc(eid) {
   let box = el('dash-lc'); if (!box) { box = h('div', { id: 'dash-lc' }); el('dash-head').after(box); }
   box.innerHTML = ''; box.append(h('div', { class: 'panel' }, h('div', { class: 'empty' }, 'Loading the upper house…')));
-  try { await Promise.all([ensureLc(), ensureLcx()]); } catch (e) { box.innerHTML = ''; box.append(h('div', { class: 'panel' }, h('div', { class: 'empty' }, 'Couldn\'t load the upper house.'))); return; }
+  try { await Promise.all([ensureLc(), ensureLcx(), eid === LIVE.election ? ensureLcProj().catch(() => null) : null]); } catch (e) { box.innerHTML = ''; box.append(h('div', { class: 'panel' }, h('div', { class: 'empty' }, 'Couldn\'t load the upper house.'))); return; }
   if (state.election !== eid || DASH.house !== 'lc') return;
   box.innerHTML = '';
-  if (eid === LIVE.election && LIVE.lc) { const lp = lcLivePanel(); if (lp) box.append(lp); }
+  if (eid === LIVE.election && LIVE.lc) { const pp = lcProjPanel(); if (pp) box.append(pp); const lp = lcLivePanel(); if (lp) box.append(lp); }
   const regions = Object.entries(LCX.regions).sort((a, b) => a[1].name.localeCompare(b[1].name));
   const have = LC.contests.some(c => c.election_id === eid);
   const shown = have ? eid : (eid === LIVE.election ? 'vic2022' : null);
@@ -3978,6 +4174,90 @@ async function ensureSenate() {
   SEN.loaded = true;
   status(`${fmt(D.booths.filter(b => b.booth_type === 'ordinary').length)} booths · ${D.elections.length} elections`);
 }
+// ---- the upper house at each booth (1 Dec 2026). The VEC counts upper-house votes by voting centre and splits a centre that serves two electorates
+// ("Glenroy (Broadmeadows District)"), so each centre is one lower-house booth: same venue, same electorate. 2026 from the live feed; earlier
+// elections from the VEC's booth-by-candidate files (lc_votes_<election>), already keyed by lower-house booth.
+const LCB = { key: null, by: new Map(), votes: {} };
+const LCB_FILES = ['vic2010', 'vic2014', 'vic2018', 'vic2022'];
+const lcNorm = (s) => String(s || '').toLowerCase().replace(/[^a-z0-9]/g, '');
+const lcFamOf = (party) => (party === 'LIB' || party === 'NAT') ? 'COAL' : (PARTIES.includes(party) ? party : 'OTH');
+async function ensureLcBooths(eid) {
+  await Promise.all([ensureLcx(), ensureLc()]);
+  if (eid !== LIVE.election && LCB_FILES.includes(eid) && !LCB.votes[eid]) LCB.votes[eid] = await table('lc_votes_' + eid);
+}
+function lcBooths(eid) {
+  const live = eid === LIVE.election;
+  const key = eid + '|' + (live ? (LIVE.lcAt || '') : (LCB.votes[eid] ? 'f' : '-'));
+  if (LCB.key === key) return LCB.by;
+  const by = new Map();
+  if (live && LIVE.lc && LIVE.lc.regions) {
+    const dByName = new Map(D.contests.filter(c => c.election_id === eid && c.house !== 'LC').map(c => [String(c.contest_name).toLowerCase(), c.contest_id]));
+    const bByD = new Map(); for (const b of D.booths) if (b.election_id === eid && b.booth_type === 'ordinary') { const m = bByD.get(b.contest_id) || bByD.set(b.contest_id, new Map()).get(b.contest_id); m.set(lcNorm(b.booth_name), b.booth_id); }
+    for (const [rid, r] of Object.entries(LIVE.lc.regions)) {
+      const fam = new Map((r.groups || []).map(g => [g.group_id, lcParty(g.name)]));
+      const dists = (LCX.regions && LCX.regions[rid] && LCX.regions[rid].districts) || [];
+      for (const b of Object.values(r.booths || {})) {
+        if (b.type !== 'ordinary' || !b.reported || !b.fp) continue;
+        const m = /^(.*?)\s*\(([^)]+) District\)\s*$/.exec(b.name || ''); let bid = null;
+        if (m) { const cid = dByName.get(m[2].toLowerCase()); bid = cid && bByD.get(cid) ? bByD.get(cid).get(lcNorm(m[1])) || null : null; }
+        else { const hits = dists.map(cid => bByD.get(cid) && bByD.get(cid).get(lcNorm(b.name))).filter(Boolean); if (hits.length === 1) bid = hits[0]; }
+        if (!bid) continue;
+        const code = new Map((r.groups || []).map(g => [g.group_id, g.party]));
+        const o = { formal: 0, f: {}, c: {}, rid }; for (const [gid, v] of Object.entries(b.fp)) { const q = fam.get(gid) || 'OTH', k = code.get(gid) || 'OTH'; o.f[q] = (o.f[q] || 0) + (v || 0); o.c[k] = (o.c[k] || 0) + (v || 0); o.formal += v || 0; }
+        if (o.formal) by.set(bid, o);
+      }
+    }
+  } else if (LCB.votes[eid] && LC.loaded) {
+    const party = new Map(LC.candidates.filter(c => c.election_id === eid).map(c => [c.candidate_id, lcFamOf(c.party)]));
+    const raw = new Map(LC.candidates.filter(c => c.election_id === eid).map(c => [c.candidate_id, c.party]));
+    for (const r of LCB.votes[eid]) { if (r.booth_type !== 'ordinary') continue; const o = by.get(r.booth_id) || by.set(r.booth_id, { formal: 0, f: {}, c: {}, rid: r.contest_id }).get(r.booth_id);
+      const q = party.get(r.candidate_id) || 'OTH', k = raw.get(r.candidate_id) || 'OTH'; o.f[q] = (o.f[q] || 0) + (r.votes || 0); o.c[k] = (o.c[k] || 0) + (r.votes || 0); o.formal += r.votes || 0; }
+  }
+  LCB.key = key; LCB.by = by; return by;
+}
+// upper and lower house at the same booths: one booth, or every matched election-day booth in an electorate
+function lcAt(eid, bids) {
+  const by = lcBooths(eid); const u = { formal: 0, f: {}, c: {} }, l = { formal: 0, f: {}, c: {} }; let n = 0;
+  for (const bid of bids) { const o = by.get(bid); if (!o) continue; const ps = partyShares(eid, bid); if (!ps.formal) continue; n++;
+    u.formal += o.formal; for (const [q, v] of Object.entries(o.f)) u.f[q] = (u.f[q] || 0) + v; for (const [k, v] of Object.entries(o.c || {})) u.c[k] = (u.c[k] || 0) + v;
+    for (const r of (idx.sharesByBooth.get(eid + '|' + bid) || [])) l.c[r.party] = (l.c[r.party] || 0) + r.votes;
+    l.formal += ps.formal; for (const q of PARTIES) if (ps[q]) { const k = q === 'IND' ? 'OTH' : q; l.f[k] = (l.f[k] || 0) + ps[q].votes; } }   // independents count as others, as on the upper-house ballot
+  return n ? { n, u, l } : null;
+}
+// ---- one specific minor party (the "Others" drop-down, 1 Dec 2026)
+const SUB_NAME = { LCP: 'Legalise Cannabis', FFP: 'Family First', AJP: 'Animal Justice', SAP: 'Sustainable Australia', DLP: 'Labour DLP', LDP: 'Libertarians', SFF: 'Shooters, Fishers & Farmers',
+  DEM: 'Australian Democrats', ACP: 'Citizens Party', DHJ: "Derryn Hinch's Justice", UAP: 'United Australia', FUS: 'Fusion', RSN: 'Reason', HAP: 'Health Australia', TMP: 'Transport Matters', NDP: 'New Democrats',
+  CYA: 'Companions and Pets', FRP: 'Freedom Party', LCV: 'Legalise Cannabis', SAL: 'Socialist Alliance', AFP: 'Federation Party' };
+const subOn = () => state.party === 'OTH' && !!state.sub;
+const subName = (c) => SUB_NAME[c] || c;
+function subShareBooth(eid, bid, code) { const rows = idx.sharesByBooth.get(eid + '|' + bid) || []; let v = 0, t = 0; for (const r of rows) { t += r.votes; if (r.party === code) v += r.votes; } return t ? v / t : null; }
+function subShareContest(eid, cid, code) { const rows = idx.contestParty.get(eid + '|' + cid) || []; let v = 0, t = 0; for (const r of rows) { if (r.party === 'INFORMAL') continue; t += r.votes; if (r.party === code) v += r.votes; } return t ? v / t : null; }
+const SUB_MAJOR = new Set(['ALP', 'LIB', 'NAT', 'COAL', 'GRN', 'ONP', 'VSP', 'IND', 'OTH', 'INFORMAL']);
+function subOptions(eid) {   // the minor parties on this election's ballots: lower house (party codes in the results) and, for the upper-house layers, its groups
+  const lower = new Map(), upper = new Map();
+  for (const r of (D.contest_party || [])) if (r.election_id === eid && !SUB_MAJOR.has(r.party)) lower.set(r.party, (lower.get(r.party) || 0) + r.votes);
+  if (!lower.size) for (const [k, rows] of idx.contestParty) if (k.startsWith(eid + '|')) for (const r of rows) if (!SUB_MAJOR.has(r.party)) lower.set(r.party, (lower.get(r.party) || 0) + r.votes);
+  if (eid === LIVE.election && LIVE.lc && LIVE.lc.regions) { for (const r of Object.values(LIVE.lc.regions)) for (const g of r.groups || []) if (!SUB_MAJOR.has(g.party)) upper.set(g.party, (upper.get(g.party) || 0) + (g.votes || 0)); }
+  else if (LC.loaded) for (const g of LC.groups) if (g.election_id === eid && !SUB_MAJOR.has(g.party)) upper.set(g.party, (upper.get(g.party) || 0) + (g.total || 0));
+  return { lower, upper };
+}
+function syncSub() {
+  const sel = el('sel-sub'); if (!sel) return; const lcm = ['lc', 'lcgap'].includes(state.metric);
+  const show = state.party === 'OTH' && (state.metric === 'share' || lcm); sel.hidden = !show; if (!show) return;
+  const { lower, upper } = subOptions(state.election); const m = lcm ? upper : lower; const key = state.election + '|' + (lcm ? 'u' : 'l') + '|' + [...m.keys()].join(',');
+  if (sel.dataset.key !== key) { sel.dataset.key = key; sel.innerHTML = '';
+    sel.append(h('option', { value: '' }, 'All others together'), ...[...m.entries()].sort((a, b) => b[1] - a[1]).map(([c]) => h('option', { value: c }, subName(c)))); }
+  if (state.sub && !m.has(state.sub)) state.sub = ''; sel.value = state.sub || '';
+}
+function lcMetric(eid, bids, unitWord) {
+  const p = state.party; const L = lcAt(eid, bids);
+  if (!L) return { v: null, cat: null, label: 'Upper house', text: eid.startsWith('vic') ? (eid === LIVE.election ? `not counted yet at this ${unitWord}` : `no upper-house booth figures for this ${unitWord}`) : 'state elections only' };
+  const sub = subOn() && state.metric !== 'lclead' ? state.sub : null; const nm = sub ? subName(sub) : PARTY_NAME[p];
+  const us = (q) => ((sub ? L.u.c[sub] : L.u.f[q]) || 0) / L.u.formal, ls = (q) => ((sub ? L.l.c[sub] : L.l.f[q]) || 0) / L.l.formal;
+  if (state.metric === 'lclead') { let best = null; for (const q of PARTIES) if (L.u.f[q] && (!best || L.u.f[q] > L.u.f[best])) best = q; return { cat: best, strength: best ? us(best) : 0, label: 'Leads the upper house', text: best ? `${PARTY_NAME[best]} ${pct(us(best))}` : '–' }; }
+  if (state.metric === 'lc') return { v: us(p), label: `${nm} upper house`, text: `${pct(us(p))} (lower house ${pct(ls(p))})` };
+  const d = us(p) - ls(p); return { v: d, label: `${nm}, upper minus lower`, text: `${d >= 0 ? '+' : '−'}${(100 * Math.abs(d)).toFixed(1)} pts (upper ${pct(us(p))}, lower ${pct(ls(p))})` };
+}
 function senateShares(eid, bid) {
   if (!SEN.loaded) return null; const rows = SEN.boothBy.get(eid + '|' + bid); if (!rows) return null;
   const out = { formal: 0 }; for (const r of rows) { const p = grpParty(r.party); out[p] = out[p] || { votes: 0, atl: 0 }; out[p].votes += r.votes; out[p].atl += r.atl; out.formal += r.votes; }
@@ -5023,7 +5303,7 @@ async function pollDaily() {
 async function pollLive(manual) {
   if (!LIVE.register) return;
   if (!LIVE.daily || manual) await pollDaily();
-  if (await pollLc()) {   // the upper-house count moved: redraw what shows it
+  if ((await pollLc()) | (LCPROJ.j || (activeView() === 'dash' && DASH.house === 'lc') ? await pollLcProj() : false)) {   // the upper-house count (or its projection) moved: redraw what shows it
     if (activeView() === 'dash' && DASH.house === 'lc' && state.election === LIVE.election) renderDash();
     if (state.unit === 'lc' && state.election === LIVE.election && mapReady) renderMap();
     if (selected && selected.region && selected.election === LIVE.election) renderRegionDetail(LIVE.election, selected.region);
@@ -5538,7 +5818,7 @@ function lcBallot(rid, reg, noms) {
 }
 function renderRegionPage(root, rid) {
   root.append(h('div', { class: 'wrap', style: 'padding:40px 16px' }, h('div', { class: 'empty' }, 'Loading the upper house…')));
-  Promise.all([ensureLcx(), ensureLc()]).then(() => { root.innerHTML = ''; drawRegion(root, rid); }).catch((e) => { root.innerHTML = ''; root.append(h('div', { class: 'wrap' }, h('div', { class: 'empty' }, 'Couldn\'t load the upper house.'))); console.warn(e); });
+  Promise.all([ensureLcx(), ensureLc(), ensureLcProj().catch(() => null)]).then(() => { root.innerHTML = ''; drawRegion(root, rid); }).catch((e) => { root.innerHTML = ''; root.append(h('div', { class: 'wrap' }, h('div', { class: 'empty' }, 'Couldn\'t load the upper house.'))); console.warn(e); });
 }
 function drawRegion(root, rid) {
   const reg = LCX.regions[rid]; if (!reg) { SEAT.cid = null; return renderSeat(); }
@@ -5553,7 +5833,8 @@ function drawRegion(root, rid) {
     h('div', { class: 'badges' }, res22.length ? h('span', { class: 'badge' }, 'Elected in 2022: ', ...res22.map(r => h('span', { class: 'dot', style: `background:${partyColor(r.party)};margin-left:4px`, title: `${r.name} (${niceParty(r.party_name || r.party)})` }))) : '', nCand ? h('span', { class: 'badge' }, `${nCand} candidates in ${nGrp} groups for 2026`) : ''),
     mapCta('See every booth and the count on the map', () => regionOnMap(rid)))));
   const liveLc = lcLive(rid) ? lcLiveNodes(rid) : null;
-  const secs = [...(liveLc ? [['count', 'The count']] : []), ['ballot', "Who's standing"], ['how', 'How it works'], ['history', 'Past results'], ['seats', 'Electorates']];
+  const projLc = liveLc ? lcProjNodes(rid) : [];
+  const secs = [...(liveLc ? [['count', 'The count']] : []), ...(projLc.length ? [['proj', 'Projection']] : []), ['ballot', "Who's standing"], ['how', 'How it works'], ['history', 'Past results'], ['seats', 'Electorates']];
   const nav = h('nav', { class: 'snav', 'aria-label': 'On this page' }, h('div', { class: 'wrap' }, ...secs.map(([id, t], i) => h('a', { href: '#', 'data-id': id, class: i === 0 ? 'on' : '', onclick: (ev) => { ev.preventDefault(); const t2 = root.querySelector('#s-' + id); if (t2) t2.scrollIntoView({ behavior: 'smooth' }); for (const a of nav.querySelectorAll('a')) a.classList.toggle('on', a === ev.currentTarget); } }, t))));
   root.append(nav);
   const body = h('div', { class: 'wrap', style: 'padding-bottom:56px' }); root.append(body);
@@ -5566,6 +5847,7 @@ function drawRegion(root, rid) {
     el.addEventListener('scroll', fn, { passive: true }); SEAT_SPY[key] = { el, fn }; }
   const sec = (id, n, title, sub) => { const s = h('section', { class: 'sec', id: 's-' + id }, h('h2', {}, h('span', { class: 'bnum r' + ((n % 3) + 1), style: 'width:40px;height:40px;font-size:20px' }, String(n)), title), sub ? h('p', { class: 'sub' }, sub) : ''); body.append(s); return s; };
   if (liveLc) { const s0 = h('section', { class: 'sec', id: 's-count' }, h('h2', {}, 'The count so far'), ...liveLc); body.append(s0); }
+  if (projLc.length) body.append(h('section', { class: 'sec', id: 's-proj' }, h('h2', {}, 'Our projection'), ...projLc));
   // 1 the ballot
   const s1 = sec('ballot', 1, "Who's standing in 2026", nCand ? `${nCand} candidates in ${nGrp} groups${noms.some(g => !g.letter) ? ', plus ungrouped candidates' : ''}, in the order drawn for the ballot paper (VEC, captured ${LCX.noms.captured}).` : 'Nominations not loaded yet.');
   if (nCand) s1.append(lcBallot(rid, reg, noms));
@@ -6141,20 +6423,61 @@ function fillCensusSelect() {
   if (!indOK(set.ind.get(demogId(state.census, set)), state.election)) state.census = null;
   state.census = demogId(state.census, set) || (set.ind.has('income_household_median') ? 'income_household_median' : 'income_and_expense_income'); cs.value = state.census;
 }
+// ---- House (lower | upper) above Show on the map: the upper house gets Booths | Electorates | Regions and only its own layers
+const LC_METRICS = ['lclead', 'lc', 'lcgap'];
+const HOUSE = { ogs: null, last: null, h: 'la' };
+function houseOn() { const e = idx.electionById && idx.electionById.get(state.election); return !!(e && e.level === 'state' && /^vic\d{4}$/.test(state.election) && +state.election.slice(3) >= 2006); }
+function lcBoothsOn() { return state.election === LIVE.election || LCB_FILES.includes(state.election); }
+function curHouse() { if (!houseOn()) return 'la'; if (state.unit === 'lc' || LC_METRICS.includes(state.metric)) HOUSE.h = 'lc'; return HOUSE.h; }
+function syncHouse() {
+  const fh = el('f-house'); if (!fh) return; const on = houseOn(), hs = curHouse(); fh.hidden = !on;
+  if (!on && LC_METRICS.includes(state.metric)) { const sm0 = el('sel-metric'), m = !el('og-live').hidden ? 'projwin' : 'tcpwin'; HOUSE.h = 'la'; state.metric = m; HOUSE.last = null; setTimeout(() => { sm0.value = m; sm0.dispatchEvent(new Event('change')); }, 0); }
+  if (on && hs === 'lc' && !lcBoothsOn() && state.unit !== 'lc') { setTimeout(() => setUnit('lc'), 0); }
+  if (!on && state.unit === 'lc' && /^fed/.test(state.election)) { setTimeout(() => setUnit('booth'), 0); }
+  for (const b of el('seg-house').querySelectorAll('button')) b.setAttribute('aria-pressed', String(b.dataset.v === hs));
+  const bt = (v) => el('seg-unit').querySelector(`button[data-v="${v}"]`);
+  bt('lc').textContent = on ? 'Regions' : 'Upper house';
+  bt('lc').hidden = on && hs === 'la'; bt('booth').hidden = on && hs === 'lc' && !lcBoothsOn(); bt('contest').hidden = on && hs === 'lc' && !lcBoothsOn();
+  const q = el('seg-quick'); if (q) q.hidden = hs === 'lc';
+  // the Colour-by menu: only this house's layers (whole optgroups moved out and back, which works in every browser)
+  const sm = el('sel-metric'); if (!HOUSE.ogs) HOUSE.ogs = [...sm.children];
+  const key = hs + (on ? '' : 'x'); if (HOUSE.last !== key) { HOUSE.last = key; const v = sm.value;
+    const keep = HOUSE.ogs.filter(g => on ? (hs === 'lc') === (g.id === 'og-lc') : g.id !== 'og-lc');
+    let park = el('sel-metric-park'); if (!park) { park = h('select', { id: 'sel-metric-park', hidden: true, 'aria-hidden': 'true', tabindex: '-1' }); sm.after(park); }   // parked groups stay in the page, so the code that looks them up by id still finds them
+    for (const g of HOUSE.ogs) if (g.parentElement === sm && !keep.includes(g)) park.append(g);
+    for (const g of keep) sm.append(g);
+    if ([...sm.options].some(o => o.value === v)) sm.value = v; }
+}
+function setHouse(hs) {
+  if (curHouse() === hs) return;
+  const sm = el('sel-metric'); LIVE.userTouched = true; HOUSE.h = hs;
+  if (hs === 'lc') {
+    if (!lcBoothsOn()) { setUnit('lc'); syncHouse(); return; }
+    HOUSE.last = null; state.metric = 'lclead'; syncHouse(); sm.value = 'lclead'; sm.dispatchEvent(new Event('change'));
+  } else {
+    const night = !el('og-live').hidden, m = night ? 'projwin' : 'tcpwin';
+    state.metric = m; if (state.unit === 'lc') state.unit = 'booth'; HOUSE.last = null; syncHouse(); sm.value = m; setUnit(state.unit); sm.dispatchEvent(new Event('change'));
+  }
+}
+const NOPARTY_METRICS = ['primary', 'tcpwin', 'projwin', 'called', 'census', 'lclead'];   // whole-picture layers: the party buttons do nothing there
+function partyOff() { return state.unit === 'lc' || NOPARTY_METRICS.includes(state.metric); }
 function setUnit(u) { if (state.unit !== u) { state.vt = { day: true, early: true, postal: true }; state.showDay = true; state.showEvc = true; }   // every vote type back on when switching view
-  state.unit = u; for (const o of el('seg-unit').querySelectorAll('button')) o.setAttribute('aria-pressed', o.dataset.v === u); el('unit-hint').textContent = u === 'contest' ? 'Whole electorates, every vote type. This is what decides who is elected.' : u === 'lc' ? 'Legislative Council regions: five members each, elected by proportional representation. Dots are the members elected, in the order the count filled the seats; the fill is the party with the largest share of the region vote.' : 'Election-day booths only. Early, postal and absent votes are counted at electorate level and are shown in the booth panel for context.'; el('seg-layer').parentElement.hidden = u !== 'booth'; el('sel-metric').parentElement.hidden = u === 'lc'; el('f-party').hidden = u === 'lc' || state.metric === 'primary' || state.metric === 'tcpwin' || state.metric === 'projwin' || state.metric === 'called' || state.metric === 'census'; el('f-gap').hidden = u === 'lc' || state.metric !== 'gap'; el('f-census').hidden = u === 'lc' || state.metric !== 'census'; renderMap(); }
+  state.unit = u; for (const o of el('seg-unit').querySelectorAll('button')) o.setAttribute('aria-pressed', o.dataset.v === u); el('unit-hint').textContent = u === 'contest' ? 'Whole electorates, every vote type. This is what decides who is elected.' : u === 'lc' ? 'Legislative Council regions: five members each, elected by proportional representation. Dots are the members elected, in the order the count filled the seats; the fill is the party with the largest share of the region vote.' : 'Election-day booths only. Early, postal and absent votes are counted at electorate level and are shown in the booth panel for context.'; el('seg-layer').parentElement.hidden = u !== 'booth'; el('sel-metric').parentElement.hidden = u === 'lc'; el('f-party').hidden = partyOff(); el('f-gap').hidden = u === 'lc' || state.metric !== 'gap'; el('f-census').hidden = u === 'lc' || state.metric !== 'census'; renderMap(); }
 // the projection and call layers belong to the live election only: past elections have their results, and once a result is declared the model has nothing to add
 // one line under the Colour-by menu saying what the chosen layer is, in plain words
 const METRIC_HINT = {
   share: 'The chosen party\'s share of first preferences (choose the party below).', primary: 'The party with the most first preferences.', tcp: 'The chosen party\'s share once preferences are distributed down to the final two (2CP); blank where it wasn\'t in the final two.', tcpwin: 'Who won once preferences were distributed.',
   swing: 'How the chosen party\'s first-preference share moved against the last election.', tcpswing: 'How the chosen party\'s share after preferences (2CP) moved against the last election.', gap: 'The chosen party\'s first-preference share here, minus its share at the same place in an election you pick (set it below). Positive: it did better this time.',
-  senate: 'The party\'s Senate (upper house) vote at the same booths.', earlyday: 'The chosen party\'s first-preference share among each electorate\'s early votes, minus its share at the electorate\'s election-day booths, counted so far. Shown by electorate.', census: 'A 2021 Census measure of the people who live around each booth or in each electorate.',
+  senate: 'The party\'s Senate (upper house) vote at the same booths.',
+  lclead: 'Who tops the upper-house (Legislative Council) vote at each booth, from the VEC\'s count by voting centre.',
+  lc: 'The chosen party\'s upper-house (Legislative Council) first-preference share at each booth, from the VEC\'s count by voting centre.',
+  lcgap: 'The chosen party\'s upper-house share minus its lower-house share, from the same voters at the same booths: where people split their vote.', earlyday: 'The chosen party\'s first-preference share among each electorate\'s early votes, minus its share at the electorate\'s election-day booths, counted so far. Shown by electorate.', census: 'A 2021 Census measure of the people who live around each booth or in each electorate.',
   live_tcp: 'Atlas estimate: the first preferences counted so far, run through the preference model, for the final two. Changes as booths come in.', live_tcpwin: 'Atlas estimate: who is ahead once the votes counted so far are run through the preference model. Changes as booths come in.',
   projwin: 'Atlas projection: what the finished count looks like, from what is counted plus what is expected from the booths and votes still to come. Changes as the count goes on; hover a seat for the count so far on its own.', proj: 'Atlas projection of each party\'s final share after preferences.', called: 'Only seats the Atlas projection has called or the VEC has declared are coloured; striped where a seat has changed hands. The most cautious view of the night.' };
 function metricHint() { const live = state.election === LIVE.election; const k = live && (state.metric === 'tcp' || state.metric === 'tcpwin') ? 'live_' + state.metric : state.metric; const t = METRIC_HINT[k] || ''; const box = el('metric-hint'); box.innerHTML = ''; box.append(t, /Atlas/.test(t) ? h('span', {}, ' ', h('a', { href: '#prefs', onclick: (ev) => { ev.preventDefault(); showView('prefs'); } }, 'How the Atlas model works')) : ''); }
 function syncVtype() {
   const f = el('f-vtype'); if (!f) return; const night = state.election === LIVE.election && LIVE.available, booth = state.unit === 'booth';
-  f.hidden = !night || state.unit === 'lc' || !(booth || VT_METRICS.includes(state.metric));
+  f.hidden = !night || state.unit === 'lc' || ['lc', 'lcgap', 'lclead'].includes(state.metric) || !(booth || VT_METRICS.includes(state.metric));
   if (booth) { state.vt.day = state.showDay; state.vt.early = state.showEvc; }
   for (const b of el('seg-vtype').querySelectorAll('button')) { const v = b.dataset.v, off = booth && v === 'postal';
     b.disabled = off; b.style.opacity = off ? '.45' : ''; b.title = off ? 'Postal votes have no polling place: choose Electorates above to include them' : '';
@@ -6163,11 +6486,11 @@ function syncVtype() {
     : `Colouring each electorate by ${vtAll() ? 'every vote counted so far, including absent and provisional votes' : 'only ' + vtLabel() + ' votes counted so far'}. Click a type to switch it on or off.`;
 }
 function syncModelOptions() { const live = state.election === LIVE.election, night = live && LIVE.available; el('og-live').hidden = !night;
-  { const sm = el('sel-metric'), v = sm.value, tw = sm.querySelector('option[value="tcpwin"]'), pr = sm.querySelector('option[value="primary"]'), pj = sm.querySelector('option[value="proj"]'), live = el('og-live'), ahead = el('og-ahead');
-    if (night) { const pw = sm.querySelector('option[value="projwin"]'), cd = sm.querySelector('option[value="called"]'); if (tw.parentElement !== live) live.prepend(tw); for (const o of [pw, pr, cd, pj]) live.append(o); }   // 2026 count: after preferences (the projection), first preferences, called seats, then one party's projected share; the count-so-far options are folded away
+  { const sm = el('sel-metric'), mq = (q) => sm.querySelector(q) || (el('sel-metric-park') && el('sel-metric-park').querySelector(q)), v = sm.value, tw = mq('option[value="tcpwin"]'), pr = mq('option[value="primary"]'), pj = mq('option[value="proj"]'), live = el('og-live'), ahead = el('og-ahead');
+    if (night) { const pw = mq('option[value="projwin"]'), cd = mq('option[value="called"]'); if (tw.parentElement !== live) live.prepend(tw); for (const o of [pw, pr, cd, pj]) live.append(o); }   // 2026 count: after preferences (the projection), first preferences, called seats, then one party's projected share; the count-so-far options are folded away
     else { if (tw.parentElement !== ahead) ahead.prepend(tw); if (pr.parentElement !== ahead) ahead.append(pr); }
     ahead.hidden = !ahead.querySelector('option'); sm.value = v; }
- for (const o of el('sel-metric').options) { if (['projwin', 'proj', 'called', 'earlyday'].includes(o.value)) o.hidden = !night; if (['tcpwin', 'tcp'].includes(o.value)) o.hidden = night; if (o.dataset.live) { if (!o.dataset.base) o.dataset.base = o.textContent; o.textContent = live ? o.dataset.live : o.dataset.base; } } if (!night && ['projwin', 'proj', 'called', 'earlyday'].includes(state.metric)) { state.metric = state.metric === 'projwin' ? 'tcpwin' : state.metric === 'proj' ? 'tcp' : 'share'; el('sel-metric').value = state.metric; el('f-party').hidden = state.metric === 'tcpwin'; }
+ for (const o of el('sel-metric').options) { if (['projwin', 'proj', 'called', 'earlyday'].includes(o.value)) o.hidden = !night; if (['tcpwin', 'tcp'].includes(o.value)) o.hidden = night; if (o.dataset.live) { if (!o.dataset.base) o.dataset.base = o.textContent; o.textContent = live ? o.dataset.live : o.dataset.base; } } if (!night && ['projwin', 'proj', 'called', 'earlyday'].includes(state.metric)) { state.metric = state.metric === 'projwin' ? 'tcpwin' : state.metric === 'proj' ? 'tcp' : 'share'; el('sel-metric').value = state.metric; el('f-party').hidden = partyOff(); }
   if (night && (state.metric === 'tcpwin' || state.metric === 'tcp')) { state.metric = state.metric === 'tcpwin' ? 'projwin' : 'proj'; el('sel-metric').value = state.metric; if (mapReady) renderMap(); } metricHint(); syncQuick(); syncVtype(); }
 function syncQuick() { const q = el('seg-quick'); if (!q) return; const v = el('sel-metric').value, night = !el('og-live').hidden;
   const bt = (k) => q.querySelector(`button[data-v="${k}"]`), tw = bt('tcpwin'), pw = bt('projwin'), pr = bt('primary'), cd = bt('called');
@@ -6352,17 +6675,21 @@ async function boot() {
     el('sel-election').addEventListener('change', (e) => { LIVE.userTouched = true; setElection(e.target.value); });
     for (const b of el('seg-quick').querySelectorAll('button')) b.addEventListener('click', () => { const s = el('sel-metric'); if (s.value === b.dataset.v) return; s.value = b.dataset.v; s.dispatchEvent(new Event('change')); });
     el('sel-metric').addEventListener('change', syncQuick);
-    el('sel-metric').addEventListener('change', async (e) => { state.metric = e.target.value; LIVE.userTouched = true; metricHint(); el('f-party').hidden = state.metric === 'primary' || state.metric === 'tcpwin' || state.metric === 'projwin' || state.metric === 'called' || state.metric === 'census'; el('f-gap').hidden = state.metric !== 'gap'; el('f-census').hidden = state.metric !== 'census';
+    el('sel-metric').addEventListener('change', async (e) => { state.metric = e.target.value; if (state.party === 'OTH' && ['lc', 'lcgap'].includes(state.metric)) await Promise.all([ensureLcx(), ensureLc()]); syncSub(); LIVE.userTouched = true; metricHint(); el('f-party').hidden = partyOff(); el('f-gap').hidden = state.metric !== 'gap'; el('f-census').hidden = state.metric !== 'census';
       if (state.metric === 'census') { await ensureDemog(); fillCensusSelect(); }
       if (state.metric === 'earlyday' && state.unit !== 'contest') { setUnit('contest'); return; }
       renderMap(); });
-    el('sel-party').addEventListener('change', (e) => { state.party = e.target.value; renderMap(); });
+    el('sel-party').addEventListener('change', async (e) => { state.party = e.target.value; if (state.party === 'OTH' && ['lc', 'lcgap'].includes(state.metric)) await Promise.all([ensureLcx(), ensureLc()]); syncSub(); renderMap(); });
+    el('sel-sub').addEventListener('change', (e) => { state.sub = e.target.value; renderMap(); });
     { const pb = el('party-btns'), sp = el('sel-party'); const draw = () => { pb.innerHTML = ''; for (const o of sp.options) { const on = o.value === sp.value, col = partyColor(o.value);
         pb.append(h('button', { type: 'button', 'aria-pressed': String(on), style: on ? `background:${col};border-color:${col}` : `border-color:${col}`, onclick: () => { sp.value = o.value; sp.dispatchEvent(new Event('change')); draw(); } }, on ? '' : h('i', { style: `background:${col}` }), o.textContent)); } };
       draw(); sp.addEventListener('change', draw); }
     el('sel-gap').addEventListener('change', (e) => { state.gap = e.target.value; renderMap(); });
     el('sel-bound').addEventListener('change', (e) => { state.bound = e.target.value; renderMap(); });
     for (const b of el('seg-unit').querySelectorAll('button')) b.addEventListener('click', () => setUnit(b.dataset.v));
+    for (const b of el('seg-house').querySelectorAll('button')) b.addEventListener('click', () => setHouse(b.dataset.v));
+    el('sel-metric').addEventListener('change', () => syncHouse()); el('sel-election').addEventListener('change', () => setTimeout(syncHouse, 0)); for (const b of el('seg-unit').querySelectorAll('button')) b.addEventListener('click', () => syncHouse()); setTimeout(syncHouse, 0);
+    for (const b of el('seg-unit').querySelectorAll('button')) b.addEventListener('click', () => { if (curHouse() === 'lc' && b.dataset.v !== 'lc' && !LC_METRICS.includes(state.metric)) { const sm = el('sel-metric'); sm.value = 'lclead'; sm.dispatchEvent(new Event('change')); } });
     el('chk-day').addEventListener('change', (e) => { state.showDay = e.target.checked; renderMap(); }); el('chk-evc').addEventListener('change', (e) => { state.showEvc = e.target.checked; renderMap(); });
     for (const b of el('seg-vtype').querySelectorAll('button')) b.addEventListener('click', () => { const v = b.dataset.v; if (b.disabled) return;
       const booth = state.unit === 'booth', keys = booth ? ['day', 'early'] : ['day', 'early', 'postal'];

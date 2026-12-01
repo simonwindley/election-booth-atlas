@@ -58,3 +58,11 @@ site/seat/
 site/region/
 site/404.html
 site/sitemap.xml
+
+# AEC Senate formal-preference files (re-downloadable from the AEC: events 27966, 31496) and the upper-house model's
+# regionised copies, per-region scratch runs and rendered card images (1 Dec)
+data/senate/*.zip
+analysis/lc2026/*.json.gz
+analysis/lc2026/parts*/
+analysis/lc2026/*.log
+raw/htv/lc_png/
