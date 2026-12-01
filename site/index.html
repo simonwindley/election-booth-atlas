@@ -1583,14 +1583,15 @@ async function evcFeatures() {
     feats.push({ type: 'Feature', geometry: { type: 'Point', coordinates: [e.lon, e.lat] }, properties: { name: e.name, color: col, r: 6 + Math.sqrt(e.est || 0) / 40 } }); }
   return { type: 'FeatureCollection', features: feats };
 }
+function evcOn() { return state.unit === 'booth' && state.election === LIVE.election && !(typeof LC_METRICS !== 'undefined' && LC_METRICS.includes(state.metric)); }   // EVC squares are lower-house early votes
 async function renderMap() {
   try { syncHouse(); } catch (e) { }
   if (el('evc-checks')) el('evc-checks').hidden = true;   // replaced by the Vote type buttons
   syncVtype();
   if (!mapReady) return;
   el('map-loading').hidden = false;
-  { const on = state.unit === 'booth' && state.election === LIVE.election; el('evc-checks') && (el('evc-checks').hidden = true);
-    if (on && state.showEvc) evcFeatures().then(fc => { if (!mapReady) return; map.getSource('evc').setData(fc); const v = state.unit === 'booth' && state.election === LIVE.election && state.showEvc ? 'visible' : 'none'; map.setLayoutProperty('evc-pts', 'visibility', v); map.setLayoutProperty('evc-edge', 'visibility', v); evcLegend(v === 'visible'); });
+  { const on = evcOn(); el('evc-checks') && (el('evc-checks').hidden = true);
+    if (on && state.showEvc) evcFeatures().then(fc => { if (!mapReady) return; map.getSource('evc').setData(fc); const v = evcOn() && state.showEvc ? 'visible' : 'none'; map.setLayoutProperty('evc-pts', 'visibility', v); map.setLayoutProperty('evc-edge', 'visibility', v); evcLegend(v === 'visible'); });
     else { map.setLayoutProperty('evc-pts', 'visibility', 'none'); map.setLayoutProperty('evc-edge', 'visibility', 'none'); evcLegend(false); } }
   if (state.unit === 'lc') return renderLcMap();
   clearLcMarkers();
@@ -1701,7 +1702,7 @@ async function renderMap() {
   map.setFilter('booth-sel', ['==', 'booth_id', selected && selected.booth && selected.election === eid ? selected.booth : '']);
   el('map-loading').hidden = true;
   el('mapnote') && (el('mapnote').textContent = '');
-  evcLegend(state.unit === 'booth' && state.election === LIVE.election && state.showEvc && !!(EVC.list && EVC.list.length));
+  evcLegend(evcOn() && state.showEvc && !!(EVC.list && EVC.list.length));
 }
 function quantile(arr, q) { if (!arr.length) return null; const s = [...arr].sort((a, b) => a - b); return s[Math.min(s.length - 1, Math.floor(q * s.length))]; }
 function legendRamp(title, stops, labels, note, byContest) {
