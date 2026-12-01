@@ -1,16 +1,11 @@
 {
- "fetched_at": "2026-12-01T22:21:19+00:00",
- "seconds": 12193.0,
- "fetches": 276,
- "errors": [
-  "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/South-West-Coast-District-results/South-West-Coast-District-results-by-voting-centre",
-  "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/South-West-Coast-District-results/South-West-Coast-2CP-results-by-voting-centre",
-  "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Wendouree-District-results/Wendouree-2CP-results-by-voting-centre",
-  "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Werribee-District-results"
- ],
+ "fetched_at": "2026-12-01T22:28:52+00:00",
+ "seconds": 149.7,
+ "fetches": 52,
+ "errors": [],
  "districts": 88,
- "changed_booths": 0,
- "changed_contests": 0,
+ "changed_booths": 1,
+ "changed_contests": 1,
  "interval": 300,
- "partial": false
+ "partial": true
 }
