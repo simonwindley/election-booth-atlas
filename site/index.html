@@ -947,8 +947,8 @@ table.data th.pcol, table.data td.pcol { text-align: left; }
         <div class="field" id="f-house" hidden><label>House</label>
           <div class="seg" id="seg-house" role="group" aria-label="House"><button type="button" data-v="la" aria-pressed="true">Lower house</button><button type="button" data-v="lc" aria-pressed="false">Upper house</button></div></div>
         <div class="field"><label>Show</label>
-          <div class="seg" id="seg-unit"><button data-v="booth" aria-pressed="true">Booths</button><button data-v="contest" aria-pressed="false">Electorates</button><button data-v="lc" aria-pressed="false">Upper house</button></div></div>
-        <div class="field"><label>Draw booths as</label>
+          <div class="seg" id="seg-unit"><button data-v="booth" aria-pressed="false">Booths</button><button data-v="contest" aria-pressed="true">Electorates</button><button data-v="lc" aria-pressed="false">Upper house</button></div></div>
+        <div class="field" hidden><label>Draw booths as</label>
           <div class="seg" id="seg-layer"><button data-v="dots" aria-pressed="true">Dots</button><button data-v="catch" aria-pressed="false">Catchments</button></div>
           <div class="evc-checks" id="evc-checks" hidden><label class="check"><input type="checkbox" id="chk-day" checked> Election-day booths</label><label class="check"><input type="checkbox" id="chk-evc" checked> Early voting centres</label></div></div>
         <div class="field"><label for="sel-metric">Colour by</label>
@@ -1005,7 +1005,7 @@ table.data th.pcol, table.data td.pcol { text-align: left; }
             <option value="fed_2024">Federal divisions 2024</option><option value="fed_2021">Federal divisions 2021</option><option value="fed_2018">Federal divisions 2018</option><option value="fed_2010">Federal divisions 2010</option><option value="fed_2003">Federal divisions 2003</option>
             <option value="vic_lc_2022">Upper house regions 2022</option><option value="vic_lc_2013">Upper house regions 2013</option><option value="vic_lc_2005">Upper house regions 2005</option><option value="none">None</option>
           </select></div>
-        <p class="hint" id="unit-hint">Election-day booths only. Early, postal and absent votes are counted at electorate level and are shown in the booth panel for context.</p>
+        <p class="hint" id="unit-hint">Whole electorates, every vote type. This is what decides who is elected.</p>
       </aside>
       <div class="mapwrap">
         <div id="map" role="application" aria-label="Map of polling places"></div>
@@ -1014,7 +1014,7 @@ table.data th.pcol, table.data td.pcol { text-align: left; }
         <div class="loading" id="map-loading">Loading booths…</div>
         <button type="button" class="mapfull-btn" id="btn-mapfull" aria-pressed="false">⤢ Full screen</button>
       </div>
-      <aside class="detail" id="detail"><div class="empty">Click a booth to see its results and how the same venue has voted across elections, or switch to Electorates and click a seat for the full result.</div></aside>
+      <aside class="detail" id="detail"><div class="empty">Click an electorate for its count and our projection, or switch to Booths to see every polling place.</div></aside>
     </div>
   </section>
 
@@ -1397,7 +1397,7 @@ function divColor(party, v, lim) { const t = Math.max(-1, Math.min(1, v / lim));
 
 /* ---------- map ---------- */
 let map, mapReady = false, hovered = null, selected = null;
-const state = { election: 'vic2022', metric: 'tcpwin', party: 'ALP', gap: 'fed2022', layer: 'dots', bound: 'auto', unit: 'booth', showDay: true, showEvc: true, vt: { day: true, early: true, postal: true } };
+const state = { election: 'vic2022', metric: 'tcpwin', party: 'ALP', gap: 'fed2022', layer: 'dots', bound: 'auto', unit: 'contest', showDay: true, showEvc: true, vt: { day: true, early: true, postal: true } };
 
 // when the browser can't draw the map (WebGL switched off or blocked), say so plainly and keep the rest of the site working
 function mapUnavailable() {
@@ -5498,7 +5498,7 @@ async function pollLive(manual) {
     const changed = j.fetched_at !== LIVE.fetchedAt;
     LIVE.latest = j; LIVE.fetchedAt = j.fetched_at; LIVE.available = true; LIVE.error = null; projReset();
     if (state.election === LIVE.election) syncModelOptions();   // the election-night layers appear once there is a count
-    if (!LIVE.nightDefault) { LIVE.nightDefault = true; if (!LIVE.userTouched && !selected) { state.election = LIVE.election; state.metric = 'projwin'; el('sel-election').value = state.election; el('sel-metric').value = 'projwin'; syncModelOptions(); el('f-party').hidden = true; if (state.unit !== 'booth') setUnit('booth'); else if (mapReady) renderMap(); } }
+    if (!LIVE.nightDefault) { LIVE.nightDefault = true; if (!LIVE.userTouched && !selected) { state.election = LIVE.election; state.metric = 'projwin'; el('sel-election').value = state.election; el('sel-metric').value = 'projwin'; syncModelOptions(); el('f-party').hidden = true; if (state.unit !== 'contest') setUnit('contest'); else if (mapReady) renderMap(); } }
     if (changed) {
       rebuildLiveTables(j); buildIndexes(); refreshSql(); venueRows = null;
       projReset();   // anything projected above ran on the old tables; the cache is keyed only by the feed time, so clear it now the tables match the feed
@@ -6633,16 +6633,16 @@ function setHouse(hs) {
   const sm = el('sel-metric'); LIVE.userTouched = true; HOUSE.h = hs;
   if (hs === 'lc') {
     if (!lcBoothsOn()) { setUnit('lc'); syncHouse(); return; }
-    HOUSE.last = null; state.metric = 'lclead'; syncHouse(); sm.value = 'lclead'; sm.dispatchEvent(new Event('change'));
+    HOUSE.last = null; state.metric = 'lclead'; syncHouse(); sm.value = 'lclead'; if (state.unit !== 'lc') setUnit('lc'); sm.dispatchEvent(new Event('change'));   // the upper house opens on Regions: who is elected
   } else {
     const night = !el('og-live').hidden, m = night ? 'projwin' : 'tcpwin';
-    state.metric = m; if (state.unit === 'lc') state.unit = 'booth'; HOUSE.last = null; syncHouse(); sm.value = m; setUnit(state.unit); sm.dispatchEvent(new Event('change'));
+    state.metric = m; if (state.unit === 'lc') state.unit = 'contest'; HOUSE.last = null; syncHouse(); sm.value = m; setUnit(state.unit); sm.dispatchEvent(new Event('change'));
   }
 }
 const NOPARTY_METRICS = ['primary', 'tcpwin', 'projwin', 'called', 'census', 'lclead'];   // whole-picture layers: the party buttons do nothing there
 function partyOff() { return (state.unit === 'lc' && !['lc', 'lcgap', 'lcseats'].includes(state.metric)) || NOPARTY_METRICS.includes(state.metric); }
 function setUnit(u) { if (state.unit !== u) { state.vt = { day: true, early: true, postal: true }; state.showDay = true; state.showEvc = true; }   // every vote type back on when switching view
-  state.unit = u; for (const o of el('seg-unit').querySelectorAll('button')) o.setAttribute('aria-pressed', o.dataset.v === u); el('unit-hint').textContent = u === 'contest' ? 'Whole electorates, every vote type. This is what decides who is elected.' : u === 'lc' ? 'Legislative Council regions: five members each, elected by proportional representation. Each region\'s five seats sit on the map (2026: our projection; past elections: the members elected, in order). Colour by any of the upper-house layers.' : 'Election-day booths only. Early, postal and absent votes are counted at electorate level and are shown in the booth panel for context.'; el('seg-layer').parentElement.hidden = u !== 'booth'; el('sel-metric').parentElement.hidden = u === 'lc' && !houseOn(); el('f-party').hidden = partyOff(); el('f-gap').hidden = u === 'lc' || state.metric !== 'gap'; el('f-census').hidden = u === 'lc' || state.metric !== 'census'; try { metricHint(); const em = el('detail').querySelector(':scope > .empty'); if (em) em.textContent = u === 'lc' ? 'Click a region for its count so far, our projection of its five seats, and a link to the region page.' : 'Click a booth to see its results and how the same venue has voted across elections, or switch to Electorates and click a seat for the full result.'; } catch (e) { } renderMap(); }
+  state.unit = u; for (const o of el('seg-unit').querySelectorAll('button')) o.setAttribute('aria-pressed', o.dataset.v === u); el('unit-hint').textContent = u === 'contest' ? 'Whole electorates, every vote type. This is what decides who is elected.' : u === 'lc' ? 'Legislative Council regions: five members each, elected by proportional representation. Each region\'s five seats sit on the map (2026: our projection; past elections: the members elected, in order). Colour by any of the upper-house layers.' : 'Election-day booths only. Early, postal and absent votes are counted at electorate level and are shown in the booth panel for context.'; el('seg-layer').parentElement.hidden = u !== 'booth'; el('sel-metric').parentElement.hidden = u === 'lc' && !houseOn(); el('f-party').hidden = partyOff(); el('f-gap').hidden = u === 'lc' || state.metric !== 'gap'; el('f-census').hidden = u === 'lc' || state.metric !== 'census'; try { metricHint(); const em = el('detail').querySelector(':scope > .empty'); if (em) em.textContent = u === 'lc' ? 'Click a region for its count so far, our projection of its five seats, and a link to the region page.' : u === 'contest' ? 'Click an electorate for its count and our projection, or switch to Booths to see every polling place.' : 'Click a booth to see its results and how the same venue has voted across elections, or switch to Electorates and click a seat for the full result.'; } catch (e) { } renderMap(); }
 // the projection and call layers belong to the live election only: past elections have their results, and once a result is declared the model has nothing to add
 // one line under the Colour-by menu saying what the chosen layer is, in plain words
 const METRIC_HINT = {
@@ -6850,7 +6850,7 @@ async function boot() {
     for (const [k, f] of [['dash-status', 'status'], ['dash-party', 'party'], ['dash-held', 'held'], ['dash-sort', 'sort']]) el(k).addEventListener('change', (e) => { dash[f] = e.target.value; renderDashTable(); }); updateWatchOpt();
     el('dash-q').addEventListener('input', (e) => { dash.q = e.target.value; renderDashTable(); });
     try { dash.strip = localStorage.getItem('atlas.strip') || 'primary'; } catch (e) {}
-    if (Date.now() >= POLLS_CLOSE && !LIVE.userTouched && !selected && !location.hash.includes('/')) { LIVE.nightDefault = true; state.election = LIVE.election; state.metric = 'projwin'; state.unit = 'booth'; el('sel-election').value = state.election; el('sel-metric').value = 'projwin'; for (const o of el('seg-unit').querySelectorAll('button')) o.setAttribute('aria-pressed', o.dataset.v === 'booth'); el('f-party').hidden = true; syncModelOptions(); }   // election night: open on the 2026 booths, coloured by who is ahead after preferences (seat calls are on the Dashboard and the Called seats layer)
+    if (Date.now() >= POLLS_CLOSE && !LIVE.userTouched && !selected && !location.hash.includes('/')) { LIVE.nightDefault = true; state.election = LIVE.election; state.metric = 'projwin'; state.unit = 'contest'; el('sel-election').value = state.election; el('sel-metric').value = 'projwin'; for (const o of el('seg-unit').querySelectorAll('button')) o.setAttribute('aria-pressed', o.dataset.v === 'contest'); el('f-party').hidden = true; syncModelOptions(); }   // election night: open on the 2026 booths, coloured by who is ahead after preferences (seat calls are on the Dashboard and the Called seats layer)
     for (const b of el('strip-mode').querySelectorAll('button')) { b.setAttribute('aria-pressed', b.dataset.v === dash.strip); b.addEventListener('click', () => { dash.strip = b.dataset.v; for (const o of el('strip-mode').querySelectorAll('button')) o.setAttribute('aria-pressed', o === b); try { localStorage.setItem('atlas.strip', dash.strip); } catch (e) {} renderStrip(dashRows(state.election), state.election); }); }
     fillElectionSelect(el('cmp-a'), ids); fillElectionSelect(el('cmp-b'), ids); el('cmp-a').value = 'fed2022'; el('cmp-b').value = 'vic2022';
     el('sel-election').addEventListener('change', (e) => { LIVE.userTouched = true; setElection(e.target.value); });
