@@ -606,7 +606,14 @@ def stamp(new, prev, now):
                 b['updated_at'] = now
                 b['first_seen'] = (o or {}).get('first_seen') or now
                 if b['reported']:
-                    changes.append({'at': now, 'contest_id': cid, 'booth_id': bid, 'what': 'first figures' if not (o or {}).get('reported') else 'revised'})
+                    ch = {'at': now, 'contest_id': cid, 'booth_id': bid, 'what': 'first figures' if not (o or {}).get('reported') else 'revised'}
+                    # what came in: the change in each candidate's first preferences and two-candidate votes at this booth (shown on the dashboard's Latest counts)
+                    for key in ('fp', 'tcp'):
+                        nv, ov = b.get(key) or {}, ((o or {}).get(key) or {}) if (o or {}).get('reported') else {}
+                        d = {k: (nv.get(k) or 0) - (ov.get(k) or 0) for k in set(nv) | set(ov)}
+                        d = {k: v for k, v in d.items() if v}
+                        if d: ch[key] = d
+                    changes.append(ch)
     return changes
 
 

@@ -1511,11 +1511,12 @@ function metricValueContest(cid) {
   if (state.metric === 'tcpwin') { const w = idx.elected.get(eid + '|' + cid); const t = contestTcp(eid, cid); const cat = w ? ((w.party === 'LIB' || w.party === 'NAT') ? 'COAL' : (PARTIES.includes(w.party) ? w.party : 'OTH')) : null; const win = t ? t.pair[0] : null; return { cat, strength: win ? win.share : 0.5, label: 'Elected', text: w ? `${w.surname}, ${PARTY_NAME[w.party] || w.party}${win ? ' · ' + pct(win.share) + ' 2CP' : ''}` : '–' }; }
   if (state.metric === 'tcp') { const t = contestTcp(eid, cid); if (!t) return { v: null, label: '2CP', text: 'no final pair' }; const mine = t.pair.find(x => (x.party === 'LIB' || x.party === 'NAT' ? 'COAL' : x.party) === p); return mine ? { v: mine.share, label: `${PARTY_NAME[p]} 2CP`, text: pct(mine.share) } : { v: null, label: '2CP', text: `${PARTY_NAME[p]} not in final two` }; }
   if (state.metric === 'tcpswing') {
-    const t = eid === LIVE.election ? liveProjection(cid) : contestTcp(eid, cid); const mine = t && t.pair.find(x => grpParty(x.party) === p);
+    if (eid === LIVE.election && (liveProjection(cid) || {}).method !== 'official' && (!PREF || !DEMOG_BOOTH || HTV[LIVE.election] === undefined || HTV[HTV_BASE] === undefined)) { if (!projLoadKicked) { projLoadKicked = true; Promise.all([ensurePref(), ensureHtv(LIVE.election), ensureHtv(HTV_BASE), ensureDemogBooth()]).then(() => renderMap()); } return { v: null, label: '2CP swing', text: 'loading the model' }; }
+    const t = eid === LIVE.election ? atlasTcp(cid) : contestTcp(eid, cid); const mine = t && t.pair.find(x => grpParty(x.party) === p);
     if (!mine) return { v: null, label: '2CP swing', text: t ? `${PARTY_NAME[p]} not in the final two` : 'no final pair' };
     const other = PREV[eid], oc = other ? contestIn(other, cid, eid) : null; const q = oc ? contestTcp(other, oc.contest_id) : null; const was = q && q.pair.find(x => grpParty(x.party) === p);
     if (!was) return { v: null, label: '2CP swing', text: q ? `${PARTY_NAME[p]} not in the final two in ${idx.electionById.get(other).name.replace('Victorian ', '')}` : 'no comparison' };
-    const how = eid === LIVE.election ? (t.method === 'projected' ? ' · projected' : t.method === 'official' ? '' : ' · count so far') : '';
+    const how = eid === LIVE.election ? (t.method === 'official' ? '' : ' · Atlas projection') : '';
     return { v: mine.share - was.share, label: `${PARTY_NAME[p]} 2CP swing vs ${idx.electionById.get(other).name.replace('Victorian ', '')}`, text: pts(mine.share - was.share) + ' pts' + how };
   }
   const other = state.metric === 'swing' ? PREV[eid] : state.gap;
@@ -2907,7 +2908,7 @@ function renderStrip(rows, eid) {
       if (dash.strip === 'proj') {
         const P = r.proj; if (P && P.tcp) { for (const c of P.tcp.pair) tip.append(h('div', { class: 'row' }, h('span', { class: 'chip' }, h('i', { style: `background:${partyColor(grpParty(c.party))}` }), `${candName(c.cand)} (${PARTY_NAME[c.party] || c.party})`), h('b', {}, '≈' + pct(c.share))));
           tip.append(h('div', { class: 'k' }, `${Math.round(100 * P.countedShare)}% of the expected vote counted (${P.boothsCounted}/${P.boothsListed} booths)` + (r.disagree ? ' · ' + r.disagree.join('; ') : '')));
-          { const m = r.model || (r.model = PREF ? modelledTcp(r.c.election_id, r.cid) : null); if (m && m.pair.length === 2) tip.append(h('div', { class: 'k' }, `count so far: ${m.pair.map(c => `${candName(c.cand)} ${pct(c.share)}`).join(' v ')}`)); } }
+        }
         else if (r.status === 'declared' && r.winner) tip.append(h('div', { class: 'k' }, `declared: ${candName(r.winner.cand)} ${pct(r.share)}`));
         else tip.append(h('div', { class: 'k' }, 'nothing counted yet'));
       } else if (dash.strip === 'model') {
@@ -5011,6 +5012,8 @@ function modelledBlock(eid, cid, opts = {}) {
   box.append(ladderBlock(m, eid));
   return box;
 }
+// 2026 two-candidate figure for the map's swing layer: the VEC's distribution once declared, otherwise the Atlas projection (the same as the headline)
+function atlasTcp(cid) { const pr = liveProjection(cid); if (pr && pr.method === 'official') return pr; const P = projectSeat(cid); return P && P.tcp && P.tcp.pair.length === 2 ? { method: 'atlas', pair: P.tcp.pair } : null; }
 function liveProjection(cid) {
   const lc = LIVE.latest && LIVE.latest.contests[cid]; if (!lc) return null;
   const cands = new Map(lc.candidates.map(c => [c.candidate_id, c]));
@@ -5189,12 +5192,12 @@ function projEnrolRatio(cid) { const c = idx.contestById.get(LIVE.election + '|'
 // when our model's final two isn't the pair the VEC is counting, the projected VEC-pair figure needs to say so (Williamstown, 29 Nov 2026)
 function vecPairNote(cid, pr) {
   if (!pr || pr.method === 'official' || !PREF || HTV[LIVE.election] === undefined || HTV[HTV_BASE] === undefined) return null;
-  const m = modelledTcp(LIVE.election, cid); if (!m || !m.pair || m.pair.length !== 2) return null;
+  const P = DEMOG_BOOTH ? projectSeat(cid) : null, m = P && P.tcp; if (!m || !m.pair || m.pair.length !== 2) return null;
   const id = (x) => x && x.cand ? x.cand.candidate_id : null; const ids = new Set(pr.pair.map(id));
   if (m.pair.every(x => ids.has(id(x)))) return null;
   if (id(m.pair[0]) === id(pr.pair[0])) return null; // same winner, different runner-up: leave the box alone
   const nm = (x) => `${x.cand ? candName(x.cand) : x.party} (${PARTY_NAME[x.party] || x.party})`;
-  return h('div', { class: 'pairwarn' }, `⚑ The VEC is counting this pair, but our model expects a different final two: ${nm(m.pair[0])} ${pct(m.pair[0].share)} v ${nm(m.pair[1])} ${pct(m.pair[1].share)}. See the count by count below.`);
+  return h('div', { class: 'pairwarn' }, `⚑ The VEC is counting this pair, but our projection has a different final two: ${nm(m.pair[0])} ${pct(m.pair[0].share)} v ${nm(m.pair[1])} ${pct(m.pair[1].share)}. See the count by count below.`);
 }
 // flows into one party scaled by exp(theta) (every source but the party itself)
 function tiltW(W, party, theta) { const o = {}; for (const [k, row] of Object.entries(W)) { o[k] = row; if (k !== party && row[party] != null) o[k] = { ...row, [party]: row[party] * Math.exp(theta) }; } return o; }
@@ -5340,7 +5343,7 @@ function projectSeat(cid) {
 function projMetricContest(cid, p) {
   const P = projectSeat(cid); if (!P || !P.tcp) return { cat: null, strength: 0, label: 'Projected', text: 'no projection (no candidates or model)' };
   const top = P.tcp.pair[0], cat = grpParty(top.party); const how = `${Math.round(100 * P.countedShare)}% of the expected vote counted (${P.boothsCounted}/${P.boothsListed} booths)`;
-  const m = PREF ? modelledTcp(LIVE.election, cid) : null, sofar = m && m.pair.length === 2 ? ` · count so far: ${candName(m.pair[0].cand)} ${pct(m.pair[0].share)}` : '';
+  const sofar = '';
   if (state.metric === 'projwin') return { cat, strength: top.share, label: 'Winner after preferences (projected)', text: `${candName(top.cand)} ≈${pct(top.share)} · ${how}${sofar}` };
   const mine = P.tcp.pair.find(x => grpParty(x.party) === p); return mine ? { v: mine.share, label: `${PARTY_NAME[p]} projected 2CP`, text: `≈${pct(mine.share)} · ${how}` } : { v: null, label: 'Projected 2CP', text: `${PARTY_NAME[p]} not in the projected final two · ${how}` };
 }
@@ -5623,9 +5626,9 @@ function renderContestDetail2026(cid) {
       root.append(h('div', { class: 'hint' }, pr.method === 'projected' ? `${PARTY_NAME[pr.baseParty]} had ${pct(pr.base)} after preferences in 2022; the ${pts(pr.swing)} pt swing is measured at ${pr.booths} matched booth${pr.booths === 1 ? '' : 's'}. Counted so far: ${pr.countedPair.map(x => `${x.cand ? x.cand.surname : x.party} ${pct(x.share)}`).join(' v ')}.` : pr.method === 'official' ? 'From the VEC distribution of preferences.' : 'The VEC\'s count so far (a different final pair from 2022, so no simple swing projection).'));
     }
     // the Atlas projection: counted pools plus the projected rest, through the preference model
-    let projDetail = null; if (pr && pr.method !== 'official') { const pb = projectionBlock(cid); if (pb) { root.append(pb); projDetail = pb._detail ? fold('projhow', 'How the projection is built', pb._summary || '', pb._detail) : null; } }
+    let projDetail = null; if (!pr || pr.method !== 'official') { const pb = projectionBlock(cid); if (pb) { root.append(pb); projDetail = pb._detail ? fold('projhow', 'How the projection is built', pb._summary || '', pb._detail) : null; } }
     // the preference-flow model: a two-candidate result for any pair, from the first preferences counted so far
-    if (PREF) { const mb = modelledBlock(eid, cid, pr && pr.method !== 'official' ? { compare: pr, compareLabel: pr.method === 'projected' ? 'VEC pair, projected' : 'VEC count' } : {}); if (mb) root.append(mb); }
+    if (PREF) { const mb = pr && pr.method === 'official' ? modelledBlock(eid, cid, { title: 'Atlas model on the final first preferences', compare: pr, compareLabel: 'VEC distribution' }) : null; if (mb) root.append(mb); }
     else Promise.all([ensurePref(), ensureHtv(eid), ensureHtv(HTV_BASE)]).then(() => { if (selected && selected.election === eid && selected.contest === cid) renderContestDetail2026(cid); });
     { const cb = countByCount(eid, cid); if (cb) root.append(fold('countby26', 'Count by count', cb.dataset.summary, cb, true)); }
     if (projDetail) root.append(projDetail);
