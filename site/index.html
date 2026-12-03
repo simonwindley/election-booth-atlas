@@ -4630,7 +4630,8 @@ function ensurePref() {
 const modelParty = (p) => (PREF && PREF.parties.includes(p)) ? p : 'OTH';
 // parties the VEC files under OTH but whose voters' preferences we can model from a close relative (3 Dec 2026):
 // Socialist Alliance candidates take the Victorian Socialists' flows, and are ranked like them by other voters, instead of the catch-all OTH flow
-// (which sent about a third of Sue Bolton's Broadmeadows pile to the Liberals and One Nation). Its own federal code (SAP) is shared with Sustainable Australia, so it can't be used directly.
+// (which sent about a third of Sue Bolton's Broadmeadows pile to the Liberals and One Nation). Past federal counts now give it its own code (SAL, 3 Dec 2026), but the 2026 feed still files it as OTH,
+// and the Victorian Socialists' flows are the better-measured guide for Victorian voters.
 const FLOW_ALIAS = [[/socialist alliance/i, 'VSP']];
 const flowParty = (c) => { if (!c) return 'OTH'; const nm = (c.cand && c.cand.party_name) || c.party_name || ''; if (c.party === 'OTH') for (const [re, p] of FLOW_ALIAS) if (re.test(nm) && PREF && PREF.parties.includes(p)) return p; return modelParty(c.party); };
 // which fitted weights describe an election: 2026 and the by-elections use the blend; a past election uses the election before it (an honest out-of-sample run)

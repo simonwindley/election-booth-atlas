@@ -1,0 +1,10 @@
+{
+ "_note": "Intended exceptions for src.verify_parties. shared_codes: code -> the shortest name of each group that is meant to share the code (a party's renames or lineage). big_other: party names that may stay as OTH.",
+ "shared_codes": {
+  "UAP": [
+   "Palmer United Party",
+   "Trumpet of Patriots"
+  ]
+ },
+ "big_other": []
+}

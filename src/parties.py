@@ -29,6 +29,7 @@ CANON = {
     'VSP': 'Victorian Socialists',
     'RUA': 'Reason',
     'SAP': 'Sustainable Australia',
+    'SAL': 'Socialist Alliance',   # its own code from 3 Dec 2026; the AEC's 'SAL' was mapped to SAP (Sustainable Australia) before
     'LCP': 'Legalise Cannabis',
     'DHJ': 'Derryn Hinch Justice',
     'TMP': 'Transport Matters',
@@ -70,6 +71,9 @@ _NAME_RULES = [
     (r'australian democrats|^democrats$', 'DEM'),
     (r'christian democratic|^cdp$', 'CDP'),
     (r'victorian socialist', 'VSP'),
+    # NOT YET: (r'socialist alliance', 'SAL'). live/vec_live.py codes the 2026 feed with these rules, and the feed, the upper-house
+    # cards (raw/htv/cards_vic2026_lc.json, keyed OTH:<letter>) and the site's Socialist Alliance mapping (flowParty) all expect OTH;
+    # switch it on after the 2026 declarations (3 Dec 2026). The AEC's 'SAL' abbreviation below already gets its own code.
     (r'reason', 'RUA'),
     (r'sustainable australia', 'SAP'),
     (r'legalise cannabis', 'LCP'),
@@ -99,7 +103,7 @@ _AEC_AB = {
     'IND': 'IND', 'ON': 'ONP', 'HAN': 'ONP', 'UAPP': 'UAP', 'UAP': 'UAP', 'TOP': 'UAP', 'PUP': 'UAP',   # Palmer United -> United Australia lineage
     'ASXP': 'FRP', 'CEC': 'ACP', 'KAP': 'KAP', 'RUA': 'RUA', 'DEM': 'DEM', 'FACN': 'ONP_SPLIT',
     'AJP': 'AJP', 'FFP': 'FFP', 'LDP': 'LDP', 'SFF': 'SFF', 'DLP': 'DLP', 'VNS': 'VSP',
-    'REAS': 'RUA', 'SAL': 'SAP', 'LC': 'LCP', 'DHJP': 'DHJ', 'AUC': 'AUC', 'FUSN': 'FUS',
+    'REAS': 'RUA', 'SAL': 'SAL', 'LC': 'LCP', 'DHJP': 'DHJ', 'AUC': 'AUC', 'FUSN': 'FUS',
     'CYA': 'CYA', 'AIP': 'AIP', 'TNL': 'TNL', 'XXX': 'IND', 'NAFD': 'IND', 'LTP': 'LDP',
     # other states (the national files): the Country Liberals sit with the Coalition
     'CLP': 'LIB', 'CLR': 'LIB', 'JLN': 'JLN', 'CA': 'CEN', 'KAP': 'KAP', 'NATS': 'NAT', 'WAN': 'NAT',
