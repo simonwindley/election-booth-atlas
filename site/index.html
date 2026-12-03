@@ -4628,6 +4628,11 @@ function ensurePref() {
   return PREF_P;
 }
 const modelParty = (p) => (PREF && PREF.parties.includes(p)) ? p : 'OTH';
+// parties the VEC files under OTH but whose voters' preferences we can model from a close relative (3 Dec 2026):
+// Socialist Alliance candidates take the Victorian Socialists' flows, and are ranked like them by other voters, instead of the catch-all OTH flow
+// (which sent about a third of Sue Bolton's Broadmeadows pile to the Liberals and One Nation). Its own federal code (SAP) is shared with Sustainable Australia, so it can't be used directly.
+const FLOW_ALIAS = [[/socialist alliance/i, 'VSP']];
+const flowParty = (c) => { if (!c) return 'OTH'; const nm = (c.cand && c.cand.party_name) || c.party_name || ''; if (c.party === 'OTH') for (const [re, p] of FLOW_ALIAS) if (re.test(nm) && PREF && PREF.parties.includes(p)) return p; return modelParty(c.party); };
 // which fitted weights describe an election: 2026 and the by-elections use the blend; a past election uses the election before it (an honest out-of-sample run)
 // 2026 calibration against the VEC's own two-candidate counts, election night 28-29 November: the 49 seats where the VEC was counting the same final two as the model,
 // with 90% or more counted. One Nation's flow to the Coalition x3; Labor, Greens and left-minor flows to One Nation x0.3; Liberal and National flows to the Greens x2.5 and to One Nation x2.
@@ -4689,7 +4694,7 @@ function usualPick(pairwise, op, remParties) {
   return best;
 }
 function simulateCount(cands, W, keep, opts = {}) {
-  const piles = new Map(cands.map(c => [c.id, new Map([[c.id, c.votes]])])), party = new Map(cands.map(c => [c.id, modelParty(c.party)])), name = new Map(cands.map(c => [c.id, c])), ladder = [];
+  const piles = new Map(cands.map(c => [c.id, new Map([[c.id, c.votes]])])), party = new Map(cands.map(c => [c.id, flowParty(c)])), name = new Map(cands.map(c => [c.id, c])), ladder = [];
   const total = (id) => { let t = 0; for (const v of piles.get(id).values()) t += v; return t; };
   let cardsUsed = 0;
   while (piles.size > 2) {
@@ -4724,7 +4729,7 @@ function simulateCount(cands, W, keep, opts = {}) {
       if (A > 0) { let tot = 0; for (const id of rem) { sc[id] = Math.max(0, sc[id] - A / rem.length) + (targets[id] || 0); tot += sc[id]; } if (tot > 0) for (const id of rem) sc[id] /= tot; }
       for (const id of rem) { const m = v * sc[id]; if (m) { to[id] += m; piles.get(id).set(origin, (piles.get(id).get(origin) || 0) + m); } }
     }
-    ladder.push({ id: x, cand: name.get(x).cand, rawParty: name.get(x).party, party: party.get(x), votes: total(x), to, pick, f: fOwn, adj: A > 0 });
+    ladder.push({ id: x, cand: name.get(x).cand, rawParty: name.get(x).party, party: modelParty(name.get(x).party), flowParty: party.get(x), votes: total(x), to, pick, f: fOwn, adj: A > 0 });
     piles.delete(x);
   }
   return { ladder, final: new Map([...piles.keys()].map(id => [id, total(id)])), cardsUsed };
@@ -5181,7 +5186,7 @@ function seatTilt(eid, cid, lc, fps, W, cards, base) {
   const ids = lc.tcp_pair; const fp = {}; let tA = 0, tB = 0;
   for (const b of Object.values(lc.booths || {})) { if (!b.reported || !b.tcp || b.tcp[ids[0]] == null || b.tcp[ids[1]] == null) continue; tA += b.tcp[ids[0]]; tB += b.tcp[ids[1]]; for (const [k, v] of Object.entries(b.fp || {})) fp[k] = (fp[k] || 0) + v; }
   const tv = tA + tB; if (!tv) return null; const cf = fps.filter(f => fp[f.id] > 0).map(f => ({ ...f, votes: fp[f.id] })); if (cf.length < 3 || !ids.every(i => cf.some(f => f.id === i))) return null;
-  const pA = cf.find(f => f.id === ids[0]); const party = modelParty(pA.party); const real = tA / tv; const keep = new Set(ids);
+  const pA = cf.find(f => f.id === ids[0]); const party = flowParty(pA); const real = tA / tv; const keep = new Set(ids);
   const share = (th) => { const { final } = simulateCount(cf, tiltW(W, party, th), keep, { cards, pairwise: cards && base ? base.pairwise : null, adj: BALLOT && BALLOT.model, adjScale: adjScaleSeat(cid) }); const a = final.get(ids[0]) || 0, z = final.get(ids[1]) || 0; return a + z ? a / (a + z) : 0.5; };
   const m0 = share(0); let lo = -3, hi = 3, flo = share(lo) - real, fhi = share(hi) - real; let th;
   if (flo * fhi > 0) th = Math.abs(flo) < Math.abs(fhi) ? lo : hi; else { for (let i = 0; i < 20; i++) { const m = (lo + hi) / 2, fm = share(m) - real; if (fm * flo <= 0) hi = m; else { lo = m; flo = fm; } } th = (lo + hi) / 2; }
