@@ -4807,7 +4807,23 @@ function dopCounts(src, eid, cid) {
   }
   return counts.length > 1 ? { ids, counts, source: 'official' } : null;
 }
+// the live projection's own count, in the shape modelledTcp returns, so the seat explainer tells the same story as the headline projection
+function projectedModel(cid) { const P = projectSeat(cid); if (!P || !P.tcp || !P.tcp.ladder || !P.tcp.ladder.length) return null; const cards = seatCards(LIVE.election, cid);
+  return { method: 'projected', projected: true, pair: P.tcp.pair, ladder: P.tcp.ladder, label: P.tcp.label || '', fp: P.fps, formal: P.formal, cardsUsed: P.tcp.cardsUsed || 0, cardsAvailable: !!cards, cid, tilt: P.tcp.tilt || null, hybrid: !!(P.tcp.hybrid || P.tcp.hybrid3) }; }
 function modelledCounts(eid, cid) {
+  // 2026: replay the projection's own count (first preferences projected to the end of the count, the same flows and seat adjustments), so the
+  // count by count always lands where the headline projection does; where the projection uses the VEC's real ballots for the final two, the last step is set to them
+  if (eid === LIVE.election) { const P = projectSeat(cid);
+    if (P && P.tcp && P.tcp.ladder && P.tcp.ladder.length && P.fps && P.fps.length > 2) {
+      const ids = P.fps.map(f => f.id); let tot = Object.fromEntries(P.fps.map(f => [f.id, f.votes]));
+      const counts = [{ n: 0, totals: { ...tot }, out: null, moved: 0, to: {} }];
+      P.tcp.ladder.forEach((s, i) => { const sid = s.id || (s.cand && s.cand.candidate_id); const next = { ...tot }; next[sid] = 0; for (const [id, v] of Object.entries(s.to)) next[id] = (next[id] || 0) + v; tot = next; counts.push({ n: i + 1, totals: { ...tot }, out: sid, moved: s.votes, to: { ...s.to } }); });
+      const last = counts[counts.length - 1], prev = counts[counts.length - 2], left = Object.keys(last.totals).filter(id => last.totals[id] > 0);
+      const hp = (P.tcp.pair || []).map(x => x.cand && x.cand.candidate_id);
+      if ((P.tcp.hybrid || P.tcp.hybrid3) && left.length === 2 && hp.length === 2 && hp.every(id => left.includes(id))) {
+        const sum = left.reduce((a, id) => a + last.totals[id], 0);
+        for (const x of P.tcp.pair) { const id = x.cand.candidate_id; last.totals[id] = sum * x.share; last.to[id] = last.totals[id] - prev.totals[id]; } }
+      return { ids, counts, source: 'modelled', projected: true, label: P.tcp.label, cardsUsed: P.tcp.cardsUsed }; } }
   const m = modelledTcp(eid, cid); if (!m || !m.ladder.length) return null;
   const ids = m.fp.map(f => f.id); let tot = Object.fromEntries(m.fp.map(f => [f.id, f.votes]));
   const counts = [{ n: 0, totals: { ...tot }, out: null, moved: 0, to: {} }];
@@ -4830,7 +4846,7 @@ function countByCount(eid, cid) {
   const pname = (id) => { const c = cand(id); if (c.party && c.party !== 'OTH' && PARTY_NAME[c.party]) return PARTY_NAME[c.party]; const n = String(c.party_name || PARTY_NAME[c.party] || c.party || '').replace(/\s*-\s*Victoria(n Branch)?$/i, ''); return n === n.toUpperCase() ? n.toLowerCase().replace(/\b([a-z])/g, (m) => m.toUpperCase()) : n; };
   const caption = (k) => {
     const C = D_.counts[k];
-    if (k === 0) { const lead = order[0]; return `First preferences: ${cand(lead).surname} (${pname(lead)}) leads with ${pct(P0.totals[lead] / formal)}. ${order.length} candidates, ${fmt(need)} votes to win.`; }
+    if (k === 0) { const lead = order[0]; return `${D_.projected ? 'First preferences, projected to the end of the count' : 'First preferences'}: ${cand(lead).surname} (${pname(lead)}) leads with ${pct(P0.totals[lead] / formal)}. ${order.length} candidates, ${fmt(need)} votes to win.`; }
     const dest = Object.entries(C.to).sort((a, b) => b[1] - a[1]); const moved = C.moved || dest.reduce((a, [, v]) => a + v, 0);
     let cap = `${cand(C.out).surname} (${pname(C.out)}) is out. ${fmt(Math.round(moved))} votes move: ` + dest.slice(0, 3).map(([id, v]) => `${pct(v / moved, 0)} to ${cand(id).surname}`).join(', ') + (dest.length > 3 ? ', the rest spread' : '') + '.';
     if (k === N) { const fin = order.filter(id => C.totals[id] > 0).sort((a, b) => C.totals[b] - C.totals[a]); const ft = fin.reduce((a, id) => a + C.totals[id], 0);
@@ -4959,7 +4975,7 @@ function countByCount(eid, cid) {
           return `From the VEC’s indicative distribution of preferences. ${w ? `${cand(w).surname} already had more than half the formal votes ${at === 0 ? 'on first preferences' : `after count ${at}`}, which decides the seat, so the VEC ran the rest of the count afterwards to show the final two.` : ''} Its figures can differ by a few votes from the final count. Striped: votes that arrived at this count.`; })()
       : off
       ? 'From the VEC’s distribution of preferences: the lowest candidate is excluded and their ballots go to the next preference still standing, until two remain' + (Object.values(D_.counts[N].totals).filter(v => v > 0).length > 2 ? ' or one candidate has more than half the votes' : '') + '. Striped: votes that arrived at this count.'
-      : (live ? 'Modelled from the first preferences counted so far, using how preferences have flowed in past counts, tuned to the real preference flows in this year’s two-candidate counts' + (D_.cardsUsed ? ' and this seat’s how-to-vote cards' : '') + '. The VEC publishes its own distribution after the count (winners are expected to be declared 9 to 15 December) and it replaces this when it lands.'
+      : (live ? (D_.projected ? 'Our projected count, updated with every VEC update: the first preferences counted so far plus our estimate of the votes still to come, each exclusion modelled from how preferences have flowed in past counts, tuned to the real preference flows in this year’s two-candidate counts (including this seat’s own, where the VEC is counting a different pair)' + (D_.cardsUsed ? ' and this seat’s how-to-vote cards' : '') + '. It ends where the projection above does. The VEC publishes its own distribution after the count (winners are expected to be declared 9 to 15 December) and it replaces this when it lands.' : 'Modelled from the first preferences counted so far, using how preferences have flowed in past counts, tuned to the real preference flows in this year’s two-candidate counts' + (D_.cardsUsed ? ' and this seat’s how-to-vote cards' : '') + '. The VEC publishes its own distribution after the count (winners are expected to be declared 9 to 15 December) and it replaces this when it lands.')
               : `Modelled from the final first preferences (${D_.label}).`)), flows);
   show(st.k);
   wrap.dataset.summary = `${N} exclusion${N === 1 ? '' : 's'} · ${off ? (off.source === 'indicative' ? 'VEC indicative count' : live ? 'VEC count' : 'official') : 'modelled'}`;
@@ -6337,7 +6353,7 @@ function seatModelExplainer(eid, cid, seatName, opts = {}) {
   const body = h('div', { class: 'mx-body' }, h('p', { class: 'hint' }, 'Loading the model…')); det.append(body);
   let done = false;
   const fill = () => {
-    const m = PREF && !PREF.missing ? modelledTcp(eid, cid) : null;
+    const m = PREF && !PREF.missing ? (eid === LIVE.election ? (projectedModel(cid) || modelledTcp(eid, cid)) : modelledTcp(eid, cid)) : null;
     if (!m) { body.replaceChildren(h('p', { class: 'hint' }, 'The model needs first preferences for at least three candidates.')); return; }
     const past = eid !== LIVE.election, steps = m.ladder, nm = (id) => candName((m.fp.find(f => f.id === id) || {}).cand);
     const pn = (p, c) => NIGHT_NAME[p] || PARTY_NAME[p] || (c && c.party_name ? String(c.party_name).replace(/\s*-\s*Victoria(n Branch)?$/i, '') : p) || '';
@@ -6345,7 +6361,9 @@ function seatModelExplainer(eid, cid, seatName, opts = {}) {
     const fin = m.pair, fs = (x) => `${candName(x.cand)} (${pn(x.party, x.cand)}) ${pct(x.share)}`;
     const li = (b, ...t) => h('li', {}, h('strong', {}, b), ' ', ...t);
     const list = h('ul', { class: 'mx-list' },
-      li('Starting point:', past ? `the final first preferences of 2022, ${fmt(m.formal)} formal votes across ${m.fp.length} candidates.` : `the ${fmt(m.formal)} first preferences counted so far, across ${m.fp.length} candidates.`, ` The lowest is excluded each time, so ${steps.length} exclusion${steps.length === 1 ? '' : 's'} to get to two.`),
+      li('Starting point:', past ? `the final first preferences of 2022, ${fmt(m.formal)} formal votes across ${m.fp.length} candidates.` : m.projected ? `the first preferences counted so far plus our estimate of the votes still to come, ${fmt(Math.round(m.formal))} in all, across ${m.fp.length} candidates.` : `the ${fmt(m.formal)} first preferences counted so far, across ${m.fp.length} candidates.`, ` The lowest is excluded each time, so ${steps.length} exclusion${steps.length === 1 ? '' : 's'} to get to two.`),
+      m.tilt ? li('This seat’s own count:', `the VEC is counting a different pair here, so the flows are adjusted until our count of the same booths matches its real figures.`) : '',
+      m.hybrid ? li('Real ballots:', `the VEC is counting the same two candidates, so its counted two-candidate votes are used as they are and the model splits only the rest.`) : '',
       li('Where each pile goes:', `split by how that party's voters have numbered their ballots in past counts. ${m.label[0].toUpperCase() + m.label.slice(1)}. It's a party-by-party rule, not a guess about this seat's voters.`),
       li('How-to-vote cards:', !m.cardsAvailable ? 'no registered cards were available to the model for this seat.'
         : cardSteps.length ? `${cardSteps.length} of the ${steps.length} excluded candidates have a registered card. Where a card's next preference differs from what that party usually recommends, the share of its voters who follow cards (measured for each party) is moved to the card's pick.`
@@ -6359,7 +6377,7 @@ function seatModelExplainer(eid, cid, seatName, opts = {}) {
         h('td', {}, s.pick ? h('span', { class: 'mx-tag mxc' }, `card: ${nm(s.pick)}${s.f != null ? `, ~${Math.round(100 * s.f)}% follow` : ''}`) : h('span', { class: 'mx-tag' }, 'past flows'), s.adj ? h('span', { class: 'mx-tag' }, 'ballot order') : '')); });
     const out = [h('p', { style: 'margin:0 0 8px' }, past
       ? `Before the VEC counts preferences, we model them. Here's the model run on ${seatName}'s 2022 first preferences, so you can see how it reasons here and how it did.`
-      : `Until the VEC counts preferences, the count by count above is modelled. Here's how, for ${seatName}.`), list,
+      : `Until the VEC counts preferences, the count by count above is our projection. Here's how it's built, for ${seatName}.`), list,
       h('div', { class: 'tablewrap' }, h('table', { class: 'data mx-t' }, h('thead', {}, h('tr', {}, h('th', { class: 'num' }, '#'), h('th', {}, 'Excluded'), h('th', { class: 'num' }, 'Votes'), h('th', {}, 'Modelled to go'), h('th', {}, 'Based on'))), h('tbody', {}, ...rows)))];
     if (past) { const real = contestTcp(eid, cid);
       if (real && real.pair.length === 2 && fin.length === 2) {
