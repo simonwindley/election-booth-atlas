@@ -2147,6 +2147,11 @@ function toggleWatch(cid) { if (WATCH.has(cid)) WATCH.delete(cid); else WATCH.ad
 function watchBtn(cid, name, big) { const b = h('button', { class: 'watch-btn' + (big ? ' big' : ''), type: 'button', 'data-cid': cid, 'data-name': name || '', onclick: (ev) => { ev.stopPropagation(); ev.preventDefault(); toggleWatch(cid); } }, h('img', { src: 'mark.png', alt: '', width: big ? 26 : 20, height: big ? 25 : 19 }), big ? h('span', { class: 'wl' }, '') : ''); setWatchBtn(b, cid); return b; }
 function updateWatchOpt() { const o = document.querySelector('#dash-status option[value="watching"]'); if (!o) return; const r = [...WATCH].filter(c => String(c).startsWith('vicr-')).length, n = WATCH.size - r; o.textContent = `My atlas (${n} ${n === 1 ? 'seat' : 'seats'}${r ? `, ${r} ${r === 1 ? 'region' : 'regions'}` : ''})`; }
 const activeView = () => { const v = document.querySelector('.view.active'); return v ? v.id.slice(5) : ''; };
+// how far the projected leader stays clear of exclusion: at each exclusion in the projected count, its tally above the candidate going out
+// (as a share of the formal vote); the smallest is usually at three left. A leader who wins every final two can still be knocked out before it.
+function exitMargin(P, tid) { if (!P || !P.tcp || !P.tcp.ladder || !P.fps || !P.formal) return null; const tot = Object.fromEntries(P.fps.map(f => [f.id, f.votes])); let gap = Infinity, at = null, left = P.fps.length;
+  for (const s of P.tcp.ladder) { const sid = s.id || (s.cand && s.cand.candidate_id); if (left >= 3) { const g = ((tot[tid] || 0) - s.votes) / P.formal; if (g < gap) { gap = g; at = { step: s, left }; } } tot[sid] = 0; left--; for (const [id, v] of Object.entries(s.to)) tot[id] = (tot[id] || 0) + v; }
+  return at ? { gap, ...at } : null; }
 // one seat's standing: who holds it going in, who has it now (or leads), how sure, and by how much
 function seatStatus(eid, cid) {
   const c = idx.contestById.get(eid + '|' + cid);
@@ -2195,6 +2200,10 @@ function seatStatus(eid, cid) {
         if (ok && pr && inPair(pr)) { const mv = pr.pair.find(x => x.cand && x.cand.candidate_id === tid); if (!mv || mv !== pr.pair[0]) ok = false; else worst = Math.min(worst, mv.share - 0.5); }
         if (ok && rivals.size && worst >= thr) { out.status = 'called'; out.robust = `the final two is uncertain, but ${candName(top.cand)} wins whichever pair is left: ${parts.join(' · ')} (Atlas model on the count so far)${pr && inPair(pr) ? `; the VEC's own count has ${candName(top.cand)} ahead too` : ''}`; delete out.disagree; }
       }
+      // the call also needs the leader safely clear of exclusion further down the count (Melton, 4 Dec: Liberal 1.6 pts clear of One Nation at three left)
+      if (top.cand) { const ex = exitMargin(out.proj, top.cand.candidate_id); if (ex && ex.gap < thr) { out.exitGap = ex.gap; const who = ex.step.cand ? candName(ex.step.cand) : 'the candidate going out';
+        out.exitRisk = `with ${ex.left} left, ${candName(top.cand)} is ${(100 * ex.gap).toFixed(1)} pts clear of ${who}, who goes out next; if the preferences before then run differently, ${candName(top.cand)} could be excluded instead`;
+        if (out.status === 'called') { out.status = ex.gap >= thr / 2 ? 'leaning' : 'doubt'; delete out.robust; } } }
     } else if (pr) {
       const top = pr.pair[0]; out.winner = top; out.share = top.share; out.margin = top.share - 0.5; out.swing = swingFor(grpParty(top.party), top.share); out.basis = pr.method === 'official' ? 'declared' : 'vec';
       const lead = out.margin, f = out.frac;
@@ -3031,7 +3040,7 @@ function renderDashTableLive(list, rows, eid) {
     const tr = h('tr', { class: 'clickable' + (isFresh(eid, null, r.cid) ? ' fresh' : ''), 'data-cid': r.cid, title: 'Click for the primary vote and the count in detail', onclick: (ev) => { const btn = ev.currentTarget.querySelector('.more-btn'); if (btn) btn.click(); } },
       h('td', { class: 'wcol' }, watchBtn(r.cid, r.name)), h('td', {}, h('div', { class: 'seatcell' }, h('strong', {}, r.name), h('button', { class: 'map-btn', title: `Show ${r.name} on the map`, onclick: goMap }, 'Map →'), dashSeatBtn(eid, r.cid, r.name), replayBtn), h('div', { class: 'seatprev' }, prev + prevM)),
       h('td', {}, r.share != null ? h('div', { class: 'tcp2' }, tcpBar(r, eid), h('div', { class: 'nm' }, h('b', {}, `${w && w.cand ? candName(w.cand) : PARTY_NAME[wp] || ''} ${pct(r.share)}`), o ? ` v ${o.cand ? candName(o.cand) : PARTY_NAME[o.party] || ''} ${pct(1 - r.share)}` : ''),
-        r.robust ? h('div', { class: 'hint', style: 'font-size:12px;margin-top:2px', title: r.robust }, `⚑ Final two not settled: ${w && w.cand ? candName(w.cand) : 'the leader'} wins either way`) : r.pairRisk || (r.disagree && r.disagree.some(x => /final two/.test(x))) ? h('div', { class: 'hint', style: 'font-size:12px;margin-top:2px', title: r.pairRisk || r.disagree.join('; ') }, '⚑ Final two not settled') : '') : h('span', { class: 'hint' }, '–')),
+        r.robust ? h('div', { class: 'hint', style: 'font-size:12px;margin-top:2px', title: r.robust }, `⚑ Final two not settled: ${w && w.cand ? candName(w.cand) : 'the leader'} wins either way`) : r.exitRisk || r.pairRisk || (r.disagree && r.disagree.some(x => /final two/.test(x))) ? h('div', { class: 'hint', style: 'font-size:12px;margin-top:2px', title: r.exitRisk || r.pairRisk || r.disagree.join('; ') }, r.exitRisk ? '⚑ Three-way: the leader could still be knocked out' : '⚑ Final two not settled') : '') : h('span', { class: 'hint' }, '–')),
       h('td', { style: 'text-align:center;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap' }, KEY.cell(r)),
       h('td', {}, pill(r)),
       h('td', { class: 'cnt2' }, inPct, more, g ? h('small', {}, `${g.boothsReported}/${g.boothsListed} booths${r.updated ? ' · ' + fmtTime(r.updated) : ''}`) : ''));
@@ -3060,6 +3069,7 @@ function renderDashTableLive(list, rows, eid) {
     }
     if (r.margin != null && KEY.head !== 'Margin') facts.append(h('div', {}, h('b', {}, 'Margin: '), `${(100 * r.margin).toFixed(1)}%`));
     if (r.swing != null) facts.append(h('div', {}, h('b', {}, 'Swing: '), `${pts(r.swing)}% to ${PARTY_NAME[wp] || wp} on the two-candidate vote, against 2022`));
+    if (r.exitRisk) facts.append(h('div', {}, h('b', {}, 'Not called: '), r.exitRisk));
     if (r.pairRisk) facts.append(h('div', {}, h('b', {}, 'Pair at risk: '), r.pairRisk));
     if (r.disagree) facts.append(h('div', {}, h('b', {}, 'Not called: '), r.disagree.join('; ')));
     if (r.robust) facts.append(h('div', {}, h('b', {}, 'Called: '), r.robust));

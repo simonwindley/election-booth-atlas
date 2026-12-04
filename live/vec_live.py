@@ -581,6 +581,51 @@ def digest(obj):
     return hashlib.sha1(json.dumps(obj, sort_keys=True, separators=(',', ':')).encode()).hexdigest()[:12]
 
 
+LOG_KEEP = 500   # entries in the published changes.json (the dashboard shows the latest 30 seat updates)
+ARCHIVE_COLS = ['at', 'date_melbourne', 'contest_id', 'booth_id', 'booth_type', 'what', 'candidate_id', 'party', 'surname', 'fp_change', 'tcp_change']
+ARCHIVE_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'archive')
+
+
+def archive_rows(changes, feed):
+    """The change log as CSV rows by Melbourne day: one row per candidate whose votes moved (first preferences and/or two-candidate),
+    one row with the candidate columns empty for a change with no vote figures (district totals, older log lines)."""
+    try:
+        from zoneinfo import ZoneInfo
+        tz = ZoneInfo('Australia/Melbourne')
+    except Exception:
+        tz = datetime.timezone(datetime.timedelta(hours=11))
+    by_day = {}
+    for ch in changes:
+        c = feed.get('contests', {}).get(ch['contest_id'], {})
+        cands = {k['candidate_id']: k for k in c.get('candidates', [])}
+        b = (c.get('booths') or {}).get(ch.get('booth_id') or '', {})
+        try:
+            day = datetime.datetime.fromisoformat(ch['at']).astimezone(tz).date().isoformat()
+        except Exception:
+            day = ch['at'][:10]
+        base = [ch['at'], day, ch['contest_id'], ch.get('booth_id') or '', b.get('type', ''), ch.get('what', '')]
+        fp, tcp = ch.get('fp') or {}, ch.get('tcp') or {}
+        ids = sorted(set(fp) | set(tcp))
+        rows = [base + [i, cands.get(i, {}).get('party', ''), cands.get(i, {}).get('surname', ''), fp.get(i, ''), tcp.get(i, '')] for i in ids] or [base + ['', '', '', '', '']]
+        by_day.setdefault(day, []).extend(rows)
+    return by_day
+
+
+def archive_changes(changes, feed, folder=ARCHIVE_DIR):
+    """Append this cycle's changes to live/archive/changes_YYYY-MM-DD.csv: the whole count's history, kept beside the poller and not
+    published (the site's changes.json keeps only the latest entries)."""
+    import csv
+    os.makedirs(folder, exist_ok=True)
+    for day, rows in archive_rows(changes, feed).items():
+        path = os.path.join(folder, f'changes_{day}.csv')
+        fresh = not os.path.exists(path)
+        with open(path, 'a', newline='') as fh:
+            w = csv.writer(fh)
+            if fresh:
+                w.writerow(ARCHIVE_COLS)
+            w.writerows(rows)
+
+
 def stamp(new, prev, now):
     """Carry `first_seen`/`updated_at` forward where nothing changed; stamp `now` where it did. Returns the change log entries."""
     changes = []
@@ -835,7 +880,12 @@ def run_cycle(args, log=print):
                 old_log = json.load(open(log_path))
             except Exception:
                 old_log = []
-        json.dump((changes + old_log)[:5000], open(log_path, 'w'), separators=(',', ':'))
+        json.dump((changes + old_log)[:LOG_KEEP], open(log_path, 'w'), separators=(',', ':'))   # the site reads this every feed: kept short
+        if changes:
+            try:
+                archive_changes(changes, new)   # the full history, as CSV, not published
+            except Exception as e:
+                log(f'archive failed: {e}')
         status = {'fetched_at': tnow, 'seconds': round(time.time() - t0, 1), 'fetches': f.n_fetch, 'errors': f.errors,
                   'districts': len(new['contests']), 'changed_booths': new['n_changed_booths'], 'changed_contests': new['n_changed_contests'],
                   'interval': args.loop, 'partial': not final}
