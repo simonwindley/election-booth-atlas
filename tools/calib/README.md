@@ -6,7 +6,7 @@ built-in values in `app.html` (CALIB_2026, LOCAL_2026) stand.
 
 ## Refit
 1. `python3 make_fitpage.py` builds `site/index_fit.html` from `site/index.html` (exposes model internals as
-   `window.__fed`; lets `simulateCount` replay the VEC's exclusion order). Paths at the top assume the cloud rig.
+   `window.__fed`; lets `simulateCount` replay the VEC's exclusion order). Run from the repo root (paths are relative to it).
 2. Serve `site/` on :8765, then `node calib_fit.mjs site/data/live/latest.json calib_2026_candidate.json`.
 3. Read the diagnostics: `beatsCurrentOutOfSample` (4-fold cross-validation by seat), the parameter changes,
    head-to-head flows, and seat errors. Only copy the candidate to `site/data/calib_2026.json` after review.
