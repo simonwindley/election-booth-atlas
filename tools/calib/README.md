@@ -37,3 +37,16 @@ as it learns from the true final pair.
 
 A Greens-strength parameter (flows to GRN scaled by the district's 2022 Greens vote) was tried in the fitter: it fitted
 to 0; the plain refit's Liberal->Greens flow already fixes the Labor v Greens seats.
+
+## Automatic refit (`tools/calib_loop.py`, started by `tools/count.sh`)
+Checks every 10 minutes. A refit is due an hour after the last one if the VEC's two-candidate counts have grown (0.2%+), after 20 minutes
+if they've grown 2%+, or at once when a new full distribution is published. It runs `make_fitpage.py` and `calib_fit.mjs` (site/ served on a
+spare port from 8799; `CALIB_PORT`) on a copy of the feed, and adopts the candidate only if it beats the calibration in force out of sample at
+all three smoothing settings and by 0.01+ points at the chosen one, no multiplier moves by more than 2x and the language term by no more than
+0.15, the sanity check passes, there are 20+ seats of counts, and the last adoption was an hour or more ago. Before adopting,
+`calib_impact.mjs` projects every seat under both calibrations; the log lists the flows that moved and every seat that changes hands, status
+or share by a point. On adoption: `site/data/calib_2026.json` (pushed by the feed's next full sweep), a dated copy in `history/`.
+Log: `refit_log.md` (readable) and `refit_log.jsonl`. Candidates in `runs/` (git-ignored). The site shows "Preference flows last refit ..."
+in the count by count and the projection's "How it's built".
+Try it without adopting: `python3 tools/calib_loop.py --once --force --dry-run`. Roll back: copy a file from `history/` over
+`site/data/calib_2026.json`.

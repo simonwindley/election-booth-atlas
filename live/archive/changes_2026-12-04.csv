@@ -205,3 +205,1303 @@ at,date_melbourne,contest_id,booth_id,booth_type,what,candidate_id,party,surname
 2026-12-04T00:35:45+00:00,2026-12-04,vic-box-hill,vic-box-hill-blackburn-south,ordinary,revised,vic-box-hill-6,ALP,Hamer,,1
 2026-12-04T00:35:45+00:00,2026-12-04,vic-box-hill,vic-box-hill-blackburn-south,ordinary,revised,vic-box-hill-7,VSP,Afaj,1,
 2026-12-04T00:35:45+00:00,2026-12-04,vic-box-hill,,,district totals,,,,,
+2026-12-04T00:37:38+00:00,2026-12-04,vic-glen-waverley,vic-glen-waverley-postal,postal,revised,vic-glen-waverley-1,LIB,Sun,,254
+2026-12-04T00:37:38+00:00,2026-12-04,vic-glen-waverley,vic-glen-waverley-postal,postal,revised,vic-glen-waverley-7,ALP,Mullahy,,214
+2026-12-04T00:37:38+00:00,2026-12-04,vic-glen-waverley,,,district totals,,,,,
+2026-12-04T00:39:14+00:00,2026-12-04,vic-kalkallo,vic-kalkallo-early-greenvale-evc-2,early,revised,vic-kalkallo-1,ALP,Spence,4,-649
+2026-12-04T00:39:14+00:00,2026-12-04,vic-kalkallo,vic-kalkallo-early-greenvale-evc-2,early,revised,vic-kalkallo-2,LIB,Dadisho,2,-888
+2026-12-04T00:39:14+00:00,2026-12-04,vic-kalkallo,vic-kalkallo-early-greenvale-evc-2,early,revised,vic-kalkallo-4,AJP,Lynch,1,
+2026-12-04T00:39:14+00:00,2026-12-04,vic-kalkallo,vic-kalkallo-early-greenvale-evc-2,early,revised,vic-kalkallo-5,ONP,Steans,5,
+2026-12-04T00:39:14+00:00,2026-12-04,vic-kalkallo,vic-kalkallo-early-greenvale-evc-2,early,revised,vic-kalkallo-6,GRN,Tiwari,1,
+2026-12-04T00:39:14+00:00,2026-12-04,vic-kalkallo,,,district totals,,,,,
+2026-12-04T00:39:14+00:00,2026-12-04,vic-hawthorn,vic-hawthorn-postal,postal,revised,vic-hawthorn-3,IND,Ibuki,,124
+2026-12-04T00:39:14+00:00,2026-12-04,vic-hawthorn,vic-hawthorn-postal,postal,revised,vic-hawthorn-7,LIB,Pesutto,,131
+2026-12-04T00:39:14+00:00,2026-12-04,vic-hawthorn,,,district totals,,,,,
+2026-12-04T00:40:47+00:00,2026-12-04,vic-mill-park,vic-mill-park-postal,postal,revised,vic-mill-park-1,ALP,Nealy,40,46
+2026-12-04T00:40:47+00:00,2026-12-04,vic-mill-park,vic-mill-park-postal,postal,revised,vic-mill-park-2,LIB,Drysdale,58,72
+2026-12-04T00:40:47+00:00,2026-12-04,vic-mill-park,vic-mill-park-postal,postal,revised,vic-mill-park-3,FFP,Van Der End,14,
+2026-12-04T00:40:47+00:00,2026-12-04,vic-mill-park,vic-mill-park-postal,postal,revised,vic-mill-park-4,GRN,Zacharias,30,
+2026-12-04T00:40:47+00:00,2026-12-04,vic-mill-park,vic-mill-park-postal,postal,revised,vic-mill-park-5,IND,Mclindon,6,
+2026-12-04T00:40:47+00:00,2026-12-04,vic-mill-park,vic-mill-park-postal,postal,revised,vic-mill-park-6,VSP,Lambourn,18,
+2026-12-04T00:40:47+00:00,2026-12-04,vic-mill-park,vic-mill-park-postal,postal,revised,vic-mill-park-7,ONP,Tsoutsoulis,67,
+2026-12-04T00:40:47+00:00,2026-12-04,vic-mill-park,vic-mill-park-postal,postal,revised,vic-mill-park-8,AJP,Levens,8,
+2026-12-04T00:40:47+00:00,2026-12-04,vic-mill-park,,,district totals,,,,,
+2026-12-04T00:42:25+00:00,2026-12-04,vic-pascoe-vale,vic-pascoe-vale-early-other-early-votes,early,revised,vic-pascoe-vale-1,OTH,Hickey,13,
+2026-12-04T00:42:25+00:00,2026-12-04,vic-pascoe-vale,vic-pascoe-vale-early-other-early-votes,early,revised,vic-pascoe-vale-10,LIB,Taggar,267,
+2026-12-04T00:42:25+00:00,2026-12-04,vic-pascoe-vale,vic-pascoe-vale-early-other-early-votes,early,revised,vic-pascoe-vale-2,OTH,Lawrence,4,
+2026-12-04T00:42:25+00:00,2026-12-04,vic-pascoe-vale,vic-pascoe-vale-early-other-early-votes,early,revised,vic-pascoe-vale-3,ALP,Cianflone,172,383
+2026-12-04T00:42:25+00:00,2026-12-04,vic-pascoe-vale,vic-pascoe-vale-early-other-early-votes,early,revised,vic-pascoe-vale-4,ONP,Ganci,147,
+2026-12-04T00:42:25+00:00,2026-12-04,vic-pascoe-vale,vic-pascoe-vale-early-other-early-votes,early,revised,vic-pascoe-vale-5,GRN,Panopoulos,158,439
+2026-12-04T00:42:25+00:00,2026-12-04,vic-pascoe-vale,vic-pascoe-vale-early-other-early-votes,early,revised,vic-pascoe-vale-6,FFP,Ashton,10,
+2026-12-04T00:42:25+00:00,2026-12-04,vic-pascoe-vale,vic-pascoe-vale-early-other-early-votes,early,revised,vic-pascoe-vale-7,OTH,Andrewartha,9,
+2026-12-04T00:42:25+00:00,2026-12-04,vic-pascoe-vale,vic-pascoe-vale-early-other-early-votes,early,revised,vic-pascoe-vale-8,OTH,Haupt,3,
+2026-12-04T00:42:25+00:00,2026-12-04,vic-pascoe-vale,vic-pascoe-vale-early-other-early-votes,early,revised,vic-pascoe-vale-9,VSP,Shamsili,39,
+2026-12-04T00:42:25+00:00,2026-12-04,vic-pascoe-vale,vic-pascoe-vale-brunswick-north-west,ordinary,revised,vic-pascoe-vale-1,OTH,Hickey,-2,
+2026-12-04T00:42:25+00:00,2026-12-04,vic-pascoe-vale,vic-pascoe-vale-brunswick-north-west,ordinary,revised,vic-pascoe-vale-3,ALP,Cianflone,,1
+2026-12-04T00:42:25+00:00,2026-12-04,vic-pascoe-vale,vic-pascoe-vale-brunswick-north-west,ordinary,revised,vic-pascoe-vale-5,GRN,Panopoulos,-3,-5
+2026-12-04T00:42:25+00:00,2026-12-04,vic-pascoe-vale,vic-pascoe-vale-brunswick-north-west,ordinary,revised,vic-pascoe-vale-7,OTH,Andrewartha,-1,
+2026-12-04T00:42:25+00:00,2026-12-04,vic-pascoe-vale,vic-pascoe-vale-brunswick-north-west,ordinary,revised,vic-pascoe-vale-9,VSP,Shamsili,-1,
+2026-12-04T00:42:25+00:00,2026-12-04,vic-pascoe-vale,,,district totals,,,,,
+2026-12-04T00:43:57+00:00,2026-12-04,vic-shepparton,vic-shepparton-early-other-early-votes,early,revised,vic-shepparton-1,NAT,Sali,59,
+2026-12-04T00:43:57+00:00,2026-12-04,vic-shepparton,vic-shepparton-early-other-early-votes,early,revised,vic-shepparton-2,FFP,White,7,
+2026-12-04T00:43:57+00:00,2026-12-04,vic-shepparton,vic-shepparton-early-other-early-votes,early,revised,vic-shepparton-3,GRN,Verney,6,
+2026-12-04T00:43:57+00:00,2026-12-04,vic-shepparton,vic-shepparton-early-other-early-votes,early,revised,vic-shepparton-4,VSP,Hocking,3,
+2026-12-04T00:43:57+00:00,2026-12-04,vic-shepparton,vic-shepparton-early-other-early-votes,early,revised,vic-shepparton-5,IND,Costa,12,
+2026-12-04T00:43:57+00:00,2026-12-04,vic-shepparton,vic-shepparton-early-other-early-votes,early,revised,vic-shepparton-6,ALP,Fin,14,
+2026-12-04T00:43:57+00:00,2026-12-04,vic-shepparton,vic-shepparton-early-other-early-votes,early,revised,vic-shepparton-7,ONP,Bryant,109,
+2026-12-04T00:43:57+00:00,2026-12-04,vic-shepparton,vic-shepparton-early-other-early-votes,early,revised,vic-shepparton-8,AJP,Murphy-Ginger,2,
+2026-12-04T00:43:57+00:00,2026-12-04,vic-shepparton,vic-shepparton-early-other-early-votes,early,revised,vic-shepparton-9,IND,Varkey,1,
+2026-12-04T00:43:57+00:00,2026-12-04,vic-shepparton,,,district totals,,,,,
+2026-12-04T00:53:16+00:00,2026-12-04,vic-bass,vic-bass-early-bass-evc-1,early,revised,vic-bass-3,ONP,Schellekens,,-59
+2026-12-04T00:53:16+00:00,2026-12-04,vic-bass,vic-bass-early-bass-evc-1,early,revised,vic-bass-4,LIB,Halstead,,82
+2026-12-04T00:53:16+00:00,2026-12-04,vic-bass,,,district totals,,,,,
+2026-12-04T00:54:56+00:00,2026-12-04,vic-carrum,vic-carrum-postal,postal,revised,vic-carrum-6,ALP,Kilkenny,,3
+2026-12-04T00:54:56+00:00,2026-12-04,vic-carrum,vic-carrum-postal,postal,revised,vic-carrum-8,LIB,Shelley,,10
+2026-12-04T00:54:56+00:00,2026-12-04,vic-carrum,,,district totals,,,,,
+2026-12-04T00:57:32+00:00,2026-12-04,vic-kew,vic-kew-early-other-early-votes,early,revised,vic-kew-1,IND,Liang,4,
+2026-12-04T00:57:32+00:00,2026-12-04,vic-kew,vic-kew-early-other-early-votes,early,revised,vic-kew-2,IND,Torney,38,93
+2026-12-04T00:57:32+00:00,2026-12-04,vic-kew,vic-kew-early-other-early-votes,early,revised,vic-kew-3,GRN,Carter,31,
+2026-12-04T00:57:32+00:00,2026-12-04,vic-kew,vic-kew-early-other-early-votes,early,revised,vic-kew-4,ALP,Sun,34,
+2026-12-04T00:57:32+00:00,2026-12-04,vic-kew,vic-kew-early-other-early-votes,early,revised,vic-kew-5,ONP,Laird,24,
+2026-12-04T00:57:32+00:00,2026-12-04,vic-kew,vic-kew-early-other-early-votes,early,revised,vic-kew-6,VSP,Lincolne,4,
+2026-12-04T00:57:32+00:00,2026-12-04,vic-kew,vic-kew-early-other-early-votes,early,revised,vic-kew-7,LIB,Wilson,261,309
+2026-12-04T00:57:32+00:00,2026-12-04,vic-kew,vic-kew-early-other-early-votes,early,revised,vic-kew-8,FFP,Seeley,1,
+2026-12-04T00:57:32+00:00,2026-12-04,vic-kew,vic-kew-early-other-early-votes,early,revised,vic-kew-9,AJP,Hales,5,
+2026-12-04T00:57:32+00:00,2026-12-04,vic-kew,,,district totals,,,,,
+2026-12-04T01:00:51+00:00,2026-12-04,vic-northcote,vic-northcote-postal,postal,revised,vic-northcote-10,GRN,Gome,66,115
+2026-12-04T01:00:51+00:00,2026-12-04,vic-northcote,vic-northcote-postal,postal,revised,vic-northcote-2,LDP,Penman,2,
+2026-12-04T01:00:51+00:00,2026-12-04,vic-northcote,vic-northcote-postal,postal,revised,vic-northcote-3,VSP,Larkin,34,
+2026-12-04T01:00:51+00:00,2026-12-04,vic-northcote,vic-northcote-postal,postal,revised,vic-northcote-4,OTH,Pilley,1,
+2026-12-04T01:00:51+00:00,2026-12-04,vic-northcote,vic-northcote-postal,postal,revised,vic-northcote-6,ONP,Bradbury,16,
+2026-12-04T01:00:51+00:00,2026-12-04,vic-northcote,vic-northcote-postal,postal,revised,vic-northcote-7,LIB,Awad,27,
+2026-12-04T01:00:51+00:00,2026-12-04,vic-northcote,vic-northcote-postal,postal,revised,vic-northcote-8,ALP,Theophanous,47,78
+2026-12-04T01:00:51+00:00,2026-12-04,vic-northcote,,,district totals,,,,,
+2026-12-04T01:02:25+00:00,2026-12-04,vic-ripon,vic-ripon-postal,postal,revised,vic-ripon-1,SFF,Wojtkowski,6,
+2026-12-04T01:02:25+00:00,2026-12-04,vic-ripon,vic-ripon-postal,postal,revised,vic-ripon-10,ONP,Buxton,52,
+2026-12-04T01:02:25+00:00,2026-12-04,vic-ripon,vic-ripon-postal,postal,revised,vic-ripon-11,LIB,Read,30,
+2026-12-04T01:02:25+00:00,2026-12-04,vic-ripon,vic-ripon-postal,postal,revised,vic-ripon-12,NAT,Armstrong,31,
+2026-12-04T01:02:25+00:00,2026-12-04,vic-ripon,vic-ripon-postal,postal,revised,vic-ripon-3,FFP,Mcgrath,5,
+2026-12-04T01:02:25+00:00,2026-12-04,vic-ripon,vic-ripon-postal,postal,revised,vic-ripon-5,VSP,Brennan-Jones,4,
+2026-12-04T01:02:25+00:00,2026-12-04,vic-ripon,vic-ripon-postal,postal,revised,vic-ripon-8,ALP,Haylett,26,
+2026-12-04T01:02:25+00:00,2026-12-04,vic-ripon,vic-ripon-postal,postal,revised,vic-ripon-9,GRN,Drylie,18,
+2026-12-04T01:02:25+00:00,2026-12-04,vic-ripon,,,district totals,,,,,
+2026-12-04T01:02:25+00:00,2026-12-04,vic-ringwood,vic-ringwood-early-glen-waverley-evc-3,early,revised,vic-ringwood-1,ALP,Halse,1,1
+2026-12-04T01:02:25+00:00,2026-12-04,vic-ringwood,,,district totals,,,,,
+2026-12-04T01:02:25+00:00,2026-12-04,vic-prahran,vic-prahran-st-kilda,ordinary,revised,vic-prahran-11,ONP,Virsu,1,
+2026-12-04T01:02:25+00:00,2026-12-04,vic-prahran,vic-prahran-st-kilda,ordinary,revised,vic-prahran-13,GRN,Di Camillo,1,
+2026-12-04T01:02:25+00:00,2026-12-04,vic-prahran,vic-prahran-st-kilda,ordinary,revised,vic-prahran-2,AJP,O'Neill,1,
+2026-12-04T01:02:25+00:00,2026-12-04,vic-prahran,,,district totals,,,,,
+2026-12-04T01:04:00+00:00,2026-12-04,vic-sydenham,vic-sydenham-postal,postal,revised,vic-sydenham-1,IND,Vandenberg,28,
+2026-12-04T01:04:00+00:00,2026-12-04,vic-sydenham,vic-sydenham-postal,postal,revised,vic-sydenham-10,ALP,Rasic,169,353
+2026-12-04T01:04:00+00:00,2026-12-04,vic-sydenham,vic-sydenham-postal,postal,revised,vic-sydenham-11,GRN,Jane,107,
+2026-12-04T01:04:00+00:00,2026-12-04,vic-sydenham,vic-sydenham-postal,postal,revised,vic-sydenham-12,VSP,Khan,24,
+2026-12-04T01:04:00+00:00,2026-12-04,vic-sydenham,vic-sydenham-postal,postal,revised,vic-sydenham-2,FFP,Croes,18,
+2026-12-04T01:04:00+00:00,2026-12-04,vic-sydenham,vic-sydenham-postal,postal,revised,vic-sydenham-3,OTH,Lankala Kenderla,1,
+2026-12-04T01:04:00+00:00,2026-12-04,vic-sydenham,vic-sydenham-postal,postal,revised,vic-sydenham-4,OTH,Lancashire,3,
+2026-12-04T01:04:00+00:00,2026-12-04,vic-sydenham,vic-sydenham-postal,postal,revised,vic-sydenham-5,IND,Kerr,28,
+2026-12-04T01:04:00+00:00,2026-12-04,vic-sydenham,vic-sydenham-postal,postal,revised,vic-sydenham-6,ONP,Bauch,251,
+2026-12-04T01:04:00+00:00,2026-12-04,vic-sydenham,vic-sydenham-postal,postal,revised,vic-sydenham-7,LIB,Moussi,259,578
+2026-12-04T01:04:00+00:00,2026-12-04,vic-sydenham,vic-sydenham-postal,postal,revised,vic-sydenham-8,DLP,Sinclair,13,
+2026-12-04T01:04:00+00:00,2026-12-04,vic-sydenham,vic-sydenham-postal,postal,revised,vic-sydenham-9,AJP,Poon,30,
+2026-12-04T01:04:00+00:00,2026-12-04,vic-sydenham,,,district totals,,,,,
+2026-12-04T01:04:00+00:00,2026-12-04,vic-south-west-coast,vic-south-west-coast-postal,postal,revised,vic-south-west-coast-1,FFP,Buchan,15,
+2026-12-04T01:04:00+00:00,2026-12-04,vic-south-west-coast,vic-south-west-coast-postal,postal,revised,vic-south-west-coast-2,ONP,Hughes,108,147
+2026-12-04T01:04:00+00:00,2026-12-04,vic-south-west-coast,vic-south-west-coast-postal,postal,revised,vic-south-west-coast-3,ALP,Govanstone,65,
+2026-12-04T01:04:00+00:00,2026-12-04,vic-south-west-coast,vic-south-west-coast-postal,postal,revised,vic-south-west-coast-4,GRN,Watts,62,
+2026-12-04T01:04:00+00:00,2026-12-04,vic-south-west-coast,vic-south-west-coast-postal,postal,revised,vic-south-west-coast-5,LIB,Britnell,193,311
+2026-12-04T01:04:00+00:00,2026-12-04,vic-south-west-coast,vic-south-west-coast-postal,postal,revised,vic-south-west-coast-6,VSP,Sheppard,15,
+2026-12-04T01:04:00+00:00,2026-12-04,vic-south-west-coast,,,district totals,,,,,
+2026-12-04T01:04:00+00:00,2026-12-04,vic-shepparton,vic-shepparton-early-other-early-votes,early,revised,vic-shepparton-1,NAT,Sali,-1,86
+2026-12-04T01:04:00+00:00,2026-12-04,vic-shepparton,vic-shepparton-early-other-early-votes,early,revised,vic-shepparton-7,ONP,Bryant,-5,121
+2026-12-04T01:04:00+00:00,2026-12-04,vic-shepparton,,,district totals,,,,,
+2026-12-04T01:12:12+00:00,2026-12-04,vic-bendigo-east,vic-bendigo-east-postal,postal,revised,vic-bendigo-east-1,FFP,John,7,
+2026-12-04T01:12:12+00:00,2026-12-04,vic-bendigo-east,vic-bendigo-east-postal,postal,revised,vic-bendigo-east-2,AJP,Dunn,6,
+2026-12-04T01:12:12+00:00,2026-12-04,vic-bendigo-east,vic-bendigo-east-postal,postal,revised,vic-bendigo-east-3,VSP,Norsen,13,
+2026-12-04T01:12:12+00:00,2026-12-04,vic-bendigo-east,vic-bendigo-east-postal,postal,revised,vic-bendigo-east-4,ONP,Hawken,85,
+2026-12-04T01:12:12+00:00,2026-12-04,vic-bendigo-east,vic-bendigo-east-postal,postal,revised,vic-bendigo-east-5,NAT,Lethlean,151,249
+2026-12-04T01:12:12+00:00,2026-12-04,vic-bendigo-east,vic-bendigo-east-postal,postal,revised,vic-bendigo-east-6,IND,Wright,8,
+2026-12-04T01:12:12+00:00,2026-12-04,vic-bendigo-east,vic-bendigo-east-postal,postal,revised,vic-bendigo-east-7,IND,Hoskins,2,
+2026-12-04T01:12:12+00:00,2026-12-04,vic-bendigo-east,vic-bendigo-east-postal,postal,revised,vic-bendigo-east-8,ALP,Rickwood,52,127
+2026-12-04T01:12:12+00:00,2026-12-04,vic-bendigo-east,vic-bendigo-east-postal,postal,revised,vic-bendigo-east-9,GRN,Tolhurst,52,
+2026-12-04T01:12:12+00:00,2026-12-04,vic-bendigo-east,,,district totals,,,,,
+2026-12-04T01:14:50+00:00,2026-12-04,vic-footscray,vic-footscray-postal,postal,revised,vic-footscray-1,IND,Dinh,5,
+2026-12-04T01:14:50+00:00,2026-12-04,vic-footscray,vic-footscray-postal,postal,revised,vic-footscray-10,ALP,Hall,30,70
+2026-12-04T01:14:50+00:00,2026-12-04,vic-footscray,vic-footscray-postal,postal,revised,vic-footscray-11,IND,Marsh,8,
+2026-12-04T01:14:50+00:00,2026-12-04,vic-footscray,vic-footscray-postal,postal,revised,vic-footscray-14,LIB,Chang,41,
+2026-12-04T01:14:50+00:00,2026-12-04,vic-footscray,vic-footscray-postal,postal,revised,vic-footscray-15,VSP,Duff,23,
+2026-12-04T01:14:50+00:00,2026-12-04,vic-footscray,vic-footscray-postal,postal,revised,vic-footscray-2,GRN,Pereyra,34,101
+2026-12-04T01:14:50+00:00,2026-12-04,vic-footscray,vic-footscray-postal,postal,revised,vic-footscray-3,OTH,Nguyen,5,
+2026-12-04T01:14:50+00:00,2026-12-04,vic-footscray,vic-footscray-postal,postal,revised,vic-footscray-5,OTH,Hess,1,
+2026-12-04T01:14:50+00:00,2026-12-04,vic-footscray,vic-footscray-postal,postal,revised,vic-footscray-6,ONP,Lopez,21,
+2026-12-04T01:14:50+00:00,2026-12-04,vic-footscray,vic-footscray-postal,postal,revised,vic-footscray-8,IND,Ibrahim,1,
+2026-12-04T01:14:50+00:00,2026-12-04,vic-footscray,vic-footscray-postal,postal,revised,vic-footscray-9,FFP,Flores,2,
+2026-12-04T01:14:50+00:00,2026-12-04,vic-footscray,,,district totals,,,,,
+2026-12-04T01:16:27+00:00,2026-12-04,vic-kalkallo,vic-kalkallo-early-kalkallo-evc-2,early,revised,vic-kalkallo-1,ALP,Spence,20,-3887
+2026-12-04T01:16:27+00:00,2026-12-04,vic-kalkallo,vic-kalkallo-early-kalkallo-evc-2,early,revised,vic-kalkallo-2,LIB,Dadisho,35,-6415
+2026-12-04T01:16:27+00:00,2026-12-04,vic-kalkallo,vic-kalkallo-early-kalkallo-evc-2,early,revised,vic-kalkallo-3,FFP,Dobson,4,
+2026-12-04T01:16:27+00:00,2026-12-04,vic-kalkallo,vic-kalkallo-early-kalkallo-evc-2,early,revised,vic-kalkallo-4,AJP,Lynch,1,
+2026-12-04T01:16:27+00:00,2026-12-04,vic-kalkallo,vic-kalkallo-early-kalkallo-evc-2,early,revised,vic-kalkallo-5,ONP,Steans,17,
+2026-12-04T01:16:27+00:00,2026-12-04,vic-kalkallo,vic-kalkallo-early-kalkallo-evc-2,early,revised,vic-kalkallo-6,GRN,Tiwari,11,
+2026-12-04T01:16:27+00:00,2026-12-04,vic-kalkallo,vic-kalkallo-early-kalkallo-evc-2,early,revised,vic-kalkallo-7,IND,Islam,2,
+2026-12-04T01:16:27+00:00,2026-12-04,vic-kalkallo,vic-kalkallo-early-kalkallo-evc-2,early,revised,vic-kalkallo-8,VSP,Millett,4,
+2026-12-04T01:16:27+00:00,2026-12-04,vic-kalkallo,,,district totals,,,,,
+2026-12-04T01:18:00+00:00,2026-12-04,vic-monbulk,vic-monbulk-postal,postal,revised,vic-monbulk-1,LIB,Fitzmaurice,145,247
+2026-12-04T01:18:00+00:00,2026-12-04,vic-monbulk,vic-monbulk-postal,postal,revised,vic-monbulk-2,FFP,Manners,14,
+2026-12-04T01:18:00+00:00,2026-12-04,vic-monbulk,vic-monbulk-postal,postal,revised,vic-monbulk-3,ALP,De Martino,86,219
+2026-12-04T01:18:00+00:00,2026-12-04,vic-monbulk,vic-monbulk-postal,postal,revised,vic-monbulk-4,ONP,Dowell,76,
+2026-12-04T01:18:00+00:00,2026-12-04,vic-monbulk,vic-monbulk-postal,postal,revised,vic-monbulk-5,GRN,Blair,106,
+2026-12-04T01:18:00+00:00,2026-12-04,vic-monbulk,vic-monbulk-postal,postal,revised,vic-monbulk-6,AJP,Wormald,15,
+2026-12-04T01:18:00+00:00,2026-12-04,vic-monbulk,vic-monbulk-postal,postal,revised,vic-monbulk-7,VSP,Briggs,24,
+2026-12-04T01:18:00+00:00,2026-12-04,vic-monbulk,,,district totals,,,,,
+2026-12-04T01:18:00+00:00,2026-12-04,vic-mill-park,vic-mill-park-early-other-early-votes,early,revised,vic-mill-park-1,ALP,Nealy,-1,296
+2026-12-04T01:18:00+00:00,2026-12-04,vic-mill-park,vic-mill-park-early-other-early-votes,early,revised,vic-mill-park-2,LIB,Drysdale,1,541
+2026-12-04T01:18:00+00:00,2026-12-04,vic-mill-park,vic-mill-park-early-other-early-votes,early,revised,vic-mill-park-3,FFP,Van Der End,-1,
+2026-12-04T01:18:00+00:00,2026-12-04,vic-mill-park,vic-mill-park-early-other-early-votes,early,revised,vic-mill-park-4,GRN,Zacharias,-2,
+2026-12-04T01:18:00+00:00,2026-12-04,vic-mill-park,vic-mill-park-early-other-early-votes,early,revised,vic-mill-park-7,ONP,Tsoutsoulis,5,
+2026-12-04T01:18:00+00:00,2026-12-04,vic-mill-park,,,district totals,,,,,
+2026-12-04T01:18:00+00:00,2026-12-04,vic-malvern,vic-malvern-postal,postal,revised,vic-malvern-1,LDP,Segal,6,
+2026-12-04T01:18:00+00:00,2026-12-04,vic-malvern,vic-malvern-postal,postal,revised,vic-malvern-2,ALP,Martin,49,
+2026-12-04T01:18:00+00:00,2026-12-04,vic-malvern,vic-malvern-postal,postal,revised,vic-malvern-3,ONP,Bode,31,
+2026-12-04T01:18:00+00:00,2026-12-04,vic-malvern,vic-malvern-postal,postal,revised,vic-malvern-4,VSP,Leonard,10,
+2026-12-04T01:18:00+00:00,2026-12-04,vic-malvern,vic-malvern-postal,postal,revised,vic-malvern-5,GRN,Katsikis,79,149
+2026-12-04T01:18:00+00:00,2026-12-04,vic-malvern,vic-malvern-postal,postal,revised,vic-malvern-6,IND,Zigouras,26,
+2026-12-04T01:18:00+00:00,2026-12-04,vic-malvern,vic-malvern-postal,postal,revised,vic-malvern-7,LIB,Hamer,230,282
+2026-12-04T01:18:00+00:00,2026-12-04,vic-malvern,,,district totals,,,,,
+2026-12-04T01:18:00+00:00,2026-12-04,vic-kororoit,vic-kororoit-truganina-west,ordinary,revised,vic-kororoit-2,FFP,Patterson,-1,
+2026-12-04T01:18:00+00:00,2026-12-04,vic-kororoit,vic-kororoit-truganina-west,ordinary,revised,vic-kororoit-3,GRN,Mcdonald,-1,
+2026-12-04T01:18:00+00:00,2026-12-04,vic-kororoit,vic-kororoit-truganina-west,ordinary,revised,vic-kororoit-5,VSP,Hassan,-1,
+2026-12-04T01:18:00+00:00,2026-12-04,vic-kororoit,vic-kororoit-truganina-west,ordinary,revised,vic-kororoit-6,LIB,Chakoma,-3,-6
+2026-12-04T01:18:00+00:00,2026-12-04,vic-kororoit,vic-kororoit-truganina-west,ordinary,revised,vic-kororoit-7,ALP,Grigorovitch,1,
+2026-12-04T01:18:00+00:00,2026-12-04,vic-kororoit,vic-kororoit-truganina-west,ordinary,revised,vic-kororoit-8,ONP,Melnikov,-1,
+2026-12-04T01:18:00+00:00,2026-12-04,vic-kororoit,vic-kororoit-mount-derrimut,ordinary,revised,vic-kororoit-1,OTH,Southern,-1,
+2026-12-04T01:18:00+00:00,2026-12-04,vic-kororoit,vic-kororoit-mount-derrimut,ordinary,revised,vic-kororoit-3,GRN,Mcdonald,-2,
+2026-12-04T01:18:00+00:00,2026-12-04,vic-kororoit,vic-kororoit-mount-derrimut,ordinary,revised,vic-kororoit-5,VSP,Hassan,-1,
+2026-12-04T01:18:00+00:00,2026-12-04,vic-kororoit,vic-kororoit-mount-derrimut,ordinary,revised,vic-kororoit-6,LIB,Chakoma,2,72
+2026-12-04T01:18:00+00:00,2026-12-04,vic-kororoit,vic-kororoit-mount-derrimut,ordinary,revised,vic-kororoit-7,ALP,Grigorovitch,-2,-75
+2026-12-04T01:18:00+00:00,2026-12-04,vic-kororoit,vic-kororoit-mount-derrimut,ordinary,revised,vic-kororoit-8,ONP,Melnikov,1,
+2026-12-04T01:18:00+00:00,2026-12-04,vic-kororoit,vic-kororoit-deer-park-west,ordinary,revised,vic-kororoit-5,VSP,Hassan,-1,
+2026-12-04T01:18:00+00:00,2026-12-04,vic-kororoit,vic-kororoit-deer-park-west,ordinary,revised,vic-kororoit-6,LIB,Chakoma,-2,-2
+2026-12-04T01:18:00+00:00,2026-12-04,vic-kororoit,vic-kororoit-deer-park-west,ordinary,revised,vic-kororoit-7,ALP,Grigorovitch,-4,-4
+2026-12-04T01:18:00+00:00,2026-12-04,vic-kororoit,vic-kororoit-deer-park-west,ordinary,revised,vic-kororoit-8,ONP,Melnikov,1,
+2026-12-04T01:18:00+00:00,2026-12-04,vic-kororoit,vic-kororoit-deer-park-central,ordinary,revised,vic-kororoit-2,FFP,Patterson,1,
+2026-12-04T01:18:00+00:00,2026-12-04,vic-kororoit,vic-kororoit-deer-park-central,ordinary,revised,vic-kororoit-6,LIB,Chakoma,-3,
+2026-12-04T01:18:00+00:00,2026-12-04,vic-kororoit,,,district totals,,,,,
+2026-12-04T01:19:40+00:00,2026-12-04,vic-morwell,vic-morwell-postal,postal,revised,vic-morwell-1,FFP,Clarke,2,
+2026-12-04T01:19:40+00:00,2026-12-04,vic-morwell,vic-morwell-postal,postal,revised,vic-morwell-2,ALP,Lund,17,
+2026-12-04T01:19:40+00:00,2026-12-04,vic-morwell,vic-morwell-postal,postal,revised,vic-morwell-3,GRN,Hine,13,
+2026-12-04T01:19:40+00:00,2026-12-04,vic-morwell,vic-morwell-postal,postal,revised,vic-morwell-4,DLP,Mcphee,1,
+2026-12-04T01:19:40+00:00,2026-12-04,vic-morwell,vic-morwell-postal,postal,revised,vic-morwell-5,NAT,Cameron,22,47
+2026-12-04T01:19:40+00:00,2026-12-04,vic-morwell,vic-morwell-postal,postal,revised,vic-morwell-6,VSP,Acreman,1,
+2026-12-04T01:19:40+00:00,2026-12-04,vic-morwell,vic-morwell-postal,postal,revised,vic-morwell-7,ONP,Murphy,38,47
+2026-12-04T01:19:40+00:00,2026-12-04,vic-morwell,,,district totals,,,,,
+2026-12-04T01:21:15+00:00,2026-12-04,vic-richmond,vic-richmond-early-other-early-votes,early,revised,vic-richmond-1,ONP,Rindfleish,44,
+2026-12-04T01:21:15+00:00,2026-12-04,vic-richmond,vic-richmond-early-other-early-votes,early,revised,vic-richmond-2,LIB,Aponso,216,
+2026-12-04T01:21:15+00:00,2026-12-04,vic-richmond,vic-richmond-early-other-early-votes,early,revised,vic-richmond-3,VSP,Dite,127,
+2026-12-04T01:21:15+00:00,2026-12-04,vic-richmond,vic-richmond-early-other-early-votes,early,revised,vic-richmond-4,ALP,Mckenzie,196,
+2026-12-04T01:21:15+00:00,2026-12-04,vic-richmond,vic-richmond-early-other-early-votes,early,revised,vic-richmond-5,IND,Maynard,4,
+2026-12-04T01:21:15+00:00,2026-12-04,vic-richmond,vic-richmond-early-other-early-votes,early,revised,vic-richmond-6,LDP,Gray,8,
+2026-12-04T01:21:15+00:00,2026-12-04,vic-richmond,vic-richmond-early-other-early-votes,early,revised,vic-richmond-7,DEM,Pead-Philipson,12,
+2026-12-04T01:21:15+00:00,2026-12-04,vic-richmond,vic-richmond-early-other-early-votes,early,revised,vic-richmond-8,GRN,De Vietri,426,
+2026-12-04T01:21:15+00:00,2026-12-04,vic-richmond,vic-richmond-early-other-early-votes,early,revised,vic-richmond-9,IND,Meyer,12,
+2026-12-04T01:21:15+00:00,2026-12-04,vic-richmond,,,district totals,,,,,
+2026-12-04T01:21:15+00:00,2026-12-04,vic-prahran,vic-prahran-st-kilda,ordinary,revised,vic-prahran-13,GRN,Di Camillo,,2
+2026-12-04T01:21:15+00:00,2026-12-04,vic-prahran,vic-prahran-st-kilda,ordinary,revised,vic-prahran-4,LIB,Westaway,,1
+2026-12-04T01:21:15+00:00,2026-12-04,vic-prahran,,,district totals,,,,,
+2026-12-04T01:23:08+00:00,2026-12-04,vic-werribee,vic-werribee-manor-lakes,ordinary,revised,vic-werribee-1,OTH,Hopper,1,
+2026-12-04T01:23:08+00:00,2026-12-04,vic-werribee,vic-werribee-manor-lakes,ordinary,revised,vic-werribee-2,GRN,Kumar,5,
+2026-12-04T01:23:08+00:00,2026-12-04,vic-werribee,vic-werribee-manor-lakes,ordinary,revised,vic-werribee-3,ONP,Pateras,-5,
+2026-12-04T01:23:08+00:00,2026-12-04,vic-werribee,vic-werribee-manor-lakes,ordinary,revised,vic-werribee-4,LIB,Clark,3,11
+2026-12-04T01:23:08+00:00,2026-12-04,vic-werribee,vic-werribee-manor-lakes,ordinary,revised,vic-werribee-5,FFP,Emerson,2,
+2026-12-04T01:23:08+00:00,2026-12-04,vic-werribee,vic-werribee-manor-lakes,ordinary,revised,vic-werribee-6,ALP,Lister,6,2
+2026-12-04T01:23:08+00:00,2026-12-04,vic-werribee,vic-werribee-manor-lakes,ordinary,revised,vic-werribee-7,DLP,Orchard,1,
+2026-12-04T01:23:08+00:00,2026-12-04,vic-werribee,,,district totals,,,,,
+2026-12-04T01:30:59+00:00,2026-12-04,vic-box-hill,vic-box-hill-postal,postal,revised,vic-box-hill-1,GRN,Qin,73,
+2026-12-04T01:30:59+00:00,2026-12-04,vic-box-hill,vic-box-hill-postal,postal,revised,vic-box-hill-2,IND,Cheung,21,
+2026-12-04T01:30:59+00:00,2026-12-04,vic-box-hill,vic-box-hill-postal,postal,revised,vic-box-hill-3,ONP,Baker,29,
+2026-12-04T01:30:59+00:00,2026-12-04,vic-box-hill,vic-box-hill-postal,postal,revised,vic-box-hill-4,LIB,Houguet,144,202
+2026-12-04T01:30:59+00:00,2026-12-04,vic-box-hill,vic-box-hill-postal,postal,revised,vic-box-hill-5,DLP,Mcgrath,1,
+2026-12-04T01:30:59+00:00,2026-12-04,vic-box-hill,vic-box-hill-postal,postal,revised,vic-box-hill-6,ALP,Hamer,63,146
+2026-12-04T01:30:59+00:00,2026-12-04,vic-box-hill,vic-box-hill-postal,postal,revised,vic-box-hill-7,VSP,Afaj,8,
+2026-12-04T01:30:59+00:00,2026-12-04,vic-box-hill,vic-box-hill-postal,postal,revised,vic-box-hill-8,FFP,Fagg,9,
+2026-12-04T01:30:59+00:00,2026-12-04,vic-box-hill,,,district totals,,,,,
+2026-12-04T01:30:59+00:00,2026-12-04,vic-bentleigh,vic-bentleigh-ormond-west,ordinary,revised,vic-bentleigh-1,LIB,Putt,7,7
+2026-12-04T01:30:59+00:00,2026-12-04,vic-bentleigh,vic-bentleigh-ormond-west,ordinary,revised,vic-bentleigh-4,GRN,Proctor,1,
+2026-12-04T01:30:59+00:00,2026-12-04,vic-bentleigh,vic-bentleigh-ormond-west,ordinary,revised,vic-bentleigh-5,ALP,Staikos,1,6
+2026-12-04T01:30:59+00:00,2026-12-04,vic-bentleigh,vic-bentleigh-ormond-west,ordinary,revised,vic-bentleigh-6,VSP,Kruger,4,
+2026-12-04T01:30:59+00:00,2026-12-04,vic-bentleigh,,,district totals,,,,,
+2026-12-04T01:30:59+00:00,2026-12-04,vic-ashwood,vic-ashwood-syndal-north,ordinary,revised,vic-ashwood-5,LIB,Zographos,-2,-2
+2026-12-04T01:30:59+00:00,2026-12-04,vic-ashwood,,,district totals,,,,,
+2026-12-04T01:32:33+00:00,2026-12-04,vic-dandenong,vic-dandenong-postal,postal,revised,vic-dandenong-1,LIB,Billings,180,384
+2026-12-04T01:32:33+00:00,2026-12-04,vic-dandenong,vic-dandenong-postal,postal,revised,vic-dandenong-2,VSP,Mcmahon,23,
+2026-12-04T01:32:33+00:00,2026-12-04,vic-dandenong,vic-dandenong-postal,postal,revised,vic-dandenong-3,IND,Khan,13,
+2026-12-04T01:32:33+00:00,2026-12-04,vic-dandenong,vic-dandenong-postal,postal,revised,vic-dandenong-4,FFP,Harvey,39,
+2026-12-04T01:32:33+00:00,2026-12-04,vic-dandenong,vic-dandenong-postal,postal,revised,vic-dandenong-5,ALP,Williams,229,422
+2026-12-04T01:32:33+00:00,2026-12-04,vic-dandenong,vic-dandenong-postal,postal,revised,vic-dandenong-6,LDP,Forte,8,
+2026-12-04T01:32:33+00:00,2026-12-04,vic-dandenong,vic-dandenong-postal,postal,revised,vic-dandenong-7,GRN,D'Arcy,173,
+2026-12-04T01:32:33+00:00,2026-12-04,vic-dandenong,vic-dandenong-postal,postal,revised,vic-dandenong-8,ONP,Wright,141,
+2026-12-04T01:32:33+00:00,2026-12-04,vic-dandenong,,,district totals,,,,,
+2026-12-04T01:32:33+00:00,2026-12-04,vic-bundoora,vic-bundoora-postal,postal,revised,vic-bundoora-1,IND,Murphy-Webster,13,
+2026-12-04T01:32:33+00:00,2026-12-04,vic-bundoora,vic-bundoora-postal,postal,revised,vic-bundoora-2,GRN,Laitala,63,
+2026-12-04T01:32:33+00:00,2026-12-04,vic-bundoora,vic-bundoora-postal,postal,revised,vic-bundoora-3,LIB,Parr,126,214
+2026-12-04T01:32:33+00:00,2026-12-04,vic-bundoora,vic-bundoora-postal,postal,revised,vic-bundoora-4,ONP,Whalley,73,
+2026-12-04T01:32:33+00:00,2026-12-04,vic-bundoora,vic-bundoora-postal,postal,revised,vic-bundoora-5,FFP,Rancie,10,
+2026-12-04T01:32:33+00:00,2026-12-04,vic-bundoora,vic-bundoora-postal,postal,revised,vic-bundoora-6,AJP,Nicolosi,7,
+2026-12-04T01:32:33+00:00,2026-12-04,vic-bundoora,vic-bundoora-postal,postal,revised,vic-bundoora-7,ALP,Brooks,77,169
+2026-12-04T01:32:33+00:00,2026-12-04,vic-bundoora,vic-bundoora-postal,postal,revised,vic-bundoora-8,VSP,Sanyal,14,
+2026-12-04T01:32:33+00:00,2026-12-04,vic-bundoora,,,district totals,,,,,
+2026-12-04T01:34:13+00:00,2026-12-04,vic-eltham,vic-eltham-postal,postal,revised,vic-eltham-1,VSP,Riches,24,
+2026-12-04T01:34:13+00:00,2026-12-04,vic-eltham,vic-eltham-postal,postal,revised,vic-eltham-2,LIB,Byrnes,167,245
+2026-12-04T01:34:13+00:00,2026-12-04,vic-eltham,vic-eltham-postal,postal,revised,vic-eltham-3,AJP,Brooksby,16,
+2026-12-04T01:34:13+00:00,2026-12-04,vic-eltham,vic-eltham-postal,postal,revised,vic-eltham-4,LDP,Marasea,3,
+2026-12-04T01:34:13+00:00,2026-12-04,vic-eltham,vic-eltham-postal,postal,revised,vic-eltham-5,ALP,Ward,105,
+2026-12-04T01:34:13+00:00,2026-12-04,vic-eltham,vic-eltham-postal,postal,revised,vic-eltham-6,ONP,Weatherley,69,
+2026-12-04T01:34:13+00:00,2026-12-04,vic-eltham,vic-eltham-postal,postal,revised,vic-eltham-7,GRN,Busbridge,95,234
+2026-12-04T01:34:13+00:00,2026-12-04,vic-eltham,,,district totals,,,,,
+2026-12-04T01:35:46+00:00,2026-12-04,vic-kororoit,vic-kororoit-deer-park-central,ordinary,revised,vic-kororoit-6,LIB,Chakoma,,-1
+2026-12-04T01:35:46+00:00,2026-12-04,vic-kororoit,vic-kororoit-deer-park-central,ordinary,revised,vic-kororoit-7,ALP,Grigorovitch,,-1
+2026-12-04T01:35:46+00:00,2026-12-04,vic-kororoit,vic-kororoit-burnside,ordinary,revised,vic-kororoit-6,LIB,Chakoma,-2,-9
+2026-12-04T01:35:46+00:00,2026-12-04,vic-kororoit,vic-kororoit-burnside,ordinary,revised,vic-kororoit-7,ALP,Grigorovitch,2,8
+2026-12-04T01:35:46+00:00,2026-12-04,vic-kororoit,vic-kororoit-burnside,ordinary,revised,vic-kororoit-8,ONP,Melnikov,-1,
+2026-12-04T01:35:46+00:00,2026-12-04,vic-kororoit,,,district totals,,,,,
+2026-12-04T01:38:06+00:00,2026-12-04,vic-narre-warren-south,vic-narre-warren-south-postal,postal,revised,vic-narre-warren-south-1,VSP,Mccracken,13,
+2026-12-04T01:38:06+00:00,2026-12-04,vic-narre-warren-south,vic-narre-warren-south-postal,postal,revised,vic-narre-warren-south-2,FFP,Currie,17,
+2026-12-04T01:38:06+00:00,2026-12-04,vic-narre-warren-south,vic-narre-warren-south-postal,postal,revised,vic-narre-warren-south-3,ONP,Hammond,76,
+2026-12-04T01:38:06+00:00,2026-12-04,vic-narre-warren-south,vic-narre-warren-south-postal,postal,revised,vic-narre-warren-south-4,LDP,Denker,6,
+2026-12-04T01:38:06+00:00,2026-12-04,vic-narre-warren-south,vic-narre-warren-south-postal,postal,revised,vic-narre-warren-south-5,IND,Watson,25,
+2026-12-04T01:38:06+00:00,2026-12-04,vic-narre-warren-south,vic-narre-warren-south-postal,postal,revised,vic-narre-warren-south-6,GRN,Nambu,73,
+2026-12-04T01:38:06+00:00,2026-12-04,vic-narre-warren-south,vic-narre-warren-south-postal,postal,revised,vic-narre-warren-south-7,ALP,Koomen,87,187
+2026-12-04T01:38:06+00:00,2026-12-04,vic-narre-warren-south,vic-narre-warren-south-postal,postal,revised,vic-narre-warren-south-8,LIB,Peterson,117,227
+2026-12-04T01:38:06+00:00,2026-12-04,vic-narre-warren-south,,,district totals,,,,,
+2026-12-04T01:39:55+00:00,2026-12-04,vic-richmond,vic-richmond-early-other-early-votes,early,revised,vic-richmond-4,ALP,Mckenzie,,351
+2026-12-04T01:39:55+00:00,2026-12-04,vic-richmond,vic-richmond-early-other-early-votes,early,revised,vic-richmond-8,GRN,De Vietri,,694
+2026-12-04T01:39:55+00:00,2026-12-04,vic-richmond,,,district totals,,,,,
+2026-12-04T01:41:37+00:00,2026-12-04,vic-sunbury,vic-sunbury-early-sunbury-mevc,early,revised,vic-sunbury-5,ALP,Bull,1,
+2026-12-04T01:41:37+00:00,2026-12-04,vic-sunbury,,,district totals,,,,,
+2026-12-04T01:41:37+00:00,2026-12-04,vic-south-west-coast,vic-south-west-coast-postal,postal,revised,vic-south-west-coast-2,ONP,Hughes,1,186
+2026-12-04T01:41:37+00:00,2026-12-04,vic-south-west-coast,vic-south-west-coast-postal,postal,revised,vic-south-west-coast-5,LIB,Britnell,2,517
+2026-12-04T01:41:37+00:00,2026-12-04,vic-south-west-coast,,,district totals,,,,,
+2026-12-04T01:50:16+00:00,2026-12-04,vic-broadmeadows,vic-broadmeadows-broadmeadows,ordinary,revised,vic-broadmeadows-1,VSP,Yolbulan,-4,
+2026-12-04T01:50:16+00:00,2026-12-04,vic-broadmeadows,vic-broadmeadows-broadmeadows,ordinary,revised,vic-broadmeadows-3,LIB,Duzova,-2,-6
+2026-12-04T01:50:16+00:00,2026-12-04,vic-broadmeadows,vic-broadmeadows-broadmeadows,ordinary,revised,vic-broadmeadows-4,GRN,Nasim,-2,
+2026-12-04T01:50:16+00:00,2026-12-04,vic-broadmeadows,vic-broadmeadows-broadmeadows,ordinary,revised,vic-broadmeadows-6,ALP,Matthews-Ward,1,-1
+2026-12-04T01:50:16+00:00,2026-12-04,vic-broadmeadows,vic-broadmeadows-broadmeadows,ordinary,revised,vic-broadmeadows-7,FFP,Wilson,-1,
+2026-12-04T01:50:16+00:00,2026-12-04,vic-broadmeadows,vic-broadmeadows-broadmeadows,ordinary,revised,vic-broadmeadows-8,ONP,Keirs,2,
+2026-12-04T01:50:16+00:00,2026-12-04,vic-broadmeadows,vic-broadmeadows-broadmeadows,ordinary,revised,vic-broadmeadows-9,AJP,Unicomb,-1,
+2026-12-04T01:50:16+00:00,2026-12-04,vic-broadmeadows,,,district totals,,,,,
+2026-12-04T01:54:12+00:00,2026-12-04,vic-kororoit,vic-kororoit-rockbank,ordinary,revised,vic-kororoit-1,OTH,Southern,1,
+2026-12-04T01:54:12+00:00,2026-12-04,vic-kororoit,vic-kororoit-rockbank,ordinary,revised,vic-kororoit-5,VSP,Hassan,-2,
+2026-12-04T01:54:12+00:00,2026-12-04,vic-kororoit,vic-kororoit-rockbank,ordinary,revised,vic-kororoit-6,LIB,Chakoma,-2,
+2026-12-04T01:54:12+00:00,2026-12-04,vic-kororoit,vic-kororoit-rockbank,ordinary,revised,vic-kororoit-7,ALP,Grigorovitch,2,
+2026-12-04T01:54:12+00:00,2026-12-04,vic-kororoit,vic-kororoit-kings-park-south,ordinary,revised,vic-kororoit-1,OTH,Southern,-4,
+2026-12-04T01:54:12+00:00,2026-12-04,vic-kororoit,vic-kororoit-kings-park-south,ordinary,revised,vic-kororoit-2,FFP,Patterson,-3,
+2026-12-04T01:54:12+00:00,2026-12-04,vic-kororoit,vic-kororoit-kings-park-south,ordinary,revised,vic-kororoit-5,VSP,Hassan,-1,
+2026-12-04T01:54:12+00:00,2026-12-04,vic-kororoit,vic-kororoit-kings-park-south,ordinary,revised,vic-kororoit-6,LIB,Chakoma,-3,-9
+2026-12-04T01:54:12+00:00,2026-12-04,vic-kororoit,vic-kororoit-kings-park-south,ordinary,revised,vic-kororoit-7,ALP,Grigorovitch,-22,-26
+2026-12-04T01:54:12+00:00,2026-12-04,vic-kororoit,vic-kororoit-kings-park-south,ordinary,revised,vic-kororoit-8,ONP,Melnikov,-5,
+2026-12-04T01:54:12+00:00,2026-12-04,vic-kororoit,vic-kororoit-kings-park-south,ordinary,revised,vic-kororoit-9,AJP,Kandpal,-2,
+2026-12-04T01:54:12+00:00,2026-12-04,vic-kororoit,vic-kororoit-aintree,ordinary,revised,vic-kororoit-6,LIB,Chakoma,-1,
+2026-12-04T01:54:12+00:00,2026-12-04,vic-kororoit,vic-kororoit-aintree,ordinary,revised,vic-kororoit-7,ALP,Grigorovitch,-2,-3
+2026-12-04T01:54:12+00:00,2026-12-04,vic-kororoit,,,district totals,,,,,
+2026-12-04T01:55:46+00:00,2026-12-04,vic-macedon,vic-macedon-postal,postal,revised,vic-macedon-1,IND,Bonanno,2,
+2026-12-04T01:55:46+00:00,2026-12-04,vic-macedon,vic-macedon-postal,postal,revised,vic-macedon-2,ALP,Death,13,22
+2026-12-04T01:55:46+00:00,2026-12-04,vic-macedon,vic-macedon-postal,postal,revised,vic-macedon-4,GRN,Mcrae Mcleod,6,
+2026-12-04T01:55:46+00:00,2026-12-04,vic-macedon,vic-macedon-postal,postal,revised,vic-macedon-5,IND,Seton,2,
+2026-12-04T01:55:46+00:00,2026-12-04,vic-macedon,vic-macedon-postal,postal,revised,vic-macedon-6,FFP,Mayne,1,
+2026-12-04T01:55:46+00:00,2026-12-04,vic-macedon,vic-macedon-postal,postal,revised,vic-macedon-7,AJP,Korinfsky,4,
+2026-12-04T01:55:46+00:00,2026-12-04,vic-macedon,vic-macedon-postal,postal,revised,vic-macedon-8,LIB,Kendall,27,58
+2026-12-04T01:55:46+00:00,2026-12-04,vic-macedon,vic-macedon-postal,postal,revised,vic-macedon-9,ONP,Parolin,25,
+2026-12-04T01:55:46+00:00,2026-12-04,vic-macedon,,,district totals,,,,,
+2026-12-04T01:57:41+00:00,2026-12-04,vic-northcote,vic-northcote-early-other-early-votes,early,revised,vic-northcote-1,FFP,Cimbaro,7,
+2026-12-04T01:57:41+00:00,2026-12-04,vic-northcote,vic-northcote-early-other-early-votes,early,revised,vic-northcote-10,GRN,Gome,431,694
+2026-12-04T01:57:41+00:00,2026-12-04,vic-northcote,vic-northcote-early-other-early-votes,early,revised,vic-northcote-2,LDP,Penman,10,
+2026-12-04T01:57:41+00:00,2026-12-04,vic-northcote,vic-northcote-early-other-early-votes,early,revised,vic-northcote-3,VSP,Larkin,161,
+2026-12-04T01:57:41+00:00,2026-12-04,vic-northcote,vic-northcote-early-other-early-votes,early,revised,vic-northcote-4,OTH,Pilley,3,
+2026-12-04T01:57:41+00:00,2026-12-04,vic-northcote,vic-northcote-early-other-early-votes,early,revised,vic-northcote-5,IND,Hillman,3,
+2026-12-04T01:57:41+00:00,2026-12-04,vic-northcote,vic-northcote-early-other-early-votes,early,revised,vic-northcote-6,ONP,Bradbury,41,
+2026-12-04T01:57:41+00:00,2026-12-04,vic-northcote,vic-northcote-early-other-early-votes,early,revised,vic-northcote-7,LIB,Awad,172,
+2026-12-04T01:57:41+00:00,2026-12-04,vic-northcote,vic-northcote-early-other-early-votes,early,revised,vic-northcote-8,ALP,Theophanous,190,329
+2026-12-04T01:57:41+00:00,2026-12-04,vic-northcote,vic-northcote-early-other-early-votes,early,revised,vic-northcote-9,OTH,Kafel,5,
+2026-12-04T01:57:41+00:00,2026-12-04,vic-northcote,,,district totals,,,,,
+2026-12-04T01:59:17+00:00,2026-12-04,vic-pascoe-vale,vic-pascoe-vale-pascoe-vale-north,ordinary,revised,vic-pascoe-vale-10,LIB,Taggar,1,
+2026-12-04T01:59:17+00:00,2026-12-04,vic-pascoe-vale,vic-pascoe-vale-pascoe-vale-north,ordinary,revised,vic-pascoe-vale-3,ALP,Cianflone,-2,
+2026-12-04T01:59:17+00:00,2026-12-04,vic-pascoe-vale,vic-pascoe-vale-pascoe-vale-north,ordinary,revised,vic-pascoe-vale-5,GRN,Panopoulos,2,
+2026-12-04T01:59:17+00:00,2026-12-04,vic-pascoe-vale,,,district totals,,,,,
+2026-12-04T02:09:04+00:00,2026-12-04,vic-bass,vic-bass-kilcunda,ordinary,revised,vic-bass-3,ONP,Schellekens,,-2
+2026-12-04T02:09:04+00:00,2026-12-04,vic-bass,vic-bass-kilcunda,ordinary,revised,vic-bass-4,LIB,Halstead,,1
+2026-12-04T02:09:04+00:00,2026-12-04,vic-bass,,,district totals,,,,,
+2026-12-04T02:10:41+00:00,2026-12-04,vic-caulfield,vic-caulfield-early-malvern-evc-2,early,revised,vic-caulfield-1,GRN,Dolejší,,-397
+2026-12-04T02:10:41+00:00,2026-12-04,vic-caulfield,vic-caulfield-early-malvern-evc-2,early,revised,vic-caulfield-6,LIB,Southwick,1,-992
+2026-12-04T02:10:41+00:00,2026-12-04,vic-caulfield,,,district totals,,,,,
+2026-12-04T02:13:19+00:00,2026-12-04,vic-kororoit,vic-kororoit-rockbank,ordinary,revised,vic-kororoit-6,LIB,Chakoma,,-3
+2026-12-04T02:13:19+00:00,2026-12-04,vic-kororoit,vic-kororoit-rockbank,ordinary,revised,vic-kororoit-7,ALP,Grigorovitch,,2
+2026-12-04T02:13:19+00:00,2026-12-04,vic-kororoit,,,district totals,,,,,
+2026-12-04T02:15:18+00:00,2026-12-04,vic-melbourne,vic-melbourne-hotham-hill,ordinary,revised,vic-melbourne-2,GRN,Sandell,2,4
+2026-12-04T02:15:18+00:00,2026-12-04,vic-melbourne,vic-melbourne-hotham-hill,ordinary,revised,vic-melbourne-6,AJP,Jones,1,
+2026-12-04T02:15:18+00:00,2026-12-04,vic-melbourne,vic-melbourne-hotham-hill,ordinary,revised,vic-melbourne-8,VSP,Van Den Lamb,1,
+2026-12-04T02:15:18+00:00,2026-12-04,vic-melbourne,,,district totals,,,,,
+2026-12-04T02:17:20+00:00,2026-12-04,vic-pascoe-vale,vic-pascoe-vale-pascoe-vale-north,ordinary,revised,vic-pascoe-vale-3,ALP,Cianflone,,-5
+2026-12-04T02:17:20+00:00,2026-12-04,vic-pascoe-vale,vic-pascoe-vale-pascoe-vale-north,ordinary,revised,vic-pascoe-vale-5,GRN,Panopoulos,,5
+2026-12-04T02:17:20+00:00,2026-12-04,vic-pascoe-vale,,,district totals,,,,,
+2026-12-04T02:19:36+00:00,2026-12-04,vic-tarneit,vic-tarneit-early-other-early-votes,early,revised,vic-tarneit-1,IND,Moinuddin,16,
+2026-12-04T02:19:36+00:00,2026-12-04,vic-tarneit,vic-tarneit-early-other-early-votes,early,revised,vic-tarneit-10,GRN,Rifai,117,
+2026-12-04T02:19:36+00:00,2026-12-04,vic-tarneit,vic-tarneit-early-other-early-votes,early,revised,vic-tarneit-11,LIB,Upparlapalle,207,
+2026-12-04T02:19:36+00:00,2026-12-04,vic-tarneit,vic-tarneit-early-other-early-votes,early,revised,vic-tarneit-12,OTH,Sudhagani,7,
+2026-12-04T02:19:36+00:00,2026-12-04,vic-tarneit,vic-tarneit-early-other-early-votes,early,revised,vic-tarneit-2,ALP,Wight,213,
+2026-12-04T02:19:36+00:00,2026-12-04,vic-tarneit,vic-tarneit-early-other-early-votes,early,revised,vic-tarneit-3,IND,Islam,11,
+2026-12-04T02:19:36+00:00,2026-12-04,vic-tarneit,vic-tarneit-early-other-early-votes,early,revised,vic-tarneit-4,OTH,Elsbury,38,
+2026-12-04T02:19:36+00:00,2026-12-04,vic-tarneit,vic-tarneit-early-other-early-votes,early,revised,vic-tarneit-5,VSP,Van Keulen,42,
+2026-12-04T02:19:36+00:00,2026-12-04,vic-tarneit,vic-tarneit-early-other-early-votes,early,revised,vic-tarneit-6,FFP,Niyongabire,35,
+2026-12-04T02:19:36+00:00,2026-12-04,vic-tarneit,vic-tarneit-early-other-early-votes,early,revised,vic-tarneit-7,IND,Ahmed,9,
+2026-12-04T02:19:36+00:00,2026-12-04,vic-tarneit,vic-tarneit-early-other-early-votes,early,revised,vic-tarneit-8,AJP,Rahn,11,
+2026-12-04T02:19:36+00:00,2026-12-04,vic-tarneit,vic-tarneit-early-other-early-votes,early,revised,vic-tarneit-9,ONP,Villagonzalo,219,
+2026-12-04T02:19:36+00:00,2026-12-04,vic-tarneit,,,district totals,,,,,
+2026-12-04T02:21:27+00:00,2026-12-04,vic-williamstown,vic-williamstown-early-other-early-votes,early,revised,vic-williamstown-1,VSP,Martin,15,
+2026-12-04T02:21:27+00:00,2026-12-04,vic-williamstown,vic-williamstown-early-other-early-votes,early,revised,vic-williamstown-2,GRN,Hocking,62,
+2026-12-04T02:21:27+00:00,2026-12-04,vic-williamstown,vic-williamstown-early-other-early-votes,early,revised,vic-williamstown-3,FFP,O'Regan,10,
+2026-12-04T02:21:27+00:00,2026-12-04,vic-williamstown,vic-williamstown-early-other-early-votes,early,revised,vic-williamstown-4,ONP,Loughnan,96,
+2026-12-04T02:21:27+00:00,2026-12-04,vic-williamstown,vic-williamstown-early-other-early-votes,early,revised,vic-williamstown-5,OTH,Yarra,1,
+2026-12-04T02:21:27+00:00,2026-12-04,vic-williamstown,vic-williamstown-early-other-early-votes,early,revised,vic-williamstown-6,OTH,Gannon,13,
+2026-12-04T02:21:27+00:00,2026-12-04,vic-williamstown,vic-williamstown-early-other-early-votes,early,revised,vic-williamstown-7,ALP,Horne,62,
+2026-12-04T02:21:27+00:00,2026-12-04,vic-williamstown,vic-williamstown-early-other-early-votes,early,revised,vic-williamstown-8,IND,Briffa,16,
+2026-12-04T02:21:27+00:00,2026-12-04,vic-williamstown,vic-williamstown-early-other-early-votes,early,revised,vic-williamstown-9,LIB,Lindemann,85,
+2026-12-04T02:21:27+00:00,2026-12-04,vic-williamstown,,,district totals,,,,,
+2026-12-04T02:29:08+00:00,2026-12-04,vic-caulfield,vic-caulfield-early-malvern-evc-2,early,revised,vic-caulfield-1,GRN,Dolejší,,397
+2026-12-04T02:29:08+00:00,2026-12-04,vic-caulfield,vic-caulfield-early-malvern-evc-2,early,revised,vic-caulfield-6,LIB,Southwick,,993
+2026-12-04T02:29:08+00:00,2026-12-04,vic-caulfield,vic-caulfield-alma,ordinary,revised,vic-caulfield-1,GRN,Dolejší,2,4
+2026-12-04T02:29:08+00:00,2026-12-04,vic-caulfield,vic-caulfield-alma,ordinary,revised,vic-caulfield-4,ALP,Stafrace,2,
+2026-12-04T02:29:08+00:00,2026-12-04,vic-caulfield,vic-caulfield-alma,ordinary,revised,vic-caulfield-6,LIB,Southwick,1,1
+2026-12-04T02:29:08+00:00,2026-12-04,vic-caulfield,,,district totals,,,,,
+2026-12-04T02:30:44+00:00,2026-12-04,vic-eildon,vic-eildon-alexandra,ordinary,revised,vic-eildon-2,LIB,Mcleish,,3
+2026-12-04T02:30:44+00:00,2026-12-04,vic-eildon,vic-eildon-alexandra,ordinary,revised,vic-eildon-3,ONP,Barber,,-1
+2026-12-04T02:30:44+00:00,2026-12-04,vic-eildon,,,district totals,,,,,
+2026-12-04T02:32:26+00:00,2026-12-04,vic-kororoit,vic-kororoit-kings-park,ordinary,revised,vic-kororoit-1,OTH,Southern,1,
+2026-12-04T02:32:26+00:00,2026-12-04,vic-kororoit,vic-kororoit-kings-park,ordinary,revised,vic-kororoit-5,VSP,Hassan,-2,
+2026-12-04T02:32:26+00:00,2026-12-04,vic-kororoit,vic-kororoit-kings-park,ordinary,revised,vic-kororoit-6,LIB,Chakoma,,25
+2026-12-04T02:32:26+00:00,2026-12-04,vic-kororoit,vic-kororoit-kings-park,ordinary,revised,vic-kororoit-7,ALP,Grigorovitch,1,-25
+2026-12-04T02:32:26+00:00,2026-12-04,vic-kororoit,vic-kororoit-albanvale,ordinary,revised,vic-kororoit-3,GRN,Mcdonald,-2,
+2026-12-04T02:32:26+00:00,2026-12-04,vic-kororoit,vic-kororoit-albanvale,ordinary,revised,vic-kororoit-4,OTH,Pidi,1,
+2026-12-04T02:32:26+00:00,2026-12-04,vic-kororoit,vic-kororoit-albanvale,ordinary,revised,vic-kororoit-6,LIB,Chakoma,1,2
+2026-12-04T02:32:26+00:00,2026-12-04,vic-kororoit,vic-kororoit-albanvale,ordinary,revised,vic-kororoit-7,ALP,Grigorovitch,,-1
+2026-12-04T02:32:26+00:00,2026-12-04,vic-kororoit,vic-kororoit-albanvale,ordinary,revised,vic-kororoit-8,ONP,Melnikov,1,
+2026-12-04T02:32:26+00:00,2026-12-04,vic-kororoit,,,district totals,,,,,
+2026-12-04T02:34:00+00:00,2026-12-04,vic-melbourne,vic-melbourne-south-kensington,ordinary,revised,vic-melbourne-2,GRN,Sandell,,-895
+2026-12-04T02:34:00+00:00,2026-12-04,vic-melbourne,vic-melbourne-south-kensington,ordinary,revised,vic-melbourne-7,LIB,Camillo,,-221
+2026-12-04T02:34:00+00:00,2026-12-04,vic-melbourne,vic-melbourne-queen-victoria,ordinary,revised,vic-melbourne-2,GRN,Sandell,,-797
+2026-12-04T02:34:00+00:00,2026-12-04,vic-melbourne,vic-melbourne-queen-victoria,ordinary,revised,vic-melbourne-6,AJP,Jones,1,
+2026-12-04T02:34:00+00:00,2026-12-04,vic-melbourne,vic-melbourne-queen-victoria,ordinary,revised,vic-melbourne-7,LIB,Camillo,2,-287
+2026-12-04T02:34:00+00:00,2026-12-04,vic-melbourne,vic-melbourne-queen-victoria,ordinary,revised,vic-melbourne-9,ONP,Courtis,1,
+2026-12-04T02:34:00+00:00,2026-12-04,vic-melbourne,vic-melbourne-north-melbourne-east,ordinary,revised,vic-melbourne-2,GRN,Sandell,2,3
+2026-12-04T02:34:00+00:00,2026-12-04,vic-melbourne,vic-melbourne-north-melbourne-east,ordinary,revised,vic-melbourne-7,LIB,Camillo,2,2
+2026-12-04T02:34:00+00:00,2026-12-04,vic-melbourne,vic-melbourne-north-melbourne-east,ordinary,revised,vic-melbourne-8,VSP,Van Den Lamb,1,
+2026-12-04T02:34:00+00:00,2026-12-04,vic-melbourne,vic-melbourne-melbourne-central,ordinary,revised,vic-melbourne-2,GRN,Sandell,2,3
+2026-12-04T02:34:00+00:00,2026-12-04,vic-melbourne,vic-melbourne-melbourne-central,ordinary,revised,vic-melbourne-7,LIB,Camillo,1,1
+2026-12-04T02:34:00+00:00,2026-12-04,vic-melbourne,vic-melbourne-melbourne-central,ordinary,revised,vic-melbourne-8,VSP,Van Den Lamb,1,
+2026-12-04T02:34:00+00:00,2026-12-04,vic-melbourne,,,district totals,,,,,
+2026-12-04T02:35:36+00:00,2026-12-04,vic-morwell,vic-morwell-traralgon-south,ordinary,revised,vic-morwell-5,NAT,Cameron,,155
+2026-12-04T02:35:36+00:00,2026-12-04,vic-morwell,vic-morwell-traralgon-south,ordinary,revised,vic-morwell-7,ONP,Murphy,,113
+2026-12-04T02:35:36+00:00,2026-12-04,vic-morwell,,,district totals,,,,,
+2026-12-04T02:37:09+00:00,2026-12-04,vic-pascoe-vale,vic-pascoe-vale-pascoe-vale-south,ordinary,revised,vic-pascoe-vale-10,LIB,Taggar,-2,
+2026-12-04T02:37:09+00:00,2026-12-04,vic-pascoe-vale,vic-pascoe-vale-pascoe-vale-south,ordinary,revised,vic-pascoe-vale-3,ALP,Cianflone,1,-3
+2026-12-04T02:37:09+00:00,2026-12-04,vic-pascoe-vale,vic-pascoe-vale-pascoe-vale-south,ordinary,revised,vic-pascoe-vale-4,ONP,Ganci,-5,
+2026-12-04T02:37:09+00:00,2026-12-04,vic-pascoe-vale,vic-pascoe-vale-pascoe-vale-south,ordinary,revised,vic-pascoe-vale-5,GRN,Panopoulos,-2,-5
+2026-12-04T02:37:09+00:00,2026-12-04,vic-pascoe-vale,,,district totals,,,,,
+2026-12-04T02:38:43+00:00,2026-12-04,vic-st-albans,vic-st-albans-postal,postal,revised,vic-st-albans-1,OTH,Walker,5,
+2026-12-04T02:38:43+00:00,2026-12-04,vic-st-albans,vic-st-albans-postal,postal,revised,vic-st-albans-2,GRN,Huynh,54,
+2026-12-04T02:38:43+00:00,2026-12-04,vic-st-albans,vic-st-albans-postal,postal,revised,vic-st-albans-3,VSP,Nguyen,16,
+2026-12-04T02:38:43+00:00,2026-12-04,vic-st-albans,vic-st-albans-postal,postal,revised,vic-st-albans-4,ALP,Suleyman,70,132
+2026-12-04T02:38:43+00:00,2026-12-04,vic-st-albans,vic-st-albans-postal,postal,revised,vic-st-albans-5,LIB,Dunstan,61,125
+2026-12-04T02:38:43+00:00,2026-12-04,vic-st-albans,vic-st-albans-postal,postal,revised,vic-st-albans-6,IND,Janten,2,
+2026-12-04T02:38:43+00:00,2026-12-04,vic-st-albans,vic-st-albans-postal,postal,revised,vic-st-albans-7,FFP,Hakizimana,3,
+2026-12-04T02:38:43+00:00,2026-12-04,vic-st-albans,vic-st-albans-postal,postal,revised,vic-st-albans-8,ONP,Cowell,46,
+2026-12-04T02:38:43+00:00,2026-12-04,vic-st-albans,,,district totals,,,,,
+2026-12-04T02:48:05+00:00,2026-12-04,vic-caulfield,vic-caulfield-early-caulfield-evc-2,early,revised,vic-caulfield-1,GRN,Dolejší,3,4
+2026-12-04T02:48:05+00:00,2026-12-04,vic-caulfield,vic-caulfield-early-caulfield-evc-2,early,revised,vic-caulfield-3,VSP,Ababneh,1,
+2026-12-04T02:48:05+00:00,2026-12-04,vic-caulfield,vic-caulfield-early-caulfield-evc-2,early,revised,vic-caulfield-4,ALP,Stafrace,1,
+2026-12-04T02:48:05+00:00,2026-12-04,vic-caulfield,vic-caulfield-early-caulfield-evc-2,early,revised,vic-caulfield-5,FFP,Gilbert,1,
+2026-12-04T02:48:05+00:00,2026-12-04,vic-caulfield,vic-caulfield-early-caulfield-evc-2,early,revised,vic-caulfield-6,LIB,Southwick,6,9
+2026-12-04T02:48:05+00:00,2026-12-04,vic-caulfield,vic-caulfield-early-caulfield-evc-2,early,revised,vic-caulfield-7,ONP,Abelman,1,
+2026-12-04T02:48:05+00:00,2026-12-04,vic-caulfield,,,district totals,,,,,
+2026-12-04T02:49:44+00:00,2026-12-04,vic-eureka,vic-eureka-early-other-early-votes,early,revised,vic-eureka-3,ALP,Settle,,98
+2026-12-04T02:49:44+00:00,2026-12-04,vic-eureka,vic-eureka-early-other-early-votes,early,revised,vic-eureka-6,AJP,Morrison,-1,
+2026-12-04T02:49:44+00:00,2026-12-04,vic-eureka,vic-eureka-early-other-early-votes,early,revised,vic-eureka-8,LIB,Muir,1,-181
+2026-12-04T02:49:44+00:00,2026-12-04,vic-eureka,,,district totals,,,,,
+2026-12-04T02:49:44+00:00,2026-12-04,vic-eildon,vic-eildon-absent,absent,revised,vic-eildon-1,IND,Ward,-53,
+2026-12-04T02:49:44+00:00,2026-12-04,vic-eildon,vic-eildon-absent,absent,revised,vic-eildon-2,LIB,Mcleish,-295,-434
+2026-12-04T02:49:44+00:00,2026-12-04,vic-eildon,vic-eildon-absent,absent,revised,vic-eildon-3,ONP,Barber,-196,-227
+2026-12-04T02:49:44+00:00,2026-12-04,vic-eildon,vic-eildon-absent,absent,revised,vic-eildon-4,FFP,Mosely,-4,
+2026-12-04T02:49:44+00:00,2026-12-04,vic-eildon,vic-eildon-absent,absent,revised,vic-eildon-5,GRN,Gulpilil,-55,
+2026-12-04T02:49:44+00:00,2026-12-04,vic-eildon,vic-eildon-absent,absent,revised,vic-eildon-6,VSP,Little,-5,
+2026-12-04T02:49:44+00:00,2026-12-04,vic-eildon,vic-eildon-absent,absent,revised,vic-eildon-7,ALP,Gibson,-46,
+2026-12-04T02:49:44+00:00,2026-12-04,vic-eildon,vic-eildon-absent,absent,revised,vic-eildon-8,AJP,Bond,-7,
+2026-12-04T02:49:44+00:00,2026-12-04,vic-eildon,vic-eildon-early-other-early-votes,early,revised,vic-eildon-1,IND,Ward,53,
+2026-12-04T02:49:44+00:00,2026-12-04,vic-eildon,vic-eildon-early-other-early-votes,early,revised,vic-eildon-2,LIB,Mcleish,295,
+2026-12-04T02:49:44+00:00,2026-12-04,vic-eildon,vic-eildon-early-other-early-votes,early,revised,vic-eildon-3,ONP,Barber,196,
+2026-12-04T02:49:44+00:00,2026-12-04,vic-eildon,vic-eildon-early-other-early-votes,early,revised,vic-eildon-4,FFP,Mosely,4,
+2026-12-04T02:49:44+00:00,2026-12-04,vic-eildon,vic-eildon-early-other-early-votes,early,revised,vic-eildon-5,GRN,Gulpilil,55,
+2026-12-04T02:49:44+00:00,2026-12-04,vic-eildon,vic-eildon-early-other-early-votes,early,revised,vic-eildon-6,VSP,Little,5,
+2026-12-04T02:49:44+00:00,2026-12-04,vic-eildon,vic-eildon-early-other-early-votes,early,revised,vic-eildon-7,ALP,Gibson,46,
+2026-12-04T02:49:44+00:00,2026-12-04,vic-eildon,vic-eildon-early-other-early-votes,early,revised,vic-eildon-8,AJP,Bond,7,
+2026-12-04T02:49:44+00:00,2026-12-04,vic-eildon,,,district totals,,,,,
+2026-12-04T02:52:15+00:00,2026-12-04,vic-melbourne,vic-melbourne-south-kensington,ordinary,revised,vic-melbourne-2,GRN,Sandell,,897
+2026-12-04T02:52:15+00:00,2026-12-04,vic-melbourne,vic-melbourne-south-kensington,ordinary,revised,vic-melbourne-4,ALP,Griffiths,2,
+2026-12-04T02:52:15+00:00,2026-12-04,vic-melbourne,vic-melbourne-south-kensington,ordinary,revised,vic-melbourne-7,LIB,Camillo,2,224
+2026-12-04T02:52:15+00:00,2026-12-04,vic-melbourne,vic-melbourne-south-kensington,ordinary,revised,vic-melbourne-9,ONP,Courtis,1,
+2026-12-04T02:52:15+00:00,2026-12-04,vic-melbourne,vic-melbourne-queen-victoria,ordinary,revised,vic-melbourne-2,GRN,Sandell,,798
+2026-12-04T02:52:15+00:00,2026-12-04,vic-melbourne,vic-melbourne-queen-victoria,ordinary,revised,vic-melbourne-7,LIB,Camillo,,290
+2026-12-04T02:52:15+00:00,2026-12-04,vic-melbourne,,,district totals,,,,,
+2026-12-04T02:55:26+00:00,2026-12-04,vic-pascoe-vale,vic-pascoe-vale-lake-park,ordinary,revised,vic-pascoe-vale-10,LIB,Taggar,-23,
+2026-12-04T02:55:26+00:00,2026-12-04,vic-pascoe-vale,vic-pascoe-vale-lake-park,ordinary,revised,vic-pascoe-vale-2,OTH,Lawrence,-1,
+2026-12-04T02:55:26+00:00,2026-12-04,vic-pascoe-vale,vic-pascoe-vale-lake-park,ordinary,revised,vic-pascoe-vale-3,ALP,Cianflone,-12,-51
+2026-12-04T02:55:26+00:00,2026-12-04,vic-pascoe-vale,vic-pascoe-vale-lake-park,ordinary,revised,vic-pascoe-vale-4,ONP,Ganci,-21,
+2026-12-04T02:55:26+00:00,2026-12-04,vic-pascoe-vale,vic-pascoe-vale-lake-park,ordinary,revised,vic-pascoe-vale-5,GRN,Panopoulos,89,146
+2026-12-04T02:55:26+00:00,2026-12-04,vic-pascoe-vale,vic-pascoe-vale-lake-park,ordinary,revised,vic-pascoe-vale-6,FFP,Ashton,-4,
+2026-12-04T02:55:26+00:00,2026-12-04,vic-pascoe-vale,vic-pascoe-vale-lake-park,ordinary,revised,vic-pascoe-vale-7,OTH,Andrewartha,7,
+2026-12-04T02:55:26+00:00,2026-12-04,vic-pascoe-vale,vic-pascoe-vale-lake-park,ordinary,revised,vic-pascoe-vale-8,OTH,Haupt,1,
+2026-12-04T02:55:26+00:00,2026-12-04,vic-pascoe-vale,vic-pascoe-vale-lake-park,ordinary,revised,vic-pascoe-vale-9,VSP,Shamsili,59,
+2026-12-04T02:55:26+00:00,2026-12-04,vic-pascoe-vale,,,district totals,,,,,
+2026-12-04T03:07:49+00:00,2026-12-04,vic-eildon,vic-eildon-early-other-early-votes,early,revised,vic-eildon-2,LIB,Mcleish,,434
+2026-12-04T03:07:49+00:00,2026-12-04,vic-eildon,vic-eildon-early-other-early-votes,early,revised,vic-eildon-3,ONP,Barber,,227
+2026-12-04T03:07:49+00:00,2026-12-04,vic-eildon,,,district totals,,,,,
+2026-12-04T03:09:27+00:00,2026-12-04,vic-eureka,vic-eureka-early-other-early-votes,early,revised,vic-eureka-1,IND,Zivkovic,-4,
+2026-12-04T03:09:27+00:00,2026-12-04,vic-eureka,vic-eureka-early-other-early-votes,early,revised,vic-eureka-2,GRN,Mccoll,-11,
+2026-12-04T03:09:27+00:00,2026-12-04,vic-eureka,vic-eureka-early-other-early-votes,early,revised,vic-eureka-3,ALP,Settle,-23,
+2026-12-04T03:09:27+00:00,2026-12-04,vic-eureka,vic-eureka-early-other-early-votes,early,revised,vic-eureka-4,VSP,Raven,-2,
+2026-12-04T03:09:27+00:00,2026-12-04,vic-eureka,vic-eureka-early-other-early-votes,early,revised,vic-eureka-5,FFP,Harkness,-3,
+2026-12-04T03:09:27+00:00,2026-12-04,vic-eureka,vic-eureka-early-other-early-votes,early,revised,vic-eureka-7,ONP,Ballinger,-24,
+2026-12-04T03:09:27+00:00,2026-12-04,vic-eureka,vic-eureka-early-other-early-votes,early,revised,vic-eureka-8,LIB,Muir,-14,
+2026-12-04T03:09:27+00:00,2026-12-04,vic-eureka,vic-eureka-early-other-early-votes,early,revised,vic-eureka-9,IND,Venditti-Taylor,-2,
+2026-12-04T03:09:27+00:00,2026-12-04,vic-eureka,,,district totals,,,,,
+2026-12-04T03:11:00+00:00,2026-12-04,vic-laverton,vic-laverton-postal,postal,revised,vic-laverton-1,GRN,Nguyen,79,
+2026-12-04T03:11:00+00:00,2026-12-04,vic-laverton,vic-laverton-postal,postal,revised,vic-laverton-2,OTH,Mendelsohn,15,
+2026-12-04T03:11:00+00:00,2026-12-04,vic-laverton,vic-laverton-postal,postal,revised,vic-laverton-3,ONP,Paredes,43,
+2026-12-04T03:11:00+00:00,2026-12-04,vic-laverton,vic-laverton-postal,postal,revised,vic-laverton-4,FFP,Garcia,14,
+2026-12-04T03:11:00+00:00,2026-12-04,vic-laverton,vic-laverton-postal,postal,revised,vic-laverton-5,ALP,Connolly,73,
+2026-12-04T03:11:00+00:00,2026-12-04,vic-laverton,vic-laverton-postal,postal,revised,vic-laverton-6,AJP,Mansouri Jajaee,5,
+2026-12-04T03:11:00+00:00,2026-12-04,vic-laverton,vic-laverton-postal,postal,revised,vic-laverton-7,OTH,Chittedi,1,
+2026-12-04T03:11:00+00:00,2026-12-04,vic-laverton,vic-laverton-postal,postal,revised,vic-laverton-8,LIB,Noune,75,
+2026-12-04T03:11:00+00:00,2026-12-04,vic-laverton,vic-laverton-postal,postal,revised,vic-laverton-9,VSP,Rudd,19,
+2026-12-04T03:11:00+00:00,2026-12-04,vic-laverton,,,district totals,,,,,
+2026-12-04T03:14:03+00:00,2026-12-04,vic-pascoe-vale,vic-pascoe-vale-strathmore,ordinary,revised,vic-pascoe-vale-3,ALP,Cianflone,,-1
+2026-12-04T03:14:03+00:00,2026-12-04,vic-pascoe-vale,vic-pascoe-vale-strathmore,ordinary,revised,vic-pascoe-vale-5,GRN,Panopoulos,,1
+2026-12-04T03:14:03+00:00,2026-12-04,vic-pascoe-vale,vic-pascoe-vale-norton,ordinary,revised,vic-pascoe-vale-1,OTH,Hickey,-1,
+2026-12-04T03:14:03+00:00,2026-12-04,vic-pascoe-vale,vic-pascoe-vale-norton,ordinary,revised,vic-pascoe-vale-10,LIB,Taggar,-2,
+2026-12-04T03:14:03+00:00,2026-12-04,vic-pascoe-vale,vic-pascoe-vale-norton,ordinary,revised,vic-pascoe-vale-3,ALP,Cianflone,-3,
+2026-12-04T03:14:03+00:00,2026-12-04,vic-pascoe-vale,vic-pascoe-vale-norton,ordinary,revised,vic-pascoe-vale-5,GRN,Panopoulos,-1,
+2026-12-04T03:14:03+00:00,2026-12-04,vic-pascoe-vale,,,district totals,,,,,
+2026-12-04T03:16:53+00:00,2026-12-04,vic-thomastown,vic-thomastown-early-other-early-votes,early,revised,vic-thomastown-2,LIB,Stojcevski,,647
+2026-12-04T03:16:53+00:00,2026-12-04,vic-thomastown,vic-thomastown-early-other-early-votes,early,revised,vic-thomastown-5,ALP,Halfpenny,,476
+2026-12-04T03:16:53+00:00,2026-12-04,vic-thomastown,vic-thomastown-early-other-early-votes,early,revised,vic-thomastown-6,GRN,Trewella,-1,
+2026-12-04T03:16:53+00:00,2026-12-04,vic-thomastown,,,district totals,,,,,
+2026-12-04T03:25:56+00:00,2026-12-04,vic-bundoora,vic-bundoora-absent,absent,revised,vic-bundoora-1,IND,Murphy-Webster,5,
+2026-12-04T03:25:56+00:00,2026-12-04,vic-bundoora,vic-bundoora-absent,absent,revised,vic-bundoora-2,GRN,Laitala,23,
+2026-12-04T03:25:56+00:00,2026-12-04,vic-bundoora,vic-bundoora-absent,absent,revised,vic-bundoora-3,LIB,Parr,59,
+2026-12-04T03:25:56+00:00,2026-12-04,vic-bundoora,vic-bundoora-absent,absent,revised,vic-bundoora-4,ONP,Whalley,39,
+2026-12-04T03:25:56+00:00,2026-12-04,vic-bundoora,vic-bundoora-absent,absent,revised,vic-bundoora-5,FFP,Rancie,1,
+2026-12-04T03:25:56+00:00,2026-12-04,vic-bundoora,vic-bundoora-absent,absent,revised,vic-bundoora-6,AJP,Nicolosi,1,
+2026-12-04T03:25:56+00:00,2026-12-04,vic-bundoora,vic-bundoora-absent,absent,revised,vic-bundoora-7,ALP,Brooks,41,
+2026-12-04T03:25:56+00:00,2026-12-04,vic-bundoora,vic-bundoora-absent,absent,revised,vic-bundoora-8,VSP,Sanyal,4,
+2026-12-04T03:25:56+00:00,2026-12-04,vic-bundoora,,,district totals,,,,,
+2026-12-04T03:29:47+00:00,2026-12-04,vic-laverton,vic-laverton-postal,postal,revised,vic-laverton-5,ALP,Connolly,,174
+2026-12-04T03:29:47+00:00,2026-12-04,vic-laverton,vic-laverton-postal,postal,revised,vic-laverton-8,LIB,Noune,,150
+2026-12-04T03:29:47+00:00,2026-12-04,vic-laverton,,,district totals,,,,,
+2026-12-04T03:31:34+00:00,2026-12-04,vic-mordialloc,vic-mordialloc-early-mordialloc-mevc,early,revised,,,,,
+2026-12-04T03:31:34+00:00,2026-12-04,vic-mordialloc,,,district totals,,,,,
+2026-12-04T03:33:14+00:00,2026-12-04,vic-oakleigh,vic-oakleigh-postal,postal,revised,vic-oakleigh-1,GRN,Hsieh,189,
+2026-12-04T03:33:14+00:00,2026-12-04,vic-oakleigh,vic-oakleigh-postal,postal,revised,vic-oakleigh-2,ALP,Dimopoulos,222,442
+2026-12-04T03:33:14+00:00,2026-12-04,vic-oakleigh,vic-oakleigh-postal,postal,revised,vic-oakleigh-3,LIB,Jung,299,435
+2026-12-04T03:33:14+00:00,2026-12-04,vic-oakleigh,vic-oakleigh-postal,postal,revised,vic-oakleigh-4,ONP,Carter,109,
+2026-12-04T03:33:14+00:00,2026-12-04,vic-oakleigh,vic-oakleigh-postal,postal,revised,vic-oakleigh-5,FFP,Grinter,16,
+2026-12-04T03:33:14+00:00,2026-12-04,vic-oakleigh,vic-oakleigh-postal,postal,revised,vic-oakleigh-6,VSP,Bugter,42,
+2026-12-04T03:33:14+00:00,2026-12-04,vic-oakleigh,,,district totals,,,,,
+2026-12-04T03:33:14+00:00,2026-12-04,vic-niddrie,vic-niddrie-postal,postal,revised,vic-niddrie-11,OTH,Patrikeos,11,
+2026-12-04T03:33:14+00:00,2026-12-04,vic-niddrie,vic-niddrie-postal,postal,revised,vic-niddrie-2,ALP,Carroll,238,
+2026-12-04T03:33:14+00:00,2026-12-04,vic-niddrie,vic-niddrie-postal,postal,revised,vic-niddrie-3,FFP,Theodorou,26,
+2026-12-04T03:33:14+00:00,2026-12-04,vic-niddrie,vic-niddrie-postal,postal,revised,vic-niddrie-4,LIB,Byrne,368,
+2026-12-04T03:33:14+00:00,2026-12-04,vic-niddrie,vic-niddrie-postal,postal,revised,vic-niddrie-5,DLP,Mete,7,
+2026-12-04T03:33:14+00:00,2026-12-04,vic-niddrie,vic-niddrie-postal,postal,revised,vic-niddrie-6,VSP,Laws,39,
+2026-12-04T03:33:14+00:00,2026-12-04,vic-niddrie,vic-niddrie-postal,postal,revised,vic-niddrie-7,AJP,Haselgrove,45,
+2026-12-04T03:33:14+00:00,2026-12-04,vic-niddrie,vic-niddrie-postal,postal,revised,vic-niddrie-8,ONP,Taverna,225,
+2026-12-04T03:33:14+00:00,2026-12-04,vic-niddrie,vic-niddrie-postal,postal,revised,vic-niddrie-9,GRN,Nguyen,114,
+2026-12-04T03:33:14+00:00,2026-12-04,vic-niddrie,,,district totals,,,,,
+2026-12-04T03:33:14+00:00,2026-12-04,vic-mornington,vic-mornington-postal,postal,revised,vic-mornington-1,VSP,Brownlie,22,
+2026-12-04T03:33:14+00:00,2026-12-04,vic-mornington,vic-mornington-postal,postal,revised,vic-mornington-2,ALP,Macdonald,46,
+2026-12-04T03:33:14+00:00,2026-12-04,vic-mornington,vic-mornington-postal,postal,revised,vic-mornington-3,LIB,Crewther,263,378
+2026-12-04T03:33:14+00:00,2026-12-04,vic-mornington,vic-mornington-postal,postal,revised,vic-mornington-4,ONP,Beards,82,
+2026-12-04T03:33:14+00:00,2026-12-04,vic-mornington,vic-mornington-postal,postal,revised,vic-mornington-5,GRN,Titcher,93,
+2026-12-04T03:33:14+00:00,2026-12-04,vic-mornington,vic-mornington-postal,postal,revised,vic-mornington-6,IND,Goffin,46,190
+2026-12-04T03:33:14+00:00,2026-12-04,vic-mornington,vic-mornington-postal,postal,revised,vic-mornington-7,IND,Maher,16,
+2026-12-04T03:33:14+00:00,2026-12-04,vic-mornington,,,district totals,,,,,
+2026-12-04T03:34:49+00:00,2026-12-04,vic-point-cook,vic-point-cook-postal,postal,revised,vic-point-cook-1,VSP,Laine,28,
+2026-12-04T03:34:49+00:00,2026-12-04,vic-point-cook,vic-point-cook-postal,postal,revised,vic-point-cook-2,OTH,Grech,9,
+2026-12-04T03:34:49+00:00,2026-12-04,vic-point-cook,vic-point-cook-postal,postal,revised,vic-point-cook-3,DLP,Kelly,3,
+2026-12-04T03:34:49+00:00,2026-12-04,vic-point-cook,vic-point-cook-postal,postal,revised,vic-point-cook-4,ALP,Hilakari,108,206
+2026-12-04T03:34:49+00:00,2026-12-04,vic-point-cook,vic-point-cook-postal,postal,revised,vic-point-cook-5,OTH,Alle,3,
+2026-12-04T03:34:49+00:00,2026-12-04,vic-point-cook,vic-point-cook-postal,postal,revised,vic-point-cook-6,GRN,Krishna Pandi,68,
+2026-12-04T03:34:49+00:00,2026-12-04,vic-point-cook,vic-point-cook-postal,postal,revised,vic-point-cook-7,FFP,Meure,12,
+2026-12-04T03:34:49+00:00,2026-12-04,vic-point-cook,vic-point-cook-postal,postal,revised,vic-point-cook-8,LIB,Reddy,103,230
+2026-12-04T03:34:49+00:00,2026-12-04,vic-point-cook,vic-point-cook-postal,postal,revised,vic-point-cook-9,ONP,Reid,102,
+2026-12-04T03:34:49+00:00,2026-12-04,vic-point-cook,,,district totals,,,,,
+2026-12-04T03:34:49+00:00,2026-12-04,vic-pascoe-vale,vic-pascoe-vale-pascoe-vale,ordinary,revised,vic-pascoe-vale-1,OTH,Hickey,-1,
+2026-12-04T03:34:49+00:00,2026-12-04,vic-pascoe-vale,vic-pascoe-vale-pascoe-vale,ordinary,revised,vic-pascoe-vale-3,ALP,Cianflone,-1,
+2026-12-04T03:34:49+00:00,2026-12-04,vic-pascoe-vale,vic-pascoe-vale-pascoe-vale,ordinary,revised,vic-pascoe-vale-5,GRN,Panopoulos,1,-1
+2026-12-04T03:34:49+00:00,2026-12-04,vic-pascoe-vale,vic-pascoe-vale-norton,ordinary,revised,vic-pascoe-vale-3,ALP,Cianflone,,-2
+2026-12-04T03:34:49+00:00,2026-12-04,vic-pascoe-vale,vic-pascoe-vale-norton,ordinary,revised,vic-pascoe-vale-5,GRN,Panopoulos,,-5
+2026-12-04T03:34:49+00:00,2026-12-04,vic-pascoe-vale,vic-pascoe-vale-fawkner,ordinary,revised,vic-pascoe-vale-3,ALP,Cianflone,-1,-2
+2026-12-04T03:34:49+00:00,2026-12-04,vic-pascoe-vale,vic-pascoe-vale-fawkner,ordinary,revised,vic-pascoe-vale-5,GRN,Panopoulos,,1
+2026-12-04T03:34:49+00:00,2026-12-04,vic-pascoe-vale,,,district totals,,,,,
+2026-12-04T03:36:23+00:00,2026-12-04,vic-tarneit,vic-tarneit-postal,postal,revised,vic-tarneit-1,IND,Moinuddin,9,
+2026-12-04T03:36:23+00:00,2026-12-04,vic-tarneit,vic-tarneit-postal,postal,revised,vic-tarneit-10,GRN,Rifai,190,
+2026-12-04T03:36:23+00:00,2026-12-04,vic-tarneit,vic-tarneit-postal,postal,revised,vic-tarneit-11,LIB,Upparlapalle,245,506
+2026-12-04T03:36:23+00:00,2026-12-04,vic-tarneit,vic-tarneit-postal,postal,revised,vic-tarneit-12,OTH,Sudhagani,2,
+2026-12-04T03:36:23+00:00,2026-12-04,vic-tarneit,vic-tarneit-postal,postal,revised,vic-tarneit-2,ALP,Wight,183,477
+2026-12-04T03:36:23+00:00,2026-12-04,vic-tarneit,vic-tarneit-postal,postal,revised,vic-tarneit-3,IND,Islam,3,
+2026-12-04T03:36:23+00:00,2026-12-04,vic-tarneit,vic-tarneit-postal,postal,revised,vic-tarneit-4,OTH,Elsbury,52,
+2026-12-04T03:36:23+00:00,2026-12-04,vic-tarneit,vic-tarneit-postal,postal,revised,vic-tarneit-5,VSP,Van Keulen,38,
+2026-12-04T03:36:23+00:00,2026-12-04,vic-tarneit,vic-tarneit-postal,postal,revised,vic-tarneit-6,FFP,Niyongabire,29,
+2026-12-04T03:36:23+00:00,2026-12-04,vic-tarneit,vic-tarneit-postal,postal,revised,vic-tarneit-7,IND,Ahmed,8,
+2026-12-04T03:36:23+00:00,2026-12-04,vic-tarneit,vic-tarneit-postal,postal,revised,vic-tarneit-8,AJP,Rahn,20,
+2026-12-04T03:36:23+00:00,2026-12-04,vic-tarneit,vic-tarneit-postal,postal,revised,vic-tarneit-9,ONP,Villagonzalo,204,
+2026-12-04T03:36:23+00:00,2026-12-04,vic-tarneit,,,district totals,,,,,
+2026-12-04T03:44:23+00:00,2026-12-04,vic-bass,vic-bass-postal,postal,revised,vic-bass-1,VSP,Jobe,16,
+2026-12-04T03:44:23+00:00,2026-12-04,vic-bass,vic-bass-postal,postal,revised,vic-bass-2,GRN,Thorn,54,
+2026-12-04T03:44:23+00:00,2026-12-04,vic-bass,vic-bass-postal,postal,revised,vic-bass-3,ONP,Schellekens,107,
+2026-12-04T03:44:23+00:00,2026-12-04,vic-bass,vic-bass-postal,postal,revised,vic-bass-4,LIB,Halstead,119,
+2026-12-04T03:44:23+00:00,2026-12-04,vic-bass,vic-bass-postal,postal,revised,vic-bass-5,FFP,Cauneac,11,
+2026-12-04T03:44:23+00:00,2026-12-04,vic-bass,vic-bass-postal,postal,revised,vic-bass-6,ALP,Buckingham,45,
+2026-12-04T03:44:23+00:00,2026-12-04,vic-bass,,,district totals,,,,,
+2026-12-04T03:45:58+00:00,2026-12-04,vic-cranbourne,vic-cranbourne-postal,postal,revised,vic-cranbourne-1,LCP,Urquiola,53,
+2026-12-04T03:45:58+00:00,2026-12-04,vic-cranbourne,vic-cranbourne-postal,postal,revised,vic-cranbourne-2,LDP,Baird,6,
+2026-12-04T03:45:58+00:00,2026-12-04,vic-cranbourne,vic-cranbourne-postal,postal,revised,vic-cranbourne-3,GRN,Mercer,140,
+2026-12-04T03:45:58+00:00,2026-12-04,vic-cranbourne,vic-cranbourne-postal,postal,revised,vic-cranbourne-4,LIB,Tripodi,248,551
+2026-12-04T03:45:58+00:00,2026-12-04,vic-cranbourne,vic-cranbourne-postal,postal,revised,vic-cranbourne-5,ALP,Richards,207,392
+2026-12-04T03:45:58+00:00,2026-12-04,vic-cranbourne,vic-cranbourne-postal,postal,revised,vic-cranbourne-6,VSP,Yunis,36,
+2026-12-04T03:45:58+00:00,2026-12-04,vic-cranbourne,vic-cranbourne-postal,postal,revised,vic-cranbourne-7,ONP,Hirst,231,
+2026-12-04T03:45:58+00:00,2026-12-04,vic-cranbourne,vic-cranbourne-postal,postal,revised,vic-cranbourne-8,FFP,Foreman,22,
+2026-12-04T03:45:58+00:00,2026-12-04,vic-cranbourne,,,district totals,,,,,
+2026-12-04T03:45:58+00:00,2026-12-04,vic-bundoora,vic-bundoora-absent,absent,revised,vic-bundoora-1,IND,Murphy-Webster,-5,
+2026-12-04T03:45:58+00:00,2026-12-04,vic-bundoora,vic-bundoora-absent,absent,revised,vic-bundoora-2,GRN,Laitala,-23,
+2026-12-04T03:45:58+00:00,2026-12-04,vic-bundoora,vic-bundoora-absent,absent,revised,vic-bundoora-3,LIB,Parr,-59,
+2026-12-04T03:45:58+00:00,2026-12-04,vic-bundoora,vic-bundoora-absent,absent,revised,vic-bundoora-4,ONP,Whalley,-39,
+2026-12-04T03:45:58+00:00,2026-12-04,vic-bundoora,vic-bundoora-absent,absent,revised,vic-bundoora-5,FFP,Rancie,-1,
+2026-12-04T03:45:58+00:00,2026-12-04,vic-bundoora,vic-bundoora-absent,absent,revised,vic-bundoora-6,AJP,Nicolosi,-1,
+2026-12-04T03:45:58+00:00,2026-12-04,vic-bundoora,vic-bundoora-absent,absent,revised,vic-bundoora-7,ALP,Brooks,-41,
+2026-12-04T03:45:58+00:00,2026-12-04,vic-bundoora,vic-bundoora-absent,absent,revised,vic-bundoora-8,VSP,Sanyal,-4,
+2026-12-04T03:45:58+00:00,2026-12-04,vic-bundoora,,,district totals,,,,,
+2026-12-04T03:47:34+00:00,2026-12-04,vic-eildon,vic-eildon-postal,postal,revised,vic-eildon-1,IND,Ward,26,
+2026-12-04T03:47:34+00:00,2026-12-04,vic-eildon,vic-eildon-postal,postal,revised,vic-eildon-2,LIB,Mcleish,102,181
+2026-12-04T03:47:34+00:00,2026-12-04,vic-eildon,vic-eildon-postal,postal,revised,vic-eildon-3,ONP,Barber,63,73
+2026-12-04T03:47:34+00:00,2026-12-04,vic-eildon,vic-eildon-postal,postal,revised,vic-eildon-4,FFP,Mosely,1,
+2026-12-04T03:47:34+00:00,2026-12-04,vic-eildon,vic-eildon-postal,postal,revised,vic-eildon-5,GRN,Gulpilil,18,
+2026-12-04T03:47:34+00:00,2026-12-04,vic-eildon,vic-eildon-postal,postal,revised,vic-eildon-6,VSP,Little,5,
+2026-12-04T03:47:34+00:00,2026-12-04,vic-eildon,vic-eildon-postal,postal,revised,vic-eildon-7,ALP,Gibson,29,
+2026-12-04T03:47:34+00:00,2026-12-04,vic-eildon,vic-eildon-postal,postal,revised,vic-eildon-8,AJP,Bond,10,
+2026-12-04T03:47:34+00:00,2026-12-04,vic-eildon,,,district totals,,,,,
+2026-12-04T03:49:07+00:00,2026-12-04,vic-kew,vic-kew-postal,postal,revised,vic-kew-1,IND,Liang,11,
+2026-12-04T03:49:07+00:00,2026-12-04,vic-kew,vic-kew-postal,postal,revised,vic-kew-10,IND,Davis,2,
+2026-12-04T03:49:07+00:00,2026-12-04,vic-kew,vic-kew-postal,postal,revised,vic-kew-2,IND,Torney,252,503
+2026-12-04T03:49:07+00:00,2026-12-04,vic-kew,vic-kew-postal,postal,revised,vic-kew-3,GRN,Carter,124,
+2026-12-04T03:49:07+00:00,2026-12-04,vic-kew,vic-kew-postal,postal,revised,vic-kew-4,ALP,Sun,106,
+2026-12-04T03:49:07+00:00,2026-12-04,vic-kew,vic-kew-postal,postal,revised,vic-kew-5,ONP,Laird,52,
+2026-12-04T03:49:07+00:00,2026-12-04,vic-kew,vic-kew-postal,postal,revised,vic-kew-6,VSP,Lincolne,36,
+2026-12-04T03:49:07+00:00,2026-12-04,vic-kew,vic-kew-postal,postal,revised,vic-kew-7,LIB,Wilson,568,681
+2026-12-04T03:49:07+00:00,2026-12-04,vic-kew,vic-kew-postal,postal,revised,vic-kew-8,FFP,Seeley,12,
+2026-12-04T03:49:07+00:00,2026-12-04,vic-kew,vic-kew-postal,postal,revised,vic-kew-9,AJP,Hales,21,
+2026-12-04T03:49:07+00:00,2026-12-04,vic-kew,,,district totals,,,,,
+2026-12-04T03:49:07+00:00,2026-12-04,vic-hastings,vic-hastings-postal,postal,revised,vic-hastings-1,AJP,Coulson,12,
+2026-12-04T03:49:07+00:00,2026-12-04,vic-hastings,vic-hastings-postal,postal,revised,vic-hastings-2,VSP,Denman,11,
+2026-12-04T03:49:07+00:00,2026-12-04,vic-hastings,vic-hastings-postal,postal,revised,vic-hastings-3,GRN,Willoughby,46,
+2026-12-04T03:49:07+00:00,2026-12-04,vic-hastings,vic-hastings-postal,postal,revised,vic-hastings-4,ALP,Mercurio,48,
+2026-12-04T03:49:07+00:00,2026-12-04,vic-hastings,vic-hastings-postal,postal,revised,vic-hastings-5,LIB,Schiefler,71,
+2026-12-04T03:49:07+00:00,2026-12-04,vic-hastings,vic-hastings-postal,postal,revised,vic-hastings-6,IND,Smart,4,
+2026-12-04T03:49:07+00:00,2026-12-04,vic-hastings,vic-hastings-postal,postal,revised,vic-hastings-7,ONP,Angelico,55,
+2026-12-04T03:49:07+00:00,2026-12-04,vic-hastings,,,district totals,,,,,
+2026-12-04T03:50:43+00:00,2026-12-04,vic-macedon,vic-macedon-blackwood,ordinary,revised,,,,,
+2026-12-04T03:50:43+00:00,2026-12-04,vic-macedon,,,district totals,,,,,
+2026-12-04T04:03:20+00:00,2026-12-04,vic-bass,vic-bass-postal,postal,revised,vic-bass-3,ONP,Schellekens,2,141
+2026-12-04T04:03:20+00:00,2026-12-04,vic-bass,vic-bass-postal,postal,revised,vic-bass-4,LIB,Halstead,-1,211
+2026-12-04T04:03:20+00:00,2026-12-04,vic-bass,vic-bass-postal,postal,revised,vic-bass-5,FFP,Cauneac,-2,
+2026-12-04T04:03:20+00:00,2026-12-04,vic-bass,vic-bass-postal,postal,revised,vic-bass-6,ALP,Buckingham,1,
+2026-12-04T04:03:20+00:00,2026-12-04,vic-bass,,,district totals,,,,,
+2026-12-04T04:03:20+00:00,2026-12-04,vic-albert-park,vic-albert-park-postal,postal,revised,vic-albert-park-1,IND,Dragwidge,14,
+2026-12-04T04:03:20+00:00,2026-12-04,vic-albert-park,vic-albert-park-postal,postal,revised,vic-albert-park-2,GRN,Semmens,94,154
+2026-12-04T04:03:20+00:00,2026-12-04,vic-albert-park,vic-albert-park-postal,postal,revised,vic-albert-park-3,LIB,Cook,98,154
+2026-12-04T04:03:20+00:00,2026-12-04,vic-albert-park,vic-albert-park-postal,postal,revised,vic-albert-park-4,ALP,Taylor,45,
+2026-12-04T04:03:20+00:00,2026-12-04,vic-albert-park,vic-albert-park-postal,postal,revised,vic-albert-park-5,IND,King,5,
+2026-12-04T04:03:20+00:00,2026-12-04,vic-albert-park,vic-albert-park-postal,postal,revised,vic-albert-park-6,ONP,Lindrum,40,
+2026-12-04T04:03:20+00:00,2026-12-04,vic-albert-park,vic-albert-park-postal,postal,revised,vic-albert-park-7,VSP,Bolger,12,
+2026-12-04T04:03:20+00:00,2026-12-04,vic-albert-park,,,district totals,,,,,
+2026-12-04T04:06:06+00:00,2026-12-04,vic-frankston,vic-frankston-absent,absent,revised,vic-frankston-1,LCP,Knipe,-55,
+2026-12-04T04:06:06+00:00,2026-12-04,vic-frankston,vic-frankston-absent,absent,revised,vic-frankston-10,GRN,Goulas,-138,
+2026-12-04T04:06:06+00:00,2026-12-04,vic-frankston,vic-frankston-absent,absent,revised,vic-frankston-11,VSP,Cheeseman,-28,
+2026-12-04T04:06:06+00:00,2026-12-04,vic-frankston,vic-frankston-absent,absent,revised,vic-frankston-2,IND,Kelsall,-9,
+2026-12-04T04:06:06+00:00,2026-12-04,vic-frankston,vic-frankston-absent,absent,revised,vic-frankston-3,IND,Barry,-6,
+2026-12-04T04:06:06+00:00,2026-12-04,vic-frankston,vic-frankston-absent,absent,revised,vic-frankston-4,FFP,Nicholes,-14,
+2026-12-04T04:06:06+00:00,2026-12-04,vic-frankston,vic-frankston-absent,absent,revised,vic-frankston-5,ALP,Edbrooke,-146,-345
+2026-12-04T04:06:06+00:00,2026-12-04,vic-frankston,vic-frankston-absent,absent,revised,vic-frankston-6,IND,Abraham,-9,
+2026-12-04T04:06:06+00:00,2026-12-04,vic-frankston,vic-frankston-absent,absent,revised,vic-frankston-7,LIB,Ambry,-279,-573
+2026-12-04T04:06:06+00:00,2026-12-04,vic-frankston,vic-frankston-absent,absent,revised,vic-frankston-8,ONP,Stafford,-219,
+2026-12-04T04:06:06+00:00,2026-12-04,vic-frankston,vic-frankston-absent,absent,revised,vic-frankston-9,AJP,Harman,-15,
+2026-12-04T04:06:06+00:00,2026-12-04,vic-frankston,vic-frankston-early-other-early-votes,early,revised,vic-frankston-1,LCP,Knipe,55,
+2026-12-04T04:06:06+00:00,2026-12-04,vic-frankston,vic-frankston-early-other-early-votes,early,revised,vic-frankston-10,GRN,Goulas,138,
+2026-12-04T04:06:06+00:00,2026-12-04,vic-frankston,vic-frankston-early-other-early-votes,early,revised,vic-frankston-11,VSP,Cheeseman,28,
+2026-12-04T04:06:06+00:00,2026-12-04,vic-frankston,vic-frankston-early-other-early-votes,early,revised,vic-frankston-2,IND,Kelsall,9,
+2026-12-04T04:06:06+00:00,2026-12-04,vic-frankston,vic-frankston-early-other-early-votes,early,revised,vic-frankston-3,IND,Barry,6,
+2026-12-04T04:06:06+00:00,2026-12-04,vic-frankston,vic-frankston-early-other-early-votes,early,revised,vic-frankston-4,FFP,Nicholes,14,
+2026-12-04T04:06:06+00:00,2026-12-04,vic-frankston,vic-frankston-early-other-early-votes,early,revised,vic-frankston-5,ALP,Edbrooke,146,345
+2026-12-04T04:06:06+00:00,2026-12-04,vic-frankston,vic-frankston-early-other-early-votes,early,revised,vic-frankston-6,IND,Abraham,9,
+2026-12-04T04:06:06+00:00,2026-12-04,vic-frankston,vic-frankston-early-other-early-votes,early,revised,vic-frankston-7,LIB,Ambry,279,573
+2026-12-04T04:06:06+00:00,2026-12-04,vic-frankston,vic-frankston-early-other-early-votes,early,revised,vic-frankston-8,ONP,Stafford,219,
+2026-12-04T04:06:06+00:00,2026-12-04,vic-frankston,vic-frankston-early-other-early-votes,early,revised,vic-frankston-9,AJP,Harman,15,
+2026-12-04T04:07:40+00:00,2026-12-04,vic-hawthorn,vic-hawthorn-absent,absent,revised,vic-hawthorn-1,ALP,Crosby,1,
+2026-12-04T04:07:40+00:00,2026-12-04,vic-hawthorn,vic-hawthorn-absent,absent,revised,vic-hawthorn-2,GRN,Rocha,1,
+2026-12-04T04:07:40+00:00,2026-12-04,vic-hawthorn,vic-hawthorn-absent,absent,revised,vic-hawthorn-3,IND,Ibuki,2,5
+2026-12-04T04:07:40+00:00,2026-12-04,vic-hawthorn,vic-hawthorn-absent,absent,revised,vic-hawthorn-4,ONP,Pribilovics,1,
+2026-12-04T04:07:40+00:00,2026-12-04,vic-hawthorn,vic-hawthorn-absent,absent,revised,vic-hawthorn-5,FFP,Nicoll,1,
+2026-12-04T04:07:40+00:00,2026-12-04,vic-hawthorn,vic-hawthorn-absent,absent,revised,vic-hawthorn-7,LIB,Pesutto,6,7
+2026-12-04T04:07:40+00:00,2026-12-04,vic-hawthorn,,,district totals,,,,,
+2026-12-04T04:07:40+00:00,2026-12-04,vic-hastings,vic-hastings-postal,postal,revised,vic-hastings-4,ALP,Mercurio,,102
+2026-12-04T04:07:40+00:00,2026-12-04,vic-hastings,vic-hastings-postal,postal,revised,vic-hastings-5,LIB,Schiefler,,145
+2026-12-04T04:07:40+00:00,2026-12-04,vic-hastings,vic-hastings-early-frankston-evc-2,early,revised,vic-hastings-1,AJP,Coulson,-1,
+2026-12-04T04:07:40+00:00,2026-12-04,vic-hastings,vic-hastings-early-frankston-evc-2,early,revised,vic-hastings-3,GRN,Willoughby,1,
+2026-12-04T04:07:40+00:00,2026-12-04,vic-hastings,vic-hastings-early-frankston-evc-2,early,revised,vic-hastings-4,ALP,Mercurio,1,1
+2026-12-04T04:07:40+00:00,2026-12-04,vic-hastings,vic-hastings-early-frankston-evc-2,early,revised,vic-hastings-5,LIB,Schiefler,2,2
+2026-12-04T04:07:40+00:00,2026-12-04,vic-hastings,,,district totals,,,,,
+2026-12-04T04:11:22+00:00,2026-12-04,vic-ovens-valley,vic-ovens-valley-postal,postal,revised,vic-ovens-valley-1,NAT,Mccurdy,222,431
+2026-12-04T04:11:22+00:00,2026-12-04,vic-ovens-valley,vic-ovens-valley-postal,postal,revised,vic-ovens-valley-2,LDP,Fidge,18,
+2026-12-04T04:11:22+00:00,2026-12-04,vic-ovens-valley,vic-ovens-valley-postal,postal,revised,vic-ovens-valley-3,VSP,Murphy,13,
+2026-12-04T04:11:22+00:00,2026-12-04,vic-ovens-valley,vic-ovens-valley-postal,postal,revised,vic-ovens-valley-4,ONP,Rouel,201,251
+2026-12-04T04:11:22+00:00,2026-12-04,vic-ovens-valley,vic-ovens-valley-postal,postal,revised,vic-ovens-valley-5,IND,Manning,116,
+2026-12-04T04:11:22+00:00,2026-12-04,vic-ovens-valley,vic-ovens-valley-postal,postal,revised,vic-ovens-valley-6,FFP,Norton-Smith,14,
+2026-12-04T04:11:22+00:00,2026-12-04,vic-ovens-valley,vic-ovens-valley-postal,postal,revised,vic-ovens-valley-7,ALP,Smith,44,
+2026-12-04T04:11:22+00:00,2026-12-04,vic-ovens-valley,vic-ovens-valley-postal,postal,revised,vic-ovens-valley-8,GRN,Gilbert,43,
+2026-12-04T04:11:22+00:00,2026-12-04,vic-ovens-valley,vic-ovens-valley-postal,postal,revised,vic-ovens-valley-9,AJP,Litchfield,11,
+2026-12-04T04:11:22+00:00,2026-12-04,vic-ovens-valley,,,district totals,,,,,
+2026-12-04T04:13:34+00:00,2026-12-04,vic-sunbury,vic-sunbury-postal,postal,revised,vic-sunbury-1,VSP,Bremner,39,
+2026-12-04T04:13:34+00:00,2026-12-04,vic-sunbury,vic-sunbury-postal,postal,revised,vic-sunbury-10,GRN,Granger-Brown,77,
+2026-12-04T04:13:34+00:00,2026-12-04,vic-sunbury,vic-sunbury-postal,postal,revised,vic-sunbury-11,FFP,Batres,8,
+2026-12-04T04:13:34+00:00,2026-12-04,vic-sunbury,vic-sunbury-postal,postal,revised,vic-sunbury-2,ONP,Dabrowski,124,
+2026-12-04T04:13:34+00:00,2026-12-04,vic-sunbury,vic-sunbury-postal,postal,revised,vic-sunbury-3,OTH,Vine,3,
+2026-12-04T04:13:34+00:00,2026-12-04,vic-sunbury,vic-sunbury-postal,postal,revised,vic-sunbury-4,LIB,Cottom,126,
+2026-12-04T04:13:34+00:00,2026-12-04,vic-sunbury,vic-sunbury-postal,postal,revised,vic-sunbury-5,ALP,Bull,59,
+2026-12-04T04:13:34+00:00,2026-12-04,vic-sunbury,vic-sunbury-postal,postal,revised,vic-sunbury-6,AJP,Mohr,17,
+2026-12-04T04:13:34+00:00,2026-12-04,vic-sunbury,vic-sunbury-postal,postal,revised,vic-sunbury-7,OTH,Bethi,2,
+2026-12-04T04:13:34+00:00,2026-12-04,vic-sunbury,vic-sunbury-postal,postal,revised,vic-sunbury-8,DLP,Stafford,4,
+2026-12-04T04:13:34+00:00,2026-12-04,vic-sunbury,vic-sunbury-postal,postal,revised,vic-sunbury-9,IND,Medcraft,7,
+2026-12-04T04:13:34+00:00,2026-12-04,vic-sunbury,,,district totals,,,,,
+2026-12-04T04:15:36+00:00,2026-12-04,vic-werribee,vic-werribee-early-other-early-votes,early,revised,vic-werribee-1,OTH,Hopper,56,
+2026-12-04T04:15:36+00:00,2026-12-04,vic-werribee,vic-werribee-early-other-early-votes,early,revised,vic-werribee-10,OTH,Kayagurla,3,
+2026-12-04T04:15:36+00:00,2026-12-04,vic-werribee,vic-werribee-early-other-early-votes,early,revised,vic-werribee-2,GRN,Kumar,109,
+2026-12-04T04:15:36+00:00,2026-12-04,vic-werribee,vic-werribee-early-other-early-votes,early,revised,vic-werribee-3,ONP,Pateras,223,
+2026-12-04T04:15:36+00:00,2026-12-04,vic-werribee,vic-werribee-early-other-early-votes,early,revised,vic-werribee-4,LIB,Clark,223,
+2026-12-04T04:15:36+00:00,2026-12-04,vic-werribee,vic-werribee-early-other-early-votes,early,revised,vic-werribee-5,FFP,Emerson,34,
+2026-12-04T04:15:36+00:00,2026-12-04,vic-werribee,vic-werribee-early-other-early-votes,early,revised,vic-werribee-6,ALP,Lister,153,
+2026-12-04T04:15:36+00:00,2026-12-04,vic-werribee,vic-werribee-early-other-early-votes,early,revised,vic-werribee-7,DLP,Orchard,14,
+2026-12-04T04:15:36+00:00,2026-12-04,vic-werribee,vic-werribee-early-other-early-votes,early,revised,vic-werribee-8,VSP,Munro,39,
+2026-12-04T04:15:36+00:00,2026-12-04,vic-werribee,vic-werribee-early-other-early-votes,early,revised,vic-werribee-9,IND,Raizada,4,
+2026-12-04T04:15:36+00:00,2026-12-04,vic-werribee,,,district totals,,,,,
+2026-12-04T04:24:43+00:00,2026-12-04,vic-evelyn,vic-evelyn-postal,postal,revised,vic-evelyn-1,ALP,Sherlock,66,
+2026-12-04T04:24:43+00:00,2026-12-04,vic-evelyn,vic-evelyn-postal,postal,revised,vic-evelyn-2,FFP,O'Brien,18,
+2026-12-04T04:24:43+00:00,2026-12-04,vic-evelyn,vic-evelyn-postal,postal,revised,vic-evelyn-3,GRN,Henley,57,117
+2026-12-04T04:24:43+00:00,2026-12-04,vic-evelyn,vic-evelyn-postal,postal,revised,vic-evelyn-4,LIB,Vallence,157,317
+2026-12-04T04:24:43+00:00,2026-12-04,vic-evelyn,vic-evelyn-postal,postal,revised,vic-evelyn-5,AJP,Heald,12,
+2026-12-04T04:24:43+00:00,2026-12-04,vic-evelyn,vic-evelyn-postal,postal,revised,vic-evelyn-6,ONP,Killey,103,
+2026-12-04T04:24:43+00:00,2026-12-04,vic-evelyn,vic-evelyn-postal,postal,revised,vic-evelyn-7,VSP,Scanlon,21,
+2026-12-04T04:24:43+00:00,2026-12-04,vic-evelyn,,,district totals,,,,,
+2026-12-04T04:26:20+00:00,2026-12-04,vic-ivanhoe,vic-ivanhoe-early-ivanhoe-evc-2,early,revised,vic-ivanhoe-3,ALP,Carbines,1,
+2026-12-04T04:26:20+00:00,2026-12-04,vic-ivanhoe,,,district totals,,,,,
+2026-12-04T04:27:53+00:00,2026-12-04,vic-kororoit,vic-kororoit-postal,postal,revised,vic-kororoit-1,OTH,Southern,45,
+2026-12-04T04:27:53+00:00,2026-12-04,vic-kororoit,vic-kororoit-postal,postal,revised,vic-kororoit-2,FFP,Patterson,43,
+2026-12-04T04:27:53+00:00,2026-12-04,vic-kororoit,vic-kororoit-postal,postal,revised,vic-kororoit-3,GRN,Mcdonald,213,
+2026-12-04T04:27:53+00:00,2026-12-04,vic-kororoit,vic-kororoit-postal,postal,revised,vic-kororoit-4,OTH,Pidi,10,
+2026-12-04T04:27:53+00:00,2026-12-04,vic-kororoit,vic-kororoit-postal,postal,revised,vic-kororoit-5,VSP,Hassan,55,
+2026-12-04T04:27:53+00:00,2026-12-04,vic-kororoit,vic-kororoit-postal,postal,revised,vic-kororoit-6,LIB,Chakoma,401,
+2026-12-04T04:27:53+00:00,2026-12-04,vic-kororoit,vic-kororoit-postal,postal,revised,vic-kororoit-7,ALP,Grigorovitch,292,
+2026-12-04T04:27:53+00:00,2026-12-04,vic-kororoit,vic-kororoit-postal,postal,revised,vic-kororoit-8,ONP,Melnikov,309,
+2026-12-04T04:27:53+00:00,2026-12-04,vic-kororoit,vic-kororoit-postal,postal,revised,vic-kororoit-9,AJP,Kandpal,26,
+2026-12-04T04:27:53+00:00,2026-12-04,vic-kororoit,,,district totals,,,,,
+2026-12-04T04:29:37+00:00,2026-12-04,vic-oakleigh,vic-oakleigh-early-other-early-votes,early,revised,vic-oakleigh-1,GRN,Hsieh,1,
+2026-12-04T04:29:37+00:00,2026-12-04,vic-oakleigh,vic-oakleigh-early-other-early-votes,early,revised,vic-oakleigh-2,ALP,Dimopoulos,11,14
+2026-12-04T04:29:37+00:00,2026-12-04,vic-oakleigh,vic-oakleigh-early-other-early-votes,early,revised,vic-oakleigh-3,LIB,Jung,9,12
+2026-12-04T04:29:37+00:00,2026-12-04,vic-oakleigh,vic-oakleigh-early-other-early-votes,early,revised,vic-oakleigh-4,ONP,Carter,3,
+2026-12-04T04:29:37+00:00,2026-12-04,vic-oakleigh,vic-oakleigh-early-other-early-votes,early,revised,vic-oakleigh-5,FFP,Grinter,1,
+2026-12-04T04:29:37+00:00,2026-12-04,vic-oakleigh,vic-oakleigh-early-other-early-votes,early,revised,vic-oakleigh-6,VSP,Bugter,1,
+2026-12-04T04:29:37+00:00,2026-12-04,vic-oakleigh,,,district totals,,,,,
+2026-12-04T04:31:18+00:00,2026-12-04,vic-pascoe-vale,vic-pascoe-vale-postal,postal,revised,vic-pascoe-vale-1,OTH,Hickey,18,
+2026-12-04T04:31:18+00:00,2026-12-04,vic-pascoe-vale,vic-pascoe-vale-postal,postal,revised,vic-pascoe-vale-10,LIB,Taggar,187,
+2026-12-04T04:31:18+00:00,2026-12-04,vic-pascoe-vale,vic-pascoe-vale-postal,postal,revised,vic-pascoe-vale-2,OTH,Lawrence,3,
+2026-12-04T04:31:18+00:00,2026-12-04,vic-pascoe-vale,vic-pascoe-vale-postal,postal,revised,vic-pascoe-vale-3,ALP,Cianflone,187,
+2026-12-04T04:31:18+00:00,2026-12-04,vic-pascoe-vale,vic-pascoe-vale-postal,postal,revised,vic-pascoe-vale-4,ONP,Ganci,88,
+2026-12-04T04:31:18+00:00,2026-12-04,vic-pascoe-vale,vic-pascoe-vale-postal,postal,revised,vic-pascoe-vale-5,GRN,Panopoulos,332,
+2026-12-04T04:31:18+00:00,2026-12-04,vic-pascoe-vale,vic-pascoe-vale-postal,postal,revised,vic-pascoe-vale-6,FFP,Ashton,9,
+2026-12-04T04:31:18+00:00,2026-12-04,vic-pascoe-vale,vic-pascoe-vale-postal,postal,revised,vic-pascoe-vale-7,OTH,Andrewartha,14,
+2026-12-04T04:31:18+00:00,2026-12-04,vic-pascoe-vale,vic-pascoe-vale-postal,postal,revised,vic-pascoe-vale-8,OTH,Haupt,15,
+2026-12-04T04:31:18+00:00,2026-12-04,vic-pascoe-vale,vic-pascoe-vale-postal,postal,revised,vic-pascoe-vale-9,VSP,Shamsili,80,
+2026-12-04T04:31:18+00:00,2026-12-04,vic-pascoe-vale,,,district totals,,,,,
+2026-12-04T04:31:18+00:00,2026-12-04,vic-pakenham,vic-pakenham-postal,postal,revised,vic-pakenham-1,DLP,Hamalainen,1,
+2026-12-04T04:31:18+00:00,2026-12-04,vic-pakenham,vic-pakenham-postal,postal,revised,vic-pakenham-2,IND,French,2,
+2026-12-04T04:31:18+00:00,2026-12-04,vic-pakenham,vic-pakenham-postal,postal,revised,vic-pakenham-3,LDP,Hands,2,
+2026-12-04T04:31:18+00:00,2026-12-04,vic-pakenham,vic-pakenham-postal,postal,revised,vic-pakenham-4,IND,Ogden,4,
+2026-12-04T04:31:18+00:00,2026-12-04,vic-pakenham,vic-pakenham-postal,postal,revised,vic-pakenham-5,VSP,Grigg,3,
+2026-12-04T04:31:18+00:00,2026-12-04,vic-pakenham,vic-pakenham-postal,postal,revised,vic-pakenham-6,ALP,Soliven,9,
+2026-12-04T04:31:18+00:00,2026-12-04,vic-pakenham,vic-pakenham-postal,postal,revised,vic-pakenham-7,LIB,Dyson,43,68
+2026-12-04T04:31:18+00:00,2026-12-04,vic-pakenham,vic-pakenham-postal,postal,revised,vic-pakenham-8,GRN,Yawari,11,
+2026-12-04T04:31:18+00:00,2026-12-04,vic-pakenham,vic-pakenham-postal,postal,revised,vic-pakenham-9,ONP,Pickering,47,54
+2026-12-04T04:31:18+00:00,2026-12-04,vic-pakenham,,,district totals,,,,,
+2026-12-04T04:33:17+00:00,2026-12-04,vic-wendouree,vic-wendouree-postal,postal,revised,vic-wendouree-1,ALP,Addison,107,198
+2026-12-04T04:33:17+00:00,2026-12-04,vic-wendouree,vic-wendouree-postal,postal,revised,vic-wendouree-2,ONP,Robinson,91,
+2026-12-04T04:33:17+00:00,2026-12-04,vic-wendouree,vic-wendouree-postal,postal,revised,vic-wendouree-3,FFP,Byrne,13,
+2026-12-04T04:33:17+00:00,2026-12-04,vic-wendouree,vic-wendouree-postal,postal,revised,vic-wendouree-4,VSP,Meagher,6,
+2026-12-04T04:33:17+00:00,2026-12-04,vic-wendouree,vic-wendouree-postal,postal,revised,vic-wendouree-5,LIB,Ronan,113,222
+2026-12-04T04:33:17+00:00,2026-12-04,vic-wendouree,vic-wendouree-postal,postal,revised,vic-wendouree-6,AJP,Collins,17,
+2026-12-04T04:33:17+00:00,2026-12-04,vic-wendouree,vic-wendouree-postal,postal,revised,vic-wendouree-7,GRN,Burns,73,
+2026-12-04T04:33:17+00:00,2026-12-04,vic-wendouree,,,district totals,,,,,
+2026-12-04T04:34:38+00:00,2026-12-04,vic-werribee,vic-werribee-glenorden,ordinary,revised,vic-werribee-4,LIB,Clark,,8
+2026-12-04T04:34:38+00:00,2026-12-04,vic-werribee,vic-werribee-glenorden,ordinary,revised,vic-werribee-6,ALP,Lister,,-11
+2026-12-04T04:34:38+00:00,2026-12-04,vic-werribee,,,district totals,,,,,
+2026-12-04T04:41:59+00:00,2026-12-04,vic-bundoora,vic-bundoora-early-other-early-votes,early,revised,vic-bundoora-1,IND,Murphy-Webster,5,
+2026-12-04T04:41:59+00:00,2026-12-04,vic-bundoora,vic-bundoora-early-other-early-votes,early,revised,vic-bundoora-2,GRN,Laitala,23,
+2026-12-04T04:41:59+00:00,2026-12-04,vic-bundoora,vic-bundoora-early-other-early-votes,early,revised,vic-bundoora-3,LIB,Parr,59,-433
+2026-12-04T04:41:59+00:00,2026-12-04,vic-bundoora,vic-bundoora-early-other-early-votes,early,revised,vic-bundoora-4,ONP,Whalley,39,
+2026-12-04T04:41:59+00:00,2026-12-04,vic-bundoora,vic-bundoora-early-other-early-votes,early,revised,vic-bundoora-5,FFP,Rancie,1,
+2026-12-04T04:41:59+00:00,2026-12-04,vic-bundoora,vic-bundoora-early-other-early-votes,early,revised,vic-bundoora-6,AJP,Nicolosi,1,
+2026-12-04T04:41:59+00:00,2026-12-04,vic-bundoora,vic-bundoora-early-other-early-votes,early,revised,vic-bundoora-7,ALP,Brooks,41,-269
+2026-12-04T04:41:59+00:00,2026-12-04,vic-bundoora,vic-bundoora-early-other-early-votes,early,revised,vic-bundoora-8,VSP,Sanyal,4,
+2026-12-04T04:41:59+00:00,2026-12-04,vic-bundoora,,,district totals,,,,,
+2026-12-04T04:43:37+00:00,2026-12-04,vic-essendon,vic-essendon-postal,postal,revised,vic-essendon-1,ONP,Barnes,41,
+2026-12-04T04:43:37+00:00,2026-12-04,vic-essendon,vic-essendon-postal,postal,revised,vic-essendon-2,IND,Adams,20,
+2026-12-04T04:43:37+00:00,2026-12-04,vic-essendon,vic-essendon-postal,postal,revised,vic-essendon-3,LIB,Le Deux,122,214
+2026-12-04T04:43:37+00:00,2026-12-04,vic-essendon,vic-essendon-postal,postal,revised,vic-essendon-4,IND,Mohamud,4,
+2026-12-04T04:43:37+00:00,2026-12-04,vic-essendon,vic-essendon-postal,postal,revised,vic-essendon-5,ALP,Theodosis,84,235
+2026-12-04T04:43:37+00:00,2026-12-04,vic-essendon,vic-essendon-postal,postal,revised,vic-essendon-6,GRN,Williams,98,
+2026-12-04T04:43:37+00:00,2026-12-04,vic-essendon,vic-essendon-postal,postal,revised,vic-essendon-7,IND,Yildiz,38,
+2026-12-04T04:43:37+00:00,2026-12-04,vic-essendon,vic-essendon-postal,postal,revised,vic-essendon-8,VSP,Kedem,42,
+2026-12-04T04:43:37+00:00,2026-12-04,vic-essendon,,,district totals,,,,,
+2026-12-04T04:46:59+00:00,2026-12-04,vic-melton,vic-melton-early-other-early-votes,early,revised,vic-melton-1,OTH,Legro,2,
+2026-12-04T04:46:59+00:00,2026-12-04,vic-melton,vic-melton-early-other-early-votes,early,revised,vic-melton-11,ONP,Katselis,16,
+2026-12-04T04:46:59+00:00,2026-12-04,vic-melton,vic-melton-early-other-early-votes,early,revised,vic-melton-3,IND,Faruq,1,
+2026-12-04T04:46:59+00:00,2026-12-04,vic-melton,vic-melton-early-other-early-votes,early,revised,vic-melton-4,GRN,Levchenkova,3,
+2026-12-04T04:46:59+00:00,2026-12-04,vic-melton,vic-melton-early-other-early-votes,early,revised,vic-melton-6,LIB,Bingham,3,
+2026-12-04T04:46:59+00:00,2026-12-04,vic-melton,vic-melton-early-other-early-votes,early,revised,vic-melton-7,FFP,West,1,
+2026-12-04T04:46:59+00:00,2026-12-04,vic-melton,vic-melton-early-other-early-votes,early,revised,vic-melton-8,ALP,Borg,5,
+2026-12-04T04:46:59+00:00,2026-12-04,vic-melton,,,district totals,,,,,
+2026-12-04T04:49:10+00:00,2026-12-04,vic-oakleigh,vic-oakleigh-absent,absent,revised,vic-oakleigh-1,GRN,Hsieh,3,
+2026-12-04T04:49:10+00:00,2026-12-04,vic-oakleigh,vic-oakleigh-absent,absent,revised,vic-oakleigh-2,ALP,Dimopoulos,4,8
+2026-12-04T04:49:10+00:00,2026-12-04,vic-oakleigh,vic-oakleigh-absent,absent,revised,vic-oakleigh-3,LIB,Jung,6,8
+2026-12-04T04:49:10+00:00,2026-12-04,vic-oakleigh,vic-oakleigh-absent,absent,revised,vic-oakleigh-5,FFP,Grinter,1,
+2026-12-04T04:49:10+00:00,2026-12-04,vic-oakleigh,vic-oakleigh-absent,absent,revised,vic-oakleigh-6,VSP,Bugter,2,
+2026-12-04T04:49:10+00:00,2026-12-04,vic-oakleigh,,,district totals,,,,,
+2026-12-04T04:50:49+00:00,2026-12-04,vic-pascoe-vale,vic-pascoe-vale-coburg,ordinary,revised,vic-pascoe-vale-3,ALP,Cianflone,,-11
+2026-12-04T04:50:49+00:00,2026-12-04,vic-pascoe-vale,vic-pascoe-vale-coburg,ordinary,revised,vic-pascoe-vale-5,GRN,Panopoulos,,11
+2026-12-04T04:50:49+00:00,2026-12-04,vic-pascoe-vale,,,district totals,,,,,
+2026-12-04T04:52:29+00:00,2026-12-04,vic-werribee,vic-werribee-iramoo,ordinary,revised,vic-werribee-4,LIB,Clark,,171
+2026-12-04T04:52:29+00:00,2026-12-04,vic-werribee,vic-werribee-iramoo,ordinary,revised,vic-werribee-6,ALP,Lister,,-176
+2026-12-04T04:52:29+00:00,2026-12-04,vic-werribee,,,district totals,,,,,
+2026-12-04T04:52:29+00:00,2026-12-04,vic-south-west-coast,vic-south-west-coast-terang,ordinary,revised,vic-south-west-coast-2,ONP,Hughes,-1,-3
+2026-12-04T04:52:29+00:00,2026-12-04,vic-south-west-coast,vic-south-west-coast-terang,ordinary,revised,vic-south-west-coast-3,ALP,Govanstone,-3,
+2026-12-04T04:52:29+00:00,2026-12-04,vic-south-west-coast,vic-south-west-coast-terang,ordinary,revised,vic-south-west-coast-4,GRN,Watts,7,
+2026-12-04T04:52:29+00:00,2026-12-04,vic-south-west-coast,vic-south-west-coast-terang,ordinary,revised,vic-south-west-coast-5,LIB,Britnell,-3,3
+2026-12-04T04:52:29+00:00,2026-12-04,vic-south-west-coast,vic-south-west-coast-hawkesdale,ordinary,revised,vic-south-west-coast-2,ONP,Hughes,-2,-1
+2026-12-04T04:52:29+00:00,2026-12-04,vic-south-west-coast,vic-south-west-coast-hawkesdale,ordinary,revised,vic-south-west-coast-3,ALP,Govanstone,1,
+2026-12-04T04:52:29+00:00,2026-12-04,vic-south-west-coast,,,district totals,,,,,
+2026-12-04T05:00:17+00:00,2026-12-04,vic-bentleigh,vic-bentleigh-postal,postal,revised,vic-bentleigh-1,LIB,Putt,169,235
+2026-12-04T05:00:17+00:00,2026-12-04,vic-bentleigh,vic-bentleigh-postal,postal,revised,vic-bentleigh-2,ACP,Vainoras,4,
+2026-12-04T05:00:17+00:00,2026-12-04,vic-bentleigh,vic-bentleigh-postal,postal,revised,vic-bentleigh-3,ONP,Lonsing,50,
+2026-12-04T05:00:17+00:00,2026-12-04,vic-bentleigh,vic-bentleigh-postal,postal,revised,vic-bentleigh-4,GRN,Proctor,56,
+2026-12-04T05:00:17+00:00,2026-12-04,vic-bentleigh,vic-bentleigh-postal,postal,revised,vic-bentleigh-5,ALP,Staikos,88,152
+2026-12-04T05:00:17+00:00,2026-12-04,vic-bentleigh,vic-bentleigh-postal,postal,revised,vic-bentleigh-6,VSP,Kruger,20,
+2026-12-04T05:00:17+00:00,2026-12-04,vic-bentleigh,,,district totals,,,,,
+2026-12-04T05:01:51+00:00,2026-12-04,vic-bundoora,vic-bundoora-early-other-early-votes,early,revised,vic-bundoora-3,LIB,Parr,,542
+2026-12-04T05:01:51+00:00,2026-12-04,vic-bundoora,vic-bundoora-early-other-early-votes,early,revised,vic-bundoora-7,ALP,Brooks,,333
+2026-12-04T05:01:51+00:00,2026-12-04,vic-bundoora,,,district totals,,,,,
+2026-12-04T05:03:26+00:00,2026-12-04,vic-geelong,vic-geelong-absent,absent,revised,vic-geelong-1,GRN,Flynn,1,
+2026-12-04T05:03:26+00:00,2026-12-04,vic-geelong,vic-geelong-absent,absent,revised,vic-geelong-2,LIB,Pobjoy,,1
+2026-12-04T05:03:26+00:00,2026-12-04,vic-geelong,vic-geelong-absent,absent,revised,vic-geelong-3,FFP,Bengtsson,1,
+2026-12-04T05:03:26+00:00,2026-12-04,vic-geelong,vic-geelong-absent,absent,revised,vic-geelong-5,ONP,De Lorenzo,1,
+2026-12-04T05:03:26+00:00,2026-12-04,vic-geelong,vic-geelong-absent,absent,revised,vic-geelong-7,ALP,Couzens,3,5
+2026-12-04T05:03:26+00:00,2026-12-04,vic-geelong,vic-geelong-early-other-early-votes,early,revised,vic-geelong-1,GRN,Flynn,2,
+2026-12-04T05:03:26+00:00,2026-12-04,vic-geelong,vic-geelong-early-other-early-votes,early,revised,vic-geelong-2,LIB,Pobjoy,10,15
+2026-12-04T05:03:26+00:00,2026-12-04,vic-geelong,vic-geelong-early-other-early-votes,early,revised,vic-geelong-5,ONP,De Lorenzo,4,
+2026-12-04T05:03:26+00:00,2026-12-04,vic-geelong,vic-geelong-early-other-early-votes,early,revised,vic-geelong-7,ALP,Couzens,7,8
+2026-12-04T05:03:26+00:00,2026-12-04,vic-geelong,,,district totals,,,,,
+2026-12-04T05:03:26+00:00,2026-12-04,vic-eltham,vic-eltham-early-other-early-votes,early,revised,vic-eltham-2,LIB,Byrnes,2,7
+2026-12-04T05:03:26+00:00,2026-12-04,vic-eltham,vic-eltham-early-other-early-votes,early,revised,vic-eltham-3,AJP,Brooksby,1,
+2026-12-04T05:03:26+00:00,2026-12-04,vic-eltham,vic-eltham-early-other-early-votes,early,revised,vic-eltham-6,ONP,Weatherley,4,
+2026-12-04T05:03:26+00:00,2026-12-04,vic-eltham,,,district totals,,,,,
+2026-12-04T05:05:19+00:00,2026-12-04,vic-lara,vic-lara-postal,postal,revised,vic-lara-1,OTH,Hathway,28,
+2026-12-04T05:05:19+00:00,2026-12-04,vic-lara,vic-lara-postal,postal,revised,vic-lara-2,AJP,Long,38,
+2026-12-04T05:05:19+00:00,2026-12-04,vic-lara,vic-lara-postal,postal,revised,vic-lara-3,FFP,Uwizeyimana,21,
+2026-12-04T05:05:19+00:00,2026-12-04,vic-lara,vic-lara-postal,postal,revised,vic-lara-4,GRN,Slater,106,
+2026-12-04T05:05:19+00:00,2026-12-04,vic-lara,vic-lara-postal,postal,revised,vic-lara-5,ONP,Spyros,225,421
+2026-12-04T05:05:19+00:00,2026-12-04,vic-lara,vic-lara-postal,postal,revised,vic-lara-6,VSP,Randall,18,
+2026-12-04T05:05:19+00:00,2026-12-04,vic-lara,vic-lara-postal,postal,revised,vic-lara-7,ALP,George,236,426
+2026-12-04T05:05:19+00:00,2026-12-04,vic-lara,vic-lara-postal,postal,revised,vic-lara-8,LIB,Beddoe,175,
+2026-12-04T05:05:19+00:00,2026-12-04,vic-lara,,,district totals,,,,,
+2026-12-04T05:06:59+00:00,2026-12-04,vic-mulgrave,vic-mulgrave-early-other-early-votes,early,revised,vic-mulgrave-1,ONP,Rebbechi,443,
+2026-12-04T05:06:59+00:00,2026-12-04,vic-mulgrave,vic-mulgrave-early-other-early-votes,early,revised,vic-mulgrave-2,GRN,Schofield,326,
+2026-12-04T05:06:59+00:00,2026-12-04,vic-mulgrave,vic-mulgrave-early-other-early-votes,early,revised,vic-mulgrave-3,LIB,Tran,894,1504
+2026-12-04T05:06:59+00:00,2026-12-04,vic-mulgrave,vic-mulgrave-early-other-early-votes,early,revised,vic-mulgrave-4,ALP,Foster,1160,1627
+2026-12-04T05:06:59+00:00,2026-12-04,vic-mulgrave,vic-mulgrave-early-other-early-votes,early,revised,vic-mulgrave-5,LDP,Theodossopoulou,62,
+2026-12-04T05:06:59+00:00,2026-12-04,vic-mulgrave,vic-mulgrave-early-other-early-votes,early,revised,vic-mulgrave-6,FFP,Dobrzynski,55,
+2026-12-04T05:06:59+00:00,2026-12-04,vic-mulgrave,vic-mulgrave-early-other-early-votes,early,revised,vic-mulgrave-7,IND,Cook,106,
+2026-12-04T05:06:59+00:00,2026-12-04,vic-mulgrave,vic-mulgrave-early-other-early-votes,early,revised,vic-mulgrave-8,VSP,Buchanan,85,
+2026-12-04T05:06:59+00:00,2026-12-04,vic-mulgrave,,,district totals,,,,,
+2026-12-04T05:06:59+00:00,2026-12-04,vic-morwell,vic-morwell-traralgon-south,ordinary,revised,vic-morwell-5,NAT,Cameron,,-1
+2026-12-04T05:06:59+00:00,2026-12-04,vic-morwell,vic-morwell-traralgon-south,ordinary,revised,vic-morwell-7,ONP,Murphy,,1
+2026-12-04T05:06:59+00:00,2026-12-04,vic-morwell,,,district totals,,,,,
+2026-12-04T05:06:59+00:00,2026-12-04,vic-mildura,vic-mildura-absent,absent,revised,vic-mildura-1,FFP,Ntahomvukiye,7,
+2026-12-04T05:06:59+00:00,2026-12-04,vic-mildura,vic-mildura-absent,absent,revised,vic-mildura-2,ONP,Cooper,118,144
+2026-12-04T05:06:59+00:00,2026-12-04,vic-mildura,vic-mildura-absent,absent,revised,vic-mildura-3,VSP,Nayef,7,
+2026-12-04T05:06:59+00:00,2026-12-04,vic-mildura,vic-mildura-absent,absent,revised,vic-mildura-4,NAT,Benham,111,181
+2026-12-04T05:06:59+00:00,2026-12-04,vic-mildura,vic-mildura-absent,absent,revised,vic-mildura-5,AJP,Fries,8,
+2026-12-04T05:06:59+00:00,2026-12-04,vic-mildura,vic-mildura-absent,absent,revised,vic-mildura-6,ALP,Zigouras,32,
+2026-12-04T05:06:59+00:00,2026-12-04,vic-mildura,vic-mildura-absent,absent,revised,vic-mildura-7,GRN,Clements,42,
+2026-12-04T05:06:59+00:00,2026-12-04,vic-mildura,,,district totals,,,,,
+2026-12-04T05:08:33+00:00,2026-12-04,vic-ovens-valley,vic-ovens-valley-absent,absent,revised,vic-ovens-valley-1,NAT,Mccurdy,120,270
+2026-12-04T05:08:33+00:00,2026-12-04,vic-ovens-valley,vic-ovens-valley-absent,absent,revised,vic-ovens-valley-2,LDP,Fidge,24,
+2026-12-04T05:08:33+00:00,2026-12-04,vic-ovens-valley,vic-ovens-valley-absent,absent,revised,vic-ovens-valley-3,VSP,Murphy,13,
+2026-12-04T05:08:33+00:00,2026-12-04,vic-ovens-valley,vic-ovens-valley-absent,absent,revised,vic-ovens-valley-4,ONP,Rouel,119,156
+2026-12-04T05:08:33+00:00,2026-12-04,vic-ovens-valley,vic-ovens-valley-absent,absent,revised,vic-ovens-valley-5,IND,Manning,54,
+2026-12-04T05:08:33+00:00,2026-12-04,vic-ovens-valley,vic-ovens-valley-absent,absent,revised,vic-ovens-valley-6,FFP,Norton-Smith,9,
+2026-12-04T05:08:33+00:00,2026-12-04,vic-ovens-valley,vic-ovens-valley-absent,absent,revised,vic-ovens-valley-7,ALP,Smith,30,
+2026-12-04T05:08:33+00:00,2026-12-04,vic-ovens-valley,vic-ovens-valley-absent,absent,revised,vic-ovens-valley-8,GRN,Gilbert,53,
+2026-12-04T05:08:33+00:00,2026-12-04,vic-ovens-valley,vic-ovens-valley-absent,absent,revised,vic-ovens-valley-9,AJP,Litchfield,4,
+2026-12-04T05:08:33+00:00,2026-12-04,vic-ovens-valley,,,district totals,,,,,
+2026-12-04T05:08:33+00:00,2026-12-04,vic-narre-warren-north,vic-narre-warren-north-postal,postal,revised,vic-narre-warren-north-1,LIB,Nathanielsz,265,550
+2026-12-04T05:08:33+00:00,2026-12-04,vic-narre-warren-north,vic-narre-warren-north-postal,postal,revised,vic-narre-warren-north-2,ONP,Crutchfield,221,
+2026-12-04T05:08:33+00:00,2026-12-04,vic-narre-warren-north,vic-narre-warren-north-postal,postal,revised,vic-narre-warren-north-3,LDP,Utoyo,9,
+2026-12-04T05:08:33+00:00,2026-12-04,vic-narre-warren-north,vic-narre-warren-north-postal,postal,revised,vic-narre-warren-north-4,FFP,Emmanuel,34,
+2026-12-04T05:08:33+00:00,2026-12-04,vic-narre-warren-north,vic-narre-warren-north-postal,postal,revised,vic-narre-warren-north-5,LCP,Leahy,39,
+2026-12-04T05:08:33+00:00,2026-12-04,vic-narre-warren-north,vic-narre-warren-north-postal,postal,revised,vic-narre-warren-north-6,ALP,Wilson,247,470
+2026-12-04T05:08:33+00:00,2026-12-04,vic-narre-warren-north,vic-narre-warren-north-postal,postal,revised,vic-narre-warren-north-7,GRN,Perry,172,
+2026-12-04T05:08:33+00:00,2026-12-04,vic-narre-warren-north,vic-narre-warren-north-postal,postal,revised,vic-narre-warren-north-8,VSP,Mccracken,33,
+2026-12-04T05:08:33+00:00,2026-12-04,vic-narre-warren-north,,,district totals,,,,,
+2026-12-04T05:10:25+00:00,2026-12-04,vic-st-albans,vic-st-albans-postal,postal,revised,vic-st-albans-1,OTH,Walker,30,
+2026-12-04T05:10:25+00:00,2026-12-04,vic-st-albans,vic-st-albans-postal,postal,revised,vic-st-albans-2,GRN,Huynh,148,
+2026-12-04T05:10:25+00:00,2026-12-04,vic-st-albans,vic-st-albans-postal,postal,revised,vic-st-albans-3,VSP,Nguyen,53,
+2026-12-04T05:10:25+00:00,2026-12-04,vic-st-albans,vic-st-albans-postal,postal,revised,vic-st-albans-4,ALP,Suleyman,232,
+2026-12-04T05:10:25+00:00,2026-12-04,vic-st-albans,vic-st-albans-postal,postal,revised,vic-st-albans-5,LIB,Dunstan,182,
+2026-12-04T05:10:25+00:00,2026-12-04,vic-st-albans,vic-st-albans-postal,postal,revised,vic-st-albans-6,IND,Janten,13,
+2026-12-04T05:10:25+00:00,2026-12-04,vic-st-albans,vic-st-albans-postal,postal,revised,vic-st-albans-7,FFP,Hakizimana,16,
+2026-12-04T05:10:25+00:00,2026-12-04,vic-st-albans,vic-st-albans-postal,postal,revised,vic-st-albans-8,ONP,Cowell,174,
+2026-12-04T05:10:25+00:00,2026-12-04,vic-st-albans,vic-st-albans-postal,postal,revised,vic-st-albans-9,OTH,Davinder Kaur,4,
+2026-12-04T05:10:25+00:00,2026-12-04,vic-st-albans,,,district totals,,,,,
+2026-12-04T05:12:30+00:00,2026-12-04,vic-tarneit,vic-tarneit-early-other-early-votes,early,revised,vic-tarneit-1,IND,Moinuddin,-2,
+2026-12-04T05:12:30+00:00,2026-12-04,vic-tarneit,vic-tarneit-early-other-early-votes,early,revised,vic-tarneit-10,GRN,Rifai,1,
+2026-12-04T05:12:30+00:00,2026-12-04,vic-tarneit,vic-tarneit-early-other-early-votes,early,revised,vic-tarneit-2,ALP,Wight,2,
+2026-12-04T05:12:30+00:00,2026-12-04,vic-tarneit,vic-tarneit-early-other-early-votes,early,revised,vic-tarneit-9,ONP,Villagonzalo,-1,
+2026-12-04T05:12:30+00:00,2026-12-04,vic-tarneit,,,district totals,,,,,
+2026-12-04T05:20:20+00:00,2026-12-04,vic-clarinda,vic-clarinda-early-other-early-votes,early,revised,vic-clarinda-1,LDP,Roche,3,
+2026-12-04T05:20:20+00:00,2026-12-04,vic-clarinda,vic-clarinda-early-other-early-votes,early,revised,vic-clarinda-3,ALP,Tak,4,8
+2026-12-04T05:20:20+00:00,2026-12-04,vic-clarinda,vic-clarinda-early-other-early-votes,early,revised,vic-clarinda-6,ONP,Bain,3,
+2026-12-04T05:20:20+00:00,2026-12-04,vic-clarinda,vic-clarinda-early-other-early-votes,early,revised,vic-clarinda-7,LIB,Paganis,4,6
+2026-12-04T05:20:20+00:00,2026-12-04,vic-clarinda,,,district totals,,,,,
+2026-12-04T05:28:10+00:00,2026-12-04,vic-richmond,vic-richmond-early-richmond-evc-3,early,revised,vic-richmond-1,ONP,Rindfleish,-5,
+2026-12-04T05:28:10+00:00,2026-12-04,vic-richmond,vic-richmond-early-richmond-evc-3,early,revised,vic-richmond-2,LIB,Aponso,2,
+2026-12-04T05:28:10+00:00,2026-12-04,vic-richmond,vic-richmond-early-richmond-evc-3,early,revised,vic-richmond-3,VSP,Dite,3,
+2026-12-04T05:28:10+00:00,2026-12-04,vic-richmond,vic-richmond-early-richmond-evc-3,early,revised,vic-richmond-4,ALP,Mckenzie,-1,46
+2026-12-04T05:28:10+00:00,2026-12-04,vic-richmond,vic-richmond-early-richmond-evc-3,early,revised,vic-richmond-8,GRN,De Vietri,-1,-42
+2026-12-04T05:28:10+00:00,2026-12-04,vic-richmond,vic-richmond-early-richmond-evc-3,early,revised,vic-richmond-9,IND,Meyer,1,
+2026-12-04T05:28:10+00:00,2026-12-04,vic-richmond,,,district totals,,,,,
+2026-12-04T05:29:48+00:00,2026-12-04,vic-thomastown,vic-thomastown-postal,postal,revised,vic-thomastown-1,FFP,Rancie,61,
+2026-12-04T05:29:48+00:00,2026-12-04,vic-thomastown,vic-thomastown-postal,postal,revised,vic-thomastown-2,LIB,Stojcevski,299,702
+2026-12-04T05:29:48+00:00,2026-12-04,vic-thomastown,vic-thomastown-postal,postal,revised,vic-thomastown-3,ONP,Anthony,239,
+2026-12-04T05:29:48+00:00,2026-12-04,vic-thomastown,vic-thomastown-postal,postal,revised,vic-thomastown-4,VSP,Reddy,111,
+2026-12-04T05:29:48+00:00,2026-12-04,vic-thomastown,vic-thomastown-postal,postal,revised,vic-thomastown-5,ALP,Halfpenny,250,417
+2026-12-04T05:29:48+00:00,2026-12-04,vic-thomastown,vic-thomastown-postal,postal,revised,vic-thomastown-6,GRN,Trewella,159,
+2026-12-04T05:29:48+00:00,2026-12-04,vic-thomastown,,,district totals,,,,,
+2026-12-04T05:29:48+00:00,2026-12-04,vic-st-albans,vic-st-albans-postal,postal,revised,vic-st-albans-4,ALP,Suleyman,,429
+2026-12-04T05:29:48+00:00,2026-12-04,vic-st-albans,vic-st-albans-postal,postal,revised,vic-st-albans-5,LIB,Dunstan,,423
+2026-12-04T05:29:48+00:00,2026-12-04,vic-st-albans,,,district totals,,,,,
+2026-12-04T05:31:26+00:00,2026-12-04,vic-werribee,vic-werribee-early-other-early-votes,early,revised,vic-werribee-4,LIB,Clark,,531
+2026-12-04T05:31:26+00:00,2026-12-04,vic-werribee,vic-werribee-early-other-early-votes,early,revised,vic-werribee-6,ALP,Lister,,327
+2026-12-04T05:31:26+00:00,2026-12-04,vic-werribee,,,district totals,,,,,
+2026-12-04T05:38:07+00:00,2026-12-04,vic-bendigo-east,vic-bendigo-east-serpentine,ordinary,revised,vic-bendigo-east-2,AJP,Dunn,1,
+2026-12-04T05:38:07+00:00,2026-12-04,vic-bendigo-east,vic-bendigo-east-serpentine,ordinary,revised,vic-bendigo-east-8,ALP,Rickwood,,1
+2026-12-04T05:38:07+00:00,2026-12-04,vic-bendigo-east,vic-bendigo-east-elmore,ordinary,revised,vic-bendigo-east-5,NAT,Lethlean,1,1
+2026-12-04T05:38:07+00:00,2026-12-04,vic-bendigo-east,vic-bendigo-east-elmore,ordinary,revised,vic-bendigo-east-8,ALP,Rickwood,1,1
+2026-12-04T05:38:07+00:00,2026-12-04,vic-bendigo-east,,,district totals,,,,,
+2026-12-04T05:46:44+00:00,2026-12-04,vic-prahran,vic-prahran-south-melbourne-park,ordinary,revised,vic-prahran-12,ALP,Hopper,-1,
+2026-12-04T05:46:44+00:00,2026-12-04,vic-prahran,vic-prahran-south-melbourne-park,ordinary,revised,vic-prahran-13,GRN,Di Camillo,,-1
+2026-12-04T05:46:44+00:00,2026-12-04,vic-prahran,,,district totals,,,,,
+2026-12-04T05:48:18+00:00,2026-12-04,vic-richmond,vic-richmond-early-richmond-evc-3,early,revised,vic-richmond-4,ALP,Mckenzie,,-46
+2026-12-04T05:48:18+00:00,2026-12-04,vic-richmond,vic-richmond-early-richmond-evc-3,early,revised,vic-richmond-8,GRN,De Vietri,,42
+2026-12-04T05:48:18+00:00,2026-12-04,vic-richmond,vic-richmond-early-richmond-evc-1,early,revised,vic-richmond-2,LIB,Aponso,3,
+2026-12-04T05:48:18+00:00,2026-12-04,vic-richmond,vic-richmond-early-richmond-evc-1,early,revised,vic-richmond-4,ALP,Mckenzie,1,-97
+2026-12-04T05:48:18+00:00,2026-12-04,vic-richmond,vic-richmond-early-richmond-evc-1,early,revised,vic-richmond-8,GRN,De Vietri,1,135
+2026-12-04T05:48:18+00:00,2026-12-04,vic-richmond,vic-richmond-early-melbourne-evc-2,early,revised,vic-richmond-4,ALP,Mckenzie,,-75
+2026-12-04T05:48:18+00:00,2026-12-04,vic-richmond,vic-richmond-early-melbourne-evc-2,early,revised,vic-richmond-8,GRN,De Vietri,,75
+2026-12-04T05:48:18+00:00,2026-12-04,vic-richmond,,,district totals,,,,,
+2026-12-04T05:48:18+00:00,2026-12-04,vic-preston,vic-preston-early-other-early-votes,early,revised,vic-preston-1,OTH,Date,13,
+2026-12-04T05:48:18+00:00,2026-12-04,vic-preston,vic-preston-early-other-early-votes,early,revised,vic-preston-10,OTH,Dower,1,
+2026-12-04T05:48:18+00:00,2026-12-04,vic-preston,vic-preston-early-other-early-votes,early,revised,vic-preston-11,ALP,Lambert,97,
+2026-12-04T05:48:18+00:00,2026-12-04,vic-preston,vic-preston-early-other-early-votes,early,revised,vic-preston-2,IND,Chin,22,
+2026-12-04T05:48:18+00:00,2026-12-04,vic-preston,vic-preston-early-other-early-votes,early,revised,vic-preston-3,LIB,Al Katranji,112,
+2026-12-04T05:48:18+00:00,2026-12-04,vic-preston,vic-preston-early-other-early-votes,early,revised,vic-preston-4,FFP,Valencia,11,
+2026-12-04T05:48:18+00:00,2026-12-04,vic-preston,vic-preston-early-other-early-votes,early,revised,vic-preston-5,IND,Fowles,2,
+2026-12-04T05:48:18+00:00,2026-12-04,vic-preston,vic-preston-early-other-early-votes,early,revised,vic-preston-6,GRN,Sangarya,187,
+2026-12-04T05:48:18+00:00,2026-12-04,vic-preston,vic-preston-early-other-early-votes,early,revised,vic-preston-7,VSP,Ashmore,142,
+2026-12-04T05:48:18+00:00,2026-12-04,vic-preston,vic-preston-early-other-early-votes,early,revised,vic-preston-8,OTH,Bryant,3,
+2026-12-04T05:48:18+00:00,2026-12-04,vic-preston,vic-preston-early-other-early-votes,early,revised,vic-preston-9,ONP,Guardiani,82,
+2026-12-04T05:48:18+00:00,2026-12-04,vic-preston,,,district totals,,,,,
+2026-12-04T05:56:54+00:00,2026-12-04,vic-bendigo-east,vic-bendigo-east-early-bendigo-east-evc-2,early,revised,vic-bendigo-east-1,FFP,John,2,
+2026-12-04T05:56:54+00:00,2026-12-04,vic-bendigo-east,vic-bendigo-east-early-bendigo-east-evc-2,early,revised,vic-bendigo-east-2,AJP,Dunn,1,
+2026-12-04T05:56:54+00:00,2026-12-04,vic-bendigo-east,vic-bendigo-east-early-bendigo-east-evc-2,early,revised,vic-bendigo-east-3,VSP,Norsen,2,
+2026-12-04T05:56:54+00:00,2026-12-04,vic-bendigo-east,vic-bendigo-east-early-bendigo-east-evc-2,early,revised,vic-bendigo-east-4,ONP,Hawken,4,
+2026-12-04T05:56:54+00:00,2026-12-04,vic-bendigo-east,vic-bendigo-east-early-bendigo-east-evc-2,early,revised,vic-bendigo-east-5,NAT,Lethlean,12,19
+2026-12-04T05:56:54+00:00,2026-12-04,vic-bendigo-east,vic-bendigo-east-early-bendigo-east-evc-2,early,revised,vic-bendigo-east-8,ALP,Rickwood,7,12
+2026-12-04T05:56:54+00:00,2026-12-04,vic-bendigo-east,vic-bendigo-east-early-bendigo-east-evc-2,early,revised,vic-bendigo-east-9,GRN,Tolhurst,3,
+2026-12-04T05:56:54+00:00,2026-12-04,vic-bendigo-east,,,district totals,,,,,
+2026-12-04T06:05:48+00:00,2026-12-04,vic-preston,vic-preston-early-other-early-votes,early,revised,vic-preston-11,ALP,Lambert,,188
+2026-12-04T06:05:48+00:00,2026-12-04,vic-preston,vic-preston-early-other-early-votes,early,revised,vic-preston-3,LIB,Al Katranji,-3,
+2026-12-04T06:05:48+00:00,2026-12-04,vic-preston,vic-preston-early-other-early-votes,early,revised,vic-preston-4,FFP,Valencia,-2,
+2026-12-04T06:05:48+00:00,2026-12-04,vic-preston,vic-preston-early-other-early-votes,early,revised,vic-preston-6,GRN,Sangarya,,473
+2026-12-04T06:05:48+00:00,2026-12-04,vic-preston,vic-preston-early-other-early-votes,early,revised,vic-preston-7,VSP,Ashmore,-3,
+2026-12-04T06:05:48+00:00,2026-12-04,vic-preston,vic-preston-early-other-early-votes,early,revised,vic-preston-8,OTH,Bryant,-1,
+2026-12-04T06:05:48+00:00,2026-12-04,vic-preston,vic-preston-early-other-early-votes,early,revised,vic-preston-9,ONP,Guardiani,-2,
+2026-12-04T06:05:48+00:00,2026-12-04,vic-preston,,,district totals,,,,,
+2026-12-04T06:15:51+00:00,2026-12-04,vic-bendigo-east,vic-bendigo-east-early-bendigo-east-evc-1,early,revised,vic-bendigo-east-1,FFP,John,-1,
+2026-12-04T06:15:51+00:00,2026-12-04,vic-bendigo-east,vic-bendigo-east-early-bendigo-east-evc-1,early,revised,vic-bendigo-east-3,VSP,Norsen,-1,
+2026-12-04T06:15:51+00:00,2026-12-04,vic-bendigo-east,vic-bendigo-east-early-bendigo-east-evc-1,early,revised,vic-bendigo-east-4,ONP,Hawken,-4,
+2026-12-04T06:15:51+00:00,2026-12-04,vic-bendigo-east,vic-bendigo-east-early-bendigo-east-evc-1,early,revised,vic-bendigo-east-5,NAT,Lethlean,-40,
+2026-12-04T06:15:51+00:00,2026-12-04,vic-bendigo-east,vic-bendigo-east-early-bendigo-east-evc-1,early,revised,vic-bendigo-east-6,IND,Wright,-2,
+2026-12-04T06:15:51+00:00,2026-12-04,vic-bendigo-east,vic-bendigo-east-early-bendigo-east-evc-1,early,revised,vic-bendigo-east-7,IND,Hoskins,-1,
+2026-12-04T06:15:51+00:00,2026-12-04,vic-bendigo-east,vic-bendigo-east-early-bendigo-east-evc-1,early,revised,vic-bendigo-east-8,ALP,Rickwood,-2,
+2026-12-04T06:15:51+00:00,2026-12-04,vic-bendigo-east,vic-bendigo-east-early-bendigo-east-evc-1,early,revised,vic-bendigo-east-9,GRN,Tolhurst,-2,
+2026-12-04T06:15:51+00:00,2026-12-04,vic-bendigo-east,,,district totals,,,,,
+2026-12-04T06:17:26+00:00,2026-12-04,vic-clarinda,vic-clarinda-early-other-early-votes,early,revised,vic-clarinda-1,LDP,Roche,-3,
+2026-12-04T06:17:26+00:00,2026-12-04,vic-clarinda,vic-clarinda-early-other-early-votes,early,revised,vic-clarinda-3,ALP,Tak,-4,-8
+2026-12-04T06:17:26+00:00,2026-12-04,vic-clarinda,vic-clarinda-early-other-early-votes,early,revised,vic-clarinda-6,ONP,Bain,-3,
+2026-12-04T06:17:26+00:00,2026-12-04,vic-clarinda,vic-clarinda-early-other-early-votes,early,revised,vic-clarinda-7,LIB,Paganis,-4,-6
+2026-12-04T06:17:26+00:00,2026-12-04,vic-clarinda,,,district totals,,,,,
+2026-12-04T06:19:13+00:00,2026-12-04,vic-glen-waverley,vic-glen-waverley-early-glen-waverley-evc-2,early,revised,vic-glen-waverley-1,LIB,Sun,,85
+2026-12-04T06:19:13+00:00,2026-12-04,vic-glen-waverley,vic-glen-waverley-early-glen-waverley-evc-2,early,revised,vic-glen-waverley-7,ALP,Mullahy,,377
+2026-12-04T06:19:13+00:00,2026-12-04,vic-glen-waverley,,,district totals,,,,,
+2026-12-04T06:20:51+00:00,2026-12-04,vic-kalkallo,vic-kalkallo-postal,postal,revised,vic-kalkallo-1,ALP,Spence,348,686
+2026-12-04T06:20:51+00:00,2026-12-04,vic-kalkallo,vic-kalkallo-postal,postal,revised,vic-kalkallo-2,LIB,Dadisho,495,1063
+2026-12-04T06:20:51+00:00,2026-12-04,vic-kalkallo,vic-kalkallo-postal,postal,revised,vic-kalkallo-3,FFP,Dobson,86,
+2026-12-04T06:20:51+00:00,2026-12-04,vic-kalkallo,vic-kalkallo-postal,postal,revised,vic-kalkallo-4,AJP,Lynch,46,
+2026-12-04T06:20:51+00:00,2026-12-04,vic-kalkallo,vic-kalkallo-postal,postal,revised,vic-kalkallo-5,ONP,Steans,436,
+2026-12-04T06:20:51+00:00,2026-12-04,vic-kalkallo,vic-kalkallo-postal,postal,revised,vic-kalkallo-6,GRN,Tiwari,218,
+2026-12-04T06:20:51+00:00,2026-12-04,vic-kalkallo,vic-kalkallo-postal,postal,revised,vic-kalkallo-7,IND,Islam,74,
+2026-12-04T06:20:51+00:00,2026-12-04,vic-kalkallo,vic-kalkallo-postal,postal,revised,vic-kalkallo-8,VSP,Millett,46,
+2026-12-04T06:20:51+00:00,2026-12-04,vic-kalkallo,,,district totals,,,,,
+2026-12-04T06:23:42+00:00,2026-12-04,vic-pakenham,vic-pakenham-absent,absent,revised,vic-pakenham-7,LIB,Dyson,,552
+2026-12-04T06:23:42+00:00,2026-12-04,vic-pakenham,vic-pakenham-absent,absent,revised,vic-pakenham-9,ONP,Pickering,,511
+2026-12-04T06:23:42+00:00,2026-12-04,vic-pakenham,,,district totals,,,,,
+2026-12-04T06:25:26+00:00,2026-12-04,vic-ringwood,vic-ringwood-postal,postal,revised,vic-ringwood-1,ALP,Halse,171,460
+2026-12-04T06:25:26+00:00,2026-12-04,vic-ringwood,vic-ringwood-postal,postal,revised,vic-ringwood-2,LIB,Mcgowan,423,615
+2026-12-04T06:25:26+00:00,2026-12-04,vic-ringwood,vic-ringwood-postal,postal,revised,vic-ringwood-3,DLP,Norton,9,
+2026-12-04T06:25:26+00:00,2026-12-04,vic-ringwood,vic-ringwood-postal,postal,revised,vic-ringwood-4,FFP,Huang,21,
+2026-12-04T06:25:26+00:00,2026-12-04,vic-ringwood,vic-ringwood-postal,postal,revised,vic-ringwood-5,IND,Cutts,72,
+2026-12-04T06:25:26+00:00,2026-12-04,vic-ringwood,vic-ringwood-postal,postal,revised,vic-ringwood-6,GRN,Mills,215,
+2026-12-04T06:25:26+00:00,2026-12-04,vic-ringwood,vic-ringwood-postal,postal,revised,vic-ringwood-7,ONP,O'Connor,80,
+2026-12-04T06:25:26+00:00,2026-12-04,vic-ringwood,vic-ringwood-postal,postal,revised,vic-ringwood-8,AJP,Walker,35,
+2026-12-04T06:25:26+00:00,2026-12-04,vic-ringwood,vic-ringwood-postal,postal,revised,vic-ringwood-9,VSP,Gardner,49,
+2026-12-04T06:25:26+00:00,2026-12-04,vic-ringwood,,,district totals,,,,,
+2026-12-04T06:27:06+00:00,2026-12-04,vic-warrandyte,vic-warrandyte-postal,postal,revised,vic-warrandyte-1,VSP,Stanley,34,
+2026-12-04T06:27:06+00:00,2026-12-04,vic-warrandyte,vic-warrandyte-postal,postal,revised,vic-warrandyte-2,LIB,Werner,451,
+2026-12-04T06:27:06+00:00,2026-12-04,vic-warrandyte,vic-warrandyte-postal,postal,revised,vic-warrandyte-3,ALP,Paterson,114,
+2026-12-04T06:27:06+00:00,2026-12-04,vic-warrandyte,vic-warrandyte-postal,postal,revised,vic-warrandyte-4,LDP,Schwab,17,
+2026-12-04T06:27:06+00:00,2026-12-04,vic-warrandyte,vic-warrandyte-postal,postal,revised,vic-warrandyte-5,GRN,Muradian,142,
+2026-12-04T06:27:06+00:00,2026-12-04,vic-warrandyte,vic-warrandyte-postal,postal,revised,vic-warrandyte-6,ONP,Burnside,109,
+2026-12-04T06:27:06+00:00,2026-12-04,vic-warrandyte,,,district totals,,,,,
+2026-12-04T06:35:01+00:00,2026-12-04,vic-bendigo-east,vic-bendigo-east-early-other-early-votes,early,revised,vic-bendigo-east-1,FFP,John,31,
+2026-12-04T06:35:01+00:00,2026-12-04,vic-bendigo-east,vic-bendigo-east-early-other-early-votes,early,revised,vic-bendigo-east-2,AJP,Dunn,15,
+2026-12-04T06:35:01+00:00,2026-12-04,vic-bendigo-east,vic-bendigo-east-early-other-early-votes,early,revised,vic-bendigo-east-3,VSP,Norsen,8,
+2026-12-04T06:35:01+00:00,2026-12-04,vic-bendigo-east,vic-bendigo-east-early-other-early-votes,early,revised,vic-bendigo-east-4,ONP,Hawken,98,
+2026-12-04T06:35:01+00:00,2026-12-04,vic-bendigo-east,vic-bendigo-east-early-other-early-votes,early,revised,vic-bendigo-east-5,NAT,Lethlean,184,328
+2026-12-04T06:35:01+00:00,2026-12-04,vic-bendigo-east,vic-bendigo-east-early-other-early-votes,early,revised,vic-bendigo-east-6,IND,Wright,5,
+2026-12-04T06:35:01+00:00,2026-12-04,vic-bendigo-east,vic-bendigo-east-early-other-early-votes,early,revised,vic-bendigo-east-7,IND,Hoskins,1,
+2026-12-04T06:35:01+00:00,2026-12-04,vic-bendigo-east,vic-bendigo-east-early-other-early-votes,early,revised,vic-bendigo-east-8,ALP,Rickwood,103,182
+2026-12-04T06:35:01+00:00,2026-12-04,vic-bendigo-east,vic-bendigo-east-early-other-early-votes,early,revised,vic-bendigo-east-9,GRN,Tolhurst,65,
+2026-12-04T06:35:01+00:00,2026-12-04,vic-bendigo-east,vic-bendigo-east-early-bendigo-east-evc-1,early,revised,vic-bendigo-east-5,NAT,Lethlean,,40
+2026-12-04T06:35:01+00:00,2026-12-04,vic-bendigo-east,vic-bendigo-east-early-bendigo-east-evc-1,early,revised,vic-bendigo-east-8,ALP,Rickwood,,-83
+2026-12-04T06:35:01+00:00,2026-12-04,vic-bendigo-east,,,district totals,,,,,
+2026-12-04T06:35:01+00:00,2026-12-04,vic-bellarine,vic-bellarine-postal,postal,revised,vic-bellarine-1,LIB,Whitehead,322,528
+2026-12-04T06:35:01+00:00,2026-12-04,vic-bellarine,vic-bellarine-postal,postal,revised,vic-bellarine-2,ALP,Marchant,189,336
+2026-12-04T06:35:01+00:00,2026-12-04,vic-bellarine,vic-bellarine-postal,postal,revised,vic-bellarine-3,ONP,Mcrae,158,
+2026-12-04T06:35:01+00:00,2026-12-04,vic-bellarine,vic-bellarine-postal,postal,revised,vic-bellarine-4,VSP,Keogh,18,
+2026-12-04T06:35:01+00:00,2026-12-04,vic-bellarine,vic-bellarine-postal,postal,revised,vic-bellarine-5,IND,Lockhart,29,
+2026-12-04T06:35:01+00:00,2026-12-04,vic-bellarine,vic-bellarine-postal,postal,revised,vic-bellarine-6,FFP,Manuell,8,
+2026-12-04T06:35:01+00:00,2026-12-04,vic-bellarine,vic-bellarine-postal,postal,revised,vic-bellarine-8,GRN,Pope,140,
+2026-12-04T06:35:01+00:00,2026-12-04,vic-bellarine,,,district totals,,,,,
+2026-12-04T06:36:35+00:00,2026-12-04,vic-croydon,vic-croydon-postal,postal,revised,vic-croydon-1,ALP,Farr,66,190
+2026-12-04T06:36:35+00:00,2026-12-04,vic-croydon,vic-croydon-postal,postal,revised,vic-croydon-2,IND,Vanderwolf,21,
+2026-12-04T06:36:35+00:00,2026-12-04,vic-croydon,vic-croydon-postal,postal,revised,vic-croydon-3,LDP,Schwab,10,
+2026-12-04T06:36:35+00:00,2026-12-04,vic-croydon,vic-croydon-postal,postal,revised,vic-croydon-4,FFP,Thomas,20,
+2026-12-04T06:36:35+00:00,2026-12-04,vic-croydon,vic-croydon-postal,postal,revised,vic-croydon-5,LIB,Wooldridge,158,273
+2026-12-04T06:36:35+00:00,2026-12-04,vic-croydon,vic-croydon-postal,postal,revised,vic-croydon-6,VSP,Grimshaw,33,
+2026-12-04T06:36:35+00:00,2026-12-04,vic-croydon,vic-croydon-postal,postal,revised,vic-croydon-7,ONP,Brindley,68,
+2026-12-04T06:36:35+00:00,2026-12-04,vic-croydon,vic-croydon-postal,postal,revised,vic-croydon-8,GRN,Fernando,87,
+2026-12-04T06:36:35+00:00,2026-12-04,vic-croydon,,,district totals,,,,,
+2026-12-04T06:36:35+00:00,2026-12-04,vic-bundoora,vic-bundoora-early-other-early-votes,early,revised,vic-bundoora-2,GRN,Laitala,1,
+2026-12-04T06:36:35+00:00,2026-12-04,vic-bundoora,vic-bundoora-early-other-early-votes,early,revised,vic-bundoora-7,ALP,Brooks,,1
+2026-12-04T06:36:35+00:00,2026-12-04,vic-bundoora,,,district totals,,,,,
+2026-12-04T06:36:35+00:00,2026-12-04,vic-broadmeadows,vic-broadmeadows-postal,postal,revised,vic-broadmeadows-1,VSP,Yolbulan,28,
+2026-12-04T06:36:35+00:00,2026-12-04,vic-broadmeadows,vic-broadmeadows-postal,postal,revised,vic-broadmeadows-10,OTH,Bolton,22,
+2026-12-04T06:36:35+00:00,2026-12-04,vic-broadmeadows,vic-broadmeadows-postal,postal,revised,vic-broadmeadows-2,IND,El Youssef,6,
+2026-12-04T06:36:35+00:00,2026-12-04,vic-broadmeadows,vic-broadmeadows-postal,postal,revised,vic-broadmeadows-3,LIB,Duzova,64,168
+2026-12-04T06:36:35+00:00,2026-12-04,vic-broadmeadows,vic-broadmeadows-postal,postal,revised,vic-broadmeadows-4,GRN,Nasim,119,
+2026-12-04T06:36:35+00:00,2026-12-04,vic-broadmeadows,vic-broadmeadows-postal,postal,revised,vic-broadmeadows-5,IND,Elmustapha,19,
+2026-12-04T06:36:35+00:00,2026-12-04,vic-broadmeadows,vic-broadmeadows-postal,postal,revised,vic-broadmeadows-6,ALP,Matthews-Ward,95,290
+2026-12-04T06:36:35+00:00,2026-12-04,vic-broadmeadows,vic-broadmeadows-postal,postal,revised,vic-broadmeadows-7,FFP,Wilson,6,
+2026-12-04T06:36:35+00:00,2026-12-04,vic-broadmeadows,vic-broadmeadows-postal,postal,revised,vic-broadmeadows-8,ONP,Keirs,85,
+2026-12-04T06:36:35+00:00,2026-12-04,vic-broadmeadows,vic-broadmeadows-postal,postal,revised,vic-broadmeadows-9,AJP,Unicomb,14,
+2026-12-04T06:36:35+00:00,2026-12-04,vic-broadmeadows,,,district totals,,,,,
+2026-12-04T06:38:18+00:00,2026-12-04,vic-glen-waverley,vic-glen-waverley-early-glen-waverley-evc-2,early,revised,vic-glen-waverley-1,LIB,Sun,11,
+2026-12-04T06:38:18+00:00,2026-12-04,vic-glen-waverley,vic-glen-waverley-early-glen-waverley-evc-2,early,revised,vic-glen-waverley-2,GRN,White,1,
+2026-12-04T06:38:18+00:00,2026-12-04,vic-glen-waverley,vic-glen-waverley-early-glen-waverley-evc-2,early,revised,vic-glen-waverley-3,DLP,Nadarajah,1,
+2026-12-04T06:38:18+00:00,2026-12-04,vic-glen-waverley,vic-glen-waverley-early-glen-waverley-evc-2,early,revised,vic-glen-waverley-6,VSP,Siow,-1,
+2026-12-04T06:38:18+00:00,2026-12-04,vic-glen-waverley,vic-glen-waverley-early-glen-waverley-evc-2,early,revised,vic-glen-waverley-7,ALP,Mullahy,451,
+2026-12-04T06:38:18+00:00,2026-12-04,vic-glen-waverley,,,district totals,,,,,
+2026-12-04T06:40:19+00:00,2026-12-04,vic-kalkallo,vic-kalkallo-early-other-early-votes,early,revised,vic-kalkallo-1,ALP,Spence,,-424
+2026-12-04T06:40:19+00:00,2026-12-04,vic-kalkallo,vic-kalkallo-early-other-early-votes,early,revised,vic-kalkallo-2,LIB,Dadisho,,-535
+2026-12-04T06:40:19+00:00,2026-12-04,vic-kalkallo,,,district totals,,,,,
+2026-12-04T06:40:19+00:00,2026-12-04,vic-greenvale,vic-greenvale-postal,postal,revised,vic-greenvale-1,IND,Said,59,
+2026-12-04T06:40:19+00:00,2026-12-04,vic-greenvale,vic-greenvale-postal,postal,revised,vic-greenvale-10,ALP,Walters,187,
+2026-12-04T06:40:19+00:00,2026-12-04,vic-greenvale,vic-greenvale-postal,postal,revised,vic-greenvale-2,VSP,Smelov,48,
+2026-12-04T06:40:19+00:00,2026-12-04,vic-greenvale,vic-greenvale-postal,postal,revised,vic-greenvale-3,GRN,Mcginness,152,
+2026-12-04T06:40:19+00:00,2026-12-04,vic-greenvale,vic-greenvale-postal,postal,revised,vic-greenvale-4,ONP,Moore,218,
+2026-12-04T06:40:19+00:00,2026-12-04,vic-greenvale,vic-greenvale-postal,postal,revised,vic-greenvale-5,IND,Zoughaib,13,
+2026-12-04T06:40:19+00:00,2026-12-04,vic-greenvale,vic-greenvale-postal,postal,revised,vic-greenvale-6,ACP,Yohanna,10,
+2026-12-04T06:40:19+00:00,2026-12-04,vic-greenvale,vic-greenvale-postal,postal,revised,vic-greenvale-7,FFP,Titheridge,31,
+2026-12-04T06:40:19+00:00,2026-12-04,vic-greenvale,vic-greenvale-postal,postal,revised,vic-greenvale-8,AJP,Furina,15,
+2026-12-04T06:40:19+00:00,2026-12-04,vic-greenvale,vic-greenvale-postal,postal,revised,vic-greenvale-9,LIB,Overend,228,
+2026-12-04T06:40:19+00:00,2026-12-04,vic-greenvale,,,district totals,,,,,
+2026-12-04T06:44:02+00:00,2026-12-04,vic-richmond,vic-richmond-absent,absent,revised,vic-richmond-1,ONP,Rindfleish,107,
+2026-12-04T06:44:02+00:00,2026-12-04,vic-richmond,vic-richmond-absent,absent,revised,vic-richmond-2,LIB,Aponso,274,
+2026-12-04T06:44:02+00:00,2026-12-04,vic-richmond,vic-richmond-absent,absent,revised,vic-richmond-3,VSP,Dite,165,
+2026-12-04T06:44:02+00:00,2026-12-04,vic-richmond,vic-richmond-absent,absent,revised,vic-richmond-4,ALP,Mckenzie,183,382
+2026-12-04T06:44:02+00:00,2026-12-04,vic-richmond,vic-richmond-absent,absent,revised,vic-richmond-5,IND,Maynard,7,
+2026-12-04T06:44:02+00:00,2026-12-04,vic-richmond,vic-richmond-absent,absent,revised,vic-richmond-6,LDP,Gray,2,
+2026-12-04T06:44:02+00:00,2026-12-04,vic-richmond,vic-richmond-absent,absent,revised,vic-richmond-7,DEM,Pead-Philipson,18,
+2026-12-04T06:44:02+00:00,2026-12-04,vic-richmond,vic-richmond-absent,absent,revised,vic-richmond-8,GRN,De Vietri,556,953
+2026-12-04T06:44:02+00:00,2026-12-04,vic-richmond,vic-richmond-absent,absent,revised,vic-richmond-9,IND,Meyer,23,
+2026-12-04T06:44:02+00:00,2026-12-04,vic-richmond,vic-richmond-early-richmond-evc-1,early,revised,vic-richmond-4,ALP,Mckenzie,,100
+2026-12-04T06:44:02+00:00,2026-12-04,vic-richmond,vic-richmond-early-richmond-evc-1,early,revised,vic-richmond-8,GRN,De Vietri,,-133
+2026-12-04T06:44:02+00:00,2026-12-04,vic-richmond,,,district totals,,,,,
+2026-12-04T06:45:44+00:00,2026-12-04,vic-thomastown,vic-thomastown-early-other-early-votes,early,revised,vic-thomastown-1,FFP,Rancie,-1,
+2026-12-04T06:45:44+00:00,2026-12-04,vic-thomastown,vic-thomastown-early-other-early-votes,early,revised,vic-thomastown-2,LIB,Stojcevski,3,-647
+2026-12-04T06:45:44+00:00,2026-12-04,vic-thomastown,vic-thomastown-early-other-early-votes,early,revised,vic-thomastown-3,ONP,Anthony,2,
+2026-12-04T06:45:44+00:00,2026-12-04,vic-thomastown,vic-thomastown-early-other-early-votes,early,revised,vic-thomastown-4,VSP,Reddy,2,
+2026-12-04T06:45:44+00:00,2026-12-04,vic-thomastown,vic-thomastown-early-other-early-votes,early,revised,vic-thomastown-5,ALP,Halfpenny,-1,-476
+2026-12-04T06:45:44+00:00,2026-12-04,vic-thomastown,vic-thomastown-early-other-early-votes,early,revised,vic-thomastown-6,GRN,Trewella,5,
+2026-12-04T06:45:44+00:00,2026-12-04,vic-thomastown,,,district totals,,,,,
+2026-12-04T06:47:22+00:00,2026-12-04,vic-yan-yean,vic-yan-yean-postal,postal,revised,vic-yan-yean-1,ALP,Kathage,85,168
+2026-12-04T06:47:22+00:00,2026-12-04,vic-yan-yean,vic-yan-yean-postal,postal,revised,vic-yan-yean-2,ONP,Johnson,113,
+2026-12-04T06:47:22+00:00,2026-12-04,vic-yan-yean,vic-yan-yean-postal,postal,revised,vic-yan-yean-3,VSP,Bell,19,
+2026-12-04T06:47:22+00:00,2026-12-04,vic-yan-yean,vic-yan-yean-postal,postal,revised,vic-yan-yean-4,FFP,Hall,17,
+2026-12-04T06:47:22+00:00,2026-12-04,vic-yan-yean,vic-yan-yean-postal,postal,revised,vic-yan-yean-5,AJP,Okatan,17,
+2026-12-04T06:47:22+00:00,2026-12-04,vic-yan-yean,vic-yan-yean-postal,postal,revised,vic-yan-yean-6,LIB,Dow,152,302
+2026-12-04T06:47:22+00:00,2026-12-04,vic-yan-yean,vic-yan-yean-postal,postal,revised,vic-yan-yean-7,GRN,Mohammed,64,
+2026-12-04T06:47:22+00:00,2026-12-04,vic-yan-yean,vic-yan-yean-postal,postal,revised,vic-yan-yean-8,LDP,Cheers,3,
+2026-12-04T06:47:22+00:00,2026-12-04,vic-yan-yean,,,district totals,,,,,
+2026-12-04T06:54:20+00:00,2026-12-04,vic-broadmeadows,vic-broadmeadows-early-other-early-votes,early,revised,vic-broadmeadows-1,VSP,Yolbulan,10,
+2026-12-04T06:54:20+00:00,2026-12-04,vic-broadmeadows,vic-broadmeadows-early-other-early-votes,early,revised,vic-broadmeadows-10,OTH,Bolton,1,
+2026-12-04T06:54:20+00:00,2026-12-04,vic-broadmeadows,vic-broadmeadows-early-other-early-votes,early,revised,vic-broadmeadows-3,LIB,Duzova,7,28
+2026-12-04T06:54:20+00:00,2026-12-04,vic-broadmeadows,vic-broadmeadows-early-other-early-votes,early,revised,vic-broadmeadows-4,GRN,Nasim,13,
+2026-12-04T06:54:20+00:00,2026-12-04,vic-broadmeadows,vic-broadmeadows-early-other-early-votes,early,revised,vic-broadmeadows-5,IND,Elmustapha,1,
+2026-12-04T06:54:20+00:00,2026-12-04,vic-broadmeadows,vic-broadmeadows-early-other-early-votes,early,revised,vic-broadmeadows-6,ALP,Matthews-Ward,11,25
+2026-12-04T06:54:20+00:00,2026-12-04,vic-broadmeadows,vic-broadmeadows-early-other-early-votes,early,revised,vic-broadmeadows-8,ONP,Keirs,9,
+2026-12-04T06:54:20+00:00,2026-12-04,vic-broadmeadows,vic-broadmeadows-early-other-early-votes,early,revised,vic-broadmeadows-9,AJP,Unicomb,1,
+2026-12-04T06:54:20+00:00,2026-12-04,vic-broadmeadows,,,district totals,,,,,
+2026-12-04T06:56:20+00:00,2026-12-04,vic-euroa,vic-euroa-euroa,ordinary,revised,vic-euroa-6,ONP,Campbell,1,1
+2026-12-04T06:56:20+00:00,2026-12-04,vic-euroa,,,district totals,,,,,
+2026-12-04T06:58:03+00:00,2026-12-04,vic-kalkallo,vic-kalkallo-early-other-early-votes,early,revised,vic-kalkallo-1,ALP,Spence,14,459
+2026-12-04T06:58:03+00:00,2026-12-04,vic-kalkallo,vic-kalkallo-early-other-early-votes,early,revised,vic-kalkallo-2,LIB,Dadisho,23,593
+2026-12-04T06:58:03+00:00,2026-12-04,vic-kalkallo,vic-kalkallo-early-other-early-votes,early,revised,vic-kalkallo-3,FFP,Dobson,1,
+2026-12-04T06:58:03+00:00,2026-12-04,vic-kalkallo,vic-kalkallo-early-other-early-votes,early,revised,vic-kalkallo-4,AJP,Lynch,2,
+2026-12-04T06:58:03+00:00,2026-12-04,vic-kalkallo,vic-kalkallo-early-other-early-votes,early,revised,vic-kalkallo-5,ONP,Steans,22,
+2026-12-04T06:58:03+00:00,2026-12-04,vic-kalkallo,vic-kalkallo-early-other-early-votes,early,revised,vic-kalkallo-6,GRN,Tiwari,21,
+2026-12-04T06:58:03+00:00,2026-12-04,vic-kalkallo,vic-kalkallo-early-other-early-votes,early,revised,vic-kalkallo-7,IND,Islam,8,
+2026-12-04T06:58:03+00:00,2026-12-04,vic-kalkallo,vic-kalkallo-early-other-early-votes,early,revised,vic-kalkallo-8,VSP,Millett,2,
+2026-12-04T06:58:03+00:00,2026-12-04,vic-kalkallo,vic-kalkallo-early-greenvale-evc-2,early,revised,vic-kalkallo-1,ALP,Spence,,653
+2026-12-04T06:58:03+00:00,2026-12-04,vic-kalkallo,vic-kalkallo-early-greenvale-evc-2,early,revised,vic-kalkallo-2,LIB,Dadisho,,893
+2026-12-04T06:58:03+00:00,2026-12-04,vic-kalkallo,vic-kalkallo-early-greenvale-evc-2,early,revised,vic-kalkallo-4,AJP,Lynch,-1,
+2026-12-04T06:58:03+00:00,2026-12-04,vic-kalkallo,vic-kalkallo-early-greenvale-evc-2,early,revised,vic-kalkallo-5,ONP,Steans,-1,
+2026-12-04T06:58:03+00:00,2026-12-04,vic-kalkallo,vic-kalkallo-early-greenvale-evc-2,early,revised,vic-kalkallo-6,GRN,Tiwari,-1,
+2026-12-04T06:58:03+00:00,2026-12-04,vic-kalkallo,vic-kalkallo-early-greenvale-evc-2,early,revised,vic-kalkallo-8,VSP,Millett,-1,
+2026-12-04T06:58:03+00:00,2026-12-04,vic-kalkallo,,,district totals,,,,,
+2026-12-04T07:00:47+00:00,2026-12-04,vic-mulgrave,vic-mulgrave-postal,postal,revised,vic-mulgrave-3,LIB,Tran,,876
+2026-12-04T07:00:47+00:00,2026-12-04,vic-mulgrave,vic-mulgrave-postal,postal,revised,vic-mulgrave-4,ALP,Foster,,574
+2026-12-04T07:00:47+00:00,2026-12-04,vic-mulgrave,,,district totals,,,,,
+2026-12-04T07:02:25+00:00,2026-12-04,vic-northcote,vic-northcote-absent,absent,revised,vic-northcote-1,FFP,Cimbaro,12,
+2026-12-04T07:02:25+00:00,2026-12-04,vic-northcote,vic-northcote-absent,absent,revised,vic-northcote-10,GRN,Gome,437,739
+2026-12-04T07:02:25+00:00,2026-12-04,vic-northcote,vic-northcote-absent,absent,revised,vic-northcote-2,LDP,Penman,12,
+2026-12-04T07:02:25+00:00,2026-12-04,vic-northcote,vic-northcote-absent,absent,revised,vic-northcote-3,VSP,Larkin,184,
+2026-12-04T07:02:25+00:00,2026-12-04,vic-northcote,vic-northcote-absent,absent,revised,vic-northcote-4,OTH,Pilley,8,
+2026-12-04T07:02:25+00:00,2026-12-04,vic-northcote,vic-northcote-absent,absent,revised,vic-northcote-5,IND,Hillman,7,
+2026-12-04T07:02:25+00:00,2026-12-04,vic-northcote,vic-northcote-absent,absent,revised,vic-northcote-6,ONP,Bradbury,65,
+2026-12-04T07:02:25+00:00,2026-12-04,vic-northcote,vic-northcote-absent,absent,revised,vic-northcote-7,LIB,Awad,123,
+2026-12-04T07:02:25+00:00,2026-12-04,vic-northcote,vic-northcote-absent,absent,revised,vic-northcote-8,ALP,Theophanous,172,288
+2026-12-04T07:02:25+00:00,2026-12-04,vic-northcote,vic-northcote-absent,absent,revised,vic-northcote-9,OTH,Kafel,7,
+2026-12-04T07:02:25+00:00,2026-12-04,vic-northcote,,,district totals,,,,,
+2026-12-04T07:03:59+00:00,2026-12-04,vic-richmond,vic-richmond-early-richmond-evc-3,early,revised,vic-richmond-2,LIB,Aponso,5,
+2026-12-04T07:03:59+00:00,2026-12-04,vic-richmond,vic-richmond-early-richmond-evc-3,early,revised,vic-richmond-3,VSP,Dite,1,
+2026-12-04T07:03:59+00:00,2026-12-04,vic-richmond,vic-richmond-early-richmond-evc-3,early,revised,vic-richmond-4,ALP,Mckenzie,4,
+2026-12-04T07:03:59+00:00,2026-12-04,vic-richmond,vic-richmond-early-richmond-evc-3,early,revised,vic-richmond-8,GRN,De Vietri,5,
+2026-12-04T07:03:59+00:00,2026-12-04,vic-richmond,vic-richmond-early-richmond-evc-3,early,revised,vic-richmond-9,IND,Meyer,2,
+2026-12-04T07:03:59+00:00,2026-12-04,vic-richmond,vic-richmond-early-richmond-evc-1,early,revised,vic-richmond-2,LIB,Aponso,2,
+2026-12-04T07:03:59+00:00,2026-12-04,vic-richmond,vic-richmond-early-richmond-evc-1,early,revised,vic-richmond-4,ALP,Mckenzie,1,
+2026-12-04T07:03:59+00:00,2026-12-04,vic-richmond,vic-richmond-early-richmond-evc-1,early,revised,vic-richmond-8,GRN,De Vietri,1,
+2026-12-04T07:03:59+00:00,2026-12-04,vic-richmond,vic-richmond-early-melbourne-evc-2,early,revised,vic-richmond-2,LIB,Aponso,2,
+2026-12-04T07:03:59+00:00,2026-12-04,vic-richmond,vic-richmond-early-melbourne-evc-2,early,revised,vic-richmond-4,ALP,Mckenzie,1,77
+2026-12-04T07:03:59+00:00,2026-12-04,vic-richmond,vic-richmond-early-melbourne-evc-2,early,revised,vic-richmond-8,GRN,De Vietri,1,-73
+2026-12-04T07:03:59+00:00,2026-12-04,vic-richmond,,,district totals,,,,,
+2026-12-04T07:06:24+00:00,2026-12-04,vic-warrandyte,vic-warrandyte-postal,postal,revised,vic-warrandyte-2,LIB,Werner,-1,606
+2026-12-04T07:06:24+00:00,2026-12-04,vic-warrandyte,vic-warrandyte-postal,postal,revised,vic-warrandyte-3,ALP,Paterson,,260
+2026-12-04T07:06:24+00:00,2026-12-04,vic-warrandyte,vic-warrandyte-postal,postal,revised,vic-warrandyte-5,GRN,Muradian,1,
+2026-12-04T07:06:24+00:00,2026-12-04,vic-warrandyte,vic-warrandyte-postal,postal,revised,vic-warrandyte-6,ONP,Burnside,-1,
+2026-12-04T07:06:24+00:00,2026-12-04,vic-warrandyte,,,district totals,,,,,
+2026-12-04T07:06:24+00:00,2026-12-04,vic-thomastown,vic-thomastown-early-other-early-votes,early,revised,vic-thomastown-2,LIB,Stojcevski,,650
+2026-12-04T07:06:24+00:00,2026-12-04,vic-thomastown,vic-thomastown-early-other-early-votes,early,revised,vic-thomastown-5,ALP,Halfpenny,,482
+2026-12-04T07:06:24+00:00,2026-12-04,vic-thomastown,,,district totals,,,,,
+2026-12-04T07:06:24+00:00,2026-12-04,vic-sunbury,vic-sunbury-early-other-early-votes,early,revised,vic-sunbury-1,VSP,Bremner,13,
+2026-12-04T07:06:24+00:00,2026-12-04,vic-sunbury,vic-sunbury-early-other-early-votes,early,revised,vic-sunbury-10,GRN,Granger-Brown,24,
+2026-12-04T07:06:24+00:00,2026-12-04,vic-sunbury,vic-sunbury-early-other-early-votes,early,revised,vic-sunbury-11,FFP,Batres,10,
+2026-12-04T07:06:24+00:00,2026-12-04,vic-sunbury,vic-sunbury-early-other-early-votes,early,revised,vic-sunbury-2,ONP,Dabrowski,62,
+2026-12-04T07:06:24+00:00,2026-12-04,vic-sunbury,vic-sunbury-early-other-early-votes,early,revised,vic-sunbury-3,OTH,Vine,1,
+2026-12-04T07:06:24+00:00,2026-12-04,vic-sunbury,vic-sunbury-early-other-early-votes,early,revised,vic-sunbury-4,LIB,Cottom,43,
+2026-12-04T07:06:24+00:00,2026-12-04,vic-sunbury,vic-sunbury-early-other-early-votes,early,revised,vic-sunbury-5,ALP,Bull,42,
+2026-12-04T07:06:24+00:00,2026-12-04,vic-sunbury,vic-sunbury-early-other-early-votes,early,revised,vic-sunbury-6,AJP,Mohr,6,
+2026-12-04T07:06:24+00:00,2026-12-04,vic-sunbury,vic-sunbury-early-other-early-votes,early,revised,vic-sunbury-7,OTH,Bethi,1,
+2026-12-04T07:06:24+00:00,2026-12-04,vic-sunbury,vic-sunbury-early-other-early-votes,early,revised,vic-sunbury-8,DLP,Stafford,1,
+2026-12-04T07:06:24+00:00,2026-12-04,vic-sunbury,vic-sunbury-early-other-early-votes,early,revised,vic-sunbury-9,IND,Medcraft,1,
+2026-12-04T07:06:24+00:00,2026-12-04,vic-sunbury,,,district totals,,,,,
+2026-12-04T07:14:06+00:00,2026-12-04,vic-caulfield,vic-caulfield-postal,postal,revised,vic-caulfield-1,GRN,Dolejší,,172
+2026-12-04T07:14:06+00:00,2026-12-04,vic-caulfield,vic-caulfield-postal,postal,revised,vic-caulfield-6,LIB,Southwick,,800
+2026-12-04T07:14:06+00:00,2026-12-04,vic-caulfield,vic-caulfield-postal,postal,revised,vic-caulfield-7,ONP,Abelman,-1,
+2026-12-04T07:14:06+00:00,2026-12-04,vic-caulfield,,,district totals,,,,,
+2026-12-04T07:15:41+00:00,2026-12-04,vic-footscray,vic-footscray-postal,postal,revised,vic-footscray-1,IND,Dinh,-1,
+2026-12-04T07:15:41+00:00,2026-12-04,vic-footscray,vic-footscray-postal,postal,revised,vic-footscray-10,ALP,Hall,1,3
+2026-12-04T07:15:41+00:00,2026-12-04,vic-footscray,vic-footscray-postal,postal,revised,vic-footscray-14,LIB,Chang,-1,
+2026-12-04T07:15:41+00:00,2026-12-04,vic-footscray,vic-footscray-postal,postal,revised,vic-footscray-2,GRN,Pereyra,,-5
+2026-12-04T07:15:41+00:00,2026-12-04,vic-footscray,vic-footscray-postal,postal,revised,vic-footscray-6,ONP,Lopez,-1,
+2026-12-04T07:15:41+00:00,2026-12-04,vic-footscray,,,district totals,,,,,
+2026-12-04T07:17:13+00:00,2026-12-04,vic-kalkallo,vic-kalkallo-early-kalkallo-evc-2,early,revised,vic-kalkallo-1,ALP,Spence,-10,3910
+2026-12-04T07:17:13+00:00,2026-12-04,vic-kalkallo,vic-kalkallo-early-kalkallo-evc-2,early,revised,vic-kalkallo-2,LIB,Dadisho,,6473
+2026-12-04T07:17:13+00:00,2026-12-04,vic-kalkallo,vic-kalkallo-early-kalkallo-evc-2,early,revised,vic-kalkallo-5,ONP,Steans,-3,
+2026-12-04T07:17:13+00:00,2026-12-04,vic-kalkallo,,,district totals,,,,,
+2026-12-04T07:17:13+00:00,2026-12-04,vic-glen-waverley,vic-glen-waverley-early-glen-waverley-evc-2,early,revised,vic-glen-waverley-1,LIB,Sun,41,
+2026-12-04T07:17:13+00:00,2026-12-04,vic-glen-waverley,vic-glen-waverley-early-glen-waverley-evc-2,early,revised,vic-glen-waverley-2,GRN,White,13,
+2026-12-04T07:17:13+00:00,2026-12-04,vic-glen-waverley,vic-glen-waverley-early-glen-waverley-evc-2,early,revised,vic-glen-waverley-3,DLP,Nadarajah,2,
+2026-12-04T07:17:13+00:00,2026-12-04,vic-glen-waverley,vic-glen-waverley-early-glen-waverley-evc-2,early,revised,vic-glen-waverley-4,ONP,Cox,13,
+2026-12-04T07:17:13+00:00,2026-12-04,vic-glen-waverley,vic-glen-waverley-early-glen-waverley-evc-2,early,revised,vic-glen-waverley-5,FFP,Dobie,2,
+2026-12-04T07:17:13+00:00,2026-12-04,vic-glen-waverley,vic-glen-waverley-early-glen-waverley-evc-2,early,revised,vic-glen-waverley-6,VSP,Siow,5,
+2026-12-04T07:17:13+00:00,2026-12-04,vic-glen-waverley,vic-glen-waverley-early-glen-waverley-evc-2,early,revised,vic-glen-waverley-7,ALP,Mullahy,6,
+2026-12-04T07:17:13+00:00,2026-12-04,vic-glen-waverley,,,district totals,,,,,
+2026-12-04T07:21:58+00:00,2026-12-04,vic-richmond,vic-richmond-early-richmond-mevc,early,revised,vic-richmond-4,ALP,Mckenzie,1,
+2026-12-04T07:21:58+00:00,2026-12-04,vic-richmond,vic-richmond-early-richmond-evc-3,early,revised,vic-richmond-4,ALP,Mckenzie,,53
+2026-12-04T07:21:58+00:00,2026-12-04,vic-richmond,vic-richmond-early-richmond-evc-3,early,revised,vic-richmond-8,GRN,De Vietri,,-32
+2026-12-04T07:21:58+00:00,2026-12-04,vic-richmond,,,district totals,,,,,
+2026-12-04T07:35:17+00:00,2026-12-04,vic-glen-waverley,vic-glen-waverley-early-glen-waverley-evc-3,early,revised,vic-glen-waverley-1,LIB,Sun,7,123
+2026-12-04T07:35:17+00:00,2026-12-04,vic-glen-waverley,vic-glen-waverley-early-glen-waverley-evc-3,early,revised,vic-glen-waverley-2,GRN,White,8,
+2026-12-04T07:35:17+00:00,2026-12-04,vic-glen-waverley,vic-glen-waverley-early-glen-waverley-evc-3,early,revised,vic-glen-waverley-3,DLP,Nadarajah,-2,
+2026-12-04T07:35:17+00:00,2026-12-04,vic-glen-waverley,vic-glen-waverley-early-glen-waverley-evc-3,early,revised,vic-glen-waverley-4,ONP,Cox,-2,
+2026-12-04T07:35:17+00:00,2026-12-04,vic-glen-waverley,vic-glen-waverley-early-glen-waverley-evc-3,early,revised,vic-glen-waverley-7,ALP,Mullahy,6,-106
+2026-12-04T07:35:17+00:00,2026-12-04,vic-glen-waverley,vic-glen-waverley-early-glen-waverley-evc-2,early,revised,vic-glen-waverley-1,LIB,Sun,,-15
+2026-12-04T07:35:17+00:00,2026-12-04,vic-glen-waverley,vic-glen-waverley-early-glen-waverley-evc-2,early,revised,vic-glen-waverley-7,ALP,Mullahy,,92
+2026-12-04T07:35:17+00:00,2026-12-04,vic-glen-waverley,,,district totals,,,,,
+2026-12-04T07:36:51+00:00,2026-12-04,vic-kororoit,vic-kororoit-postal,postal,revised,vic-kororoit-8,ONP,Melnikov,-1,
+2026-12-04T07:36:51+00:00,2026-12-04,vic-kororoit,,,district totals,,,,,
+2026-12-04T07:40:12+00:00,2026-12-04,vic-point-cook,vic-point-cook-early-other-early-votes,early,revised,vic-point-cook-1,VSP,Laine,103,
+2026-12-04T07:40:12+00:00,2026-12-04,vic-point-cook,vic-point-cook-early-other-early-votes,early,revised,vic-point-cook-2,OTH,Grech,92,
+2026-12-04T07:40:12+00:00,2026-12-04,vic-point-cook,vic-point-cook-early-other-early-votes,early,revised,vic-point-cook-3,DLP,Kelly,41,
+2026-12-04T07:40:12+00:00,2026-12-04,vic-point-cook,vic-point-cook-early-other-early-votes,early,revised,vic-point-cook-4,ALP,Hilakari,349,
+2026-12-04T07:40:12+00:00,2026-12-04,vic-point-cook,vic-point-cook-early-other-early-votes,early,revised,vic-point-cook-5,OTH,Alle,5,
+2026-12-04T07:40:12+00:00,2026-12-04,vic-point-cook,vic-point-cook-early-other-early-votes,early,revised,vic-point-cook-6,GRN,Krishna Pandi,231,
+2026-12-04T07:40:12+00:00,2026-12-04,vic-point-cook,vic-point-cook-early-other-early-votes,early,revised,vic-point-cook-7,FFP,Meure,46,
+2026-12-04T07:40:12+00:00,2026-12-04,vic-point-cook,vic-point-cook-early-other-early-votes,early,revised,vic-point-cook-8,LIB,Reddy,523,
+2026-12-04T07:40:12+00:00,2026-12-04,vic-point-cook,vic-point-cook-early-other-early-votes,early,revised,vic-point-cook-9,ONP,Reid,569,
+2026-12-04T07:40:12+00:00,2026-12-04,vic-point-cook,,,district totals,,,,,
+2026-12-04T08:27:34+00:00,2026-12-04,vic-richmond,vic-richmond-early-richmond-mevc,early,revised,vic-richmond-4,ALP,Mckenzie,,1
+2026-12-04T08:27:34+00:00,2026-12-04,vic-richmond,,,district totals,,,,,
+2026-12-04T08:27:34+00:00,2026-12-04,vic-preston,vic-preston-early-preston-evc-2,early,revised,vic-preston-11,ALP,Lambert,,-1666
+2026-12-04T08:27:34+00:00,2026-12-04,vic-preston,vic-preston-early-preston-evc-2,early,revised,vic-preston-6,GRN,Sangarya,,-1991
+2026-12-04T08:27:34+00:00,2026-12-04,vic-preston,,,district totals,,,,,
+2026-12-04T08:31:06+00:00,2026-12-04,vic-sydenham,vic-sydenham-early-other-early-votes,early,revised,vic-sydenham-1,IND,Vandenberg,18,
+2026-12-04T08:31:06+00:00,2026-12-04,vic-sydenham,vic-sydenham-early-other-early-votes,early,revised,vic-sydenham-10,ALP,Rasic,99,197
+2026-12-04T08:31:06+00:00,2026-12-04,vic-sydenham,vic-sydenham-early-other-early-votes,early,revised,vic-sydenham-11,GRN,Jane,56,
+2026-12-04T08:31:06+00:00,2026-12-04,vic-sydenham,vic-sydenham-early-other-early-votes,early,revised,vic-sydenham-12,VSP,Khan,17,
+2026-12-04T08:31:06+00:00,2026-12-04,vic-sydenham,vic-sydenham-early-other-early-votes,early,revised,vic-sydenham-2,FFP,Croes,20,
+2026-12-04T08:31:06+00:00,2026-12-04,vic-sydenham,vic-sydenham-early-other-early-votes,early,revised,vic-sydenham-3,OTH,Lankala Kenderla,5,
+2026-12-04T08:31:06+00:00,2026-12-04,vic-sydenham,vic-sydenham-early-other-early-votes,early,revised,vic-sydenham-4,OTH,Lancashire,1,
+2026-12-04T08:31:06+00:00,2026-12-04,vic-sydenham,vic-sydenham-early-other-early-votes,early,revised,vic-sydenham-5,IND,Kerr,6,
+2026-12-04T08:31:06+00:00,2026-12-04,vic-sydenham,vic-sydenham-early-other-early-votes,early,revised,vic-sydenham-6,ONP,Bauch,118,
+2026-12-04T08:31:06+00:00,2026-12-04,vic-sydenham,vic-sydenham-early-other-early-votes,early,revised,vic-sydenham-7,LIB,Moussi,128,293
+2026-12-04T08:31:06+00:00,2026-12-04,vic-sydenham,vic-sydenham-early-other-early-votes,early,revised,vic-sydenham-8,DLP,Sinclair,15,
+2026-12-04T08:31:06+00:00,2026-12-04,vic-sydenham,vic-sydenham-early-other-early-votes,early,revised,vic-sydenham-9,AJP,Poon,7,
+2026-12-04T08:31:06+00:00,2026-12-04,vic-sydenham,,,district totals,,,,,
+2026-12-04T08:38:38+00:00,2026-12-04,vic-bundoora,vic-bundoora-early-other-early-votes,early,revised,vic-bundoora-2,GRN,Laitala,-1,
+2026-12-04T08:38:38+00:00,2026-12-04,vic-bundoora,vic-bundoora-early-other-early-votes,early,revised,vic-bundoora-7,ALP,Brooks,,-1
+2026-12-04T08:38:38+00:00,2026-12-04,vic-bundoora,,,district totals,,,,,
+2026-12-04T08:50:07+00:00,2026-12-04,vic-kororoit,,,district totals,,,,,
+2026-12-04T08:50:07+00:00,2026-12-04,vic-kororoit,vic-kororoit-early-other-early-votes,early,revised,vic-kororoit-1,OTH,Southern,17,
+2026-12-04T08:50:07+00:00,2026-12-04,vic-kororoit,vic-kororoit-early-other-early-votes,early,revised,vic-kororoit-2,FFP,Patterson,44,
+2026-12-04T08:50:07+00:00,2026-12-04,vic-kororoit,vic-kororoit-early-other-early-votes,early,revised,vic-kororoit-3,GRN,Mcdonald,64,
+2026-12-04T08:50:07+00:00,2026-12-04,vic-kororoit,vic-kororoit-early-other-early-votes,early,revised,vic-kororoit-4,OTH,Pidi,5,
+2026-12-04T08:50:07+00:00,2026-12-04,vic-kororoit,vic-kororoit-early-other-early-votes,early,revised,vic-kororoit-5,VSP,Hassan,25,
+2026-12-04T08:50:07+00:00,2026-12-04,vic-kororoit,vic-kororoit-early-other-early-votes,early,revised,vic-kororoit-6,LIB,Chakoma,196,
+2026-12-04T08:50:07+00:00,2026-12-04,vic-kororoit,vic-kororoit-early-other-early-votes,early,revised,vic-kororoit-7,ALP,Grigorovitch,166,
+2026-12-04T08:50:07+00:00,2026-12-04,vic-kororoit,vic-kororoit-early-other-early-votes,early,revised,vic-kororoit-8,ONP,Melnikov,195,
+2026-12-04T08:50:07+00:00,2026-12-04,vic-kororoit,vic-kororoit-early-other-early-votes,early,revised,vic-kororoit-9,AJP,Kandpal,19,
+2026-12-04T08:50:07+00:00,2026-12-04,vic-kororoit,vic-kororoit-postal,postal,revised,vic-kororoit-1,OTH,Southern,-45,
+2026-12-04T08:50:07+00:00,2026-12-04,vic-kororoit,vic-kororoit-postal,postal,revised,vic-kororoit-2,FFP,Patterson,-43,
+2026-12-04T08:50:07+00:00,2026-12-04,vic-kororoit,vic-kororoit-postal,postal,revised,vic-kororoit-3,GRN,Mcdonald,-213,
+2026-12-04T08:50:07+00:00,2026-12-04,vic-kororoit,vic-kororoit-postal,postal,revised,vic-kororoit-4,OTH,Pidi,-10,
+2026-12-04T08:50:07+00:00,2026-12-04,vic-kororoit,vic-kororoit-postal,postal,revised,vic-kororoit-5,VSP,Hassan,-55,
+2026-12-04T08:50:07+00:00,2026-12-04,vic-kororoit,vic-kororoit-postal,postal,revised,vic-kororoit-6,LIB,Chakoma,-401,
+2026-12-04T08:50:07+00:00,2026-12-04,vic-kororoit,vic-kororoit-postal,postal,revised,vic-kororoit-7,ALP,Grigorovitch,-292,
+2026-12-04T08:50:07+00:00,2026-12-04,vic-kororoit,vic-kororoit-postal,postal,revised,vic-kororoit-8,ONP,Melnikov,-308,
+2026-12-04T08:50:07+00:00,2026-12-04,vic-kororoit,vic-kororoit-postal,postal,revised,vic-kororoit-9,AJP,Kandpal,-26,
+2026-12-04T08:52:52+00:00,2026-12-04,vic-niddrie,,,district totals,,,,,
+2026-12-04T08:52:52+00:00,2026-12-04,vic-niddrie,vic-niddrie-postal,postal,revised,vic-niddrie-11,OTH,Patrikeos,-11,
+2026-12-04T08:52:52+00:00,2026-12-04,vic-niddrie,vic-niddrie-postal,postal,revised,vic-niddrie-2,ALP,Carroll,-238,
+2026-12-04T08:52:52+00:00,2026-12-04,vic-niddrie,vic-niddrie-postal,postal,revised,vic-niddrie-3,FFP,Theodorou,-26,
+2026-12-04T08:52:52+00:00,2026-12-04,vic-niddrie,vic-niddrie-postal,postal,revised,vic-niddrie-4,LIB,Byrne,-368,
+2026-12-04T08:52:52+00:00,2026-12-04,vic-niddrie,vic-niddrie-postal,postal,revised,vic-niddrie-5,DLP,Mete,-7,
+2026-12-04T08:52:52+00:00,2026-12-04,vic-niddrie,vic-niddrie-postal,postal,revised,vic-niddrie-6,VSP,Laws,-39,
+2026-12-04T08:52:52+00:00,2026-12-04,vic-niddrie,vic-niddrie-postal,postal,revised,vic-niddrie-7,AJP,Haselgrove,-45,
+2026-12-04T08:52:52+00:00,2026-12-04,vic-niddrie,vic-niddrie-postal,postal,revised,vic-niddrie-8,ONP,Taverna,-225,
+2026-12-04T08:52:52+00:00,2026-12-04,vic-niddrie,vic-niddrie-postal,postal,revised,vic-niddrie-9,GRN,Nguyen,-114,
+2026-12-04T08:54:28+00:00,2026-12-04,vic-pascoe-vale,,,district totals,,,,,
+2026-12-04T08:54:28+00:00,2026-12-04,vic-pascoe-vale,vic-pascoe-vale-postal,postal,revised,vic-pascoe-vale-3,ALP,Cianflone,,360
+2026-12-04T08:54:28+00:00,2026-12-04,vic-pascoe-vale,vic-pascoe-vale-postal,postal,revised,vic-pascoe-vale-5,GRN,Panopoulos,,573
+2026-12-04T08:54:28+00:00,2026-12-04,vic-preston,,,district totals,,,,,
+2026-12-04T08:54:28+00:00,2026-12-04,vic-preston,vic-preston-early-preston-evc-1,early,revised,vic-preston-11,ALP,Lambert,6,9
+2026-12-04T08:54:28+00:00,2026-12-04,vic-preston,vic-preston-early-preston-evc-1,early,revised,vic-preston-2,IND,Chin,1,
+2026-12-04T08:54:28+00:00,2026-12-04,vic-preston,vic-preston-early-preston-evc-1,early,revised,vic-preston-3,LIB,Al Katranji,5,
+2026-12-04T08:54:28+00:00,2026-12-04,vic-preston,vic-preston-early-preston-evc-1,early,revised,vic-preston-6,GRN,Sangarya,1,8
+2026-12-04T08:54:28+00:00,2026-12-04,vic-preston,vic-preston-early-preston-evc-1,early,revised,vic-preston-7,VSP,Ashmore,2,
+2026-12-04T08:54:28+00:00,2026-12-04,vic-preston,vic-preston-early-preston-evc-1,early,revised,vic-preston-9,ONP,Guardiani,2,
+2026-12-04T08:54:28+00:00,2026-12-04,vic-preston,vic-preston-early-preston-evc-2,early,revised,vic-preston-1,OTH,Date,1,
+2026-12-04T08:54:28+00:00,2026-12-04,vic-preston,vic-preston-early-preston-evc-2,early,revised,vic-preston-11,ALP,Lambert,8,1679
+2026-12-04T08:54:28+00:00,2026-12-04,vic-preston,vic-preston-early-preston-evc-2,early,revised,vic-preston-3,LIB,Al Katranji,11,
+2026-12-04T08:54:28+00:00,2026-12-04,vic-preston,vic-preston-early-preston-evc-2,early,revised,vic-preston-5,IND,Fowles,1,
+2026-12-04T08:54:28+00:00,2026-12-04,vic-preston,vic-preston-early-preston-evc-2,early,revised,vic-preston-6,GRN,Sangarya,1,2014
+2026-12-04T08:54:28+00:00,2026-12-04,vic-preston,vic-preston-early-preston-evc-2,early,revised,vic-preston-7,VSP,Ashmore,4,
+2026-12-04T08:54:28+00:00,2026-12-04,vic-preston,vic-preston-early-preston-evc-2,early,revised,vic-preston-8,OTH,Bryant,1,
+2026-12-04T08:54:28+00:00,2026-12-04,vic-preston,vic-preston-early-preston-evc-2,early,revised,vic-preston-9,ONP,Guardiani,9,
+2026-12-04T09:12:48+00:00,2026-12-04,vic-preston,,,district totals,,,,,
+2026-12-04T09:12:48+00:00,2026-12-04,vic-preston,vic-preston-early-preston-evc-3,early,revised,vic-preston-1,OTH,Date,1,
+2026-12-04T09:12:48+00:00,2026-12-04,vic-preston,vic-preston-early-preston-evc-3,early,revised,vic-preston-10,OTH,Dower,1,
+2026-12-04T09:12:48+00:00,2026-12-04,vic-preston,vic-preston-early-preston-evc-3,early,revised,vic-preston-11,ALP,Lambert,15,-2412
+2026-12-04T09:12:48+00:00,2026-12-04,vic-preston,vic-preston-early-preston-evc-3,early,revised,vic-preston-2,IND,Chin,3,
+2026-12-04T09:12:48+00:00,2026-12-04,vic-preston,vic-preston-early-preston-evc-3,early,revised,vic-preston-3,LIB,Al Katranji,12,
+2026-12-04T09:12:48+00:00,2026-12-04,vic-preston,vic-preston-early-preston-evc-3,early,revised,vic-preston-6,GRN,Sangarya,10,-3235
+2026-12-04T09:12:48+00:00,2026-12-04,vic-preston,vic-preston-early-preston-evc-3,early,revised,vic-preston-7,VSP,Ashmore,7,
+2026-12-04T09:12:48+00:00,2026-12-04,vic-preston,vic-preston-early-preston-evc-3,early,revised,vic-preston-8,OTH,Bryant,1,
+2026-12-04T09:12:48+00:00,2026-12-04,vic-preston,vic-preston-early-preston-evc-3,early,revised,vic-preston-9,ONP,Guardiani,5,
+2026-12-04T09:14:25+00:00,2026-12-04,vic-tarneit,,,district totals,,,,,
+2026-12-04T09:14:25+00:00,2026-12-04,vic-tarneit,vic-tarneit-early-other-early-votes,early,revised,vic-tarneit-11,LIB,Upparlapalle,,485
+2026-12-04T09:14:25+00:00,2026-12-04,vic-tarneit,vic-tarneit-early-other-early-votes,early,revised,vic-tarneit-2,ALP,Wight,,440
+2026-12-04T09:27:07+00:00,2026-12-04,vic-kororoit,,,district totals,,,,,
+2026-12-04T09:27:07+00:00,2026-12-04,vic-kororoit,vic-kororoit-early-other-early-votes,early,revised,vic-kororoit-2,FFP,Patterson,-1,
+2026-12-04T09:27:07+00:00,2026-12-04,vic-kororoit,vic-kororoit-early-other-early-votes,early,revised,vic-kororoit-5,VSP,Hassan,-2,
+2026-12-04T09:27:07+00:00,2026-12-04,vic-kororoit,vic-kororoit-early-other-early-votes,early,revised,vic-kororoit-6,LIB,Chakoma,,435
+2026-12-04T09:27:07+00:00,2026-12-04,vic-kororoit,vic-kororoit-early-other-early-votes,early,revised,vic-kororoit-7,ALP,Grigorovitch,,291
+2026-12-04T09:27:07+00:00,2026-12-04,vic-kororoit,vic-kororoit-early-other-early-votes,early,revised,vic-kororoit-9,AJP,Kandpal,-2,
+2026-12-04T09:31:21+00:00,2026-12-04,vic-preston,,,district totals,,,,,
+2026-12-04T09:31:21+00:00,2026-12-04,vic-preston,vic-preston-early-preston-evc-3,early,revised,vic-preston-10,OTH,Dower,-1,
+2026-12-04T09:31:21+00:00,2026-12-04,vic-preston,vic-preston-early-preston-evc-3,early,revised,vic-preston-11,ALP,Lambert,,2439
+2026-12-04T09:31:21+00:00,2026-12-04,vic-preston,vic-preston-early-preston-evc-3,early,revised,vic-preston-6,GRN,Sangarya,,3262

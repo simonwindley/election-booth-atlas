@@ -1,5 +1,5 @@
 // Refit of the 2026 preference-flow calibration from the VEC's counts.
-//   node calib_fit.mjs <latest.json> [out.json]
+//   node calib_fit.mjs <latest.json> [out.json]       (site/ served on CALIB_PORT, default 8765, with index_fit.html built by make_fitpage.py)
 // Data: (1) two-candidate counts by booth, every seat without a full distribution yet (the booths' first preferences run through the model,
 //       forced to the VEC's pair, against the counted two-candidate split);
 //       (2) every published full distribution of preferences: each exclusion's transfer split (the VEC's own exclusion order replayed)
@@ -10,7 +10,7 @@ import { createRequire } from 'module'; import fs from 'fs';
 const { chromium } = createRequire(import.meta.url)('playwright');
 const [inFile = 'eba/site/data/live/latest.json', outFile = 'calib_2026_candidate.json'] = process.argv.slice(2);
 const b = await chromium.launch(); const p = await b.newPage(); const errs = []; p.on('pageerror', e => errs.push(e.message)); p.on('console', m => { if (m.text().startsWith('FIT')) console.log(m.text()); });
-await p.goto('http://localhost:8765/index_fit.html?debug#dash', { waitUntil: 'networkidle' }); await p.waitForTimeout(12000);
+await p.goto(`http://localhost:${process.env.CALIB_PORT || 8765}/index_fit.html?debug#dash`, { waitUntil: 'networkidle' }); await p.waitForTimeout(12000);
 const data = JSON.parse(fs.readFileSync(inFile));
 const res = await p.evaluate(async (d) => { window.__atlas.loadLive(d); const F = window.__fed; await F.ensurePref(); const eid = F.LIVE.election; await F.ensureHtv(eid); await F.ensureHtv(F.HTV_BASE);
   const PREFj = await fetch('data/pref_flows.json').then(r => r.json()); const B26 = (PREFj.blend_2026.onp_adjusted && PREFj.blend_2026.onp_adjusted.weights) || PREFj.blend_2026.weights;

@@ -73,3 +73,4 @@ tools/backups/**/*.sqlite
 # calibration refit (tools/calib)
 tools/calib/node_modules/
 site/index_fit.html
+tools/calib/runs/

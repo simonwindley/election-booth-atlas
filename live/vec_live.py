@@ -891,9 +891,16 @@ def run_cycle(args, log=print):
                   'interval': args.loop, 'partial': not final}
         json.dump(status, open(os.path.join(args.out, 'status.json'), 'w'), indent=1)
         st['prev_pub'] = new
-        if (args.publish or args.publish_cmd) and (changes or (final and st.get('lc_changed'))):
+        # a refit of the preference flows (tools/calib_loop.py rewrites site/data/calib_2026.json) rides along with the next full sweep
+        try:
+            cal_m = os.path.getmtime(os.path.join(args.out, '..', 'calib_2026.json'))
+        except OSError:
+            cal_m = None
+        cal_changed = cal_m is not None and cal_m != st.get('calib_mtime')
+        if (args.publish or args.publish_cmd) and (changes or (final and (st.get('lc_changed') or cal_changed))):
             ok, msg = git_publish(tnow)
             st['n_pub'] += ok; st['last_pub'] = time.time()
+            if ok: st['calib_mtime'] = cal_m
             log(('published' if ok else f'publish failed: {msg}') + ('' if final else f' (mid-sweep: {new["n_changed_booths"]} booths in {new["n_changed_contests"]} districts)'))
         return new, changes
 
