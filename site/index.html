@@ -2809,7 +2809,7 @@ function renderDash() {
     live && cur.enrolment && cur.formal ? stat(pct((cur.formal + cur.informal) / cur.enrolment), 'of enrolment counted') : '',
     live ? stat(`${fmt(t.reported)} / ${fmt(t.booths)}`, 'election-day booths reported') : '',
     live ? (t.earlyListed > 88 ? stat(`${t.earlyRep} / ${t.earlyListed}`, 'early voting centres in') : stat(t.earlyReg ? `${fmt(t.earlyVotes)} / ${fmt(t.earlyReg)}` : fmt(t.earlyVotes), `early votes counted${t.earlyReg ? ', of those cast' : ''}`)) : '',
-    live ? stat((t.postalRet || t.postalReg) ? `${fmt(t.byType.postal || 0)} / ${fmt(t.postalRet || t.postalReg)}` : fmt(t.byType.postal), `postal votes counted${t.postalRet ? ', of those returned so far' : t.postalReg ? ', of applications' : ''}${t.postalRet && t.postalReg ? ' (' + fmt(t.postalReg) + ' applications; more arrive until 4 December)' : ''}`) : '',
+    live ? stat((t.postalRet || t.postalReg) ? `${fmt(t.byType.postal || 0)} / ${fmt(t.postalRet || t.postalReg)}` : fmt(t.byType.postal), `postal votes counted${t.postalRet ? ', of those returned so far' : t.postalReg ? ', of applications' : ''}${t.postalRet && t.postalReg ? ' (' + fmt(t.postalReg) + ' applications; the last could arrive until 4 December)' : ''}`) : '',
     live ? stat(fmt(D.candidates.filter(x => x.election_id === eid && x.contest_id.startsWith('vic-')).length), (LIVE.daily && LIVE.daily.candidates && LIVE.daily.candidates.districts ? 'nominated' : 'declared') + ' lower-house candidates') : ''];
   if (compact) {
     head.append(h('div', { class: 'stats', style: 'margin-top:12px' }, ...keyStats));
@@ -2957,7 +2957,7 @@ function renderStrip(rows, eid) {
   const noCount = rows.filter(r => r.status === 'nocount').length;
   const tot = live ? liveTotals() : null, earlyPc = tot && tot.earlyReg ? Math.round(100 * (tot.byType.early || 0) / tot.earlyReg) : null;
   const stripShort = live && rows.some(r => r.status !== 'declared') ? 'Seats line up by party, strongest at the outer ends; within each party, undecided seats sit nearest the middle. First side past the majority line wins. '
-    + (noCount ? `${noCount} seat${noCount === 1 ? '' : 's'} with nothing counted yet. ` : `Every seat now has votes counted${earlyPc != null ? `; about ${earlyPc}% of early votes are in` : ''}, and postal votes keep arriving until 4 December, so the picture can still move. `) + projSameNote(rows) : '';
+    + (noCount ? `${noCount} seat${noCount === 1 ? '' : 's'} with nothing counted yet. ` : `Every seat now has votes counted${earlyPc != null ? `; about ${earlyPc}% of early votes are in` : ''}, and ${Date.now() >= POLLS_CLOSE + 6 * 864e5 ? 'the last postal votes are still being counted' : 'postal votes keep arriving until 4 December'}, so the picture can still move. `) + projSameNote(rows) : '';
   const stripLong = (dash.strip === 'proj'
     ? `One box per seat, coloured by the party the Atlas projection has winning; the deeper the colour, the larger its projected two-candidate share: the votes counted so far as they stand, plus the votes still to come (early and postal votes sized from the VEC's own 2026 figures; any booths not yet in, from 2022) leaning the way the count is swinging (electorate, nearby, state, by vote type), all through the preference model. The fill is the projected share; the border is the call: plain for called or declared, dashed for leaning, dotted for in doubt (not enough counted for the margin, or the count so far or the VEC's pair reads differently)${noCount ? ', hollow and dashed where nothing is counted yet' : ''}. Hover for the projected pair and how much of the expected vote is in.`
     : dash.strip === 'model'
@@ -5431,6 +5431,9 @@ function liveContestMetric(cid, p) {
 // the 2022 vote by type for an electorate (election day, early, postal, absent, provisional): the denominator for the night's progress
 const TYPES22 = {};
 // the VEC's early / postal statistics (captured daily) for one district: {early, postal_returned, postal_applications, postal_cancelled, days}
+// the postals-returned figure is only a count denominator if captured after the last postals could arrive (6 pm the Friday after polling day);
+// an earlier capture undercounts what came back, so the count shows postals against applications instead
+function postalRetFresh() { const c = LIVE.daily && LIVE.daily.captured_at && Date.parse(LIVE.daily.captured_at); return !!c && c >= POLLS_CLOSE + 6 * 864e5; }
 function earlyReg(cid) { const ev = LIVE.daily && LIVE.daily.early_voting; return (ev && ev.districts && ev.districts[cid]) || {}; }
 // 2022 formal early and postal votes across the state (the denominators for the running totals)
 let TYPES22_STATE = null;
@@ -5467,7 +5470,7 @@ function countProgress(cid) {
   const p22 = contestShares('vic2022', cid); const tot22 = p22.formal ? p22.formal + (p22.informal || 0) : null;
   const t22 = types22(cid); const reg = earlyReg(cid);   // once the VEC's early-voting statistics are captured: {early, postal_applications}
   return { boothsReported: lc.counted.booths_reported || 0, boothsListed: lc.counted.booths_listed || ord.length, earlyListed: early.length, earlyReported: earlyRep, earlyVotes: by.early || 0,
-    postal: by.postal || 0, absent: by.absent || 0, provisional: by.provisional || 0, ordinary: by.ordinary || 0, t22, postalReg: reg.postal_applications || null, postalRet: reg.postal_returned || null, earlyReg: reg.early || null,
+    postal: by.postal || 0, absent: by.absent || 0, provisional: by.provisional || 0, ordinary: by.ordinary || 0, t22, postalReg: reg.postal_applications || null, postalRet: postalRetFresh() ? reg.postal_returned || null : null, earlyReg: reg.early || null,
     tcpBooths, tcpOrd, votes, pctEnrol: lc.counted.pct_enrolment, pct22: tot22 ? votes / tot22 : null, stage: lc.stage || null, anyTcp: !!(lc.tcp_total && lc.tcp_total.some(x => x.votes > 0)) };
 }
 // "4,144 postal (42% of 2022)" style fragments
@@ -5494,7 +5497,7 @@ function liveTotals() {
   const byType = { ordinary: 0, early: 0, postal: 0, absent: 0, provisional: 0 }, base = { ordinary: 0, early: 0, postal: 0, absent: 0, provisional: 0 }; let postalReg = 0, earlyReg = 0;
   if (LIVE.latest) for (const [cid, c] of Object.entries(LIVE.latest.contests)) { const g = countProgress(cid); if (!g) continue; earlyRep += g.earlyReported; earlyListed += g.earlyListed; earlyVotes += g.earlyVotes; tcpBooths += g.tcpOrd; votes += g.votes; if (g.anyTcp || g.tcpBooths) tcpDistricts++; for (const k in byType) byType[k] += g[k === 'early' ? 'earlyVotes' : k] || 0; postalReg += g.postalReg || 0; earlyReg += g.earlyReg || 0; }
   { const ev = LIVE.daily && LIVE.daily.early_voting; if (ev && ev.totals) { if (!earlyReg) earlyReg = ev.totals.early || 0; if (!postalReg) postalReg = ev.totals.pva || 0; } }
-  const postalRet = (LIVE.daily && LIVE.daily.early_voting && LIVE.daily.early_voting.totals && LIVE.daily.early_voting.totals.postal) || 0;
+  const postalRet = (postalRetFresh() && LIVE.daily.early_voting && LIVE.daily.early_voting.totals && LIVE.daily.early_voting.totals.postal) || 0;
   for (const c of laContests('vic2022')) { const p22 = contestShares('vic2022', c.contest_id); votes22 += p22.formal ? p22.formal + (p22.informal || 0) : 0; const t = types22(c.contest_id); for (const k in base) base[k] += t[k] || 0; }   // the whole 2022 vote, so the share measures the night's progress
   // reporting pace: booths whose figures changed in the last 10 and 30 minutes, and the latest change
   const now = LIVE.fetchedAt ? new Date(LIVE.fetchedAt).getTime() : Date.now(); let last = null, in10 = 0, in30 = 0;
@@ -5508,7 +5511,7 @@ function voteTypeTable(t) {
   const rows = [
     ['ordinary', 'Election-day booths', t.reported, t.booths, 'booths reported', `${fmt(t.byType.ordinary || 0)} votes counted`],
     ['early', 'Early (pre-poll) votes', t.byType.early || 0, t.earlyReg || 0, t.earlyReg ? 'of those cast (VEC)' : '', t.earlyListed > 88 ? `${t.earlyRep} of ${t.earlyListed} centres in` : ''],
-    ['postal', 'Postal votes', t.byType.postal || 0, t.postalRet || t.postalReg || 0, t.postalRet ? 'of those returned so far (VEC)' : t.postalReg ? 'of applications (VEC)' : '', 'more arrive until 4 December'],
+    ['postal', 'Postal votes', t.byType.postal || 0, t.postalRet || t.postalReg || 0, t.postalRet ? 'of those returned so far (VEC)' : t.postalReg ? 'of applications (VEC)' : '', 'the last could arrive until 4 December'],
     ['absent', 'Absent votes', t.byType.absent || 0, 0, '', 'counted from the Monday'],
     ['provisional', 'Provisional votes', t.byType.provisional || 0, 0, '', '']];
   const tb = h('tbody');
