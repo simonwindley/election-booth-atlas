@@ -24,7 +24,7 @@ def mparty(p):
 
 
 def main(eid):
-    cards = json.load(open(os.path.join(ROOT, f'raw/htv/cards_{eid}.json')))['cards']
+    cards = json.load(open(os.environ.get('HTV_CARDS') or os.path.join(ROOT, f'raw/htv/cards_{eid}.json')))['cards']   # HTV_CARDS: a merged card file (tools/htv_merge_2026.py)
     man = os.path.join(ROOT, f'raw/htv/cards_{eid}_manual.json')   # cards read by eye; a parsed card for the same registration wins
     if os.path.exists(man):
         for reg, e in json.load(open(man))['cards'].items():
@@ -150,7 +150,7 @@ def main(eid):
         for r in f['rows']:
             seat[r['contest']][r['party']] = {'conc': r['concordance'], 'lift': r['lift'], 'votes': r['votes'], 'pick': r['pick_party']}
         out['seat'] = dict(seat)
-    json.dump(out, open(os.path.join(ROOT, f'site/data/htv_{eid}.json'), 'w'), separators=(',', ':'))
+    json.dump(out, open(os.environ.get('HTV_OUT') or os.path.join(ROOT, f'site/data/htv_{eid}.json'), 'w'), separators=(',', ':'))
     print(f"{out['n_cards']} card orders in {out['n_seats']} seats; parties with a typical order: {list(party_order)}")
     print('dropped:', dict(dropped))
     for p, lst in party_order.items():

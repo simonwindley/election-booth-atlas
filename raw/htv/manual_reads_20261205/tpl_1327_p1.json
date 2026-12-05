@@ -1,0 +1,119 @@
+{
+"vic-albert-park": {
+"numbers": {
+"vic-albert-park-1": 3,
+"vic-albert-park-2": 6,
+"vic-albert-park-3": 1,
+"vic-albert-park-4": 5,
+"vic-albert-park-5": 2,
+"vic-albert-park-6": 4,
+"vic-albert-park-7": 7
+},
+"full": true,
+"n": 7,
+"box": [
+620.8583,
+638.9419,
+781.3464,
+731.1458
+]
+},
+"vic-ashwood": {
+"numbers": {
+"vic-ashwood-1": 3,
+"vic-ashwood-2": 6,
+"vic-ashwood-3": 5,
+"vic-ashwood-4": 7,
+"vic-ashwood-5": 1,
+"vic-ashwood-6": 2,
+"vic-ashwood-7": 4
+},
+"full": true,
+"n": 7,
+"box": [
+620.8583,
+729.1458,
+781.3464,
+839.89
+]
+},
+"vic-bass": {
+"numbers": {
+"vic-bass-1": 6,
+"vic-bass-2": 5,
+"vic-bass-3": 2,
+"vic-bass-4": 1,
+"vic-bass-5": 4,
+"vic-bass-6": 3
+},
+"full": true,
+"n": 6,
+"box": [
+739.3464,
+639.1544,
+899.8347,
+720.7323
+]
+},
+"vic-bayswater": {
+"numbers": {
+"vic-bayswater-1": 4,
+"vic-bayswater-2": 7,
+"vic-bayswater-3": 6,
+"vic-bayswater-4": 1,
+"vic-bayswater-5": 5,
+"vic-bayswater-6": 3,
+"vic-bayswater-7": 8,
+"vic-bayswater-8": 2
+},
+"full": true,
+"n": 8,
+"box": [
+739.3464,
+718.7323,
+899.8347,
+839.89
+]
+},
+"vic-bellarine": {
+"numbers": {
+"vic-bellarine-1": 1,
+"vic-bellarine-2": 5,
+"vic-bellarine-3": 3,
+"vic-bellarine-4": 7,
+"vic-bellarine-5": 4,
+"vic-bellarine-6": 2,
+"vic-bellarine-7": 8,
+"vic-bellarine-8": 6
+},
+"full": true,
+"n": 8,
+"box": [
+857.8347,
+637.3118999999999,
+1018.3228,
+839.89
+]
+},
+"vic-benambra": {
+"numbers": {
+"vic-benambra-1": 6,
+"vic-benambra-2": 8,
+"vic-benambra-3": 7,
+"vic-benambra-4": 9,
+"vic-benambra-5": 5,
+"vic-benambra-6": 1,
+"vic-benambra-7": 2,
+"vic-benambra-8": 3,
+"vic-benambra-9": 4
+},
+"full": true,
+"n": 9,
+"box": [
+976.3228,
+637.3118999999999,
+1278.3228,
+839.89
+]
+}
+}

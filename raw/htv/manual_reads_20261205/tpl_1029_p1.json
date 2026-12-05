@@ -1,0 +1,159 @@
+{
+"vic-berwick": {
+"numbers": {
+"vic-berwick-7": 4
+},
+"full": false,
+"n": 9,
+"box": [
+68.1035,
+224.71203059999993,
+235.8592,
+445.2566306
+]
+},
+"vic-carrum": {
+"numbers": {},
+"full": false,
+"n": 8,
+"box": [
+69.8712,
+443.2566306,
+235.8592,
+644.1769306
+]
+},
+"vic-clarinda": {
+"numbers": {
+"vic-clarinda-5": 4
+},
+"full": false,
+"n": 7,
+"box": [
+67.7526,
+642.1769306,
+235.8592,
+910.236
+]
+},
+"vic-cranbourne": {
+"numbers": {},
+"full": false,
+"n": 8,
+"box": [
+193.8592,
+306.4119306,
+372.1426,
+507.33233060000003
+]
+},
+"vic-dandenong": {
+"numbers": {
+"vic-dandenong-3": 4
+},
+"full": false,
+"n": 8,
+"box": [
+195.0845,
+505.33233060000003,
+292.3293,
+910.236
+]
+},
+"vic-frankston": {
+"numbers": {
+"vic-frankston-2": 6,
+"vic-frankston-3": 9,
+"vic-frankston-6": 8
+},
+"full": false,
+"n": 11,
+"box": [
+331.1761,
+166.81193059999998,
+484.6273,
+426.6051306
+]
+},
+"vic-mordialloc": {
+"numbers": {},
+"full": false,
+"n": 8,
+"box": [
+330.1426,
+424.6051306,
+484.6273,
+625.5255306
+]
+},
+"vic-mulgrave": {
+"numbers": {
+"vic-mulgrave-7": 4
+},
+"full": false,
+"n": 8,
+"box": [
+333.5192,
+623.5255306,
+437.8863,
+910.236
+]
+},
+"vic-narre-warren-north": {
+"numbers": {},
+"full": false,
+"n": 8,
+"box": [
+443.1323,
+161.11193059999994,
+745.1323,
+362.0323305999999
+]
+},
+"vic-narre-warren-south": {
+"numbers": {
+"vic-narre-warren-south-5": 4
+},
+"full": false,
+"n": 8,
+"box": [
+442.6273,
+360.0323305999999,
+744.6273,
+560.9527306
+]
+},
+"vic-rowville": {
+"numbers": {},
+"full": false,
+"n": 7,
+"box": [
+468.69129999999996,
+558.9527306,
+770.6913,
+910.236
+]
+},
+"vic-brunswick": {
+"numbers": {},
+"full": false,
+"n": 8,
+"box": [
+395.8863,
+844.1695,
+510.69129999999996,
+910.236
+]
+},
+"vic-essendon": {
+"numbers": {},
+"full": false,
+"n": 8,
+"box": [
+250.3293,
+854.1685,
+375.5192,
+910.236
+]
+}
+}

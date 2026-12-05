@@ -1,0 +1,2659 @@
+[
+{
+"cid": "vic-albert-park",
+"owner": "vic-albert-park-1",
+"surname": "Dragwidge",
+"party": "IND",
+"fp": 5.6,
+"regs": [
+{
+"reg": "1220",
+"type": "",
+"dl": true,
+"parse": [],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=fbd39be0-5e20-46db-b00b-7cfbfc7e4fc9%2Fdragwidge%2C%20georgina.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+}
+],
+"best": [
+3,
+"1220",
+2,
+1,
+7,
+true,
+683
+],
+"crop": {
+"file": "vic-albert-park__vic-albert-park-1.png",
+"reg": "1220",
+"page": 2,
+"box": [
+67.25166772572126,
+714.8318315831592,
+285.5761495020056,
+796.8363749549699
+],
+"found": 1,
+"of": 7
+}
+},
+{
+"cid": "vic-albert-park",
+"owner": "vic-albert-park-5",
+"surname": "King",
+"party": "IND",
+"fp": 2.0,
+"regs": [
+{
+"reg": "1618",
+"type": "",
+"dl": true,
+"parse": [
+[
+"cards_vic2026.json",
+"partial"
+],
+[
+"cards_vic2026_openseats.json",
+"partial"
+]
+],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=481ff7f9-f2f8-4954-8deb-8f7daeb7a2bf%2Fking%2C%20adrian.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+}
+],
+"best": [
+0,
+"1618",
+1,
+0,
+7,
+false,
+0
+],
+"crop": {
+"file": "vic-albert-park__vic-albert-park-5.png",
+"reg": "1618",
+"page": 1,
+"box": null,
+"found": 0,
+"of": 7
+}
+},
+{
+"cid": "vic-ashwood",
+"owner": "vic-ashwood-6",
+"surname": "Joshi",
+"party": "IND",
+"fp": 4.5,
+"regs": [
+{
+"reg": "13",
+"type": "",
+"dl": false,
+"parse": [],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=909444df-d6a5-4f52-b69b-c31683aac16c%2Fjoshi%2C%20hitendra%20k..pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+},
+{
+"reg": "230",
+"type": "",
+"dl": true,
+"parse": [
+[
+"cards_vic2026.json",
+"partial"
+]
+],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=001f0ca5-1b43-478c-ae7f-e281d10df550%2Fjoshi%2C%20hitendra%20k..pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+}
+],
+"best": [
+9,
+"230",
+1,
+7,
+7,
+true,
+1290
+],
+"crop": {
+"file": "vic-ashwood__vic-ashwood-6.png",
+"reg": "230",
+"page": 1,
+"box": [
+11.789224832115494,
+288.68457246480887,
+238.70964092454557,
+531.8692846487788
+],
+"found": 7,
+"of": 7
+}
+},
+{
+"cid": "vic-benambra",
+"owner": "vic-benambra-5",
+"surname": "Mckeeman",
+"party": "IND",
+"fp": 32.0,
+"regs": [
+{
+"reg": "281",
+"type": "",
+"dl": true,
+"parse": [
+[
+"cards_vic2026.json",
+"partial"
+]
+],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=7a2e3737-d722-4c90-8c5b-5201e8327cc6%2Fmckeeman%2C%20lachlan.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+},
+{
+"reg": "712",
+"type": "",
+"dl": false,
+"parse": [],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=f9a567fe-3fc6-4ae1-b07a-8d351a64dde1%2Fmckeeman%2C%20lachlan.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+}
+],
+"best": [
+11,
+"281",
+1,
+9,
+9,
+true,
+1447
+],
+"crop": {
+"file": "vic-benambra__vic-benambra-5.png",
+"reg": "281",
+"page": 1,
+"box": [
+24.897800000000004,
+377.7891226,
+252.27493120000003,
+778.9457226
+],
+"found": 9,
+"of": 9
+}
+},
+{
+"cid": "vic-bendigo-east",
+"owner": "vic-bendigo-east-6",
+"surname": "Wright",
+"party": "IND",
+"fp": 1.8,
+"regs": [
+{
+"reg": "1121",
+"type": "",
+"dl": true,
+"parse": [],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=30052da0-1bfd-41ad-b0f0-9d5569cf87ef%2Fbendigo%20east%20-%20wright%2C%20liz%20-%20htvc%202.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+}
+],
+"best": [
+0,
+"1121",
+1,
+0,
+9,
+false,
+0
+],
+"crop": {
+"file": "vic-bendigo-east__vic-bendigo-east-6.png",
+"reg": "1121",
+"page": 1,
+"box": null,
+"found": 0,
+"of": 9
+}
+},
+{
+"cid": "vic-bentleigh",
+"owner": "vic-bentleigh-2",
+"surname": "Vainoras",
+"party": "ACP",
+"fp": 0.9,
+"regs": [
+{
+"reg": "1371",
+"type": "Single",
+"dl": true,
+"parse": [
+[
+"cards_vic2026.json",
+"partial"
+]
+],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=5ef920c3-6f6f-4c4c-9f1a-9af2327acdd9%2Facp_htv_vic_bentleigh_print.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+}
+],
+"best": [
+3,
+"1371",
+1,
+1,
+6,
+true,
+2128
+],
+"crop": {
+"file": "vic-bentleigh__vic-bentleigh-2.png",
+"reg": "1371",
+"page": 1,
+"box": [
+34.07511240000001,
+89.07824469999997,
+331.89750571,
+193.10594469999995
+],
+"found": 1,
+"of": 6
+}
+},
+{
+"cid": "vic-berwick",
+"owner": "vic-berwick-6",
+"surname": "Dowling",
+"party": "ACP",
+"fp": 0.4,
+"regs": [
+{
+"reg": "1375",
+"type": "Combined",
+"dl": true,
+"parse": [],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=be5ed938-ae11-4959-9400-c69c9d212665%2Facp_htv_vic_berwick_uh_semetro_region_print.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+}
+],
+"best": [
+3,
+"1375",
+1,
+1,
+9,
+true,
+950
+],
+"crop": {
+"file": "vic-berwick__vic-berwick-6.png",
+"reg": "1375",
+"page": 1,
+"box": [
+180.9476344,
+182.15953279999997,
+420.945,
+284.98433279999995
+],
+"found": 1,
+"of": 9
+}
+},
+{
+"cid": "vic-berwick",
+"owner": "vic-berwick-7",
+"surname": "John",
+"party": "IND",
+"fp": 0.6,
+"regs": [
+{
+"reg": "1564",
+"type": "",
+"dl": true,
+"parse": [
+[
+"cards_vic2026.json",
+"partial"
+]
+],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=0eb4bc99-6cd0-46f7-be49-bcd24dedc5dc%2Fjohn%2C%20david.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+}
+],
+"best": [
+0,
+"1564",
+1,
+0,
+9,
+false,
+0
+],
+"crop": {
+"file": "vic-berwick__vic-berwick-7.png",
+"reg": "1564",
+"page": 1,
+"box": null,
+"found": 0,
+"of": 9
+}
+},
+{
+"cid": "vic-brunswick",
+"owner": "vic-brunswick-7",
+"surname": "Amanatidis",
+"party": "IND",
+"fp": 0.5,
+"regs": [
+{
+"reg": "1364",
+"type": "",
+"dl": true,
+"parse": [
+[
+"cards_vic2026.json",
+"partial"
+]
+],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=819b5869-314b-40ce-bc53-13ec19925d3f%2Famanatidis%2C%20kyriakos%20jack.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+}
+],
+"best": [
+0,
+"1364",
+1,
+0,
+8,
+false,
+0
+],
+"crop": {
+"file": "vic-brunswick__vic-brunswick-7.png",
+"reg": "1364",
+"page": 1,
+"box": null,
+"found": 0,
+"of": 8
+}
+},
+{
+"cid": "vic-brunswick",
+"owner": "vic-brunswick-8",
+"surname": "Yuan",
+"party": "IND",
+"fp": 1.6,
+"regs": [
+{
+"reg": "1528",
+"type": "",
+"dl": true,
+"parse": [
+[
+"cards_vic2026.json",
+"vote1_only"
+]
+],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=60043c19-2b98-42a9-a424-b3af6964f82c%2Fyuan%2C%20melissa.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+}
+],
+"best": [
+10,
+"1528",
+2,
+8,
+8,
+true,
+2283
+],
+"crop": {
+"file": "vic-brunswick__vic-brunswick-8.png",
+"reg": "1528",
+"page": 2,
+"box": [
+17.614199999999997,
+100.02459999999996,
+250.64619999999996,
+510.3495
+],
+"found": 6,
+"of": 8
+}
+},
+{
+"cid": "vic-bulleen",
+"owner": "vic-bulleen-1",
+"surname": "Rublee",
+"party": "IND",
+"fp": 2.1,
+"regs": [
+{
+"reg": "226",
+"type": "",
+"dl": true,
+"parse": [
+[
+"cards_vic2026.json",
+"partial"
+]
+],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=6cc906e5-23e1-4b26-a8c7-2ac60f11bfad%2Frublee%2C%20gregory%20neil.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+}
+],
+"best": [
+10,
+"226",
+1,
+8,
+8,
+true,
+1535
+],
+"crop": {
+"file": "vic-bulleen__vic-bulleen-1.png",
+"reg": "226",
+"page": 1,
+"box": [
+321.23042289873166,
+330.28608112993794,
+570.461198820974,
+750.8181985013719
+],
+"found": 8,
+"of": 8
+}
+},
+{
+"cid": "vic-caulfield",
+"owner": "vic-caulfield-2",
+"surname": "Shroot",
+"party": "IND",
+"fp": 1.3,
+"regs": [
+{
+"reg": "1470",
+"type": "",
+"dl": true,
+"parse": [
+[
+"cards_vic2026.json",
+"partial"
+]
+],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=9fe58ce0-f271-48f9-b98d-9ab2e805af80%2Fshroot%2C%20yaakov%20ziv.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+}
+],
+"best": [
+9,
+"1470",
+1,
+7,
+7,
+true,
+1879
+],
+"crop": {
+"file": "vic-caulfield__vic-caulfield-2.png",
+"reg": "1470",
+"page": 1,
+"box": [
+230.2126,
+239.9348,
+440.8606,
+527.1367
+],
+"found": 7,
+"of": 7
+}
+},
+{
+"cid": "vic-caulfield",
+"owner": "vic-caulfield-5",
+"surname": "Gilbert",
+"party": "FFP",
+"fp": 0.7,
+"regs": [
+{
+"reg": "520",
+"type": "Combined",
+"dl": true,
+"parse": [
+[
+"cards_vic2026.json",
+"partial"
+]
+],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=9e9cf17d-5128-43b0-89c0-01f355333315%2Ffamilyfirst_caulfield_version1.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+}
+],
+"best": [
+9,
+"520",
+1,
+7,
+7,
+true,
+4085
+],
+"crop": {
+"file": "vic-caulfield__vic-caulfield-5.png",
+"reg": "520",
+"page": 1,
+"box": [
+565.260629530806,
+73.54100743661968,
+802.5922650235938,
+435.1472281962799
+],
+"found": 7,
+"of": 7
+}
+},
+{
+"cid": "vic-croydon",
+"owner": "vic-croydon-2",
+"surname": "Vanderwolf",
+"party": "IND",
+"fp": 4.3,
+"regs": [
+{
+"reg": "776",
+"type": "",
+"dl": true,
+"parse": [
+[
+"cards_vic2026.json",
+"partial"
+]
+],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=84a0e35b-c51d-41ca-ac40-2e2bb033c9ac%2Fvanderwolf%2C%20david.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+}
+],
+"best": [
+10,
+"776",
+1,
+8,
+8,
+true,
+1865
+],
+"crop": {
+"file": "vic-croydon__vic-croydon-2.png",
+"reg": "776",
+"page": 1,
+"box": [
+227.505,
+310.47757279999996,
+419.25,
+553.9874928
+],
+"found": 8,
+"of": 8
+}
+},
+{
+"cid": "vic-eildon",
+"owner": "vic-eildon-1",
+"surname": "Ward",
+"party": "IND",
+"fp": 6.4,
+"regs": [
+{
+"reg": "1648",
+"type": "",
+"dl": true,
+"parse": [
+[
+"cards_vic2026.json",
+"partial"
+]
+],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=d0c73054-7274-47b9-b15f-fb82d3ed162c%2Fward%2C%20thomas.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+}
+],
+"best": [
+10,
+"1648",
+1,
+8,
+8,
+true,
+2750
+],
+"crop": {
+"file": "vic-eildon__vic-eildon-1.png",
+"reg": "1648",
+"page": 1,
+"box": [
+295.0859222880859,
+360.4946086690625,
+497.94417719732525,
+659.4920990525
+],
+"found": 8,
+"of": 8
+}
+},
+{
+"cid": "vic-footscray",
+"owner": "vic-footscray-1",
+"surname": "Dinh",
+"party": "IND",
+"fp": 1.9,
+"regs": [
+{
+"reg": "1397",
+"type": "",
+"dl": true,
+"parse": [],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=e3f18d88-f863-4d1a-a7c0-609fbe0f4b17%2Fdinh%2C%20hai%20hoang.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+}
+],
+"best": [
+0,
+"1397",
+1,
+0,
+15,
+false,
+21
+],
+"crop": {
+"file": "vic-footscray__vic-footscray-1.png",
+"reg": "1397",
+"page": 1,
+"box": null,
+"found": 0,
+"of": 15
+}
+},
+{
+"cid": "vic-footscray",
+"owner": "vic-footscray-4",
+"surname": "Felate",
+"party": "OTH",
+"fp": 0.2,
+"regs": [
+{
+"reg": "1536",
+"type": "Combined",
+"dl": true,
+"parse": [
+[
+"cards_vic2026.json",
+"partial"
+]
+],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=821b3109-df22-473b-bda8-825f5296bbe6%2Fthe%20republican%20-%20combined%20-%20western%20metro%2C%20footscray.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+}
+],
+"best": [
+17,
+"1536",
+1,
+15,
+15,
+true,
+4249
+],
+"crop": {
+"file": "vic-footscray__vic-footscray-4.png",
+"reg": "1536",
+"page": 1,
+"box": [
+300.8,
+237.71833379999998,
+520.7222988999999,
+639.2640571
+],
+"found": 15,
+"of": 15
+}
+},
+{
+"cid": "vic-footscray",
+"owner": "vic-footscray-8",
+"surname": "Ibrahim",
+"party": "IND",
+"fp": 0.2,
+"regs": [
+{
+"reg": "1033",
+"type": "",
+"dl": true,
+"parse": [
+[
+"cards_vic2026.json",
+"partial"
+]
+],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=748da3a6-38b4-4f41-80ea-a0192d7003cc%2Fibrahim%2C%20marcus.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+}
+],
+"best": [
+0,
+"1033",
+1,
+0,
+15,
+false,
+0
+],
+"crop": {
+"file": "vic-footscray__vic-footscray-8.png",
+"reg": "1033",
+"page": 1,
+"box": null,
+"found": 0,
+"of": 15
+}
+},
+{
+"cid": "vic-footscray",
+"owner": "vic-footscray-11",
+"surname": "Marsh",
+"party": "IND",
+"fp": 5.3,
+"regs": [
+{
+"reg": "1023",
+"type": "",
+"dl": true,
+"parse": [],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=88dec964-4f25-4273-b8ce-6834d713f3ba%2Ffootscray%20district%20-%20marsh%2C%20jess%20-%20htvc.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+}
+],
+"best": [
+0,
+"1023",
+1,
+0,
+15,
+false,
+0
+],
+"crop": {
+"file": "vic-footscray__vic-footscray-11.png",
+"reg": "1023",
+"page": 1,
+"box": null,
+"found": 0,
+"of": 15
+}
+},
+{
+"cid": "vic-footscray",
+"owner": "vic-footscray-13",
+"surname": "Cumming",
+"party": "IND",
+"fp": 0.9,
+"regs": [
+{
+"reg": "838",
+"type": "",
+"dl": true,
+"parse": [],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=b80b4604-024f-4290-97e5-85dfa9caa0f2%2Fcumming%2C%20catherine%20rebecca.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+}
+],
+"best": [
+3,
+"838",
+1,
+1,
+15,
+true,
+838
+],
+"crop": {
+"file": "vic-footscray__vic-footscray-13.png",
+"reg": "838",
+"page": 1,
+"box": [
+34.9106,
+485.8354856000001,
+314.646,
+587.2746856000001
+],
+"found": 1,
+"of": 15
+}
+},
+{
+"cid": "vic-frankston",
+"owner": "vic-frankston-2",
+"surname": "Kelsall",
+"party": "IND",
+"fp": 0.7,
+"regs": [
+{
+"reg": "56",
+"type": "",
+"dl": true,
+"parse": [
+[
+"cards_vic2026.json",
+"vote1_only?"
+]
+],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=8a18aacf-fbfc-419e-8fe2-4e5563cdb1b8%2Fkelsall%2C%20henry.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+}
+],
+"best": [
+3,
+"56",
+1,
+1,
+11,
+true,
+741
+],
+"crop": {
+"file": "vic-frankston__vic-frankston-2.png",
+"reg": "56",
+"page": 1,
+"box": [
+300.9276,
+363.2801,
+595.276,
+469.2801
+],
+"found": 1,
+"of": 11
+}
+},
+{
+"cid": "vic-frankston",
+"owner": "vic-frankston-6",
+"surname": "Abraham",
+"party": "IND",
+"fp": 2.1,
+"regs": [
+{
+"reg": "1085",
+"type": "",
+"dl": true,
+"parse": [
+[
+"cards_vic2026.json",
+"partial"
+]
+],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=c58cd101-be73-4b14-b156-c07f11e9d31d%2Fabraham%2C%20chrysten%20jaslyn%20myra.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+},
+{
+"reg": "1270",
+"type": "",
+"dl": false,
+"parse": [],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=694e10e9-f6bb-48c2-8f35-3e8100b07304%2Fabraham%2C%20chrysten%20jaslyn%20myra.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+}
+],
+"best": [
+0,
+"1085",
+1,
+0,
+11,
+false,
+0
+],
+"crop": {
+"file": "vic-frankston__vic-frankston-6.png",
+"reg": "1085",
+"page": 1,
+"box": null,
+"found": 0,
+"of": 11
+}
+},
+{
+"cid": "vic-gippsland-east",
+"owner": "vic-gippsland-east-7",
+"surname": "Muir",
+"party": "SFF",
+"fp": 2.5,
+"regs": [
+{
+"reg": "238",
+"type": "Combined",
+"dl": true,
+"parse": [],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=3e14f1c3-627b-4ff2-8a8d-8ef262b39e2f%2Fsff_combined_easternvicgippslandeast_2.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+}
+],
+"best": [
+3,
+"238",
+1,
+1,
+7,
+true,
+930
+],
+"crop": {
+"file": "vic-gippsland-east__vic-gippsland-east-7.png",
+"reg": "238",
+"page": 1,
+"box": [
+0,
+221.87889999999993,
+246.5756,
+355.87889999999993
+],
+"found": 1,
+"of": 7
+}
+},
+{
+"cid": "vic-greenvale",
+"owner": "vic-greenvale-1",
+"surname": "Said",
+"party": "IND",
+"fp": 6.0,
+"regs": [
+{
+"reg": "1454",
+"type": "",
+"dl": true,
+"parse": [
+[
+"cards_vic2026.json",
+"partial"
+]
+],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=c44a1364-5480-4994-a095-930d8743b753%2Fsaid%2C%20hassan.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+}
+],
+"best": [
+0,
+"1454",
+1,
+0,
+10,
+false,
+0
+],
+"crop": {
+"file": "vic-greenvale__vic-greenvale-1.png",
+"reg": "1454",
+"page": 1,
+"box": null,
+"found": 0,
+"of": 10
+}
+},
+{
+"cid": "vic-greenvale",
+"owner": "vic-greenvale-6",
+"surname": "Yohanna",
+"party": "ACP",
+"fp": 2.4,
+"regs": [
+{
+"reg": "1451",
+"type": "Single",
+"dl": true,
+"parse": [],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=e3918d93-85aa-4406-819b-73a3496fed35%2Famendment%20-%20htv_vic_l%26uh_greenvale_district_v2_redacted.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+}
+],
+"best": [
+0,
+"1451",
+1,
+0,
+10,
+false,
+248
+],
+"crop": {
+"file": "vic-greenvale__vic-greenvale-6.png",
+"reg": "1451",
+"page": 1,
+"box": null,
+"found": 0,
+"of": 10
+}
+},
+{
+"cid": "vic-hastings",
+"owner": "vic-hastings-6",
+"surname": "Smart",
+"party": "IND",
+"fp": 0.9,
+"regs": [
+{
+"reg": "1659",
+"type": "",
+"dl": true,
+"parse": [
+[
+"cards_vic2026.json",
+"partial"
+],
+[
+"cards_vic2026_openseats.json",
+"partial"
+]
+],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=edd1c1c6-b4f5-4607-9c66-6844bc011b67%2Fsmart%2C%20jason%20scott.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+}
+],
+"best": [
+8,
+"1659",
+2,
+6,
+7,
+true,
+1891
+],
+"crop": {
+"file": "vic-hastings__vic-hastings-6.png",
+"reg": "1659",
+"page": 2,
+"box": [
+308.7961554168262,
+232.87463034350355,
+566.0667047962313,
+580.5767611758982
+],
+"found": 6,
+"of": 7
+}
+},
+{
+"cid": "vic-hawthorn",
+"owner": "vic-hawthorn-3",
+"surname": "Ibuki",
+"party": "IND",
+"fp": 24.7,
+"regs": [
+{
+"reg": "6",
+"type": "",
+"dl": true,
+"parse": [
+[
+"cards_vic2026.json",
+"partial"
+]
+],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=40854ba0-1df4-4e16-9357-7ca9bfa11dac%2Fibuki%2C%20shima.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+}
+],
+"best": [
+9,
+"6",
+1,
+7,
+7,
+true,
+1829
+],
+"crop": {
+"file": "vic-hawthorn__vic-hawthorn-3.png",
+"reg": "6",
+"page": 1,
+"box": [
+321.5846112489712,
+319.375500182784,
+594.492264214249,
+684.9101749158679
+],
+"found": 7,
+"of": 7
+}
+},
+{
+"cid": "vic-kew",
+"owner": "vic-kew-2",
+"surname": "Torney",
+"party": "IND",
+"fp": 21.8,
+"regs": [
+{
+"reg": "37",
+"type": "",
+"dl": true,
+"parse": [
+[
+"cards_vic2026.json",
+"partial"
+]
+],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=01508b0a-f737-4502-b34d-30f58d95229d%2Ftorney%2C%20sophie%20madeleine.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+},
+{
+"reg": "38",
+"type": "",
+"dl": true,
+"parse": [
+[
+"cards_vic2026.json",
+"partial"
+]
+],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=bc968ac0-45b0-4949-9da9-bae36b8f9cc5%2Ftorney%2C%20sophie%20madeleine.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+},
+{
+"reg": "39",
+"type": "",
+"dl": true,
+"parse": [
+[
+"cards_vic2026.json",
+"partial"
+]
+],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=69a2edaa-c86d-4fd9-9fea-f23f636667ba%2Ftorney%2C%20sophie%20madeleine.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+}
+],
+"best": [
+0,
+"37",
+1,
+0,
+10,
+false,
+0
+],
+"crop": {
+"file": "vic-kew__vic-kew-2.png",
+"reg": "37",
+"page": 1,
+"box": null,
+"found": 0,
+"of": 10
+}
+},
+{
+"cid": "vic-lowan",
+"owner": "vic-lowan-2",
+"surname": "Hyslop",
+"party": "DEM",
+"fp": 1.8,
+"regs": [
+{
+"reg": "1415",
+"type": "Combined",
+"dl": false,
+"parse": [],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=37fad0a9-ff36-43a4-8884-6f66023897b0%2Faustralian%20democrats%20combined%20lowan%20western%20victoria%202.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+},
+{
+"reg": "1523",
+"type": "Combined",
+"dl": true,
+"parse": [],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=9f231ad9-7560-412c-a085-c9d1eef5ed95%2Faustralian%20democrats%20combined%20lowan%20western%20victoria%205.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+}
+],
+"best": [
+0,
+"1523",
+1,
+0,
+8,
+false,
+273
+],
+"crop": {
+"file": "vic-lowan__vic-lowan-2.png",
+"reg": "1523",
+"page": 1,
+"box": null,
+"found": 0,
+"of": 8
+}
+},
+{
+"cid": "vic-macedon",
+"owner": "vic-macedon-5",
+"surname": "Seton",
+"party": "IND",
+"fp": 2.9,
+"regs": [
+{
+"reg": "1",
+"type": "",
+"dl": true,
+"parse": [],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=a0650496-941c-47e8-b241-fd9890cfca88%2Fseton%2C%20michael.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+}
+],
+"best": [
+3,
+"1",
+1,
+1,
+9,
+true,
+2215
+],
+"crop": {
+"file": "vic-macedon__vic-macedon-5.png",
+"reg": "1",
+"page": 1,
+"box": [
+210.00490000000002,
+228.08749999999998,
+414.98928,
+309.98749999999995
+],
+"found": 1,
+"of": 9
+}
+},
+{
+"cid": "vic-malvern",
+"owner": "vic-malvern-1",
+"surname": "Segal",
+"party": "LDP",
+"fp": 1.0,
+"regs": [
+{
+"reg": "1402",
+"type": "Single",
+"dl": true,
+"parse": [
+[
+"cards_vic2026.json",
+"partial"
+]
+],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=494d1bc5-c11a-4880-ad5d-bfe3085dbd37%2Fmalverndistricthtv_v2_reg.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+}
+],
+"best": [
+9,
+"1402",
+2,
+7,
+7,
+true,
+3492
+],
+"crop": {
+"file": "vic-malvern__vic-malvern-1.png",
+"reg": "1402",
+"page": 2,
+"box": [
+551.773830092756,
+98.09596839530218,
+783.371453805775,
+398.5985076530293
+],
+"found": 7,
+"of": 7
+}
+},
+{
+"cid": "vic-malvern",
+"owner": "vic-malvern-6",
+"surname": "Zigouras",
+"party": "IND",
+"fp": 6.0,
+"regs": [
+{
+"reg": "291",
+"type": "",
+"dl": true,
+"parse": [
+[
+"cards_vic2026.json",
+"partial"
+]
+],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=7ab9bffe-7859-43d7-9ed6-0df7523af58b%2Fzigouras%2C%20christina.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+}
+],
+"best": [
+0,
+"291",
+1,
+0,
+7,
+false,
+0
+],
+"crop": {
+"file": "vic-malvern__vic-malvern-6.png",
+"reg": "291",
+"page": 1,
+"box": null,
+"found": 0,
+"of": 7
+}
+},
+{
+"cid": "vic-melbourne",
+"owner": "vic-melbourne-1",
+"surname": "Tuckfield",
+"party": "IND",
+"fp": 1.1,
+"regs": [
+{
+"reg": "1613",
+"type": "",
+"dl": true,
+"parse": [
+[
+"cards_vic2026.json",
+"vote1_only"
+]
+],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=0869d4bf-6989-4b50-809d-4f39e3354c13%2Ftuckfield%2C%20rowan%20macallister.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+}
+],
+"best": [
+11,
+"1613",
+1,
+9,
+9,
+true,
+2861
+],
+"crop": {
+"file": "vic-melbourne__vic-melbourne-1.png",
+"reg": "1613",
+"page": 1,
+"box": [
+287.5988,
+459.93742535,
+516.68302715,
+761.3168198999999
+],
+"found": 9,
+"of": 9
+}
+},
+{
+"cid": "vic-mill-park",
+"owner": "vic-mill-park-5",
+"surname": "Mclindon",
+"party": "IND",
+"fp": 0.7,
+"regs": [
+{
+"reg": "1464",
+"type": "",
+"dl": true,
+"parse": [
+[
+"cards_vic2026.json",
+"partial"
+],
+[
+"cards_vic2026_openseats.json",
+"partial"
+]
+],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=55fdebfa-4789-465d-b257-73c14109b406%2Fmclindon%2C%20aidan.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+}
+],
+"best": [
+10,
+"1464",
+1,
+8,
+8,
+true,
+2864
+],
+"crop": {
+"file": "vic-mill-park__vic-mill-park-5.png",
+"reg": "1464",
+"page": 1,
+"box": [
+280.8022,
+91.78194439999993,
+550.1442,
+447.6507893
+],
+"found": 8,
+"of": 8
+}
+},
+{
+"cid": "vic-mornington",
+"owner": "vic-mornington-7",
+"surname": "Maher",
+"party": "IND",
+"fp": 2.1,
+"regs": [
+{
+"reg": "1417",
+"type": "",
+"dl": true,
+"parse": [
+[
+"cards_vic2026.json",
+"partial"
+]
+],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=18fe59e5-ecad-40a6-b08b-00e33dc83297%2Fmaher%2C%20adrian%20robert.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+}
+],
+"best": [
+0,
+"1417",
+1,
+0,
+7,
+false,
+0
+],
+"crop": {
+"file": "vic-mornington__vic-mornington-7.png",
+"reg": "1417",
+"page": 1,
+"box": null,
+"found": 0,
+"of": 7
+}
+},
+{
+"cid": "vic-narre-warren-south",
+"owner": "vic-narre-warren-south-5",
+"surname": "Watson",
+"party": "IND",
+"fp": 3.7,
+"regs": [
+{
+"reg": "11",
+"type": "",
+"dl": true,
+"parse": [
+[
+"cards_vic2026.json",
+"partial"
+],
+[
+"cards_vic2026_openseats.json",
+"partial"
+]
+],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=0659174b-ce6a-4f6b-9464-bd835efb85a9%2Fwatson%2C%20scott.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+}
+],
+"best": [
+8,
+"11",
+1,
+8,
+8,
+false,
+3042
+],
+"crop": {
+"file": "vic-narre-warren-south__vic-narre-warren-south-5.png",
+"reg": "11",
+"page": 1,
+"box": [
+314.2828,
+327.8887,
+526.5493,
+530.7862
+],
+"found": 8,
+"of": 8
+}
+},
+{
+"cid": "vic-nepean",
+"owner": "vic-nepean-5",
+"surname": "Robbins",
+"party": "IND",
+"fp": 7.5,
+"regs": [
+{
+"reg": "460",
+"type": "",
+"dl": true,
+"parse": [
+[
+"cards_vic2026.json",
+"vote1_only?"
+]
+],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=d8d905d3-8b62-4e42-9c3a-0f7f835079cf%2Frobbins%2C%20kimberley%20jane.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+}
+],
+"best": [
+3,
+"460",
+1,
+1,
+9,
+true,
+2285
+],
+"crop": {
+"file": "vic-nepean__vic-nepean-5.png",
+"reg": "460",
+"page": 1,
+"box": [
+310.54207398887957,
+499.18856903181074,
+566.3016370937039,
+588.7783722054088
+],
+"found": 1,
+"of": 9
+}
+},
+{
+"cid": "vic-niddrie",
+"owner": "vic-niddrie-6",
+"surname": "Laws",
+"party": "VSP",
+"fp": 3.3,
+"regs": [
+{
+"reg": "478",
+"type": "Combined",
+"dl": false,
+"parse": [],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=0d4209e7-c09b-41c1-96d9-bd24dd718dff%2Fvictorian%20socialists%20combined%20western%20metropolitan%20niddrie%201.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+},
+{
+"reg": "1241",
+"type": "Combined",
+"dl": true,
+"parse": [
+[
+"cards_vic2026.json",
+"partial"
+]
+],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=cd16c6bd-e6c9-4c80-a12c-951109d051cd%2Fvictorian%20socialists%20combined%20western%20metropolitan%20all.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+}
+],
+"best": [
+13,
+"1241",
+1,
+11,
+11,
+true,
+20685
+],
+"crop": {
+"file": "vic-niddrie__vic-niddrie-6.png",
+"reg": "1241",
+"page": 1,
+"box": [
+159.7308,
+535.3229974999999,
+324.7308,
+839.3229974999999
+],
+"tpl": true
+}
+},
+{
+"cid": "vic-niddrie",
+"owner": "vic-niddrie-10",
+"surname": "Chittedi",
+"party": "OTH",
+"fp": 0.1,
+"regs": [
+{
+"reg": "1535",
+"type": "Combined",
+"dl": true,
+"parse": [
+[
+"cards_vic2026.json",
+"partial"
+]
+],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=c24dfdbf-96b6-4af2-a26d-3edee555ca18%2Fthe%20republican%20-%20combined%20-%20western%20metro%2C%20niddrie.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+}
+],
+"best": [
+13,
+"1535",
+1,
+11,
+11,
+true,
+4006
+],
+"crop": {
+"file": "vic-niddrie__vic-niddrie-10.png",
+"reg": "1535",
+"page": 1,
+"box": [
+289.75,
+242.03563410000004,
+532.5813344000001,
+626.8795781
+],
+"found": 11,
+"of": 11
+}
+},
+{
+"cid": "vic-northcote",
+"owner": "vic-northcote-5",
+"surname": "Hillman",
+"party": "IND",
+"fp": 0.8,
+"regs": [
+{
+"reg": "708",
+"type": "",
+"dl": true,
+"parse": [
+[
+"cards_vic2026.json",
+"partial"
+]
+],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=789b376f-4914-4bd9-9809-4a466a89871a%2Fhillman%2C%20ian.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+}
+],
+"best": [
+12,
+"708",
+1,
+10,
+10,
+true,
+1212
+],
+"crop": {
+"file": "vic-northcote__vic-northcote-5.png",
+"reg": "708",
+"page": 1,
+"box": [
+0,
+193.83825000000002,
+218.67989625,
+489.58825
+],
+"found": 10,
+"of": 10
+}
+},
+{
+"cid": "vic-pakenham",
+"owner": "vic-pakenham-2",
+"surname": "French",
+"party": "IND",
+"fp": 0.8,
+"regs": [
+{
+"reg": "841",
+"type": "",
+"dl": true,
+"parse": [
+[
+"cards_vic2026.json",
+"vote1_only"
+]
+],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=fe8ad10e-b87f-474b-ba4b-4050083d5075%2Ffrench%2C%20raymond%20mark.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+}
+],
+"best": [
+0,
+"841",
+1,
+0,
+10,
+false,
+0
+],
+"crop": {
+"file": "vic-pakenham__vic-pakenham-2.png",
+"reg": "841",
+"page": 1,
+"box": null,
+"found": 0,
+"of": 10
+}
+},
+{
+"cid": "vic-pakenham",
+"owner": "vic-pakenham-4",
+"surname": "Ogden",
+"party": "IND",
+"fp": 1.0,
+"regs": [
+{
+"reg": "1521",
+"type": "",
+"dl": true,
+"parse": [
+[
+"cards_vic2026.json",
+"partial"
+]
+],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=926060cb-a48c-4bbd-a327-33e6a1a3fbb2%2Fogden%2C%20lucas%20bradley.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+}
+],
+"best": [
+0,
+"1521",
+1,
+0,
+10,
+false,
+0
+],
+"crop": {
+"file": "vic-pakenham__vic-pakenham-4.png",
+"reg": "1521",
+"page": 1,
+"box": null,
+"found": 0,
+"of": 10
+}
+},
+{
+"cid": "vic-pakenham",
+"owner": "vic-pakenham-10",
+"surname": "Davies",
+"party": "IND",
+"fp": 1.1,
+"regs": [
+{
+"reg": "1444",
+"type": "",
+"dl": true,
+"parse": [
+[
+"cards_vic2026.json",
+"partial"
+]
+],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=003629e9-1c64-4854-92a7-17440de436e5%2Fdavies%2C%20stephanie%20marie.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+}
+],
+"best": [
+0,
+"1444",
+1,
+0,
+10,
+false,
+0
+],
+"crop": {
+"file": "vic-pakenham__vic-pakenham-10.png",
+"reg": "1444",
+"page": 1,
+"box": null,
+"found": 0,
+"of": 10
+}
+},
+{
+"cid": "vic-point-cook",
+"owner": "vic-point-cook-2",
+"surname": "Grech",
+"party": "OTH",
+"fp": 2.9,
+"regs": [
+{
+"reg": "1484",
+"type": "Combined",
+"dl": false,
+"parse": [],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=ad011748-54da-48af-874b-497c5053d238%2Fhtv%20the%20west%20party%20mark%20grech%20point%20cook%20%28%29.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+},
+{
+"reg": "1621",
+"type": "Combined",
+"dl": true,
+"parse": [
+[
+"cards_vic2026.json",
+"partial"
+]
+],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=a3b4e251-374f-40ff-95a5-bdbc28be9244%2Fhtv%20the%20west%20party%20williamstown%20point%20cook.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+}
+],
+"best": [
+11,
+"1621",
+1,
+9,
+9,
+true,
+8422
+],
+"crop": {
+"file": "vic-point-cook__vic-point-cook-2.png",
+"reg": "1621",
+"page": 1,
+"box": [
+657.3598134445399,
+235.61116634555896,
+865.7662763836174,
+508.4793581647174
+],
+"found": 8,
+"of": 9
+}
+},
+{
+"cid": "vic-polwarth",
+"owner": "vic-polwarth-5",
+"surname": "Carbins",
+"party": "ACP",
+"fp": 0.6,
+"regs": [
+{
+"reg": "1370",
+"type": "Single",
+"dl": true,
+"parse": [],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=90f46c27-6758-4963-ba31-516c00810053%2Facp_htv_vic_polwarth_print.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+}
+],
+"best": [
+3,
+"1370",
+1,
+1,
+7,
+true,
+2400
+],
+"crop": {
+"file": "vic-polwarth__vic-polwarth-5.png",
+"reg": "1370",
+"page": 1,
+"box": [
+198.8689,
+290.77299999999997,
+396.77389999999997,
+371.27299999999997
+],
+"found": 1,
+"of": 7
+}
+},
+{
+"cid": "vic-richmond",
+"owner": "vic-richmond-7",
+"surname": "Pead-Philipson",
+"party": "DEM",
+"fp": 1.4,
+"regs": [
+{
+"reg": "1416",
+"type": "Combined",
+"dl": true,
+"parse": [],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=17630422-d7d4-4b22-ada3-c05804235b11%2Faustralian%20democrats%20combined%20richmond%20southern%20metro%202.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+},
+{
+"reg": "1446",
+"type": "Combined",
+"dl": false,
+"parse": [],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=a600be01-7b04-4efd-88a7-b3823daed357%2Faustralian%20democrats%20combined%20richmond%20southern%20metro%204.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+}
+],
+"best": [
+0,
+"1416",
+1,
+0,
+9,
+false,
+273
+],
+"crop": {
+"file": "vic-richmond__vic-richmond-7.png",
+"reg": "1416",
+"page": 1,
+"box": null,
+"found": 0,
+"of": 9
+}
+},
+{
+"cid": "vic-ringwood",
+"owner": "vic-ringwood-5",
+"surname": "Cutts",
+"party": "IND",
+"fp": 6.3,
+"regs": [
+{
+"reg": "944",
+"type": "",
+"dl": true,
+"parse": [
+[
+"cards_vic2026.json",
+"partial"
+]
+],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=279f7d58-c4a0-4674-8936-164f34d6f06e%2Fcutts%2C%20prudence.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+}
+],
+"best": [
+0,
+"944",
+1,
+0,
+9,
+false,
+0
+],
+"crop": {
+"file": "vic-ringwood__vic-ringwood-5.png",
+"reg": "944",
+"page": 1,
+"box": null,
+"found": 0,
+"of": 9
+}
+},
+{
+"cid": "vic-shepparton",
+"owner": "vic-shepparton-9",
+"surname": "Varkey",
+"party": "IND",
+"fp": 0.6,
+"regs": [
+{
+"reg": "1362",
+"type": "",
+"dl": true,
+"parse": [],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=e879acaf-a8a1-4076-8882-648ae9954691%2Fvarkey%2C%20johnson.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+}
+],
+"best": [
+0,
+"1362",
+1,
+0,
+9,
+false,
+0
+],
+"crop": {
+"file": "vic-shepparton__vic-shepparton-9.png",
+"reg": "1362",
+"page": 1,
+"box": null,
+"found": 0,
+"of": 9
+}
+},
+{
+"cid": "vic-south-barwon",
+"owner": "vic-south-barwon-2",
+"surname": "Nelson",
+"party": "IND",
+"fp": 5.6,
+"regs": [
+{
+"reg": "746",
+"type": "",
+"dl": false,
+"parse": [],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=decf5c92-8703-46fd-8920-a833b32bf476%2Fnelson%2C%20ronald.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+},
+{
+"reg": "747",
+"type": "",
+"dl": true,
+"parse": [],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=43875549-943f-4fff-838d-939ef903bbd9%2Fnelson%2C%20ronald.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+},
+{
+"reg": "748",
+"type": "",
+"dl": false,
+"parse": [],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=6c19630a-cc26-410a-a704-7c9a2f4c9808%2Fnelson%2C%20ronald.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+},
+{
+"reg": "750",
+"type": "",
+"dl": false,
+"parse": [],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=244f88e1-b3d7-4ff2-a9f2-1f0e9dc4d33b%2Fnelson%2C%20ronald.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+}
+],
+"best": [
+0,
+"747",
+1,
+0,
+8,
+false,
+0
+],
+"crop": {
+"file": "vic-south-barwon__vic-south-barwon-2.png",
+"reg": "747",
+"page": 1,
+"box": null,
+"found": 0,
+"of": 8
+}
+},
+{
+"cid": "vic-st-albans",
+"owner": "vic-st-albans-6",
+"surname": "Janten",
+"party": "IND",
+"fp": 0.7,
+"regs": [
+{
+"reg": "1069",
+"type": "",
+"dl": true,
+"parse": [
+[
+"cards_vic2026.json",
+"partial"
+],
+[
+"cards_vic2026_openseats.json",
+"partial"
+]
+],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=5b05887b-2a83-48dc-90b4-be6ad93333a1%2Fjanten%2C%20kerry.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+},
+{
+"reg": "1544",
+"type": "",
+"dl": false,
+"parse": [],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=c86d8e95-26ba-42b1-be65-2aa232837113%2Fjanten%2C%20kerry.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+}
+],
+"best": [
+0,
+"1069",
+1,
+0,
+9,
+false,
+0
+],
+"crop": {
+"file": "vic-st-albans__vic-st-albans-6.png",
+"reg": "1069",
+"page": 1,
+"box": null,
+"found": 0,
+"of": 9
+}
+},
+{
+"cid": "vic-sunbury",
+"owner": "vic-sunbury-7",
+"surname": "Bethi",
+"party": "OTH",
+"fp": 0.1,
+"regs": [
+{
+"reg": "1539",
+"type": "Combined",
+"dl": true,
+"parse": [
+[
+"cards_vic2026.json",
+"partial"
+],
+[
+"cards_vic2026_openseats.json",
+"partial"
+]
+],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=b7ff1a92-8ae8-4f62-a94e-12a5c8e8fd15%2Fthe%20republican%20-%20combined%20-%20western%20metro%2C%20sunbury.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+}
+],
+"best": [
+13,
+"1539",
+1,
+11,
+11,
+true,
+3744
+],
+"crop": {
+"file": "vic-sunbury__vic-sunbury-7.png",
+"reg": "1539",
+"page": 1,
+"box": [
+289.75,
+244.707808,
+560.3016536499999,
+632.3704449999999
+],
+"found": 11,
+"of": 11
+}
+},
+{
+"cid": "vic-sunbury",
+"owner": "vic-sunbury-9",
+"surname": "Medcraft",
+"party": "IND",
+"fp": 1.1,
+"regs": [
+{
+"reg": "1388",
+"type": "",
+"dl": true,
+"parse": [],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=9e07af51-96db-42f3-8811-0b1f9cc15866%2Fmedcraft%2C%20stephen%20paul.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+}
+],
+"best": [
+1,
+"1388",
+1,
+1,
+11,
+false,
+452
+],
+"crop": {
+"file": "vic-sunbury__vic-sunbury-9.png",
+"reg": "1388",
+"page": 1,
+"box": null,
+"found": 1,
+"of": 11
+}
+},
+{
+"cid": "vic-sydenham",
+"owner": "vic-sydenham-4",
+"surname": "Lancashire",
+"party": "OTH",
+"fp": 1.0,
+"regs": [
+{
+"reg": "1488",
+"type": "Combined",
+"dl": false,
+"parse": [],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=f1e89b66-1a05-494a-a1e2-51d4a810c7cf%2Fhtv%20the%20west%20party%20sydenham%20revised%20%20-%20reduced%20by%20vec.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+},
+{
+"reg": "1620",
+"type": "Combined",
+"dl": true,
+"parse": [
+[
+"cards_vic2026.json",
+"partial"
+],
+[
+"cards_vic2026_openseats.json",
+"partial"
+]
+],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=bc91aa85-84b3-493d-8f8f-00882447a75b%2Fsydenham%20kororoit%20st%20albans.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+},
+{
+"reg": "1623",
+"type": "Combined",
+"dl": true,
+"parse": [
+[
+"cards_vic2026.json",
+"partial"
+]
+],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=98678aab-6692-493a-8e14-1bff1715e09d%2Fhtv%20the%20west%20party%20sydenham%20kororoit.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+}
+],
+"best": [
+14,
+"1620",
+1,
+12,
+12,
+true,
+8727
+],
+"crop": {
+"file": "vic-sydenham__vic-sydenham-4.png",
+"reg": "1620",
+"page": 1,
+"box": [
+211.5696464711309,
+290.6867655768556,
+446.34015984490213,
+611.6813741859465
+],
+"found": 10,
+"of": 12
+}
+},
+{
+"cid": "vic-sydenham",
+"owner": "vic-sydenham-5",
+"surname": "Kerr",
+"party": "IND",
+"fp": 2.3,
+"regs": [
+{
+"reg": "1152",
+"type": "",
+"dl": false,
+"parse": [],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=fdf08414-fef3-411c-96ec-cc99dba26a07%2Fkerr%2C%20maria.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+},
+{
+"reg": "1356",
+"type": "",
+"dl": true,
+"parse": [
+[
+"cards_vic2026.json",
+"complete"
+]
+],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=3d1fd13f-73fb-4145-854b-2c66a44cad5d%2Fkerr%2C%20maria.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+}
+],
+"best": [
+0,
+"1356",
+1,
+0,
+12,
+false,
+0
+],
+"crop": {
+"file": "vic-sydenham__vic-sydenham-5.png",
+"reg": "1356",
+"page": 1,
+"box": null,
+"found": 0,
+"of": 12
+}
+},
+{
+"cid": "vic-tarneit",
+"owner": "vic-tarneit-1",
+"surname": "Moinuddin",
+"party": "IND",
+"fp": 1.3,
+"regs": [
+{
+"reg": "760",
+"type": "",
+"dl": true,
+"parse": [
+[
+"cards_vic2026.json",
+"partial"
+]
+],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=d38ce75a-112c-4a92-8ed7-604c3e805b99%2Fmoinuddin%2C%20aijaz.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+}
+],
+"best": [
+14,
+"760",
+1,
+12,
+12,
+true,
+3628
+],
+"crop": {
+"file": "vic-tarneit__vic-tarneit-1.png",
+"reg": "760",
+"page": 1,
+"box": [
+616.9279523280007,
+451.8274550936321,
+931.2989345542045,
+544.4324534017571
+],
+"found": 1,
+"of": 12
+}
+},
+{
+"cid": "vic-tarneit",
+"owner": "vic-tarneit-3",
+"surname": "Islam",
+"party": "IND",
+"fp": 0.5,
+"regs": [
+{
+"reg": "1449",
+"type": "",
+"dl": true,
+"parse": [
+[
+"cards_vic2026.json",
+"partial"
+]
+],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=7a3427b4-9605-42b4-a94c-a190d477354b%2Fislam%2C%20s%20m%20zaberul.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+}
+],
+"best": [
+0,
+"1449",
+1,
+0,
+12,
+false,
+0
+],
+"crop": {
+"file": "vic-tarneit__vic-tarneit-3.png",
+"reg": "1449",
+"page": 1,
+"box": null,
+"found": 0,
+"of": 12
+}
+},
+{
+"cid": "vic-tarneit",
+"owner": "vic-tarneit-7",
+"surname": "Ahmed",
+"party": "IND",
+"fp": 0.5,
+"regs": [
+{
+"reg": "701",
+"type": "",
+"dl": true,
+"parse": [
+[
+"cards_vic2026.json",
+"partial"
+],
+[
+"cards_vic2026_openseats.json",
+"partial"
+]
+],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=b24269a3-fdb5-4c4f-b4d5-92d0b6553896%2Fahmed%2C%20rahima%20ibrahim.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+},
+{
+"reg": "1247",
+"type": "",
+"dl": false,
+"parse": [],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=c44db0b4-4bc1-47a5-9bc4-af434acf24e1%2Fahmed%2C%20rahima%20ibrahim.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+}
+],
+"best": [
+14,
+"701",
+1,
+12,
+12,
+true,
+1243
+],
+"crop": {
+"file": "vic-tarneit__vic-tarneit-7.png",
+"reg": "701",
+"page": 1,
+"box": [
+0,
+152.6599920475,
+216.733626469532,
+475.49998143749997
+],
+"found": 12,
+"of": 12
+}
+},
+{
+"cid": "vic-wendouree",
+"owner": "vic-wendouree-3",
+"surname": "Byrne",
+"party": "FFP",
+"fp": 2.7,
+"regs": [
+{
+"reg": "514",
+"type": "Single",
+"dl": false,
+"parse": [],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=19019643-a779-44c0-bd84-110940e55d15%2Fwendouree.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+},
+{
+"reg": "1212",
+"type": "Combined",
+"dl": true,
+"parse": [
+[
+"cards_vic2026.json",
+"partial"
+],
+[
+"cards_vic2026_openseats.json",
+"partial"
+]
+],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=7fc4324b-07f2-4b88-bfb4-315649b04107%2Ffamilyfirst_western-vic-polwarth-geelong-seats-wendouree_version%201.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+}
+],
+"best": [
+9,
+"1212",
+2,
+7,
+7,
+true,
+2321
+],
+"crop": {
+"file": "vic-wendouree__vic-wendouree-3.png",
+"reg": "1212",
+"page": 2,
+"box": [
+560.4583,
+93.08544200339998,
+792.6623489195499,
+442.64842771087604
+],
+"found": 7,
+"of": 7
+}
+},
+{
+"cid": "vic-werribee",
+"owner": "vic-werribee-1",
+"surname": "Hopper",
+"party": "OTH",
+"fp": 8.3,
+"regs": [
+{
+"reg": "1479",
+"type": "Combined",
+"dl": false,
+"parse": [],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=b1cc669e-2770-470d-aae6-9f932aa78277%2Fhtv%20the%20west%20party%20paul%20hopper%20werribee%20%28%29.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+},
+{
+"reg": "1616",
+"type": "Combined",
+"dl": true,
+"parse": [
+[
+"cards_vic2026.json",
+"partial"
+],
+[
+"cards_vic2026_openseats.json",
+"partial"
+]
+],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=c18f1a2b-829c-4fdb-9157-59488fb16d14%2Fhtv%20the%20west%20party%20werribee%20tarneit.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+}
+],
+"best": [
+12,
+"1616",
+1,
+10,
+10,
+true,
+9379
+],
+"crop": {
+"file": "vic-werribee__vic-werribee-1.png",
+"reg": "1616",
+"page": 1,
+"box": [
+420.97309477798683,
+206.73384428217963,
+638.5209340892744,
+523.7079489284457
+],
+"found": 10,
+"of": 10
+}
+},
+{
+"cid": "vic-werribee",
+"owner": "vic-werribee-10",
+"surname": "Kayagurla",
+"party": "OTH",
+"fp": 0.3,
+"regs": [
+{
+"reg": "1537",
+"type": "Combined",
+"dl": true,
+"parse": [
+[
+"cards_vic2026.json",
+"complete"
+]
+],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=05a8b849-a836-4b62-9397-57be385c77a7%2Fthe%20republican%20-%20combined%20-%20western%20metro%2C%20werribee.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+}
+],
+"best": [
+12,
+"1537",
+1,
+10,
+10,
+true,
+3725
+],
+"crop": {
+"file": "vic-werribee__vic-werribee-10.png",
+"reg": "1537",
+"page": 1,
+"box": [
+293.85,
+243.89473999999996,
+553.7894215,
+615.9605499999999
+],
+"found": 10,
+"of": 10
+}
+},
+{
+"cid": "vic-williamstown",
+"owner": "vic-williamstown-5",
+"surname": "Yarra",
+"party": "OTH",
+"fp": 0.1,
+"regs": [
+{
+"reg": "1540",
+"type": "Combined",
+"dl": true,
+"parse": [
+[
+"cards_vic2026.json",
+"partial"
+]
+],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=bb4b9eec-1c30-4ce9-ad7a-cf74ab316996%2Fthe%20republican%20-%20combined%20-%20western%20metro%2C%20williamstown.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+}
+],
+"best": [
+11,
+"1540",
+1,
+9,
+9,
+true,
+4021
+],
+"crop": {
+"file": "vic-williamstown__vic-williamstown-5.png",
+"reg": "1540",
+"page": 1,
+"box": [
+311.6,
+250.00192199999992,
+560.49483932,
+626.5890172000001
+],
+"found": 9,
+"of": 9
+}
+},
+{
+"cid": "vic-williamstown",
+"owner": "vic-williamstown-8",
+"surname": "Briffa",
+"party": "IND",
+"fp": 7.6,
+"regs": [
+{
+"reg": "833",
+"type": "",
+"dl": true,
+"parse": [
+[
+"cards_vic2026.json",
+"complete"
+],
+[
+"cards_vic2026_manual.json",
+"open"
+]
+],
+"pdf": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=3d219fdf-2647-4c3c-a75c-8bb66f9599b2%2Fhtvc%20%20williamstown%20final%20-%20briffa.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+}
+],
+"best": [
+1,
+"833",
+1,
+1,
+9,
+false,
+9309
+],
+"crop": {
+"file": "vic-williamstown__vic-williamstown-8.png",
+"reg": "833",
+"page": 1,
+"box": [
+637.8006912010671,
+60.553314121824826,
+841.92,
+147.79097155542485
+],
+"found": 1,
+"of": 9
+}
+}
+]

@@ -1,0 +1,167 @@
+{
+"vic-albert-park": {
+"numbers": {
+"vic-albert-park-1": 3,
+"vic-albert-park-5": 5
+},
+"full": false,
+"n": 7,
+"box": [
+60.1195,
+272.66502260000004,
+241.6136,
+457.9170226
+]
+},
+"vic-ashwood": {
+"numbers": {
+"vic-ashwood-6": 4
+},
+"full": false,
+"n": 7,
+"box": [
+65.3732,
+455.9170226,
+241.6136,
+641.1690226000001
+]
+},
+"vic-bentleigh": {
+"numbers": {},
+"full": false,
+"n": 6,
+"box": [
+64.6221,
+639.1690226000001,
+241.6136,
+910.236
+]
+},
+"vic-brighton": {
+"numbers": {
+"vic-brighton-2": 4
+},
+"full": false,
+"n": 8,
+"box": [
+200.604,
+327.02332260000003,
+373.1455,
+532.3527226
+]
+},
+"vic-caulfield": {
+"numbers": {
+"vic-caulfield-2": 4
+},
+"full": false,
+"n": 7,
+"box": [
+199.6136,
+530.3527226,
+292.3293,
+910.236
+]
+},
+"vic-hawthorn": {
+"numbers": {
+"vic-hawthorn-3": 4
+},
+"full": false,
+"n": 7,
+"box": [
+331.1455,
+200.96422259999997,
+509.9643,
+392.6004226
+]
+},
+"vic-kew": {
+"numbers": {
+"vic-kew-1": 6,
+"vic-kew-2": 5,
+"vic-kew-10": 7
+},
+"full": false,
+"n": 10,
+"box": [
+344.6531,
+390.6004226,
+499.4424,
+636.0848226
+]
+},
+"vic-malvern": {
+"numbers": {
+"vic-malvern-6": 4
+},
+"full": false,
+"n": 7,
+"box": [
+335.6528,
+634.0848226,
+437.8863,
+910.236
+]
+},
+"vic-oakleigh": {
+"numbers": {},
+"full": false,
+"n": 6,
+"box": [
+467.9643,
+161.23302260000003,
+769.9643,
+326.4074226
+]
+},
+"vic-prahran": {
+"numbers": {
+"vic-prahran-1": 5,
+"vic-prahran-3": 6,
+"vic-prahran-5": 7,
+"vic-prahran-8": 8
+},
+"full": false,
+"n": 13,
+"box": [
+469.85429999999997,
+324.4074226,
+771.8543,
+630.1242225999999
+]
+},
+"vic-sandringham": {
+"numbers": {},
+"full": false,
+"n": 5,
+"box": [
+457.4424,
+628.1242225999999,
+759.4424,
+910.236
+]
+},
+"vic-brunswick": {
+"numbers": {},
+"full": false,
+"n": 8,
+"box": [
+395.8863,
+844.1695,
+499.4424,
+910.236
+]
+},
+"vic-essendon": {
+"numbers": {},
+"full": false,
+"n": 8,
+"box": [
+250.3293,
+854.1685,
+377.6528,
+910.236
+]
+}
+}

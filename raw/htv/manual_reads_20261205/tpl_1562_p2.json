@@ -1,0 +1,1524 @@
+{
+"vic-berwick": {
+"numbers": {
+"vic-berwick-1": 6,
+"vic-berwick-2": 7,
+"vic-berwick-3": 2,
+"vic-berwick-4": 4,
+"vic-berwick-6": 8,
+"vic-berwick-7": 3,
+"vic-berwick-8": 9,
+"vic-berwick-9": 5
+},
+"full": false,
+"one_missing": "vic-berwick-5",
+"n": 9,
+"box": [
+-20.25000103125,
+78.49999656249986,
+134.4726542719725,
+180.99999237499992
+]
+},
+"vic-box-hill": {
+"numbers": {
+"vic-box-hill-1": 7,
+"vic-box-hill-2": 4,
+"vic-box-hill-3": 5,
+"vic-box-hill-5": 2,
+"vic-box-hill-6": 6,
+"vic-box-hill-7": 8,
+"vic-box-hill-8": 3
+},
+"full": false,
+"one_missing": "vic-box-hill-4",
+"n": 8,
+"box": [
+-20.25000103125,
+178.99999237499992,
+134.4726542719725,
+271.74998859375
+]
+},
+"vic-brighton": {
+"numbers": {
+"vic-brighton-1": 3,
+"vic-brighton-2": 8,
+"vic-brighton-3": 4,
+"vic-brighton-4": 5,
+"vic-brighton-5": 7,
+"vic-brighton-7": 2,
+"vic-brighton-8": 6
+},
+"full": false,
+"one_missing": "vic-brighton-6",
+"n": 8,
+"box": [
+-20.25000103125,
+269.74998859375,
+134.4726542719725,
+363.24998478124985
+]
+},
+"vic-broadmeadows": {
+"numbers": {
+"vic-broadmeadows-1": 9,
+"vic-broadmeadows-2": 6,
+"vic-broadmeadows-4": 8,
+"vic-broadmeadows-5": 5,
+"vic-broadmeadows-6": 7,
+"vic-broadmeadows-7": 2,
+"vic-broadmeadows-8": 3,
+"vic-broadmeadows-9": 4
+},
+"full": false,
+"one_missing": null,
+"n": 10,
+"box": [
+-20.25000103125,
+361.24998478124985,
+134.4726542719725,
+471.9999802499999
+]
+},
+"vic-brunswick": {
+"numbers": {},
+"full": false,
+"one_missing": null,
+"n": 8,
+"box": [
+-20.25000103125,
+469.9999802499999,
+134.4726542719725,
+544.7499772187498
+]
+},
+"vic-bulleen": {
+"numbers": {
+"vic-bulleen-1": 4,
+"vic-bulleen-2": 7,
+"vic-bulleen-3": 2,
+"vic-bulleen-5": 5,
+"vic-bulleen-6": 8,
+"vic-bulleen-7": 6,
+"vic-bulleen-8": 3
+},
+"full": false,
+"one_missing": "vic-bulleen-4",
+"n": 8,
+"box": [
+-20.25000103125,
+542.7499772187498,
+134.4726542719725,
+635.4999734374999
+]
+},
+"vic-bundoora": {
+"numbers": {
+"vic-bundoora-1": 2,
+"vic-bundoora-2": 7,
+"vic-bundoora-4": 3,
+"vic-bundoora-5": 4,
+"vic-bundoora-6": 5,
+"vic-bundoora-7": 6,
+"vic-bundoora-8": 8
+},
+"full": false,
+"one_missing": "vic-bundoora-3",
+"n": 8,
+"box": [
+-20.25000103125,
+633.4999734374999,
+134.4726542719725,
+840.88
+]
+},
+"vic-carrum": {
+"numbers": {
+"vic-carrum-1": 3,
+"vic-carrum-2": 8,
+"vic-carrum-3": 4,
+"vic-carrum-4": 5,
+"vic-carrum-5": 2,
+"vic-carrum-6": 6,
+"vic-carrum-7": 7
+},
+"full": false,
+"one_missing": "vic-carrum-8",
+"n": 8,
+"box": [
+92.47265427197249,
+78.49999656249986,
+247.1953020751953,
+171.99999274999982
+]
+},
+"vic-caulfield": {
+"numbers": {
+"vic-caulfield-1": 6,
+"vic-caulfield-2": 3,
+"vic-caulfield-3": 7,
+"vic-caulfield-4": 5,
+"vic-caulfield-5": 2,
+"vic-caulfield-7": 4
+},
+"full": false,
+"one_missing": "vic-caulfield-6",
+"n": 7,
+"box": [
+92.47265427197249,
+169.99999274999982,
+247.1953020751953,
+253.7499893437498
+]
+},
+"vic-clarinda": {
+"numbers": {
+"vic-clarinda-1": 3,
+"vic-clarinda-2": 6,
+"vic-clarinda-3": 5,
+"vic-clarinda-4": 7,
+"vic-clarinda-5": 2,
+"vic-clarinda-6": 4
+},
+"full": false,
+"one_missing": "vic-clarinda-7",
+"n": 7,
+"box": [
+92.47265427197249,
+251.7499893437498,
+247.1953020751953,
+336.24998590625
+]
+},
+"vic-cranbourne": {
+"numbers": {
+"vic-cranbourne-1": 5,
+"vic-cranbourne-2": 2,
+"vic-cranbourne-3": 7,
+"vic-cranbourne-5": 6,
+"vic-cranbourne-6": 8,
+"vic-cranbourne-7": 4,
+"vic-cranbourne-8": 3
+},
+"full": false,
+"one_missing": "vic-cranbourne-4",
+"n": 8,
+"box": [
+92.47265427197249,
+334.24998590625,
+247.1953020751953,
+427.74998209374985
+]
+},
+"vic-croydon": {
+"numbers": {
+"vic-croydon-1": 6,
+"vic-croydon-2": 5,
+"vic-croydon-3": 3,
+"vic-croydon-4": 2,
+"vic-croydon-6": 8,
+"vic-croydon-7": 4,
+"vic-croydon-8": 7
+},
+"full": false,
+"one_missing": "vic-croydon-5",
+"n": 8,
+"box": [
+92.47265427197249,
+425.74998209374985,
+247.1953020751953,
+518.4999783124999
+]
+},
+"vic-dandenong": {
+"numbers": {
+"vic-dandenong-2": 8,
+"vic-dandenong-3": 3,
+"vic-dandenong-4": 2,
+"vic-dandenong-5": 6,
+"vic-dandenong-6": 5,
+"vic-dandenong-7": 7,
+"vic-dandenong-8": 4
+},
+"full": false,
+"one_missing": "vic-dandenong-1",
+"n": 8,
+"box": [
+92.47265427197249,
+516.4999783124999,
+247.1953020751953,
+609.9999744999998
+]
+},
+"vic-eildon": {
+"numbers": {
+"vic-eildon-1": 4,
+"vic-eildon-3": 3,
+"vic-eildon-4": 2,
+"vic-eildon-5": 7,
+"vic-eildon-6": 8,
+"vic-eildon-7": 6,
+"vic-eildon-8": 5
+},
+"full": false,
+"one_missing": "vic-eildon-2",
+"n": 8,
+"box": [
+92.47265427197249,
+607.9999744999998,
+247.1953020751953,
+701.4999706874999
+]
+},
+"vic-eltham": {
+"numbers": {
+"vic-eltham-1": 7,
+"vic-eltham-3": 4,
+"vic-eltham-4": 2,
+"vic-eltham-5": 5,
+"vic-eltham-6": 3,
+"vic-eltham-7": 6
+},
+"full": false,
+"one_missing": "vic-eltham-2",
+"n": 7,
+"box": [
+92.47265427197249,
+699.4999706874999,
+247.1953020751953,
+840.88
+]
+},
+"vic-essendon": {
+"numbers": {
+"vic-essendon-1": 3,
+"vic-essendon-2": 4,
+"vic-essendon-4": 8,
+"vic-essendon-5": 5,
+"vic-essendon-6": 6,
+"vic-essendon-7": 2,
+"vic-essendon-8": 7
+},
+"full": false,
+"one_missing": "vic-essendon-3",
+"n": 8,
+"box": [
+205.1953020751953,
+78.49999656249986,
+359.9179573784178,
+171.99999274999982
+]
+},
+"vic-eureka": {
+"numbers": {
+"vic-eureka-1": 5,
+"vic-eureka-2": 8,
+"vic-eureka-3": 7,
+"vic-eureka-4": 9,
+"vic-eureka-5": 3,
+"vic-eureka-6": 6,
+"vic-eureka-7": 4,
+"vic-eureka-9": 2
+},
+"full": false,
+"one_missing": "vic-eureka-8",
+"n": 9,
+"box": [
+205.1953020751953,
+169.99999274999982,
+359.9179573784178,
+271.74998859375
+]
+},
+"vic-euroa": {
+"numbers": {
+"vic-euroa-2": 2,
+"vic-euroa-3": 5,
+"vic-euroa-6": 3,
+"vic-euroa-7": 7
+},
+"full": false,
+"one_missing": null,
+"n": 7,
+"box": [
+205.1953020751953,
+269.74998859375,
+359.9179573784178,
+354.24998515625
+]
+},
+"vic-evelyn": {
+"numbers": {
+"vic-evelyn-1": 5,
+"vic-evelyn-2": 2,
+"vic-evelyn-3": 6,
+"vic-evelyn-5": 4,
+"vic-evelyn-6": 3,
+"vic-evelyn-7": 7
+},
+"full": false,
+"one_missing": "vic-evelyn-4",
+"n": 7,
+"box": [
+205.1953020751953,
+352.24998515625,
+359.9179573784178,
+436.74998171874995
+]
+},
+"vic-footscray": {
+"numbers": {},
+"full": false,
+"one_missing": null,
+"n": 15,
+"box": [
+205.1953020751953,
+434.74998171874995,
+359.9179573784178,
+508.74997871874984
+]
+},
+"vic-frankston": {
+"numbers": {
+"vic-frankston-1": 8,
+"vic-frankston-2": 6,
+"vic-frankston-3": 5,
+"vic-frankston-4": 2,
+"vic-frankston-5": 9,
+"vic-frankston-6": 3,
+"vic-frankston-8": 4,
+"vic-frankston-9": 7
+},
+"full": false,
+"one_missing": null,
+"n": 11,
+"box": [
+205.1953020751953,
+506.74997871874984,
+359.9179573784178,
+626.4999738124998
+]
+},
+"vic-geelong": {
+"numbers": {
+"vic-geelong-1": 6,
+"vic-geelong-3": 2,
+"vic-geelong-4": 4,
+"vic-geelong-5": 3,
+"vic-geelong-6": 8,
+"vic-geelong-7": 5,
+"vic-geelong-8": 7
+},
+"full": false,
+"one_missing": "vic-geelong-2",
+"n": 8,
+"box": [
+205.1953020751953,
+624.4999738124998,
+359.9179573784178,
+717.9999699999998
+]
+},
+"vic-gippsland-east": {
+"numbers": {
+"vic-gippsland-east-1": 7,
+"vic-gippsland-east-2": 5,
+"vic-gippsland-east-3": 6,
+"vic-gippsland-east-5": 4,
+"vic-gippsland-east-6": 3,
+"vic-gippsland-east-7": 2
+},
+"full": false,
+"one_missing": "vic-gippsland-east-4",
+"n": 7,
+"box": [
+205.1953020751953,
+715.9999699999998,
+359.9179573784178,
+840.88
+]
+},
+"vic-gippsland-south": {
+"numbers": {
+"vic-gippsland-south-1": 3,
+"vic-gippsland-south-2": 4,
+"vic-gippsland-south-4": 7,
+"vic-gippsland-south-5": 5,
+"vic-gippsland-south-6": 6,
+"vic-gippsland-south-7": 2
+},
+"full": false,
+"one_missing": "vic-gippsland-south-3",
+"n": 7,
+"box": [
+317.9179573784178,
+15.499999187499952,
+472.6406051816406,
+99.99999574999993
+]
+},
+"vic-glen-waverley": {
+"numbers": {
+"vic-glen-waverley-2": 6,
+"vic-glen-waverley-3": 2,
+"vic-glen-waverley-4": 4,
+"vic-glen-waverley-5": 3,
+"vic-glen-waverley-6": 7,
+"vic-glen-waverley-7": 5
+},
+"full": false,
+"one_missing": "vic-glen-waverley-1",
+"n": 7,
+"box": [
+317.9179573784178,
+97.99999574999993,
+472.6406051816406,
+181.7499923437499
+]
+},
+"vic-greenvale": {
+"numbers": {
+"vic-greenvale-1": 6,
+"vic-greenvale-2": 9,
+"vic-greenvale-3": 8,
+"vic-greenvale-5": 2,
+"vic-greenvale-6": 7,
+"vic-greenvale-7": 3,
+"vic-greenvale-8": 4,
+"vic-greenvale-10": 5
+},
+"full": false,
+"one_missing": null,
+"n": 10,
+"box": [
+317.9179573784178,
+179.7499923437499,
+472.6406051816406,
+291.24998778124996
+]
+},
+"vic-hastings": {
+"numbers": {
+"vic-hastings-1": 3,
+"vic-hastings-2": 6,
+"vic-hastings-3": 5,
+"vic-hastings-4": 4,
+"vic-hastings-6": 7,
+"vic-hastings-7": 2
+},
+"full": false,
+"one_missing": "vic-hastings-5",
+"n": 7,
+"box": [
+317.9179573784178,
+289.24998778124996,
+472.6406051816406,
+373.74998434374993
+]
+},
+"vic-hawthorn": {
+"numbers": {
+"vic-hawthorn-1": 5,
+"vic-hawthorn-2": 6,
+"vic-hawthorn-3": 4,
+"vic-hawthorn-4": 3,
+"vic-hawthorn-5": 2,
+"vic-hawthorn-6": 7
+},
+"full": false,
+"one_missing": "vic-hawthorn-7",
+"n": 7,
+"box": [
+317.9179573784178,
+371.74998434374993,
+472.6406051816406,
+455.4999809374999
+]
+},
+"vic-ivanhoe": {
+"numbers": {
+"vic-ivanhoe-1": 4,
+"vic-ivanhoe-2": 8,
+"vic-ivanhoe-3": 6,
+"vic-ivanhoe-5": 3,
+"vic-ivanhoe-6": 2,
+"vic-ivanhoe-7": 7,
+"vic-ivanhoe-8": 5
+},
+"full": false,
+"one_missing": "vic-ivanhoe-4",
+"n": 8,
+"box": [
+317.9179573784178,
+453.4999809374999,
+472.6406051816406,
+546.999977125
+]
+},
+"vic-kalkallo": {
+"numbers": {
+"vic-kalkallo-1": 5,
+"vic-kalkallo-3": 2,
+"vic-kalkallo-4": 4,
+"vic-kalkallo-5": 3,
+"vic-kalkallo-6": 6,
+"vic-kalkallo-7": 7,
+"vic-kalkallo-8": 8
+},
+"full": false,
+"one_missing": "vic-kalkallo-2",
+"n": 8,
+"box": [
+317.9179573784178,
+544.999977125,
+472.6406051816406,
+638.4999733124998
+]
+},
+"vic-kew": {
+"numbers": {
+"vic-kew-1": 6,
+"vic-kew-2": 7,
+"vic-kew-3": 9,
+"vic-kew-4": 8,
+"vic-kew-5": 4,
+"vic-kew-8": 2,
+"vic-kew-9": 5,
+"vic-kew-10": 3
+},
+"full": false,
+"one_missing": null,
+"n": 10,
+"box": [
+317.9179573784178,
+636.4999733124998,
+472.6406051816406,
+840.88
+]
+},
+"vic-kororoit": {
+"numbers": {
+"vic-kororoit-1": 2,
+"vic-kororoit-2": 9,
+"vic-kororoit-3": 7,
+"vic-kororoit-4": 4,
+"vic-kororoit-5": 8,
+"vic-kororoit-7": 6,
+"vic-kororoit-8": 3,
+"vic-kororoit-9": 5
+},
+"full": false,
+"one_missing": "vic-kororoit-6",
+"n": 9,
+"box": [
+430.6406051816406,
+15.499999187499952,
+616.874974171875,
+117.9999949999999
+]
+},
+"vic-lara": {
+"numbers": {
+"vic-lara-1": 8,
+"vic-lara-2": 4,
+"vic-lara-3": 2,
+"vic-lara-4": 6,
+"vic-lara-5": 3,
+"vic-lara-6": 7,
+"vic-lara-7": 5
+},
+"full": false,
+"one_missing": "vic-lara-8",
+"n": 8,
+"box": [
+430.6406051816406,
+115.9999949999999,
+616.874974171875,
+208.74999121874998
+]
+},
+"vic-laverton": {
+"numbers": {
+"vic-laverton-1": 8,
+"vic-laverton-2": 3,
+"vic-laverton-3": 4,
+"vic-laverton-4": 2,
+"vic-laverton-5": 7,
+"vic-laverton-6": 5,
+"vic-laverton-7": 6,
+"vic-laverton-9": 9
+},
+"full": false,
+"one_missing": "vic-laverton-8",
+"n": 9,
+"box": [
+430.6406051816406,
+206.74999121874998,
+616.874974171875,
+309.24998703124993
+]
+},
+"vic-lowan": {
+"numbers": {
+"vic-lowan-1": 5,
+"vic-lowan-2": 3,
+"vic-lowan-4": 6,
+"vic-lowan-5": 2,
+"vic-lowan-6": 4,
+"vic-lowan-7": 8,
+"vic-lowan-8": 7
+},
+"full": false,
+"one_missing": "vic-lowan-3",
+"n": 8,
+"box": [
+430.6406051816406,
+307.24998703124993,
+616.874974171875,
+399.9999832499998
+]
+},
+"vic-macedon": {
+"numbers": {
+"vic-macedon-1": 4,
+"vic-macedon-2": 7,
+"vic-macedon-3": 9,
+"vic-macedon-4": 8,
+"vic-macedon-5": 3,
+"vic-macedon-6": 2,
+"vic-macedon-7": 6,
+"vic-macedon-9": 5
+},
+"full": false,
+"one_missing": "vic-macedon-8",
+"n": 9,
+"box": [
+430.6406051816406,
+397.9999832499998,
+616.874974171875,
+500.49997906249996
+]
+},
+"vic-malvern": {
+"numbers": {
+"vic-malvern-1": 2,
+"vic-malvern-2": 5,
+"vic-malvern-3": 3,
+"vic-malvern-4": 7,
+"vic-malvern-5": 6,
+"vic-malvern-6": 4
+},
+"full": false,
+"one_missing": "vic-malvern-7",
+"n": 7,
+"box": [
+430.6406051816406,
+498.49997906249996,
+616.874974171875,
+582.9999756249999
+]
+},
+"vic-melbourne": {
+"numbers": {
+"vic-melbourne-1": 2,
+"vic-melbourne-2": 8,
+"vic-melbourne-3": 3,
+"vic-melbourne-4": 7,
+"vic-melbourne-5": 6,
+"vic-melbourne-6": 5,
+"vic-melbourne-8": 9,
+"vic-melbourne-9": 4
+},
+"full": false,
+"one_missing": "vic-melbourne-7",
+"n": 9,
+"box": [
+430.6406051816406,
+580.9999756249999,
+616.874974171875,
+682.7499714687499
+]
+},
+"vic-melton": {
+"numbers": {
+"vic-melton-1": 3,
+"vic-melton-3": 7,
+"vic-melton-5": 8,
+"vic-melton-7": 2,
+"vic-melton-8": 9,
+"vic-melton-9": 6,
+"vic-melton-10": 5,
+"vic-melton-11": 4
+},
+"full": false,
+"one_missing": null,
+"n": 11,
+"box": [
+430.6406051816406,
+680.7499714687499,
+616.874974171875,
+840.88
+]
+},
+"vic-mildura": {
+"numbers": {
+"vic-mildura-1": 2,
+"vic-mildura-2": 3,
+"vic-mildura-3": 6,
+"vic-mildura-5": 7,
+"vic-mildura-6": 4,
+"vic-mildura-7": 5
+},
+"full": false,
+"one_missing": "vic-mildura-4",
+"n": 7,
+"box": [
+574.874974171875,
+15.499999187499952,
+729.5976294750974,
+99.99999574999993
+]
+},
+"vic-mill-park": {
+"numbers": {
+"vic-mill-park-1": 6,
+"vic-mill-park-3": 2,
+"vic-mill-park-4": 7,
+"vic-mill-park-5": 4,
+"vic-mill-park-6": 8,
+"vic-mill-park-7": 3,
+"vic-mill-park-8": 5
+},
+"full": false,
+"one_missing": "vic-mill-park-2",
+"n": 8,
+"box": [
+574.874974171875,
+97.99999574999993,
+729.5976294750974,
+190.74999196875
+]
+},
+"vic-monbulk": {
+"numbers": {
+"vic-monbulk-2": 5,
+"vic-monbulk-3": 4,
+"vic-monbulk-4": 2,
+"vic-monbulk-5": 6,
+"vic-monbulk-6": 3,
+"vic-monbulk-7": 7
+},
+"full": false,
+"one_missing": "vic-monbulk-1",
+"n": 7,
+"box": [
+574.874974171875,
+188.74999196875,
+729.5976294750974,
+273.24998853125
+]
+},
+"vic-mordialloc": {
+"numbers": {
+"vic-mordialloc-2": 8,
+"vic-mordialloc-3": 2,
+"vic-mordialloc-4": 3,
+"vic-mordialloc-5": 4,
+"vic-mordialloc-6": 7,
+"vic-mordialloc-7": 6,
+"vic-mordialloc-8": 5
+},
+"full": false,
+"one_missing": "vic-mordialloc-1",
+"n": 8,
+"box": [
+574.874974171875,
+271.24998853125,
+729.5976294750974,
+364.74998471874983
+]
+},
+"vic-mornington": {
+"numbers": {
+"vic-mornington-1": 7,
+"vic-mornington-2": 5,
+"vic-mornington-4": 3,
+"vic-mornington-5": 6,
+"vic-mornington-6": 4,
+"vic-mornington-7": 2
+},
+"full": false,
+"one_missing": "vic-mornington-3",
+"n": 7,
+"box": [
+574.874974171875,
+362.74998471874983,
+729.5976294750974,
+446.4999813124998
+]
+},
+"vic-morwell": {
+"numbers": {
+"vic-morwell-1": 2,
+"vic-morwell-2": 5,
+"vic-morwell-3": 6,
+"vic-morwell-4": 4,
+"vic-morwell-6": 7,
+"vic-morwell-7": 3
+},
+"full": false,
+"one_missing": "vic-morwell-5",
+"n": 7,
+"box": [
+574.874974171875,
+444.4999813124998,
+729.5976294750974,
+528.9999778749998
+]
+},
+"vic-mulgrave": {
+"numbers": {
+"vic-mulgrave-1": 5,
+"vic-mulgrave-2": 7,
+"vic-mulgrave-4": 6,
+"vic-mulgrave-5": 2,
+"vic-mulgrave-6": 3,
+"vic-mulgrave-7": 4,
+"vic-mulgrave-8": 8
+},
+"full": false,
+"one_missing": "vic-mulgrave-3",
+"n": 8,
+"box": [
+574.874974171875,
+526.9999778749998,
+729.5976294750974,
+620.4999740624999
+]
+},
+"vic-murray-plains": {
+"numbers": {
+"vic-murray-plains-1": 7,
+"vic-murray-plains-3": 2,
+"vic-murray-plains-4": 3,
+"vic-murray-plains-5": 4,
+"vic-murray-plains-6": 5,
+"vic-murray-plains-7": 6
+},
+"full": false,
+"one_missing": "vic-murray-plains-2",
+"n": 7,
+"box": [
+574.874974171875,
+618.4999740624999,
+729.5976294750974,
+702.9999706249998
+]
+},
+"vic-narracan": {
+"numbers": {
+"vic-narracan-1": 2,
+"vic-narracan-3": 5,
+"vic-narracan-4": 6,
+"vic-narracan-5": 3,
+"vic-narracan-6": 4
+},
+"full": false,
+"one_missing": "vic-narracan-2",
+"n": 6,
+"box": [
+574.874974171875,
+700.9999706249998,
+729.5976294750974,
+840.88
+]
+},
+"vic-narre-warren-north": {
+"numbers": {
+"vic-narre-warren-north-2": 4,
+"vic-narre-warren-north-3": 2,
+"vic-narre-warren-north-4": 3,
+"vic-narre-warren-north-5": 5,
+"vic-narre-warren-north-6": 6,
+"vic-narre-warren-north-7": 7,
+"vic-narre-warren-north-8": 8
+},
+"full": false,
+"one_missing": "vic-narre-warren-north-1",
+"n": 8,
+"box": [
+687.5976294750974,
+15.499999187499952,
+842.3202772783203,
+108.99999537499991
+]
+},
+"vic-narre-warren-south": {
+"numbers": {
+"vic-narre-warren-south-1": 8,
+"vic-narre-warren-south-2": 4,
+"vic-narre-warren-south-3": 5,
+"vic-narre-warren-south-4": 3,
+"vic-narre-warren-south-5": 2,
+"vic-narre-warren-south-6": 7,
+"vic-narre-warren-south-7": 6
+},
+"full": false,
+"one_missing": "vic-narre-warren-south-8",
+"n": 8,
+"box": [
+687.5976294750974,
+106.99999537499991,
+842.3202772783203,
+199.74999159374988
+]
+},
+"vic-nepean": {
+"numbers": {
+"vic-nepean-1": 8,
+"vic-nepean-2": 7,
+"vic-nepean-3": 6,
+"vic-nepean-4": 3,
+"vic-nepean-5": 4,
+"vic-nepean-6": 5,
+"vic-nepean-7": 9,
+"vic-nepean-9": 2
+},
+"full": false,
+"one_missing": "vic-nepean-8",
+"n": 9,
+"box": [
+687.5976294750974,
+197.74999159374988,
+842.3202772783203,
+300.24998740624983
+]
+},
+"vic-niddrie": {
+"numbers": {
+"vic-niddrie-1": 6,
+"vic-niddrie-2": 9,
+"vic-niddrie-3": 3,
+"vic-niddrie-5": 2,
+"vic-niddrie-7": 8,
+"vic-niddrie-8": 5,
+"vic-niddrie-10": 7,
+"vic-niddrie-11": 4
+},
+"full": false,
+"one_missing": null,
+"n": 11,
+"box": [
+687.5976294750974,
+298.24998740624983,
+842.3202772783203,
+417.9999825
+]
+},
+"vic-northcote": {
+"numbers": {
+"vic-northcote-1": 3,
+"vic-northcote-2": 2,
+"vic-northcote-4": 6,
+"vic-northcote-5": 5,
+"vic-northcote-6": 4,
+"vic-northcote-8": 7,
+"vic-northcote-9": 8,
+"vic-northcote-10": 9
+},
+"full": false,
+"one_missing": null,
+"n": 10,
+"box": [
+687.5976294750974,
+415.9999825,
+842.3202772783203,
+526.7499779687498
+]
+},
+"vic-oakleigh": {
+"numbers": {
+"vic-oakleigh-1": 5,
+"vic-oakleigh-2": 4,
+"vic-oakleigh-4": 3,
+"vic-oakleigh-5": 2,
+"vic-oakleigh-6": 6
+},
+"full": false,
+"one_missing": "vic-oakleigh-3",
+"n": 6,
+"box": [
+687.5976294750974,
+524.7499779687498,
+842.3202772783203,
+600.2499749062499
+]
+},
+"vic-ovens-valley": {
+"numbers": {
+"vic-ovens-valley-2": 5,
+"vic-ovens-valley-3": 9,
+"vic-ovens-valley-4": 2,
+"vic-ovens-valley-5": 3,
+"vic-ovens-valley-6": 4,
+"vic-ovens-valley-7": 6,
+"vic-ovens-valley-8": 7,
+"vic-ovens-valley-9": 8
+},
+"full": false,
+"one_missing": "vic-ovens-valley-1",
+"n": 9,
+"box": [
+687.5976294750974,
+598.2499749062499,
+842.3202772783203,
+700.7499707187499
+]
+},
+"vic-pakenham": {
+"numbers": {
+"vic-pakenham-1": 3,
+"vic-pakenham-2": 5,
+"vic-pakenham-3": 2,
+"vic-pakenham-4": 6,
+"vic-pakenham-6": 8,
+"vic-pakenham-8": 9,
+"vic-pakenham-9": 7,
+"vic-pakenham-10": 4
+},
+"full": false,
+"one_missing": null,
+"n": 10,
+"box": [
+687.5976294750974,
+698.7499707187499,
+842.3202772783203,
+840.88
+]
+},
+"vic-pascoe-vale": {
+"numbers": {
+"vic-pascoe-vale-1": 7,
+"vic-pascoe-vale-2": 6,
+"vic-pascoe-vale-3": 5,
+"vic-pascoe-vale-4": 3,
+"vic-pascoe-vale-5": 8,
+"vic-pascoe-vale-6": 2,
+"vic-pascoe-vale-8": 4,
+"vic-pascoe-vale-9": 9
+},
+"full": false,
+"one_missing": null,
+"n": 10,
+"box": [
+800.3202772783203,
+15.499999187499952,
+955.0429325815428,
+126.2499946562499
+]
+},
+"vic-point-cook": {
+"numbers": {
+"vic-point-cook-1": 9,
+"vic-point-cook-2": 4,
+"vic-point-cook-3": 3,
+"vic-point-cook-4": 7,
+"vic-point-cook-5": 6,
+"vic-point-cook-6": 8,
+"vic-point-cook-7": 2,
+"vic-point-cook-9": 5
+},
+"full": false,
+"one_missing": "vic-point-cook-8",
+"n": 9,
+"box": [
+800.3202772783203,
+124.2499946562499,
+955.0429325815428,
+226.74999046874996
+]
+},
+"vic-polwarth": {
+"numbers": {
+"vic-polwarth-1": 7,
+"vic-polwarth-3": 4,
+"vic-polwarth-4": 5,
+"vic-polwarth-5": 6,
+"vic-polwarth-6": 3,
+"vic-polwarth-7": 2
+},
+"full": false,
+"one_missing": "vic-polwarth-2",
+"n": 7,
+"box": [
+800.3202772783203,
+224.74999046874996,
+955.0429325815428,
+309.24998703124993
+]
+},
+"vic-prahran": {
+"numbers": {
+"vic-prahran-1": 4,
+"vic-prahran-2": 6,
+"vic-prahran-3": 3,
+"vic-prahran-5": 2,
+"vic-prahran-6": 8,
+"vic-prahran-7": 9,
+"vic-prahran-11": 5,
+"vic-prahran-12": 7
+},
+"full": false,
+"one_missing": null,
+"n": 13,
+"box": [
+800.3202772783203,
+307.24998703124993,
+955.0429325815428,
+444.99998137499983
+]
+},
+"vic-preston": {
+"numbers": {
+"vic-preston-1": 4,
+"vic-preston-2": 3,
+"vic-preston-4": 2,
+"vic-preston-6": 8,
+"vic-preston-7": 9,
+"vic-preston-8": 7,
+"vic-preston-10": 6,
+"vic-preston-11": 5
+},
+"full": false,
+"one_missing": null,
+"n": 11,
+"box": [
+800.3202772783203,
+442.99998137499983,
+955.0429325815428,
+562.74997646875
+]
+},
+"vic-richmond": {
+"numbers": {
+"vic-richmond-1": 5,
+"vic-richmond-3": 9,
+"vic-richmond-4": 7,
+"vic-richmond-5": 3,
+"vic-richmond-6": 2,
+"vic-richmond-7": 6,
+"vic-richmond-8": 8,
+"vic-richmond-9": 4
+},
+"full": false,
+"one_missing": "vic-richmond-2",
+"n": 9,
+"box": [
+800.3202772783203,
+560.74997646875,
+955.0429325815428,
+663.2499722812499
+]
+},
+"vic-ringwood": {
+"numbers": {
+"vic-ringwood-1": 7,
+"vic-ringwood-3": 2,
+"vic-ringwood-4": 3,
+"vic-ringwood-5": 4,
+"vic-ringwood-6": 8,
+"vic-ringwood-7": 5,
+"vic-ringwood-8": 6,
+"vic-ringwood-9": 9
+},
+"full": false,
+"one_missing": "vic-ringwood-2",
+"n": 9,
+"box": [
+800.3202772783203,
+661.2499722812499,
+955.0429325815428,
+840.88
+]
+},
+"vic-ripon": {
+"numbers": {
+"vic-ripon-1": 7,
+"vic-ripon-2": 8,
+"vic-ripon-3": 5,
+"vic-ripon-4": 4,
+"vic-ripon-6": 3,
+"vic-ripon-8": 9,
+"vic-ripon-10": 6,
+"vic-ripon-11": 2
+},
+"full": false,
+"one_missing": null,
+"n": 12,
+"box": [
+913.0429325815428,
+15.499999187499952,
+1067.7655803847656,
+144.24999390624987
+]
+},
+"vic-rowville": {
+"numbers": {
+"vic-rowville-1": 6,
+"vic-rowville-3": 2,
+"vic-rowville-4": 5,
+"vic-rowville-5": 4,
+"vic-rowville-6": 3,
+"vic-rowville-7": 7
+},
+"full": false,
+"one_missing": "vic-rowville-2",
+"n": 7,
+"box": [
+913.0429325815428,
+142.24999390624987,
+1067.7655803847656,
+226.74999046874996
+]
+},
+"vic-sandringham": {
+"numbers": {
+"vic-sandringham-1": 5,
+"vic-sandringham-2": 4,
+"vic-sandringham-4": 3,
+"vic-sandringham-5": 2
+},
+"full": false,
+"one_missing": "vic-sandringham-3",
+"n": 5,
+"box": [
+913.0429325815428,
+224.74999046874996,
+1067.7655803847656,
+291.24998778124996
+]
+},
+"vic-shepparton": {
+"numbers": {
+"vic-shepparton-2": 2,
+"vic-shepparton-3": 7,
+"vic-shepparton-4": 8,
+"vic-shepparton-5": 5,
+"vic-shepparton-6": 6,
+"vic-shepparton-7": 3,
+"vic-shepparton-8": 9,
+"vic-shepparton-9": 4
+},
+"full": false,
+"one_missing": "vic-shepparton-1",
+"n": 9,
+"box": [
+913.0429325815428,
+289.24998778124996,
+1067.7655803847656,
+390.9999836249999
+]
+},
+"vic-south-barwon": {
+"numbers": {
+"vic-south-barwon-1": 5,
+"vic-south-barwon-2": 4,
+"vic-south-barwon-3": 2,
+"vic-south-barwon-4": 8,
+"vic-south-barwon-5": 7,
+"vic-south-barwon-6": 3,
+"vic-south-barwon-7": 6
+},
+"full": false,
+"one_missing": "vic-south-barwon-8",
+"n": 8,
+"box": [
+913.0429325815428,
+388.9999836249999,
+1067.7655803847656,
+555.9999767499999
+]
+},
+"vic-st-albans": {
+"numbers": {
+"vic-st-albans-1": 3,
+"vic-st-albans-2": 8,
+"vic-st-albans-3": 9,
+"vic-st-albans-4": 7,
+"vic-st-albans-6": 4,
+"vic-st-albans-7": 2,
+"vic-st-albans-8": 5,
+"vic-st-albans-9": 6
+},
+"full": false,
+"one_missing": "vic-st-albans-5",
+"n": 9,
+"box": [
+913.0429325815428,
+553.9999767499999,
+1067.7655803847656,
+655.7499725937498
+]
+},
+"vic-sunbury": {
+"numbers": {
+"vic-sunbury-2": 5,
+"vic-sunbury-3": 4,
+"vic-sunbury-5": 9,
+"vic-sunbury-6": 8,
+"vic-sunbury-7": 7,
+"vic-sunbury-8": 2,
+"vic-sunbury-9": 6,
+"vic-sunbury-11": 3
+},
+"full": false,
+"one_missing": null,
+"n": 11,
+"box": [
+913.0429325815428,
+653.7499725937498,
+1067.7655803847656,
+840.88
+]
+},
+"vic-sydenham": {
+"numbers": {
+"vic-sydenham-2": 3,
+"vic-sydenham-3": 7,
+"vic-sydenham-4": 4,
+"vic-sydenham-5": 5,
+"vic-sydenham-6": 6,
+"vic-sydenham-8": 2,
+"vic-sydenham-9": 8,
+"vic-sydenham-10": 9
+},
+"full": false,
+"one_missing": null,
+"n": 12,
+"box": [
+1025.7655803847656,
+15.499999187499952,
+1327.7655803847656,
+144.24999390624987
+]
+},
+"vic-tarneit": {
+"numbers": {
+"vic-tarneit-1": 3,
+"vic-tarneit-3": 5,
+"vic-tarneit-4": 4,
+"vic-tarneit-6": 2,
+"vic-tarneit-7": 6,
+"vic-tarneit-8": 9,
+"vic-tarneit-9": 7,
+"vic-tarneit-11": 1,
+"vic-tarneit-12": 8
+},
+"full": false,
+"one_missing": null,
+"n": 12,
+"box": [
+1025.7655803847656,
+142.24999390624987,
+1327.7655803847656,
+270.9999886249998
+]
+},
+"vic-thomastown": {
+"numbers": {
+"vic-thomastown-1": 2,
+"vic-thomastown-3": 3,
+"vic-thomastown-4": 6,
+"vic-thomastown-5": 4,
+"vic-thomastown-6": 5
+},
+"full": false,
+"one_missing": "vic-thomastown-2",
+"n": 6,
+"box": [
+1025.7655803847656,
+268.9999886249998,
+1327.7655803847656,
+344.4999855624999
+]
+},
+"vic-warrandyte": {
+"numbers": {
+"vic-warrandyte-1": 6,
+"vic-warrandyte-3": 4,
+"vic-warrandyte-4": 2,
+"vic-warrandyte-5": 5,
+"vic-warrandyte-6": 3
+},
+"full": false,
+"one_missing": "vic-warrandyte-2",
+"n": 6,
+"box": [
+1025.7655803847656,
+342.4999855624999,
+1327.7655803847656,
+417.9999825
+]
+},
+"vic-wendouree": {
+"numbers": {
+"vic-wendouree-1": 5,
+"vic-wendouree-2": 3,
+"vic-wendouree-3": 2,
+"vic-wendouree-4": 7,
+"vic-wendouree-6": 4,
+"vic-wendouree-7": 6
+},
+"full": false,
+"one_missing": "vic-wendouree-5",
+"n": 7,
+"box": [
+1025.7655803847656,
+415.9999825,
+1327.7655803847656,
+500.49997906249996
+]
+},
+"vic-werribee": {
+"numbers": {
+"vic-werribee-1": 4,
+"vic-werribee-2": 9,
+"vic-werribee-3": 5,
+"vic-werribee-5": 3,
+"vic-werribee-6": 8,
+"vic-werribee-7": 2,
+"vic-werribee-9": 6,
+"vic-werribee-10": 7
+},
+"full": false,
+"one_missing": null,
+"n": 10,
+"box": [
+1025.7655803847656,
+498.49997906249996,
+1327.7655803847656,
+609.2499745312498
+]
+},
+"vic-yan-yean": {
+"numbers": {
+"vic-yan-yean-1": 6,
+"vic-yan-yean-2": 4,
+"vic-yan-yean-3": 8,
+"vic-yan-yean-4": 2,
+"vic-yan-yean-5": 5,
+"vic-yan-yean-7": 7,
+"vic-yan-yean-8": 3
+},
+"full": false,
+"one_missing": "vic-yan-yean-6",
+"n": 8,
+"box": [
+1025.7655803847656,
+607.2499745312498,
+1327.7655803847656,
+840.88
+]
+}
+}

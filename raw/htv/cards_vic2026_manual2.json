@@ -1,0 +1,6376 @@
+{
+"note": "Re-reads of 5 Dec 2026: template sheets from the text layer, other cards by eye. See tools/htv_manual2_2026.py.",
+"cards": {
+"1327": {
+"registrant": "Liberal",
+"kind": "party",
+"registered": "14 Nov 2026",
+"contests": {
+"vic-albert-park": {
+"order": [
+"vic-albert-park-3",
+"vic-albert-park-5",
+"vic-albert-park-1",
+"vic-albert-park-6",
+"vic-albert-park-4",
+"vic-albert-park-2",
+"vic-albert-park-7"
+],
+"status": "complete",
+"owner": "vic-albert-park-3",
+"party": "LIB",
+"method": "template-text"
+},
+"vic-ashwood": {
+"order": [
+"vic-ashwood-5",
+"vic-ashwood-6",
+"vic-ashwood-1",
+"vic-ashwood-7",
+"vic-ashwood-3",
+"vic-ashwood-2",
+"vic-ashwood-4"
+],
+"status": "complete",
+"owner": "vic-ashwood-5",
+"party": "LIB",
+"method": "template-text"
+},
+"vic-bass": {
+"order": [
+"vic-bass-4",
+"vic-bass-3",
+"vic-bass-6",
+"vic-bass-5",
+"vic-bass-2",
+"vic-bass-1"
+],
+"status": "complete",
+"owner": "vic-bass-4",
+"party": "LIB",
+"method": "template-text"
+},
+"vic-bayswater": {
+"order": [
+"vic-bayswater-4",
+"vic-bayswater-8",
+"vic-bayswater-6",
+"vic-bayswater-1",
+"vic-bayswater-5",
+"vic-bayswater-3",
+"vic-bayswater-2",
+"vic-bayswater-7"
+],
+"status": "complete",
+"owner": "vic-bayswater-4",
+"party": "LIB",
+"method": "template-text"
+},
+"vic-bellarine": {
+"order": [
+"vic-bellarine-1",
+"vic-bellarine-6",
+"vic-bellarine-3",
+"vic-bellarine-5",
+"vic-bellarine-2",
+"vic-bellarine-8",
+"vic-bellarine-4",
+"vic-bellarine-7"
+],
+"status": "complete",
+"owner": "vic-bellarine-1",
+"party": "LIB",
+"method": "template-text"
+},
+"vic-benambra": {
+"order": [
+"vic-benambra-6",
+"vic-benambra-7",
+"vic-benambra-8",
+"vic-benambra-9",
+"vic-benambra-5",
+"vic-benambra-1",
+"vic-benambra-3",
+"vic-benambra-2",
+"vic-benambra-4"
+],
+"status": "complete",
+"owner": "vic-benambra-6",
+"party": "LIB",
+"method": "template-text"
+},
+"vic-bentleigh": {
+"order": [
+"vic-bentleigh-1",
+"vic-bentleigh-3",
+"vic-bentleigh-5",
+"vic-bentleigh-4",
+"vic-bentleigh-2",
+"vic-bentleigh-6"
+],
+"status": "complete",
+"owner": "vic-bentleigh-1",
+"party": "LIB",
+"method": "template-text"
+},
+"vic-berwick": {
+"order": [
+"vic-berwick-5",
+"vic-berwick-3",
+"vic-berwick-7",
+"vic-berwick-4",
+"vic-berwick-9",
+"vic-berwick-1",
+"vic-berwick-2",
+"vic-berwick-6",
+"vic-berwick-8"
+],
+"status": "complete",
+"owner": "vic-berwick-5",
+"party": "LIB",
+"method": "template-text"
+},
+"vic-box-hill": {
+"order": [
+"vic-box-hill-4",
+"vic-box-hill-5",
+"vic-box-hill-8",
+"vic-box-hill-2",
+"vic-box-hill-3",
+"vic-box-hill-6",
+"vic-box-hill-1",
+"vic-box-hill-7"
+],
+"status": "complete",
+"owner": "vic-box-hill-4",
+"party": "LIB",
+"method": "template-text"
+},
+"vic-brighton": {
+"order": [
+"vic-brighton-6",
+"vic-brighton-7",
+"vic-brighton-1",
+"vic-brighton-3",
+"vic-brighton-4",
+"vic-brighton-8",
+"vic-brighton-5",
+"vic-brighton-2"
+],
+"status": "complete",
+"owner": "vic-brighton-6",
+"party": "LIB",
+"method": "template-text"
+},
+"vic-broadmeadows": {
+"order": [
+"vic-broadmeadows-3",
+"vic-broadmeadows-7",
+"vic-broadmeadows-8",
+"vic-broadmeadows-9",
+"vic-broadmeadows-5",
+"vic-broadmeadows-2",
+"vic-broadmeadows-6",
+"vic-broadmeadows-4",
+"vic-broadmeadows-1",
+"vic-broadmeadows-10"
+],
+"status": "complete",
+"owner": "vic-broadmeadows-3",
+"party": "LIB",
+"method": "template-text"
+},
+"vic-bulleen": {
+"order": [
+"vic-bulleen-4",
+"vic-bulleen-3",
+"vic-bulleen-8",
+"vic-bulleen-1",
+"vic-bulleen-5",
+"vic-bulleen-7",
+"vic-bulleen-2",
+"vic-bulleen-6"
+],
+"status": "complete",
+"owner": "vic-bulleen-4",
+"party": "LIB",
+"method": "template-text"
+},
+"vic-bundoora": {
+"order": [
+"vic-bundoora-3",
+"vic-bundoora-1",
+"vic-bundoora-4",
+"vic-bundoora-5",
+"vic-bundoora-6",
+"vic-bundoora-7",
+"vic-bundoora-2",
+"vic-bundoora-8"
+],
+"status": "complete",
+"owner": "vic-bundoora-3",
+"party": "LIB",
+"method": "template-text"
+},
+"vic-carrum": {
+"order": [
+"vic-carrum-8",
+"vic-carrum-5",
+"vic-carrum-1",
+"vic-carrum-3",
+"vic-carrum-4",
+"vic-carrum-6",
+"vic-carrum-7",
+"vic-carrum-2"
+],
+"status": "complete",
+"owner": "vic-carrum-8",
+"party": "LIB",
+"method": "template-text"
+},
+"vic-caulfield": {
+"order": [
+"vic-caulfield-6",
+"vic-caulfield-5",
+"vic-caulfield-2",
+"vic-caulfield-7",
+"vic-caulfield-4",
+"vic-caulfield-1",
+"vic-caulfield-3"
+],
+"status": "complete",
+"owner": "vic-caulfield-6",
+"party": "LIB",
+"method": "template-text"
+},
+"vic-clarinda": {
+"order": [
+"vic-clarinda-7",
+"vic-clarinda-5",
+"vic-clarinda-1",
+"vic-clarinda-6",
+"vic-clarinda-3",
+"vic-clarinda-2",
+"vic-clarinda-4"
+],
+"status": "complete",
+"owner": "vic-clarinda-7",
+"party": "LIB",
+"method": "template-text"
+},
+"vic-cranbourne": {
+"order": [
+"vic-cranbourne-4",
+"vic-cranbourne-2",
+"vic-cranbourne-8",
+"vic-cranbourne-7",
+"vic-cranbourne-1",
+"vic-cranbourne-5",
+"vic-cranbourne-3",
+"vic-cranbourne-6"
+],
+"status": "complete",
+"owner": "vic-cranbourne-4",
+"party": "LIB",
+"method": "template-text"
+},
+"vic-croydon": {
+"order": [
+"vic-croydon-5",
+"vic-croydon-4",
+"vic-croydon-3",
+"vic-croydon-7",
+"vic-croydon-2",
+"vic-croydon-1",
+"vic-croydon-8",
+"vic-croydon-6"
+],
+"status": "complete",
+"owner": "vic-croydon-5",
+"party": "LIB",
+"method": "template-text"
+},
+"vic-dandenong": {
+"order": [
+"vic-dandenong-1",
+"vic-dandenong-4",
+"vic-dandenong-3",
+"vic-dandenong-8",
+"vic-dandenong-6",
+"vic-dandenong-5",
+"vic-dandenong-7",
+"vic-dandenong-2"
+],
+"status": "complete",
+"owner": "vic-dandenong-1",
+"party": "LIB",
+"method": "template-text"
+},
+"vic-eildon": {
+"order": [
+"vic-eildon-2",
+"vic-eildon-4",
+"vic-eildon-3",
+"vic-eildon-1",
+"vic-eildon-8",
+"vic-eildon-7",
+"vic-eildon-5",
+"vic-eildon-6"
+],
+"status": "complete",
+"owner": "vic-eildon-2",
+"party": "LIB",
+"method": "template-text"
+},
+"vic-eltham": {
+"order": [
+"vic-eltham-2",
+"vic-eltham-4",
+"vic-eltham-6",
+"vic-eltham-3",
+"vic-eltham-5",
+"vic-eltham-7",
+"vic-eltham-1"
+],
+"status": "complete",
+"owner": "vic-eltham-2",
+"party": "LIB",
+"method": "template-text"
+},
+"vic-essendon": {
+"order": [
+"vic-essendon-3",
+"vic-essendon-7",
+"vic-essendon-1",
+"vic-essendon-2",
+"vic-essendon-5",
+"vic-essendon-6",
+"vic-essendon-8",
+"vic-essendon-4"
+],
+"status": "complete",
+"owner": "vic-essendon-3",
+"party": "LIB",
+"method": "template-text"
+},
+"vic-eureka": {
+"order": [
+"vic-eureka-8",
+"vic-eureka-9",
+"vic-eureka-5",
+"vic-eureka-7",
+"vic-eureka-1",
+"vic-eureka-6",
+"vic-eureka-3",
+"vic-eureka-2",
+"vic-eureka-4"
+],
+"status": "complete",
+"owner": "vic-eureka-8",
+"party": "LIB",
+"method": "template-text"
+},
+"vic-evelyn": {
+"order": [
+"vic-evelyn-4",
+"vic-evelyn-2",
+"vic-evelyn-6",
+"vic-evelyn-5",
+"vic-evelyn-1",
+"vic-evelyn-3",
+"vic-evelyn-7"
+],
+"status": "complete",
+"owner": "vic-evelyn-4",
+"party": "LIB",
+"method": "template-text"
+},
+"vic-frankston": {
+"order": [
+"vic-frankston-7",
+"vic-frankston-4",
+"vic-frankston-6",
+"vic-frankston-8",
+"vic-frankston-3",
+"vic-frankston-2",
+"vic-frankston-9",
+"vic-frankston-1",
+"vic-frankston-5",
+"vic-frankston-10",
+"vic-frankston-11"
+],
+"status": "complete",
+"owner": "vic-frankston-7",
+"party": "LIB",
+"method": "template-text"
+},
+"vic-geelong": {
+"order": [
+"vic-geelong-2",
+"vic-geelong-3",
+"vic-geelong-5",
+"vic-geelong-4",
+"vic-geelong-7",
+"vic-geelong-1",
+"vic-geelong-8",
+"vic-geelong-6"
+],
+"status": "complete",
+"owner": "vic-geelong-2",
+"party": "LIB",
+"method": "template-text"
+},
+"vic-glen-waverley": {
+"order": [
+"vic-glen-waverley-1",
+"vic-glen-waverley-3",
+"vic-glen-waverley-5",
+"vic-glen-waverley-4",
+"vic-glen-waverley-7",
+"vic-glen-waverley-2",
+"vic-glen-waverley-6"
+],
+"status": "complete",
+"owner": "vic-glen-waverley-1",
+"party": "LIB",
+"method": "template-text"
+},
+"vic-greenvale": {
+"order": [
+"vic-greenvale-9",
+"vic-greenvale-5",
+"vic-greenvale-7",
+"vic-greenvale-8",
+"vic-greenvale-10",
+"vic-greenvale-1",
+"vic-greenvale-6",
+"vic-greenvale-3",
+"vic-greenvale-2",
+"vic-greenvale-4"
+],
+"status": "complete",
+"owner": "vic-greenvale-9",
+"party": "LIB",
+"method": "template-text"
+},
+"vic-hastings": {
+"order": [
+"vic-hastings-5",
+"vic-hastings-7",
+"vic-hastings-1",
+"vic-hastings-4",
+"vic-hastings-3",
+"vic-hastings-2",
+"vic-hastings-6"
+],
+"status": "complete",
+"owner": "vic-hastings-5",
+"party": "LIB",
+"method": "template-text"
+},
+"vic-hawthorn": {
+"order": [
+"vic-hawthorn-7",
+"vic-hawthorn-5",
+"vic-hawthorn-4",
+"vic-hawthorn-3",
+"vic-hawthorn-1",
+"vic-hawthorn-2",
+"vic-hawthorn-6"
+],
+"status": "complete",
+"owner": "vic-hawthorn-7",
+"party": "LIB",
+"method": "template-text"
+},
+"vic-ivanhoe": {
+"order": [
+"vic-ivanhoe-4",
+"vic-ivanhoe-6",
+"vic-ivanhoe-5",
+"vic-ivanhoe-1",
+"vic-ivanhoe-8",
+"vic-ivanhoe-3",
+"vic-ivanhoe-7",
+"vic-ivanhoe-2"
+],
+"status": "complete",
+"owner": "vic-ivanhoe-4",
+"party": "LIB",
+"method": "template-text"
+},
+"vic-kalkallo": {
+"order": [
+"vic-kalkallo-2",
+"vic-kalkallo-3",
+"vic-kalkallo-5",
+"vic-kalkallo-4",
+"vic-kalkallo-1",
+"vic-kalkallo-6",
+"vic-kalkallo-7",
+"vic-kalkallo-8"
+],
+"status": "complete",
+"owner": "vic-kalkallo-2",
+"party": "LIB",
+"method": "template-text"
+},
+"vic-kew": {
+"order": [
+"vic-kew-7",
+"vic-kew-8",
+"vic-kew-10",
+"vic-kew-5",
+"vic-kew-9",
+"vic-kew-1",
+"vic-kew-2",
+"vic-kew-4",
+"vic-kew-3",
+"vic-kew-6"
+],
+"status": "complete",
+"owner": "vic-kew-7",
+"party": "LIB",
+"method": "template-text"
+},
+"vic-kororoit": {
+"order": [
+"vic-kororoit-6",
+"vic-kororoit-1",
+"vic-kororoit-8",
+"vic-kororoit-4",
+"vic-kororoit-9",
+"vic-kororoit-7",
+"vic-kororoit-3",
+"vic-kororoit-5",
+"vic-kororoit-2"
+],
+"status": "complete",
+"owner": "vic-kororoit-6",
+"party": "LIB",
+"method": "template-text"
+},
+"vic-lara": {
+"order": [
+"vic-lara-8",
+"vic-lara-3",
+"vic-lara-5",
+"vic-lara-2",
+"vic-lara-7",
+"vic-lara-4",
+"vic-lara-6",
+"vic-lara-1"
+],
+"status": "complete",
+"owner": "vic-lara-8",
+"party": "LIB",
+"method": "template-text"
+},
+"vic-laverton": {
+"order": [
+"vic-laverton-8",
+"vic-laverton-4",
+"vic-laverton-2",
+"vic-laverton-3",
+"vic-laverton-6",
+"vic-laverton-7",
+"vic-laverton-5",
+"vic-laverton-1",
+"vic-laverton-9"
+],
+"status": "complete",
+"owner": "vic-laverton-8",
+"party": "LIB",
+"method": "template-text"
+},
+"vic-macedon": {
+"order": [
+"vic-macedon-8",
+"vic-macedon-6",
+"vic-macedon-5",
+"vic-macedon-1",
+"vic-macedon-9",
+"vic-macedon-7",
+"vic-macedon-2",
+"vic-macedon-4",
+"vic-macedon-3"
+],
+"status": "complete",
+"owner": "vic-macedon-8",
+"party": "LIB",
+"method": "template-text"
+},
+"vic-malvern": {
+"order": [
+"vic-malvern-7",
+"vic-malvern-1",
+"vic-malvern-3",
+"vic-malvern-6",
+"vic-malvern-2",
+"vic-malvern-5",
+"vic-malvern-4"
+],
+"status": "complete",
+"owner": "vic-malvern-7",
+"party": "LIB",
+"method": "template-text"
+},
+"vic-melbourne": {
+"order": [
+"vic-melbourne-7",
+"vic-melbourne-1",
+"vic-melbourne-3",
+"vic-melbourne-9",
+"vic-melbourne-6",
+"vic-melbourne-5",
+"vic-melbourne-4",
+"vic-melbourne-2",
+"vic-melbourne-8"
+],
+"status": "complete",
+"owner": "vic-melbourne-7",
+"party": "LIB",
+"method": "template-text"
+},
+"vic-melton": {
+"order": [
+"vic-melton-6",
+"vic-melton-7",
+"vic-melton-1",
+"vic-melton-11",
+"vic-melton-10",
+"vic-melton-9",
+"vic-melton-3",
+"vic-melton-5",
+"vic-melton-8",
+"vic-melton-4",
+"vic-melton-2"
+],
+"status": "complete",
+"owner": "vic-melton-6",
+"party": "LIB",
+"method": "template-text"
+},
+"vic-mill-park": {
+"order": [
+"vic-mill-park-2",
+"vic-mill-park-3",
+"vic-mill-park-7",
+"vic-mill-park-5",
+"vic-mill-park-8",
+"vic-mill-park-1",
+"vic-mill-park-4",
+"vic-mill-park-6"
+],
+"status": "complete",
+"owner": "vic-mill-park-2",
+"party": "LIB",
+"method": "template-text"
+},
+"vic-monbulk": {
+"order": [
+"vic-monbulk-1",
+"vic-monbulk-4",
+"vic-monbulk-6",
+"vic-monbulk-3",
+"vic-monbulk-2",
+"vic-monbulk-5",
+"vic-monbulk-7"
+],
+"status": "complete",
+"owner": "vic-monbulk-1",
+"party": "LIB",
+"method": "template-text"
+},
+"vic-mordialloc": {
+"order": [
+"vic-mordialloc-1",
+"vic-mordialloc-3",
+"vic-mordialloc-4",
+"vic-mordialloc-5",
+"vic-mordialloc-8",
+"vic-mordialloc-7",
+"vic-mordialloc-6",
+"vic-mordialloc-2"
+],
+"status": "complete",
+"owner": "vic-mordialloc-1",
+"party": "LIB",
+"method": "template-text"
+},
+"vic-mornington": {
+"order": [
+"vic-mornington-3",
+"vic-mornington-7",
+"vic-mornington-4",
+"vic-mornington-6",
+"vic-mornington-2",
+"vic-mornington-5",
+"vic-mornington-1"
+],
+"status": "complete",
+"owner": "vic-mornington-3",
+"party": "LIB",
+"method": "template-text"
+},
+"vic-mulgrave": {
+"order": [
+"vic-mulgrave-3",
+"vic-mulgrave-5",
+"vic-mulgrave-6",
+"vic-mulgrave-7",
+"vic-mulgrave-1",
+"vic-mulgrave-4",
+"vic-mulgrave-2",
+"vic-mulgrave-8"
+],
+"status": "complete",
+"owner": "vic-mulgrave-3",
+"party": "LIB",
+"method": "template-text"
+},
+"vic-narracan": {
+"order": [
+"vic-narracan-2",
+"vic-narracan-1",
+"vic-narracan-5",
+"vic-narracan-6",
+"vic-narracan-3",
+"vic-narracan-4"
+],
+"status": "complete",
+"owner": "vic-narracan-2",
+"party": "LIB",
+"method": "template-text"
+},
+"vic-narre-warren-north": {
+"order": [
+"vic-narre-warren-north-1",
+"vic-narre-warren-north-3",
+"vic-narre-warren-north-4",
+"vic-narre-warren-north-2",
+"vic-narre-warren-north-5",
+"vic-narre-warren-north-6",
+"vic-narre-warren-north-7",
+"vic-narre-warren-north-8"
+],
+"status": "complete",
+"owner": "vic-narre-warren-north-1",
+"party": "LIB",
+"method": "template-text"
+},
+"vic-narre-warren-south": {
+"order": [
+"vic-narre-warren-south-8",
+"vic-narre-warren-south-5",
+"vic-narre-warren-south-4",
+"vic-narre-warren-south-2",
+"vic-narre-warren-south-3",
+"vic-narre-warren-south-7",
+"vic-narre-warren-south-6",
+"vic-narre-warren-south-1"
+],
+"status": "complete",
+"owner": "vic-narre-warren-south-8",
+"party": "LIB",
+"method": "template-text"
+},
+"vic-nepean": {
+"order": [
+"vic-nepean-8",
+"vic-nepean-9",
+"vic-nepean-4",
+"vic-nepean-5",
+"vic-nepean-6",
+"vic-nepean-3",
+"vic-nepean-2",
+"vic-nepean-1",
+"vic-nepean-7"
+],
+"status": "complete",
+"owner": "vic-nepean-8",
+"party": "LIB",
+"method": "template-text"
+},
+"vic-niddrie": {
+"order": [
+"vic-niddrie-4",
+"vic-niddrie-5",
+"vic-niddrie-3",
+"vic-niddrie-11",
+"vic-niddrie-8",
+"vic-niddrie-1",
+"vic-niddrie-10",
+"vic-niddrie-7",
+"vic-niddrie-2",
+"vic-niddrie-9",
+"vic-niddrie-6"
+],
+"status": "complete",
+"owner": "vic-niddrie-4",
+"party": "LIB",
+"method": "template-text"
+},
+"vic-northcote": {
+"order": [
+"vic-northcote-7",
+"vic-northcote-2",
+"vic-northcote-1",
+"vic-northcote-6",
+"vic-northcote-5",
+"vic-northcote-4",
+"vic-northcote-8",
+"vic-northcote-9",
+"vic-northcote-10",
+"vic-northcote-3"
+],
+"status": "complete",
+"owner": "vic-northcote-7",
+"party": "LIB",
+"method": "template-text"
+},
+"vic-oakleigh": {
+"order": [
+"vic-oakleigh-3",
+"vic-oakleigh-5",
+"vic-oakleigh-4",
+"vic-oakleigh-2",
+"vic-oakleigh-1",
+"vic-oakleigh-6"
+],
+"status": "complete",
+"owner": "vic-oakleigh-3",
+"party": "LIB",
+"method": "template-text"
+},
+"vic-pakenham": {
+"order": [
+"vic-pakenham-7",
+"vic-pakenham-3",
+"vic-pakenham-1",
+"vic-pakenham-10",
+"vic-pakenham-2",
+"vic-pakenham-4",
+"vic-pakenham-9",
+"vic-pakenham-6",
+"vic-pakenham-8",
+"vic-pakenham-5"
+],
+"status": "complete",
+"owner": "vic-pakenham-7",
+"party": "LIB",
+"method": "template-text"
+},
+"vic-pascoe-vale": {
+"order": [
+"vic-pascoe-vale-10",
+"vic-pascoe-vale-6",
+"vic-pascoe-vale-4",
+"vic-pascoe-vale-8",
+"vic-pascoe-vale-3",
+"vic-pascoe-vale-2",
+"vic-pascoe-vale-1",
+"vic-pascoe-vale-5",
+"vic-pascoe-vale-9",
+"vic-pascoe-vale-7"
+],
+"status": "complete",
+"owner": "vic-pascoe-vale-10",
+"party": "LIB",
+"method": "template-text"
+},
+"vic-point-cook": {
+"order": [
+"vic-point-cook-8",
+"vic-point-cook-7",
+"vic-point-cook-3",
+"vic-point-cook-2",
+"vic-point-cook-9",
+"vic-point-cook-5",
+"vic-point-cook-4",
+"vic-point-cook-6",
+"vic-point-cook-1"
+],
+"status": "complete",
+"owner": "vic-point-cook-8",
+"party": "LIB",
+"method": "template-text"
+},
+"vic-polwarth": {
+"order": [
+"vic-polwarth-2",
+"vic-polwarth-7",
+"vic-polwarth-6",
+"vic-polwarth-3",
+"vic-polwarth-4",
+"vic-polwarth-5",
+"vic-polwarth-1"
+],
+"status": "complete",
+"owner": "vic-polwarth-2",
+"party": "LIB",
+"method": "template-text"
+},
+"vic-prahran": {
+"order": [
+"vic-prahran-4",
+"vic-prahran-5",
+"vic-prahran-3",
+"vic-prahran-1",
+"vic-prahran-11",
+"vic-prahran-2",
+"vic-prahran-12",
+"vic-prahran-6",
+"vic-prahran-7",
+"vic-prahran-8",
+"vic-prahran-10",
+"vic-prahran-13",
+"vic-prahran-9"
+],
+"status": "complete",
+"owner": "vic-prahran-4",
+"party": "LIB",
+"method": "template-text"
+},
+"vic-preston": {
+"order": [
+"vic-preston-3",
+"vic-preston-4",
+"vic-preston-2",
+"vic-preston-1",
+"vic-preston-11",
+"vic-preston-10",
+"vic-preston-8",
+"vic-preston-6",
+"vic-preston-7",
+"vic-preston-5",
+"vic-preston-9"
+],
+"status": "complete",
+"owner": "vic-preston-3",
+"party": "LIB",
+"method": "template-text"
+},
+"vic-richmond": {
+"order": [
+"vic-richmond-2",
+"vic-richmond-6",
+"vic-richmond-5",
+"vic-richmond-9",
+"vic-richmond-1",
+"vic-richmond-7",
+"vic-richmond-4",
+"vic-richmond-8",
+"vic-richmond-3"
+],
+"status": "complete",
+"owner": "vic-richmond-2",
+"party": "LIB",
+"method": "template-text"
+},
+"vic-ringwood": {
+"order": [
+"vic-ringwood-2",
+"vic-ringwood-3",
+"vic-ringwood-4",
+"vic-ringwood-5",
+"vic-ringwood-7",
+"vic-ringwood-8",
+"vic-ringwood-1",
+"vic-ringwood-6",
+"vic-ringwood-9"
+],
+"status": "complete",
+"owner": "vic-ringwood-2",
+"party": "LIB",
+"method": "template-text"
+},
+"vic-ripon": {
+"order": [
+"vic-ripon-11",
+"vic-ripon-12",
+"vic-ripon-6",
+"vic-ripon-4",
+"vic-ripon-3",
+"vic-ripon-1",
+"vic-ripon-10",
+"vic-ripon-7",
+"vic-ripon-2",
+"vic-ripon-8",
+"vic-ripon-9",
+"vic-ripon-5"
+],
+"status": "complete",
+"owner": "vic-ripon-11",
+"party": "LIB",
+"method": "template-text"
+},
+"vic-rowville": {
+"order": [
+"vic-rowville-2",
+"vic-rowville-3",
+"vic-rowville-6",
+"vic-rowville-5",
+"vic-rowville-4",
+"vic-rowville-1",
+"vic-rowville-7"
+],
+"status": "complete",
+"owner": "vic-rowville-2",
+"party": "LIB",
+"method": "template-text"
+},
+"vic-sandringham": {
+"order": [
+"vic-sandringham-3",
+"vic-sandringham-5",
+"vic-sandringham-4",
+"vic-sandringham-2",
+"vic-sandringham-1"
+],
+"status": "complete",
+"owner": "vic-sandringham-3",
+"party": "LIB",
+"method": "template-text"
+},
+"vic-south-barwon": {
+"order": [
+"vic-south-barwon-8",
+"vic-south-barwon-3",
+"vic-south-barwon-6",
+"vic-south-barwon-2",
+"vic-south-barwon-1",
+"vic-south-barwon-7",
+"vic-south-barwon-5",
+"vic-south-barwon-4"
+],
+"status": "complete",
+"owner": "vic-south-barwon-8",
+"party": "LIB",
+"method": "template-text"
+},
+"vic-st-albans": {
+"order": [
+"vic-st-albans-5",
+"vic-st-albans-7",
+"vic-st-albans-1",
+"vic-st-albans-6",
+"vic-st-albans-8",
+"vic-st-albans-9",
+"vic-st-albans-4",
+"vic-st-albans-2",
+"vic-st-albans-3"
+],
+"status": "complete",
+"owner": "vic-st-albans-5",
+"party": "LIB",
+"method": "template-text"
+},
+"vic-sunbury": {
+"order": [
+"vic-sunbury-4",
+"vic-sunbury-8",
+"vic-sunbury-11",
+"vic-sunbury-3",
+"vic-sunbury-2",
+"vic-sunbury-9",
+"vic-sunbury-7",
+"vic-sunbury-6",
+"vic-sunbury-5",
+"vic-sunbury-10",
+"vic-sunbury-1"
+],
+"status": "complete",
+"owner": "vic-sunbury-4",
+"party": "LIB",
+"method": "template-text"
+},
+"vic-sydenham": {
+"order": [
+"vic-sydenham-7",
+"vic-sydenham-8",
+"vic-sydenham-2",
+"vic-sydenham-4",
+"vic-sydenham-5",
+"vic-sydenham-6",
+"vic-sydenham-3",
+"vic-sydenham-9",
+"vic-sydenham-10",
+"vic-sydenham-11",
+"vic-sydenham-1",
+"vic-sydenham-12"
+],
+"status": "complete",
+"owner": "vic-sydenham-7",
+"party": "LIB",
+"method": "template-text"
+},
+"vic-tarneit": {
+"order": [
+"vic-tarneit-11",
+"vic-tarneit-6",
+"vic-tarneit-1",
+"vic-tarneit-4",
+"vic-tarneit-3",
+"vic-tarneit-7",
+"vic-tarneit-9",
+"vic-tarneit-12",
+"vic-tarneit-8",
+"vic-tarneit-2",
+"vic-tarneit-10",
+"vic-tarneit-5"
+],
+"status": "complete",
+"owner": "vic-tarneit-11",
+"party": "LIB",
+"method": "template-text"
+},
+"vic-thomastown": {
+"order": [
+"vic-thomastown-2",
+"vic-thomastown-1",
+"vic-thomastown-3",
+"vic-thomastown-5",
+"vic-thomastown-6",
+"vic-thomastown-4"
+],
+"status": "complete",
+"owner": "vic-thomastown-2",
+"party": "LIB",
+"method": "template-text"
+},
+"vic-warrandyte": {
+"order": [
+"vic-warrandyte-2",
+"vic-warrandyte-4",
+"vic-warrandyte-6",
+"vic-warrandyte-3",
+"vic-warrandyte-5",
+"vic-warrandyte-1"
+],
+"status": "complete",
+"owner": "vic-warrandyte-2",
+"party": "LIB",
+"method": "template-text"
+},
+"vic-wendouree": {
+"order": [
+"vic-wendouree-5",
+"vic-wendouree-3",
+"vic-wendouree-2",
+"vic-wendouree-6",
+"vic-wendouree-1",
+"vic-wendouree-7",
+"vic-wendouree-4"
+],
+"status": "complete",
+"owner": "vic-wendouree-5",
+"party": "LIB",
+"method": "template-text"
+},
+"vic-werribee": {
+"order": [
+"vic-werribee-4",
+"vic-werribee-7",
+"vic-werribee-5",
+"vic-werribee-1",
+"vic-werribee-3",
+"vic-werribee-9",
+"vic-werribee-10",
+"vic-werribee-6",
+"vic-werribee-2",
+"vic-werribee-8"
+],
+"status": "complete",
+"owner": "vic-werribee-4",
+"party": "LIB",
+"method": "template-text"
+},
+"vic-yan-yean": {
+"order": [
+"vic-yan-yean-6",
+"vic-yan-yean-4",
+"vic-yan-yean-8",
+"vic-yan-yean-2",
+"vic-yan-yean-5",
+"vic-yan-yean-1",
+"vic-yan-yean-7",
+"vic-yan-yean-3"
+],
+"status": "complete",
+"owner": "vic-yan-yean-6",
+"party": "LIB",
+"method": "template-text"
+},
+"vic-south-west-coast": {
+"order": [
+"vic-south-west-coast-5",
+"vic-south-west-coast-1",
+"vic-south-west-coast-2",
+"vic-south-west-coast-3",
+"vic-south-west-coast-4",
+"vic-south-west-coast-6"
+],
+"status": "complete",
+"owner": "vic-south-west-coast-5",
+"party": "LIB",
+"method": "manual-eye"
+}
+}
+},
+"1562": {
+"registrant": "The Nationals",
+"kind": "party",
+"registered": "18 Nov 2026",
+"contests": {
+"vic-albert-park": {
+"order": [
+"vic-albert-park-3",
+"vic-albert-park-5",
+"vic-albert-park-1",
+"vic-albert-park-6",
+"vic-albert-park-4",
+"vic-albert-park-2",
+"vic-albert-park-7"
+],
+"status": "complete",
+"owner": "vic-albert-park-3",
+"party": "LIB",
+"method": "template-text+1"
+},
+"vic-ashwood": {
+"order": [
+"vic-ashwood-5",
+"vic-ashwood-6",
+"vic-ashwood-1",
+"vic-ashwood-7",
+"vic-ashwood-3",
+"vic-ashwood-2",
+"vic-ashwood-4"
+],
+"status": "complete",
+"owner": "vic-ashwood-5",
+"party": "LIB",
+"method": "template-text+1"
+},
+"vic-bass": {
+"order": [
+"vic-bass-4",
+"vic-bass-3",
+"vic-bass-6",
+"vic-bass-5",
+"vic-bass-2",
+"vic-bass-1"
+],
+"status": "complete",
+"owner": "vic-bass-4",
+"party": "LIB",
+"method": "template-text+1"
+},
+"vic-bayswater": {
+"order": [
+"vic-bayswater-4",
+"vic-bayswater-8",
+"vic-bayswater-6",
+"vic-bayswater-1",
+"vic-bayswater-5",
+"vic-bayswater-3",
+"vic-bayswater-2",
+"vic-bayswater-7"
+],
+"status": "complete",
+"owner": "vic-bayswater-4",
+"party": "LIB",
+"method": "template-text+1"
+},
+"vic-bellarine": {
+"order": [
+"vic-bellarine-1",
+"vic-bellarine-6",
+"vic-bellarine-3",
+"vic-bellarine-5",
+"vic-bellarine-2",
+"vic-bellarine-8",
+"vic-bellarine-4",
+"vic-bellarine-7"
+],
+"status": "complete",
+"owner": "vic-bellarine-1",
+"party": "LIB",
+"method": "template-text+1"
+},
+"vic-benambra": {
+"order": [
+"vic-benambra-6",
+"vic-benambra-7",
+"vic-benambra-8",
+"vic-benambra-9",
+"vic-benambra-5",
+"vic-benambra-1",
+"vic-benambra-3",
+"vic-benambra-2",
+"vic-benambra-4"
+],
+"status": "complete",
+"owner": "vic-benambra-6",
+"party": "LIB",
+"method": "template-text+1"
+},
+"vic-bendigo-east": {
+"order": [
+"vic-bendigo-east-5",
+"vic-bendigo-east-6",
+"vic-bendigo-east-1",
+"vic-bendigo-east-4",
+"vic-bendigo-east-7",
+"vic-bendigo-east-8",
+"vic-bendigo-east-9",
+"vic-bendigo-east-2",
+"vic-bendigo-east-3"
+],
+"status": "complete",
+"owner": "vic-bendigo-east-5",
+"party": "NAT",
+"method": "template-text+1"
+},
+"vic-bendigo-west": {
+"order": [
+"vic-bendigo-west-2",
+"vic-bendigo-west-7",
+"vic-bendigo-west-6",
+"vic-bendigo-west-4",
+"vic-bendigo-west-5",
+"vic-bendigo-west-1",
+"vic-bendigo-west-3"
+],
+"status": "complete",
+"owner": "vic-bendigo-west-2",
+"party": "NAT",
+"method": "template-text+1"
+},
+"vic-bentleigh": {
+"order": [
+"vic-bentleigh-1",
+"vic-bentleigh-3",
+"vic-bentleigh-5",
+"vic-bentleigh-4",
+"vic-bentleigh-2",
+"vic-bentleigh-6"
+],
+"status": "complete",
+"owner": "vic-bentleigh-1",
+"party": "LIB",
+"method": "template-text+1"
+},
+"vic-berwick": {
+"order": [
+"vic-berwick-5",
+"vic-berwick-3",
+"vic-berwick-7",
+"vic-berwick-4",
+"vic-berwick-9",
+"vic-berwick-1",
+"vic-berwick-2",
+"vic-berwick-6",
+"vic-berwick-8"
+],
+"status": "complete",
+"owner": "vic-berwick-5",
+"party": "LIB",
+"method": "template-text+1"
+},
+"vic-box-hill": {
+"order": [
+"vic-box-hill-4",
+"vic-box-hill-5",
+"vic-box-hill-8",
+"vic-box-hill-2",
+"vic-box-hill-3",
+"vic-box-hill-6",
+"vic-box-hill-1",
+"vic-box-hill-7"
+],
+"status": "complete",
+"owner": "vic-box-hill-4",
+"party": "LIB",
+"method": "template-text+1"
+},
+"vic-brighton": {
+"order": [
+"vic-brighton-6",
+"vic-brighton-7",
+"vic-brighton-1",
+"vic-brighton-3",
+"vic-brighton-4",
+"vic-brighton-8",
+"vic-brighton-5",
+"vic-brighton-2"
+],
+"status": "complete",
+"owner": "vic-brighton-6",
+"party": "LIB",
+"method": "template-text+1"
+},
+"vic-bulleen": {
+"order": [
+"vic-bulleen-4",
+"vic-bulleen-3",
+"vic-bulleen-8",
+"vic-bulleen-1",
+"vic-bulleen-5",
+"vic-bulleen-7",
+"vic-bulleen-2",
+"vic-bulleen-6"
+],
+"status": "complete",
+"owner": "vic-bulleen-4",
+"party": "LIB",
+"method": "template-text+1"
+},
+"vic-bundoora": {
+"order": [
+"vic-bundoora-3",
+"vic-bundoora-1",
+"vic-bundoora-4",
+"vic-bundoora-5",
+"vic-bundoora-6",
+"vic-bundoora-7",
+"vic-bundoora-2",
+"vic-bundoora-8"
+],
+"status": "complete",
+"owner": "vic-bundoora-3",
+"party": "LIB",
+"method": "template-text+1"
+},
+"vic-carrum": {
+"order": [
+"vic-carrum-8",
+"vic-carrum-5",
+"vic-carrum-1",
+"vic-carrum-3",
+"vic-carrum-4",
+"vic-carrum-6",
+"vic-carrum-7",
+"vic-carrum-2"
+],
+"status": "complete",
+"owner": "vic-carrum-8",
+"party": "LIB",
+"method": "template-text+1"
+},
+"vic-caulfield": {
+"order": [
+"vic-caulfield-6",
+"vic-caulfield-5",
+"vic-caulfield-2",
+"vic-caulfield-7",
+"vic-caulfield-4",
+"vic-caulfield-1",
+"vic-caulfield-3"
+],
+"status": "complete",
+"owner": "vic-caulfield-6",
+"party": "LIB",
+"method": "template-text+1"
+},
+"vic-clarinda": {
+"order": [
+"vic-clarinda-7",
+"vic-clarinda-5",
+"vic-clarinda-1",
+"vic-clarinda-6",
+"vic-clarinda-3",
+"vic-clarinda-2",
+"vic-clarinda-4"
+],
+"status": "complete",
+"owner": "vic-clarinda-7",
+"party": "LIB",
+"method": "template-text+1"
+},
+"vic-cranbourne": {
+"order": [
+"vic-cranbourne-4",
+"vic-cranbourne-2",
+"vic-cranbourne-8",
+"vic-cranbourne-7",
+"vic-cranbourne-1",
+"vic-cranbourne-5",
+"vic-cranbourne-3",
+"vic-cranbourne-6"
+],
+"status": "complete",
+"owner": "vic-cranbourne-4",
+"party": "LIB",
+"method": "template-text+1"
+},
+"vic-croydon": {
+"order": [
+"vic-croydon-5",
+"vic-croydon-4",
+"vic-croydon-3",
+"vic-croydon-7",
+"vic-croydon-2",
+"vic-croydon-1",
+"vic-croydon-8",
+"vic-croydon-6"
+],
+"status": "complete",
+"owner": "vic-croydon-5",
+"party": "LIB",
+"method": "template-text+1"
+},
+"vic-dandenong": {
+"order": [
+"vic-dandenong-1",
+"vic-dandenong-4",
+"vic-dandenong-3",
+"vic-dandenong-8",
+"vic-dandenong-6",
+"vic-dandenong-5",
+"vic-dandenong-7",
+"vic-dandenong-2"
+],
+"status": "complete",
+"owner": "vic-dandenong-1",
+"party": "LIB",
+"method": "template-text+1"
+},
+"vic-eildon": {
+"order": [
+"vic-eildon-2",
+"vic-eildon-4",
+"vic-eildon-3",
+"vic-eildon-1",
+"vic-eildon-8",
+"vic-eildon-7",
+"vic-eildon-5",
+"vic-eildon-6"
+],
+"status": "complete",
+"owner": "vic-eildon-2",
+"party": "LIB",
+"method": "template-text+1"
+},
+"vic-eltham": {
+"order": [
+"vic-eltham-2",
+"vic-eltham-4",
+"vic-eltham-6",
+"vic-eltham-3",
+"vic-eltham-5",
+"vic-eltham-7",
+"vic-eltham-1"
+],
+"status": "complete",
+"owner": "vic-eltham-2",
+"party": "LIB",
+"method": "template-text+1"
+},
+"vic-essendon": {
+"order": [
+"vic-essendon-3",
+"vic-essendon-7",
+"vic-essendon-1",
+"vic-essendon-2",
+"vic-essendon-5",
+"vic-essendon-6",
+"vic-essendon-8",
+"vic-essendon-4"
+],
+"status": "complete",
+"owner": "vic-essendon-3",
+"party": "LIB",
+"method": "template-text+1"
+},
+"vic-eureka": {
+"order": [
+"vic-eureka-8",
+"vic-eureka-9",
+"vic-eureka-5",
+"vic-eureka-7",
+"vic-eureka-1",
+"vic-eureka-6",
+"vic-eureka-3",
+"vic-eureka-2",
+"vic-eureka-4"
+],
+"status": "complete",
+"owner": "vic-eureka-8",
+"party": "LIB",
+"method": "template-text+1"
+},
+"vic-evelyn": {
+"order": [
+"vic-evelyn-4",
+"vic-evelyn-2",
+"vic-evelyn-6",
+"vic-evelyn-5",
+"vic-evelyn-1",
+"vic-evelyn-3",
+"vic-evelyn-7"
+],
+"status": "complete",
+"owner": "vic-evelyn-4",
+"party": "LIB",
+"method": "template-text+1"
+},
+"vic-geelong": {
+"order": [
+"vic-geelong-2",
+"vic-geelong-3",
+"vic-geelong-5",
+"vic-geelong-4",
+"vic-geelong-7",
+"vic-geelong-1",
+"vic-geelong-8",
+"vic-geelong-6"
+],
+"status": "complete",
+"owner": "vic-geelong-2",
+"party": "LIB",
+"method": "template-text+1"
+},
+"vic-gippsland-east": {
+"order": [
+"vic-gippsland-east-4",
+"vic-gippsland-east-7",
+"vic-gippsland-east-6",
+"vic-gippsland-east-5",
+"vic-gippsland-east-2",
+"vic-gippsland-east-3",
+"vic-gippsland-east-1"
+],
+"status": "complete",
+"owner": "vic-gippsland-east-4",
+"party": "NAT",
+"method": "template-text+1"
+},
+"vic-gippsland-south": {
+"order": [
+"vic-gippsland-south-3",
+"vic-gippsland-south-7",
+"vic-gippsland-south-1",
+"vic-gippsland-south-2",
+"vic-gippsland-south-5",
+"vic-gippsland-south-6",
+"vic-gippsland-south-4"
+],
+"status": "complete",
+"owner": "vic-gippsland-south-3",
+"party": "NAT",
+"method": "template-text+1"
+},
+"vic-glen-waverley": {
+"order": [
+"vic-glen-waverley-1",
+"vic-glen-waverley-3",
+"vic-glen-waverley-5",
+"vic-glen-waverley-4",
+"vic-glen-waverley-7",
+"vic-glen-waverley-2",
+"vic-glen-waverley-6"
+],
+"status": "complete",
+"owner": "vic-glen-waverley-1",
+"party": "LIB",
+"method": "template-text+1"
+},
+"vic-hastings": {
+"order": [
+"vic-hastings-5",
+"vic-hastings-7",
+"vic-hastings-1",
+"vic-hastings-4",
+"vic-hastings-3",
+"vic-hastings-2",
+"vic-hastings-6"
+],
+"status": "complete",
+"owner": "vic-hastings-5",
+"party": "LIB",
+"method": "template-text+1"
+},
+"vic-hawthorn": {
+"order": [
+"vic-hawthorn-7",
+"vic-hawthorn-5",
+"vic-hawthorn-4",
+"vic-hawthorn-3",
+"vic-hawthorn-1",
+"vic-hawthorn-2",
+"vic-hawthorn-6"
+],
+"status": "complete",
+"owner": "vic-hawthorn-7",
+"party": "LIB",
+"method": "template-text+1"
+},
+"vic-ivanhoe": {
+"order": [
+"vic-ivanhoe-4",
+"vic-ivanhoe-6",
+"vic-ivanhoe-5",
+"vic-ivanhoe-1",
+"vic-ivanhoe-8",
+"vic-ivanhoe-3",
+"vic-ivanhoe-7",
+"vic-ivanhoe-2"
+],
+"status": "complete",
+"owner": "vic-ivanhoe-4",
+"party": "LIB",
+"method": "template-text+1"
+},
+"vic-kalkallo": {
+"order": [
+"vic-kalkallo-2",
+"vic-kalkallo-3",
+"vic-kalkallo-5",
+"vic-kalkallo-4",
+"vic-kalkallo-1",
+"vic-kalkallo-6",
+"vic-kalkallo-7",
+"vic-kalkallo-8"
+],
+"status": "complete",
+"owner": "vic-kalkallo-2",
+"party": "LIB",
+"method": "template-text+1"
+},
+"vic-kororoit": {
+"order": [
+"vic-kororoit-6",
+"vic-kororoit-1",
+"vic-kororoit-8",
+"vic-kororoit-4",
+"vic-kororoit-9",
+"vic-kororoit-7",
+"vic-kororoit-3",
+"vic-kororoit-5",
+"vic-kororoit-2"
+],
+"status": "complete",
+"owner": "vic-kororoit-6",
+"party": "LIB",
+"method": "template-text+1"
+},
+"vic-lara": {
+"order": [
+"vic-lara-8",
+"vic-lara-3",
+"vic-lara-5",
+"vic-lara-2",
+"vic-lara-7",
+"vic-lara-4",
+"vic-lara-6",
+"vic-lara-1"
+],
+"status": "complete",
+"owner": "vic-lara-8",
+"party": "LIB",
+"method": "template-text+1"
+},
+"vic-laverton": {
+"order": [
+"vic-laverton-8",
+"vic-laverton-4",
+"vic-laverton-2",
+"vic-laverton-3",
+"vic-laverton-6",
+"vic-laverton-7",
+"vic-laverton-5",
+"vic-laverton-1",
+"vic-laverton-9"
+],
+"status": "complete",
+"owner": "vic-laverton-8",
+"party": "LIB",
+"method": "template-text+1"
+},
+"vic-lowan": {
+"order": [
+"vic-lowan-3",
+"vic-lowan-5",
+"vic-lowan-2",
+"vic-lowan-6",
+"vic-lowan-1",
+"vic-lowan-4",
+"vic-lowan-8",
+"vic-lowan-7"
+],
+"status": "complete",
+"owner": "vic-lowan-3",
+"party": "NAT",
+"method": "template-text+1"
+},
+"vic-macedon": {
+"order": [
+"vic-macedon-8",
+"vic-macedon-6",
+"vic-macedon-5",
+"vic-macedon-1",
+"vic-macedon-9",
+"vic-macedon-7",
+"vic-macedon-2",
+"vic-macedon-4",
+"vic-macedon-3"
+],
+"status": "complete",
+"owner": "vic-macedon-8",
+"party": "LIB",
+"method": "template-text+1"
+},
+"vic-malvern": {
+"order": [
+"vic-malvern-7",
+"vic-malvern-1",
+"vic-malvern-3",
+"vic-malvern-6",
+"vic-malvern-2",
+"vic-malvern-5",
+"vic-malvern-4"
+],
+"status": "complete",
+"owner": "vic-malvern-7",
+"party": "LIB",
+"method": "template-text+1"
+},
+"vic-melbourne": {
+"order": [
+"vic-melbourne-7",
+"vic-melbourne-1",
+"vic-melbourne-3",
+"vic-melbourne-9",
+"vic-melbourne-6",
+"vic-melbourne-5",
+"vic-melbourne-4",
+"vic-melbourne-2",
+"vic-melbourne-8"
+],
+"status": "complete",
+"owner": "vic-melbourne-7",
+"party": "LIB",
+"method": "template-text+1"
+},
+"vic-mildura": {
+"order": [
+"vic-mildura-4",
+"vic-mildura-1",
+"vic-mildura-2",
+"vic-mildura-6",
+"vic-mildura-7",
+"vic-mildura-3",
+"vic-mildura-5"
+],
+"status": "complete",
+"owner": "vic-mildura-4",
+"party": "NAT",
+"method": "template-text+1"
+},
+"vic-mill-park": {
+"order": [
+"vic-mill-park-2",
+"vic-mill-park-3",
+"vic-mill-park-7",
+"vic-mill-park-5",
+"vic-mill-park-8",
+"vic-mill-park-1",
+"vic-mill-park-4",
+"vic-mill-park-6"
+],
+"status": "complete",
+"owner": "vic-mill-park-2",
+"party": "LIB",
+"method": "template-text+1"
+},
+"vic-monbulk": {
+"order": [
+"vic-monbulk-1",
+"vic-monbulk-4",
+"vic-monbulk-6",
+"vic-monbulk-3",
+"vic-monbulk-2",
+"vic-monbulk-5",
+"vic-monbulk-7"
+],
+"status": "complete",
+"owner": "vic-monbulk-1",
+"party": "LIB",
+"method": "template-text+1"
+},
+"vic-mordialloc": {
+"order": [
+"vic-mordialloc-1",
+"vic-mordialloc-3",
+"vic-mordialloc-4",
+"vic-mordialloc-5",
+"vic-mordialloc-8",
+"vic-mordialloc-7",
+"vic-mordialloc-6",
+"vic-mordialloc-2"
+],
+"status": "complete",
+"owner": "vic-mordialloc-1",
+"party": "LIB",
+"method": "template-text+1"
+},
+"vic-mornington": {
+"order": [
+"vic-mornington-3",
+"vic-mornington-7",
+"vic-mornington-4",
+"vic-mornington-6",
+"vic-mornington-2",
+"vic-mornington-5",
+"vic-mornington-1"
+],
+"status": "complete",
+"owner": "vic-mornington-3",
+"party": "LIB",
+"method": "template-text+1"
+},
+"vic-morwell": {
+"order": [
+"vic-morwell-5",
+"vic-morwell-1",
+"vic-morwell-7",
+"vic-morwell-4",
+"vic-morwell-2",
+"vic-morwell-3",
+"vic-morwell-6"
+],
+"status": "complete",
+"owner": "vic-morwell-5",
+"party": "NAT",
+"method": "template-text+1"
+},
+"vic-mulgrave": {
+"order": [
+"vic-mulgrave-3",
+"vic-mulgrave-5",
+"vic-mulgrave-6",
+"vic-mulgrave-7",
+"vic-mulgrave-1",
+"vic-mulgrave-4",
+"vic-mulgrave-2",
+"vic-mulgrave-8"
+],
+"status": "complete",
+"owner": "vic-mulgrave-3",
+"party": "LIB",
+"method": "template-text+1"
+},
+"vic-murray-plains": {
+"order": [
+"vic-murray-plains-2",
+"vic-murray-plains-3",
+"vic-murray-plains-4",
+"vic-murray-plains-5",
+"vic-murray-plains-6",
+"vic-murray-plains-7",
+"vic-murray-plains-1"
+],
+"status": "complete",
+"owner": "vic-murray-plains-2",
+"party": "NAT",
+"method": "template-text+1"
+},
+"vic-narracan": {
+"order": [
+"vic-narracan-2",
+"vic-narracan-1",
+"vic-narracan-5",
+"vic-narracan-6",
+"vic-narracan-3",
+"vic-narracan-4"
+],
+"status": "complete",
+"owner": "vic-narracan-2",
+"party": "LIB",
+"method": "template-text+1"
+},
+"vic-narre-warren-north": {
+"order": [
+"vic-narre-warren-north-1",
+"vic-narre-warren-north-3",
+"vic-narre-warren-north-4",
+"vic-narre-warren-north-2",
+"vic-narre-warren-north-5",
+"vic-narre-warren-north-6",
+"vic-narre-warren-north-7",
+"vic-narre-warren-north-8"
+],
+"status": "complete",
+"owner": "vic-narre-warren-north-1",
+"party": "LIB",
+"method": "template-text+1"
+},
+"vic-narre-warren-south": {
+"order": [
+"vic-narre-warren-south-8",
+"vic-narre-warren-south-5",
+"vic-narre-warren-south-4",
+"vic-narre-warren-south-2",
+"vic-narre-warren-south-3",
+"vic-narre-warren-south-7",
+"vic-narre-warren-south-6",
+"vic-narre-warren-south-1"
+],
+"status": "complete",
+"owner": "vic-narre-warren-south-8",
+"party": "LIB",
+"method": "template-text+1"
+},
+"vic-nepean": {
+"order": [
+"vic-nepean-8",
+"vic-nepean-9",
+"vic-nepean-4",
+"vic-nepean-5",
+"vic-nepean-6",
+"vic-nepean-3",
+"vic-nepean-2",
+"vic-nepean-1",
+"vic-nepean-7"
+],
+"status": "complete",
+"owner": "vic-nepean-8",
+"party": "LIB",
+"method": "template-text+1"
+},
+"vic-oakleigh": {
+"order": [
+"vic-oakleigh-3",
+"vic-oakleigh-5",
+"vic-oakleigh-4",
+"vic-oakleigh-2",
+"vic-oakleigh-1",
+"vic-oakleigh-6"
+],
+"status": "complete",
+"owner": "vic-oakleigh-3",
+"party": "LIB",
+"method": "template-text+1"
+},
+"vic-ovens-valley": {
+"order": [
+"vic-ovens-valley-1",
+"vic-ovens-valley-4",
+"vic-ovens-valley-5",
+"vic-ovens-valley-6",
+"vic-ovens-valley-2",
+"vic-ovens-valley-7",
+"vic-ovens-valley-8",
+"vic-ovens-valley-9",
+"vic-ovens-valley-3"
+],
+"status": "complete",
+"owner": "vic-ovens-valley-1",
+"party": "NAT",
+"method": "template-text+1"
+},
+"vic-point-cook": {
+"order": [
+"vic-point-cook-8",
+"vic-point-cook-7",
+"vic-point-cook-3",
+"vic-point-cook-2",
+"vic-point-cook-9",
+"vic-point-cook-5",
+"vic-point-cook-4",
+"vic-point-cook-6",
+"vic-point-cook-1"
+],
+"status": "complete",
+"owner": "vic-point-cook-8",
+"party": "LIB",
+"method": "template-text+1"
+},
+"vic-polwarth": {
+"order": [
+"vic-polwarth-2",
+"vic-polwarth-7",
+"vic-polwarth-6",
+"vic-polwarth-3",
+"vic-polwarth-4",
+"vic-polwarth-5",
+"vic-polwarth-1"
+],
+"status": "complete",
+"owner": "vic-polwarth-2",
+"party": "LIB",
+"method": "template-text+1"
+},
+"vic-richmond": {
+"order": [
+"vic-richmond-2",
+"vic-richmond-6",
+"vic-richmond-5",
+"vic-richmond-9",
+"vic-richmond-1",
+"vic-richmond-7",
+"vic-richmond-4",
+"vic-richmond-8",
+"vic-richmond-3"
+],
+"status": "complete",
+"owner": "vic-richmond-2",
+"party": "LIB",
+"method": "template-text+1"
+},
+"vic-ringwood": {
+"order": [
+"vic-ringwood-2",
+"vic-ringwood-3",
+"vic-ringwood-4",
+"vic-ringwood-5",
+"vic-ringwood-7",
+"vic-ringwood-8",
+"vic-ringwood-1",
+"vic-ringwood-6",
+"vic-ringwood-9"
+],
+"status": "complete",
+"owner": "vic-ringwood-2",
+"party": "LIB",
+"method": "template-text+1"
+},
+"vic-rowville": {
+"order": [
+"vic-rowville-2",
+"vic-rowville-3",
+"vic-rowville-6",
+"vic-rowville-5",
+"vic-rowville-4",
+"vic-rowville-1",
+"vic-rowville-7"
+],
+"status": "complete",
+"owner": "vic-rowville-2",
+"party": "LIB",
+"method": "template-text+1"
+},
+"vic-sandringham": {
+"order": [
+"vic-sandringham-3",
+"vic-sandringham-5",
+"vic-sandringham-4",
+"vic-sandringham-2",
+"vic-sandringham-1"
+],
+"status": "complete",
+"owner": "vic-sandringham-3",
+"party": "LIB",
+"method": "template-text+1"
+},
+"vic-shepparton": {
+"order": [
+"vic-shepparton-1",
+"vic-shepparton-2",
+"vic-shepparton-7",
+"vic-shepparton-9",
+"vic-shepparton-5",
+"vic-shepparton-6",
+"vic-shepparton-3",
+"vic-shepparton-4",
+"vic-shepparton-8"
+],
+"status": "complete",
+"owner": "vic-shepparton-1",
+"party": "NAT",
+"method": "template-text+1"
+},
+"vic-south-barwon": {
+"order": [
+"vic-south-barwon-8",
+"vic-south-barwon-3",
+"vic-south-barwon-6",
+"vic-south-barwon-2",
+"vic-south-barwon-1",
+"vic-south-barwon-7",
+"vic-south-barwon-5",
+"vic-south-barwon-4"
+],
+"status": "complete",
+"owner": "vic-south-barwon-8",
+"party": "LIB",
+"method": "template-text+1"
+},
+"vic-st-albans": {
+"order": [
+"vic-st-albans-5",
+"vic-st-albans-7",
+"vic-st-albans-1",
+"vic-st-albans-6",
+"vic-st-albans-8",
+"vic-st-albans-9",
+"vic-st-albans-4",
+"vic-st-albans-2",
+"vic-st-albans-3"
+],
+"status": "complete",
+"owner": "vic-st-albans-5",
+"party": "LIB",
+"method": "template-text+1"
+},
+"vic-thomastown": {
+"order": [
+"vic-thomastown-2",
+"vic-thomastown-1",
+"vic-thomastown-3",
+"vic-thomastown-5",
+"vic-thomastown-6",
+"vic-thomastown-4"
+],
+"status": "complete",
+"owner": "vic-thomastown-2",
+"party": "LIB",
+"method": "template-text+1"
+},
+"vic-warrandyte": {
+"order": [
+"vic-warrandyte-2",
+"vic-warrandyte-4",
+"vic-warrandyte-6",
+"vic-warrandyte-3",
+"vic-warrandyte-5",
+"vic-warrandyte-1"
+],
+"status": "complete",
+"owner": "vic-warrandyte-2",
+"party": "LIB",
+"method": "template-text+1"
+},
+"vic-wendouree": {
+"order": [
+"vic-wendouree-5",
+"vic-wendouree-3",
+"vic-wendouree-2",
+"vic-wendouree-6",
+"vic-wendouree-1",
+"vic-wendouree-7",
+"vic-wendouree-4"
+],
+"status": "complete",
+"owner": "vic-wendouree-5",
+"party": "LIB",
+"method": "template-text+1"
+},
+"vic-yan-yean": {
+"order": [
+"vic-yan-yean-6",
+"vic-yan-yean-4",
+"vic-yan-yean-8",
+"vic-yan-yean-2",
+"vic-yan-yean-5",
+"vic-yan-yean-1",
+"vic-yan-yean-7",
+"vic-yan-yean-3"
+],
+"status": "complete",
+"owner": "vic-yan-yean-6",
+"party": "LIB",
+"method": "template-text+1"
+},
+"vic-euroa": {
+"order": [
+"vic-euroa-1",
+"vic-euroa-2",
+"vic-euroa-6",
+"vic-euroa-5",
+"vic-euroa-3",
+"vic-euroa-4",
+"vic-euroa-7"
+],
+"status": "complete",
+"owner": "vic-euroa-1",
+"party": "NAT",
+"method": "manual-eye"
+}
+}
+},
+"893": {
+"registrant": "Australian Labor Party",
+"kind": "party",
+"registered": "13 Nov 2026",
+"contests": {
+"vic-albert-park": {
+"order": [
+"vic-albert-park-4",
+"vic-albert-park-1",
+"vic-albert-park-2",
+"vic-albert-park-7",
+"vic-albert-park-3",
+"vic-albert-park-5",
+"vic-albert-park-6"
+],
+"status": "complete",
+"owner": "vic-albert-park-4",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-bass": {
+"order": [
+"vic-bass-6",
+"vic-bass-2",
+"vic-bass-1",
+"vic-bass-4",
+"vic-bass-5",
+"vic-bass-3"
+],
+"status": "complete",
+"owner": "vic-bass-6",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-bayswater": {
+"order": [
+"vic-bayswater-3",
+"vic-bayswater-2",
+"vic-bayswater-7",
+"vic-bayswater-5",
+"vic-bayswater-6",
+"vic-bayswater-4",
+"vic-bayswater-8",
+"vic-bayswater-1"
+],
+"status": "complete",
+"owner": "vic-bayswater-3",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-bellarine": {
+"order": [
+"vic-bellarine-2",
+"vic-bellarine-8",
+"vic-bellarine-5",
+"vic-bellarine-4",
+"vic-bellarine-7",
+"vic-bellarine-1",
+"vic-bellarine-6",
+"vic-bellarine-3"
+],
+"status": "complete",
+"owner": "vic-bellarine-2",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-benambra": {
+"order": [
+"vic-benambra-3",
+"vic-benambra-1",
+"vic-benambra-2",
+"vic-benambra-4",
+"vic-benambra-5",
+"vic-benambra-9",
+"vic-benambra-6",
+"vic-benambra-8",
+"vic-benambra-7"
+],
+"status": "complete",
+"owner": "vic-benambra-3",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-evelyn": {
+"order": [
+"vic-evelyn-1",
+"vic-evelyn-5",
+"vic-evelyn-3",
+"vic-evelyn-7",
+"vic-evelyn-4",
+"vic-evelyn-2",
+"vic-evelyn-6"
+],
+"status": "complete",
+"owner": "vic-evelyn-1",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-eureka": {
+"order": [
+"vic-eureka-3",
+"vic-eureka-6",
+"vic-eureka-2",
+"vic-eureka-4",
+"vic-eureka-9",
+"vic-eureka-8",
+"vic-eureka-1",
+"vic-eureka-5",
+"vic-eureka-7"
+],
+"status": "complete",
+"owner": "vic-eureka-3",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-essendon": {
+"order": [
+"vic-essendon-5",
+"vic-essendon-2",
+"vic-essendon-4",
+"vic-essendon-6",
+"vic-essendon-8",
+"vic-essendon-3",
+"vic-essendon-7",
+"vic-essendon-1"
+],
+"status": "complete",
+"owner": "vic-essendon-5",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-eltham": {
+"order": [
+"vic-eltham-5",
+"vic-eltham-7",
+"vic-eltham-3",
+"vic-eltham-1",
+"vic-eltham-4",
+"vic-eltham-2",
+"vic-eltham-6"
+],
+"status": "complete",
+"owner": "vic-eltham-5",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-eildon": {
+"order": [
+"vic-eildon-7",
+"vic-eildon-8",
+"vic-eildon-5",
+"vic-eildon-6",
+"vic-eildon-1",
+"vic-eildon-2",
+"vic-eildon-4",
+"vic-eildon-3"
+],
+"status": "complete",
+"owner": "vic-eildon-7",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-clarinda": {
+"order": [
+"vic-clarinda-3",
+"vic-clarinda-2",
+"vic-clarinda-4",
+"vic-clarinda-1",
+"vic-clarinda-7",
+"vic-clarinda-5",
+"vic-clarinda-6"
+],
+"status": "complete",
+"owner": "vic-clarinda-3",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-brunswick": {
+"order": [
+"vic-brunswick-6",
+"vic-brunswick-1",
+"vic-brunswick-3",
+"vic-brunswick-5",
+"vic-brunswick-8",
+"vic-brunswick-7",
+"vic-brunswick-2",
+"vic-brunswick-4"
+],
+"status": "complete",
+"owner": "vic-brunswick-6",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-bendigo-east": {
+"order": [
+"vic-bendigo-east-8",
+"vic-bendigo-east-9",
+"vic-bendigo-east-2",
+"vic-bendigo-east-3",
+"vic-bendigo-east-6",
+"vic-bendigo-east-5",
+"vic-bendigo-east-7",
+"vic-bendigo-east-1",
+"vic-bendigo-east-4"
+],
+"status": "complete",
+"owner": "vic-bendigo-east-8",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-bendigo-west": {
+"order": [
+"vic-bendigo-west-4",
+"vic-bendigo-west-3",
+"vic-bendigo-west-5",
+"vic-bendigo-west-1",
+"vic-bendigo-west-2",
+"vic-bendigo-west-6",
+"vic-bendigo-west-7"
+],
+"status": "complete",
+"owner": "vic-bendigo-west-4",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-bentleigh": {
+"order": [
+"vic-bentleigh-5",
+"vic-bentleigh-4",
+"vic-bentleigh-6",
+"vic-bentleigh-1",
+"vic-bentleigh-2",
+"vic-bentleigh-3"
+],
+"status": "complete",
+"owner": "vic-bentleigh-5",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-berwick": {
+"order": [
+"vic-berwick-1",
+"vic-berwick-2",
+"vic-berwick-7",
+"vic-berwick-8",
+"vic-berwick-9",
+"vic-berwick-5",
+"vic-berwick-3",
+"vic-berwick-6",
+"vic-berwick-4"
+],
+"status": "complete",
+"owner": "vic-berwick-1",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-box-hill": {
+"order": [
+"vic-box-hill-6",
+"vic-box-hill-2",
+"vic-box-hill-1",
+"vic-box-hill-7",
+"vic-box-hill-5",
+"vic-box-hill-4",
+"vic-box-hill-8",
+"vic-box-hill-3"
+],
+"status": "complete",
+"owner": "vic-box-hill-6",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-brighton": {
+"order": [
+"vic-brighton-4",
+"vic-brighton-8",
+"vic-brighton-5",
+"vic-brighton-3",
+"vic-brighton-6",
+"vic-brighton-7",
+"vic-brighton-2",
+"vic-brighton-1"
+],
+"status": "complete",
+"owner": "vic-brighton-4",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-broadmeadows": {
+"order": [
+"vic-broadmeadows-6",
+"vic-broadmeadows-9",
+"vic-broadmeadows-2",
+"vic-broadmeadows-4",
+"vic-broadmeadows-5",
+"vic-broadmeadows-1",
+"vic-broadmeadows-10",
+"vic-broadmeadows-3",
+"vic-broadmeadows-7",
+"vic-broadmeadows-8"
+],
+"status": "complete",
+"owner": "vic-broadmeadows-6",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-bundoora": {
+"order": [
+"vic-bundoora-7",
+"vic-bundoora-6",
+"vic-bundoora-1",
+"vic-bundoora-2",
+"vic-bundoora-8",
+"vic-bundoora-3",
+"vic-bundoora-4",
+"vic-bundoora-5"
+],
+"status": "complete",
+"owner": "vic-bundoora-7",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-bulleen": {
+"order": [
+"vic-bulleen-7",
+"vic-bulleen-2",
+"vic-bulleen-1",
+"vic-bulleen-6",
+"vic-bulleen-5",
+"vic-bulleen-4",
+"vic-bulleen-3",
+"vic-bulleen-8"
+],
+"status": "complete",
+"owner": "vic-bulleen-7",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-carrum": {
+"order": [
+"vic-carrum-6",
+"vic-carrum-7",
+"vic-carrum-2",
+"vic-carrum-3",
+"vic-carrum-4",
+"vic-carrum-5",
+"vic-carrum-8",
+"vic-carrum-1"
+],
+"status": "complete",
+"owner": "vic-carrum-6",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-cranbourne": {
+"order": [
+"vic-cranbourne-5",
+"vic-cranbourne-1",
+"vic-cranbourne-3",
+"vic-cranbourne-6",
+"vic-cranbourne-2",
+"vic-cranbourne-4",
+"vic-cranbourne-8",
+"vic-cranbourne-7"
+],
+"status": "complete",
+"owner": "vic-cranbourne-5",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-croydon": {
+"order": [
+"vic-croydon-1",
+"vic-croydon-8",
+"vic-croydon-6",
+"vic-croydon-2",
+"vic-croydon-3",
+"vic-croydon-5",
+"vic-croydon-4",
+"vic-croydon-7"
+],
+"status": "complete",
+"owner": "vic-croydon-1",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-dandenong": {
+"order": [
+"vic-dandenong-5",
+"vic-dandenong-7",
+"vic-dandenong-3",
+"vic-dandenong-2",
+"vic-dandenong-6",
+"vic-dandenong-1",
+"vic-dandenong-4",
+"vic-dandenong-8"
+],
+"status": "complete",
+"owner": "vic-dandenong-5",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-ashwood": {
+"order": [
+"vic-ashwood-3",
+"vic-ashwood-6",
+"vic-ashwood-2",
+"vic-ashwood-4",
+"vic-ashwood-5",
+"vic-ashwood-1",
+"vic-ashwood-7"
+],
+"status": "complete",
+"owner": "vic-ashwood-3",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-footscray": {
+"order": [
+"vic-footscray-10",
+"vic-footscray-2",
+"vic-footscray-3",
+"vic-footscray-11",
+"vic-footscray-15",
+"vic-footscray-14",
+"vic-footscray-1",
+"vic-footscray-8",
+"vic-footscray-9",
+"vic-footscray-13",
+"vic-footscray-4",
+"vic-footscray-5",
+"vic-footscray-12",
+"vic-footscray-7",
+"vic-footscray-6"
+],
+"status": "complete",
+"owner": "vic-footscray-10",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-mulgrave": {
+"order": [
+"vic-mulgrave-4",
+"vic-mulgrave-2",
+"vic-mulgrave-8",
+"vic-mulgrave-3",
+"vic-mulgrave-6",
+"vic-mulgrave-7",
+"vic-mulgrave-5",
+"vic-mulgrave-1"
+],
+"status": "complete",
+"owner": "vic-mulgrave-4",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-morwell": {
+"order": [
+"vic-morwell-2",
+"vic-morwell-3",
+"vic-morwell-6",
+"vic-morwell-4",
+"vic-morwell-5",
+"vic-morwell-1",
+"vic-morwell-7"
+],
+"status": "complete",
+"owner": "vic-morwell-2",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-mordialloc": {
+"order": [
+"vic-mordialloc-7",
+"vic-mordialloc-8",
+"vic-mordialloc-6",
+"vic-mordialloc-2",
+"vic-mordialloc-1",
+"vic-mordialloc-3",
+"vic-mordialloc-4",
+"vic-mordialloc-5"
+],
+"status": "complete",
+"owner": "vic-mordialloc-7",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-monbulk": {
+"order": [
+"vic-monbulk-3",
+"vic-monbulk-5",
+"vic-monbulk-6",
+"vic-monbulk-7",
+"vic-monbulk-1",
+"vic-monbulk-2",
+"vic-monbulk-4"
+],
+"status": "complete",
+"owner": "vic-monbulk-3",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-mill-park": {
+"order": [
+"vic-mill-park-1",
+"vic-mill-park-8",
+"vic-mill-park-4",
+"vic-mill-park-6",
+"vic-mill-park-2",
+"vic-mill-park-3",
+"vic-mill-park-5",
+"vic-mill-park-7"
+],
+"status": "complete",
+"owner": "vic-mill-park-1",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-mildura": {
+"order": [
+"vic-mildura-6",
+"vic-mildura-7",
+"vic-mildura-5",
+"vic-mildura-3",
+"vic-mildura-4",
+"vic-mildura-1",
+"vic-mildura-2"
+],
+"status": "complete",
+"owner": "vic-mildura-6",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-melton": {
+"order": [
+"vic-melton-8",
+"vic-melton-5",
+"vic-melton-4",
+"vic-melton-2",
+"vic-melton-1",
+"vic-melton-3",
+"vic-melton-9",
+"vic-melton-6",
+"vic-melton-7",
+"vic-melton-10",
+"vic-melton-11"
+],
+"status": "complete",
+"owner": "vic-melton-8",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-melbourne": {
+"order": [
+"vic-melbourne-4",
+"vic-melbourne-5",
+"vic-melbourne-6",
+"vic-melbourne-1",
+"vic-melbourne-2",
+"vic-melbourne-8",
+"vic-melbourne-3",
+"vic-melbourne-7",
+"vic-melbourne-9"
+],
+"status": "complete",
+"owner": "vic-melbourne-4",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-malvern": {
+"order": [
+"vic-malvern-2",
+"vic-malvern-6",
+"vic-malvern-5",
+"vic-malvern-4",
+"vic-malvern-1",
+"vic-malvern-7",
+"vic-malvern-3"
+],
+"status": "complete",
+"owner": "vic-malvern-2",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-macedon": {
+"order": [
+"vic-macedon-2",
+"vic-macedon-7",
+"vic-macedon-3",
+"vic-macedon-4",
+"vic-macedon-5",
+"vic-macedon-1",
+"vic-macedon-8",
+"vic-macedon-6",
+"vic-macedon-9"
+],
+"status": "complete",
+"owner": "vic-macedon-2",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-lowan": {
+"order": [
+"vic-lowan-4",
+"vic-lowan-8",
+"vic-lowan-7",
+"vic-lowan-2",
+"vic-lowan-1",
+"vic-lowan-3",
+"vic-lowan-5",
+"vic-lowan-6"
+],
+"status": "complete",
+"owner": "vic-lowan-4",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-laverton": {
+"order": [
+"vic-laverton-5",
+"vic-laverton-6",
+"vic-laverton-7",
+"vic-laverton-9",
+"vic-laverton-1",
+"vic-laverton-2",
+"vic-laverton-8",
+"vic-laverton-4",
+"vic-laverton-3"
+],
+"status": "complete",
+"owner": "vic-laverton-5",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-lara": {
+"order": [
+"vic-lara-7",
+"vic-lara-2",
+"vic-lara-4",
+"vic-lara-1",
+"vic-lara-6",
+"vic-lara-8",
+"vic-lara-3",
+"vic-lara-5"
+],
+"status": "complete",
+"owner": "vic-lara-7",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-kew": {
+"order": [
+"vic-kew-4",
+"vic-kew-2",
+"vic-kew-1",
+"vic-kew-9",
+"vic-kew-3",
+"vic-kew-6",
+"vic-kew-10",
+"vic-kew-7",
+"vic-kew-8",
+"vic-kew-5"
+],
+"status": "complete",
+"owner": "vic-kew-4",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-greenvale": {
+"order": [
+"vic-greenvale-10",
+"vic-greenvale-8",
+"vic-greenvale-3",
+"vic-greenvale-2",
+"vic-greenvale-1",
+"vic-greenvale-5",
+"vic-greenvale-6",
+"vic-greenvale-7",
+"vic-greenvale-9",
+"vic-greenvale-4"
+],
+"status": "complete",
+"owner": "vic-greenvale-10",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-glen-waverley": {
+"order": [
+"vic-glen-waverley-7",
+"vic-glen-waverley-2",
+"vic-glen-waverley-6",
+"vic-glen-waverley-3",
+"vic-glen-waverley-1",
+"vic-glen-waverley-5",
+"vic-glen-waverley-4"
+],
+"status": "complete",
+"owner": "vic-glen-waverley-7",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-gippsland-south": {
+"order": [
+"vic-gippsland-south-1",
+"vic-gippsland-south-2",
+"vic-gippsland-south-5",
+"vic-gippsland-south-6",
+"vic-gippsland-south-4",
+"vic-gippsland-south-3",
+"vic-gippsland-south-7"
+],
+"status": "complete",
+"owner": "vic-gippsland-south-1",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-frankston": {
+"order": [
+"vic-frankston-5",
+"vic-frankston-1",
+"vic-frankston-2",
+"vic-frankston-9",
+"vic-frankston-10",
+"vic-frankston-11",
+"vic-frankston-7",
+"vic-frankston-3",
+"vic-frankston-4",
+"vic-frankston-6",
+"vic-frankston-8"
+],
+"status": "complete",
+"owner": "vic-frankston-5",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-geelong": {
+"order": [
+"vic-geelong-7",
+"vic-geelong-1",
+"vic-geelong-4",
+"vic-geelong-6",
+"vic-geelong-8",
+"vic-geelong-2",
+"vic-geelong-3",
+"vic-geelong-5"
+],
+"status": "complete",
+"owner": "vic-geelong-7",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-gippsland-east": {
+"order": [
+"vic-gippsland-east-2",
+"vic-gippsland-east-3",
+"vic-gippsland-east-7",
+"vic-gippsland-east-1",
+"vic-gippsland-east-4",
+"vic-gippsland-east-5",
+"vic-gippsland-east-6"
+],
+"status": "complete",
+"owner": "vic-gippsland-east-2",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-hastings": {
+"order": [
+"vic-hastings-4",
+"vic-hastings-3",
+"vic-hastings-2",
+"vic-hastings-1",
+"vic-hastings-5",
+"vic-hastings-7",
+"vic-hastings-6"
+],
+"status": "complete",
+"owner": "vic-hastings-4",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-hawthorn": {
+"order": [
+"vic-hawthorn-1",
+"vic-hawthorn-2",
+"vic-hawthorn-3",
+"vic-hawthorn-6",
+"vic-hawthorn-7",
+"vic-hawthorn-5",
+"vic-hawthorn-4"
+],
+"status": "complete",
+"owner": "vic-hawthorn-1",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-ivanhoe": {
+"order": [
+"vic-ivanhoe-3",
+"vic-ivanhoe-7",
+"vic-ivanhoe-2",
+"vic-ivanhoe-1",
+"vic-ivanhoe-8",
+"vic-ivanhoe-4",
+"vic-ivanhoe-5",
+"vic-ivanhoe-6"
+],
+"status": "complete",
+"owner": "vic-ivanhoe-3",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-kalkallo": {
+"order": [
+"vic-kalkallo-1",
+"vic-kalkallo-4",
+"vic-kalkallo-6",
+"vic-kalkallo-7",
+"vic-kalkallo-8",
+"vic-kalkallo-2",
+"vic-kalkallo-3",
+"vic-kalkallo-5"
+],
+"status": "complete",
+"owner": "vic-kalkallo-1",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-kororoit": {
+"order": [
+"vic-kororoit-7",
+"vic-kororoit-1",
+"vic-kororoit-3",
+"vic-kororoit-4",
+"vic-kororoit-5",
+"vic-kororoit-9",
+"vic-kororoit-6",
+"vic-kororoit-2",
+"vic-kororoit-8"
+],
+"status": "complete",
+"owner": "vic-kororoit-7",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-mornington": {
+"order": [
+"vic-mornington-2",
+"vic-mornington-6",
+"vic-mornington-5",
+"vic-mornington-1",
+"vic-mornington-7",
+"vic-mornington-3",
+"vic-mornington-4"
+],
+"status": "complete",
+"owner": "vic-mornington-2",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-murray-plains": {
+"order": [
+"vic-murray-plains-5",
+"vic-murray-plains-1",
+"vic-murray-plains-7",
+"vic-murray-plains-6",
+"vic-murray-plains-2",
+"vic-murray-plains-3",
+"vic-murray-plains-4"
+],
+"status": "complete",
+"owner": "vic-murray-plains-5",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-narracan": {
+"order": [
+"vic-narracan-6",
+"vic-narracan-3",
+"vic-narracan-4",
+"vic-narracan-2",
+"vic-narracan-1",
+"vic-narracan-5"
+],
+"status": "complete",
+"owner": "vic-narracan-6",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-narre-warren-north": {
+"order": [
+"vic-narre-warren-north-6",
+"vic-narre-warren-north-5",
+"vic-narre-warren-north-7",
+"vic-narre-warren-north-8",
+"vic-narre-warren-north-3",
+"vic-narre-warren-north-1",
+"vic-narre-warren-north-4",
+"vic-narre-warren-north-2"
+],
+"status": "complete",
+"owner": "vic-narre-warren-north-6",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-narre-warren-south": {
+"order": [
+"vic-narre-warren-south-7",
+"vic-narre-warren-south-6",
+"vic-narre-warren-south-5",
+"vic-narre-warren-south-1",
+"vic-narre-warren-south-4",
+"vic-narre-warren-south-8",
+"vic-narre-warren-south-2",
+"vic-narre-warren-south-3"
+],
+"status": "complete",
+"owner": "vic-narre-warren-south-7",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-nepean": {
+"order": [
+"vic-nepean-2",
+"vic-nepean-1",
+"vic-nepean-3",
+"vic-nepean-5",
+"vic-nepean-7",
+"vic-nepean-8",
+"vic-nepean-9",
+"vic-nepean-6",
+"vic-nepean-4"
+],
+"status": "complete",
+"owner": "vic-nepean-2",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-thomastown": {
+"order": [
+"vic-thomastown-5",
+"vic-thomastown-6",
+"vic-thomastown-4",
+"vic-thomastown-2",
+"vic-thomastown-1",
+"vic-thomastown-3"
+],
+"status": "complete",
+"owner": "vic-thomastown-5",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-warrandyte": {
+"order": [
+"vic-warrandyte-3",
+"vic-warrandyte-5",
+"vic-warrandyte-1",
+"vic-warrandyte-4",
+"vic-warrandyte-2",
+"vic-warrandyte-6"
+],
+"status": "complete",
+"owner": "vic-warrandyte-3",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-williamstown": {
+"order": [
+"vic-williamstown-7",
+"vic-williamstown-2",
+"vic-williamstown-1",
+"vic-williamstown-5",
+"vic-williamstown-8",
+"vic-williamstown-6",
+"vic-williamstown-3",
+"vic-williamstown-9",
+"vic-williamstown-4"
+],
+"status": "complete",
+"owner": "vic-williamstown-7",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-werribee": {
+"order": [
+"vic-werribee-6",
+"vic-werribee-2",
+"vic-werribee-8",
+"vic-werribee-1",
+"vic-werribee-7",
+"vic-werribee-10",
+"vic-werribee-9",
+"vic-werribee-4",
+"vic-werribee-5",
+"vic-werribee-3"
+],
+"status": "complete",
+"owner": "vic-werribee-6",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-wendouree": {
+"order": [
+"vic-wendouree-1",
+"vic-wendouree-7",
+"vic-wendouree-6",
+"vic-wendouree-4",
+"vic-wendouree-5",
+"vic-wendouree-3",
+"vic-wendouree-2"
+],
+"status": "complete",
+"owner": "vic-wendouree-1",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-sydenham": {
+"order": [
+"vic-sydenham-10",
+"vic-sydenham-11",
+"vic-sydenham-12",
+"vic-sydenham-9",
+"vic-sydenham-8",
+"vic-sydenham-7",
+"vic-sydenham-5",
+"vic-sydenham-4",
+"vic-sydenham-3",
+"vic-sydenham-2",
+"vic-sydenham-1",
+"vic-sydenham-6"
+],
+"status": "complete",
+"owner": "vic-sydenham-10",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-sunbury": {
+"order": [
+"vic-sunbury-5",
+"vic-sunbury-6",
+"vic-sunbury-7",
+"vic-sunbury-1",
+"vic-sunbury-3",
+"vic-sunbury-10",
+"vic-sunbury-11",
+"vic-sunbury-9",
+"vic-sunbury-8",
+"vic-sunbury-4",
+"vic-sunbury-2"
+],
+"status": "complete",
+"owner": "vic-sunbury-5",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-st-albans": {
+"order": [
+"vic-st-albans-4",
+"vic-st-albans-9",
+"vic-st-albans-1",
+"vic-st-albans-2",
+"vic-st-albans-3",
+"vic-st-albans-5",
+"vic-st-albans-6",
+"vic-st-albans-7",
+"vic-st-albans-8"
+],
+"status": "complete",
+"owner": "vic-st-albans-4",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-south-barwon": {
+"order": [
+"vic-south-barwon-1",
+"vic-south-barwon-7",
+"vic-south-barwon-4",
+"vic-south-barwon-5",
+"vic-south-barwon-2",
+"vic-south-barwon-8",
+"vic-south-barwon-3",
+"vic-south-barwon-6"
+],
+"status": "complete",
+"owner": "vic-south-barwon-1",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-shepparton": {
+"order": [
+"vic-shepparton-6",
+"vic-shepparton-8",
+"vic-shepparton-3",
+"vic-shepparton-4",
+"vic-shepparton-5",
+"vic-shepparton-9",
+"vic-shepparton-1",
+"vic-shepparton-2",
+"vic-shepparton-7"
+],
+"status": "complete",
+"owner": "vic-shepparton-6",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-sandringham": {
+"order": [
+"vic-sandringham-4",
+"vic-sandringham-2",
+"vic-sandringham-1",
+"vic-sandringham-3",
+"vic-sandringham-5"
+],
+"status": "complete",
+"owner": "vic-sandringham-4",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-rowville": {
+"order": [
+"vic-rowville-4",
+"vic-rowville-1",
+"vic-rowville-7",
+"vic-rowville-6",
+"vic-rowville-2",
+"vic-rowville-3",
+"vic-rowville-5"
+],
+"status": "complete",
+"owner": "vic-rowville-4",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-ripon": {
+"order": [
+"vic-ripon-8",
+"vic-ripon-1",
+"vic-ripon-2",
+"vic-ripon-9",
+"vic-ripon-5",
+"vic-ripon-4",
+"vic-ripon-6",
+"vic-ripon-11",
+"vic-ripon-12",
+"vic-ripon-3",
+"vic-ripon-7",
+"vic-ripon-10"
+],
+"status": "complete",
+"owner": "vic-ripon-8",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-ringwood": {
+"order": [
+"vic-ringwood-1",
+"vic-ringwood-6",
+"vic-ringwood-8",
+"vic-ringwood-9",
+"vic-ringwood-5",
+"vic-ringwood-2",
+"vic-ringwood-3",
+"vic-ringwood-4",
+"vic-ringwood-7"
+],
+"status": "complete",
+"owner": "vic-ringwood-1",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-richmond": {
+"order": [
+"vic-richmond-4",
+"vic-richmond-3",
+"vic-richmond-8",
+"vic-richmond-7",
+"vic-richmond-9",
+"vic-richmond-6",
+"vic-richmond-2",
+"vic-richmond-5",
+"vic-richmond-1"
+],
+"status": "complete",
+"owner": "vic-richmond-4",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-preston": {
+"order": [
+"vic-preston-11",
+"vic-preston-6",
+"vic-preston-7",
+"vic-preston-2",
+"vic-preston-3",
+"vic-preston-4",
+"vic-preston-5",
+"vic-preston-8",
+"vic-preston-10",
+"vic-preston-1",
+"vic-preston-9"
+],
+"status": "complete",
+"owner": "vic-preston-11",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-polwarth": {
+"order": [
+"vic-polwarth-3",
+"vic-polwarth-4",
+"vic-polwarth-1",
+"vic-polwarth-2",
+"vic-polwarth-5",
+"vic-polwarth-7",
+"vic-polwarth-6"
+],
+"status": "complete",
+"owner": "vic-polwarth-3",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-point-cook": {
+"order": [
+"vic-point-cook-4",
+"vic-point-cook-5",
+"vic-point-cook-6",
+"vic-point-cook-1",
+"vic-point-cook-2",
+"vic-point-cook-3",
+"vic-point-cook-7",
+"vic-point-cook-8",
+"vic-point-cook-9"
+],
+"status": "complete",
+"owner": "vic-point-cook-4",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-pascoe-vale": {
+"order": [
+"vic-pascoe-vale-3",
+"vic-pascoe-vale-5",
+"vic-pascoe-vale-9",
+"vic-pascoe-vale-7",
+"vic-pascoe-vale-10",
+"vic-pascoe-vale-8",
+"vic-pascoe-vale-2",
+"vic-pascoe-vale-1",
+"vic-pascoe-vale-6",
+"vic-pascoe-vale-4"
+],
+"status": "complete",
+"owner": "vic-pascoe-vale-3",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-oakleigh": {
+"order": [
+"vic-oakleigh-2",
+"vic-oakleigh-1",
+"vic-oakleigh-6",
+"vic-oakleigh-3",
+"vic-oakleigh-5",
+"vic-oakleigh-4"
+],
+"status": "complete",
+"owner": "vic-oakleigh-2",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-northcote": {
+"order": [
+"vic-northcote-8",
+"vic-northcote-10",
+"vic-northcote-3",
+"vic-northcote-5",
+"vic-northcote-2",
+"vic-northcote-7",
+"vic-northcote-4",
+"vic-northcote-9",
+"vic-northcote-1",
+"vic-northcote-6"
+],
+"status": "complete",
+"owner": "vic-northcote-8",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-niddrie": {
+"order": [
+"vic-niddrie-2",
+"vic-niddrie-7",
+"vic-niddrie-9",
+"vic-niddrie-10",
+"vic-niddrie-11",
+"vic-niddrie-6",
+"vic-niddrie-1",
+"vic-niddrie-5",
+"vic-niddrie-4",
+"vic-niddrie-3",
+"vic-niddrie-8"
+],
+"status": "complete",
+"owner": "vic-niddrie-2",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-ovens-valley": {
+"order": [
+"vic-ovens-valley-7",
+"vic-ovens-valley-9",
+"vic-ovens-valley-8",
+"vic-ovens-valley-3",
+"vic-ovens-valley-5",
+"vic-ovens-valley-2",
+"vic-ovens-valley-1",
+"vic-ovens-valley-6",
+"vic-ovens-valley-4"
+],
+"status": "complete",
+"owner": "vic-ovens-valley-7",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-pakenham": {
+"order": [
+"vic-pakenham-6",
+"vic-pakenham-8",
+"vic-pakenham-5",
+"vic-pakenham-1",
+"vic-pakenham-3",
+"vic-pakenham-4",
+"vic-pakenham-2",
+"vic-pakenham-10",
+"vic-pakenham-7",
+"vic-pakenham-9"
+],
+"status": "complete",
+"owner": "vic-pakenham-6",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-yan-yean": {
+"order": [
+"vic-yan-yean-1",
+"vic-yan-yean-5",
+"vic-yan-yean-7",
+"vic-yan-yean-3",
+"vic-yan-yean-8",
+"vic-yan-yean-6",
+"vic-yan-yean-4",
+"vic-yan-yean-2"
+],
+"status": "complete",
+"owner": "vic-yan-yean-1",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-tarneit": {
+"order": [
+"vic-tarneit-2",
+"vic-tarneit-1",
+"vic-tarneit-8",
+"vic-tarneit-10",
+"vic-tarneit-3",
+"vic-tarneit-5",
+"vic-tarneit-7",
+"vic-tarneit-4",
+"vic-tarneit-12",
+"vic-tarneit-11",
+"vic-tarneit-6",
+"vic-tarneit-9"
+],
+"status": "complete",
+"owner": "vic-tarneit-2",
+"party": "ALP",
+"method": "template-text"
+},
+"vic-south-west-coast": {
+"order": [
+"vic-south-west-coast-3",
+"vic-south-west-coast-4",
+"vic-south-west-coast-6",
+"vic-south-west-coast-5",
+"vic-south-west-coast-1",
+"vic-south-west-coast-2"
+],
+"status": "complete",
+"owner": "vic-south-west-coast-3",
+"party": "ALP",
+"method": "manual-eye"
+}
+}
+},
+"921": {
+"registrant": "One Nation Victoria",
+"kind": "party",
+"registered": "13 Nov 2026",
+"contests": {
+"vic-point-cook": {
+"order": [
+"vic-point-cook-9",
+"vic-point-cook-7",
+"vic-point-cook-8",
+"vic-point-cook-2",
+"vic-point-cook-5",
+"vic-point-cook-3",
+"vic-point-cook-4",
+"vic-point-cook-6",
+"vic-point-cook-1"
+],
+"status": "complete",
+"owner": "vic-point-cook-9",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-polwarth": {
+"order": [
+"vic-polwarth-6",
+"vic-polwarth-7",
+"vic-polwarth-5",
+"vic-polwarth-2",
+"vic-polwarth-3",
+"vic-polwarth-4",
+"vic-polwarth-1"
+],
+"status": "complete",
+"owner": "vic-polwarth-6",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-prahran": {
+"order": [
+"vic-prahran-11",
+"vic-prahran-10",
+"vic-prahran-4",
+"vic-prahran-12",
+"vic-prahran-3",
+"vic-prahran-1",
+"vic-prahran-8",
+"vic-prahran-6",
+"vic-prahran-7",
+"vic-prahran-5",
+"vic-prahran-13",
+"vic-prahran-2",
+"vic-prahran-9"
+],
+"status": "complete",
+"owner": "vic-prahran-11",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-preston": {
+"order": [
+"vic-preston-9",
+"vic-preston-4",
+"vic-preston-3",
+"vic-preston-11",
+"vic-preston-2",
+"vic-preston-5",
+"vic-preston-1",
+"vic-preston-10",
+"vic-preston-8",
+"vic-preston-6",
+"vic-preston-7"
+],
+"status": "complete",
+"owner": "vic-preston-9",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-richmond": {
+"order": [
+"vic-richmond-1",
+"vic-richmond-6",
+"vic-richmond-2",
+"vic-richmond-5",
+"vic-richmond-9",
+"vic-richmond-4",
+"vic-richmond-7",
+"vic-richmond-8",
+"vic-richmond-3"
+],
+"status": "complete",
+"owner": "vic-richmond-1",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-ringwood": {
+"order": [
+"vic-ringwood-7",
+"vic-ringwood-4",
+"vic-ringwood-2",
+"vic-ringwood-3",
+"vic-ringwood-1",
+"vic-ringwood-5",
+"vic-ringwood-6",
+"vic-ringwood-8",
+"vic-ringwood-9"
+],
+"status": "complete",
+"owner": "vic-ringwood-7",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-ripon": {
+"order": [
+"vic-ripon-10",
+"vic-ripon-3",
+"vic-ripon-6",
+"vic-ripon-1",
+"vic-ripon-12",
+"vic-ripon-11",
+"vic-ripon-7",
+"vic-ripon-2",
+"vic-ripon-4",
+"vic-ripon-8",
+"vic-ripon-9",
+"vic-ripon-5"
+],
+"status": "complete",
+"owner": "vic-ripon-10",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-rowville": {
+"order": [
+"vic-rowville-5",
+"vic-rowville-3",
+"vic-rowville-6",
+"vic-rowville-2",
+"vic-rowville-4",
+"vic-rowville-1",
+"vic-rowville-7"
+],
+"status": "complete",
+"owner": "vic-rowville-5",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-sandringham": {
+"order": [
+"vic-sandringham-5",
+"vic-sandringham-3",
+"vic-sandringham-4",
+"vic-sandringham-2",
+"vic-sandringham-1"
+],
+"status": "complete",
+"owner": "vic-sandringham-5",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-shepparton": {
+"order": [
+"vic-shepparton-7",
+"vic-shepparton-2",
+"vic-shepparton-1",
+"vic-shepparton-5",
+"vic-shepparton-9",
+"vic-shepparton-6",
+"vic-shepparton-3",
+"vic-shepparton-8",
+"vic-shepparton-4"
+],
+"status": "complete",
+"owner": "vic-shepparton-7",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-south-barwon": {
+"order": [
+"vic-south-barwon-6",
+"vic-south-barwon-3",
+"vic-south-barwon-2",
+"vic-south-barwon-8",
+"vic-south-barwon-1",
+"vic-south-barwon-7",
+"vic-south-barwon-4",
+"vic-south-barwon-5"
+],
+"status": "complete",
+"owner": "vic-south-barwon-6",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-st-albans": {
+"order": [
+"vic-st-albans-8",
+"vic-st-albans-7",
+"vic-st-albans-5",
+"vic-st-albans-1",
+"vic-st-albans-9",
+"vic-st-albans-4",
+"vic-st-albans-6",
+"vic-st-albans-2",
+"vic-st-albans-3"
+],
+"status": "complete",
+"owner": "vic-st-albans-8",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-sunbury": {
+"order": [
+"vic-sunbury-2",
+"vic-sunbury-11",
+"vic-sunbury-4",
+"vic-sunbury-3",
+"vic-sunbury-7",
+"vic-sunbury-8",
+"vic-sunbury-9",
+"vic-sunbury-5",
+"vic-sunbury-10",
+"vic-sunbury-6",
+"vic-sunbury-1"
+],
+"status": "complete",
+"owner": "vic-sunbury-2",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-sydenham": {
+"order": [
+"vic-sydenham-6",
+"vic-sydenham-2",
+"vic-sydenham-5",
+"vic-sydenham-7",
+"vic-sydenham-4",
+"vic-sydenham-3",
+"vic-sydenham-8",
+"vic-sydenham-10",
+"vic-sydenham-1",
+"vic-sydenham-11",
+"vic-sydenham-9",
+"vic-sydenham-12"
+],
+"status": "complete",
+"owner": "vic-sydenham-6",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-tarneit": {
+"order": [
+"vic-tarneit-9",
+"vic-tarneit-6",
+"vic-tarneit-11",
+"vic-tarneit-4",
+"vic-tarneit-12",
+"vic-tarneit-2",
+"vic-tarneit-1",
+"vic-tarneit-3",
+"vic-tarneit-7",
+"vic-tarneit-10",
+"vic-tarneit-8",
+"vic-tarneit-5"
+],
+"status": "complete",
+"owner": "vic-tarneit-9",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-thomastown": {
+"order": [
+"vic-thomastown-3",
+"vic-thomastown-1",
+"vic-thomastown-2",
+"vic-thomastown-5",
+"vic-thomastown-6",
+"vic-thomastown-4"
+],
+"status": "complete",
+"owner": "vic-thomastown-3",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-warrandyte": {
+"order": [
+"vic-warrandyte-6",
+"vic-warrandyte-4",
+"vic-warrandyte-2",
+"vic-warrandyte-3",
+"vic-warrandyte-5",
+"vic-warrandyte-1"
+],
+"status": "complete",
+"owner": "vic-warrandyte-6",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-wendouree": {
+"order": [
+"vic-wendouree-2",
+"vic-wendouree-3",
+"vic-wendouree-5",
+"vic-wendouree-1",
+"vic-wendouree-7",
+"vic-wendouree-6",
+"vic-wendouree-4"
+],
+"status": "complete",
+"owner": "vic-wendouree-2",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-werribee": {
+"order": [
+"vic-werribee-3",
+"vic-werribee-5",
+"vic-werribee-4",
+"vic-werribee-1",
+"vic-werribee-10",
+"vic-werribee-7",
+"vic-werribee-6",
+"vic-werribee-9",
+"vic-werribee-2",
+"vic-werribee-8"
+],
+"status": "complete",
+"owner": "vic-werribee-3",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-williamstown": {
+"order": [
+"vic-williamstown-4",
+"vic-williamstown-3",
+"vic-williamstown-9",
+"vic-williamstown-6",
+"vic-williamstown-5",
+"vic-williamstown-7",
+"vic-williamstown-8",
+"vic-williamstown-2",
+"vic-williamstown-1"
+],
+"status": "complete",
+"owner": "vic-williamstown-4",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-yan-yean": {
+"order": [
+"vic-yan-yean-2",
+"vic-yan-yean-8",
+"vic-yan-yean-4",
+"vic-yan-yean-6",
+"vic-yan-yean-1",
+"vic-yan-yean-7",
+"vic-yan-yean-5",
+"vic-yan-yean-3"
+],
+"status": "complete",
+"owner": "vic-yan-yean-2",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-albert-park": {
+"order": [
+"vic-albert-park-6",
+"vic-albert-park-3",
+"vic-albert-park-4",
+"vic-albert-park-1",
+"vic-albert-park-5",
+"vic-albert-park-2",
+"vic-albert-park-7"
+],
+"status": "complete",
+"owner": "vic-albert-park-6",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-ashwood": {
+"order": [
+"vic-ashwood-7",
+"vic-ashwood-1",
+"vic-ashwood-5",
+"vic-ashwood-3",
+"vic-ashwood-6",
+"vic-ashwood-2",
+"vic-ashwood-4"
+],
+"status": "complete",
+"owner": "vic-ashwood-7",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-bass": {
+"order": [
+"vic-bass-3",
+"vic-bass-5",
+"vic-bass-4",
+"vic-bass-6",
+"vic-bass-2",
+"vic-bass-1"
+],
+"status": "complete",
+"owner": "vic-bass-3",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-bayswater": {
+"order": [
+"vic-bayswater-1",
+"vic-bayswater-8",
+"vic-bayswater-4",
+"vic-bayswater-6",
+"vic-bayswater-3",
+"vic-bayswater-5",
+"vic-bayswater-2",
+"vic-bayswater-7"
+],
+"status": "complete",
+"owner": "vic-bayswater-1",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-bellarine": {
+"order": [
+"vic-bellarine-3",
+"vic-bellarine-6",
+"vic-bellarine-1",
+"vic-bellarine-2",
+"vic-bellarine-5",
+"vic-bellarine-8",
+"vic-bellarine-7",
+"vic-bellarine-4"
+],
+"status": "complete",
+"owner": "vic-bellarine-3",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-benambra": {
+"order": [
+"vic-benambra-7",
+"vic-benambra-9",
+"vic-benambra-8",
+"vic-benambra-6",
+"vic-benambra-3",
+"vic-benambra-5",
+"vic-benambra-2",
+"vic-benambra-1",
+"vic-benambra-4"
+],
+"status": "complete",
+"owner": "vic-benambra-7",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-bendigo-east": {
+"order": [
+"vic-bendigo-east-4",
+"vic-bendigo-east-1",
+"vic-bendigo-east-5",
+"vic-bendigo-east-6",
+"vic-bendigo-east-7",
+"vic-bendigo-east-8",
+"vic-bendigo-east-9",
+"vic-bendigo-east-2",
+"vic-bendigo-east-3"
+],
+"status": "complete",
+"owner": "vic-bendigo-east-4",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-bendigo-west": {
+"order": [
+"vic-bendigo-west-7",
+"vic-bendigo-west-6",
+"vic-bendigo-west-2",
+"vic-bendigo-west-4",
+"vic-bendigo-west-5",
+"vic-bendigo-west-3",
+"vic-bendigo-west-1"
+],
+"status": "complete",
+"owner": "vic-bendigo-west-7",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-bentleigh": {
+"order": [
+"vic-bentleigh-3",
+"vic-bentleigh-2",
+"vic-bentleigh-1",
+"vic-bentleigh-5",
+"vic-bentleigh-4",
+"vic-bentleigh-6"
+],
+"status": "complete",
+"owner": "vic-bentleigh-3",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-berwick": {
+"order": [
+"vic-berwick-4",
+"vic-berwick-9",
+"vic-berwick-3",
+"vic-berwick-7",
+"vic-berwick-6",
+"vic-berwick-5",
+"vic-berwick-1",
+"vic-berwick-2",
+"vic-berwick-8"
+],
+"status": "complete",
+"owner": "vic-berwick-4",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-box-hill": {
+"order": [
+"vic-box-hill-3",
+"vic-box-hill-8",
+"vic-box-hill-4",
+"vic-box-hill-5",
+"vic-box-hill-6",
+"vic-box-hill-2",
+"vic-box-hill-1",
+"vic-box-hill-7"
+],
+"status": "complete",
+"owner": "vic-box-hill-3",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-brighton": {
+"order": [
+"vic-brighton-1",
+"vic-brighton-7",
+"vic-brighton-3",
+"vic-brighton-6",
+"vic-brighton-4",
+"vic-brighton-2",
+"vic-brighton-8",
+"vic-brighton-5"
+],
+"status": "complete",
+"owner": "vic-brighton-1",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-broadmeadows": {
+"order": [
+"vic-broadmeadows-8",
+"vic-broadmeadows-7",
+"vic-broadmeadows-3",
+"vic-broadmeadows-6",
+"vic-broadmeadows-5",
+"vic-broadmeadows-2",
+"vic-broadmeadows-4",
+"vic-broadmeadows-9",
+"vic-broadmeadows-10",
+"vic-broadmeadows-1"
+],
+"status": "complete",
+"owner": "vic-broadmeadows-8",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-brunswick": {
+"order": [
+"vic-brunswick-4",
+"vic-brunswick-2",
+"vic-brunswick-6",
+"vic-brunswick-7",
+"vic-brunswick-8",
+"vic-brunswick-3",
+"vic-brunswick-5",
+"vic-brunswick-1"
+],
+"status": "complete",
+"owner": "vic-brunswick-4",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-bulleen": {
+"order": [
+"vic-bulleen-8",
+"vic-bulleen-3",
+"vic-bulleen-4",
+"vic-bulleen-5",
+"vic-bulleen-7",
+"vic-bulleen-1",
+"vic-bulleen-2",
+"vic-bulleen-6"
+],
+"status": "complete",
+"owner": "vic-bulleen-8",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-bundoora": {
+"order": [
+"vic-bundoora-4",
+"vic-bundoora-5",
+"vic-bundoora-3",
+"vic-bundoora-1",
+"vic-bundoora-7",
+"vic-bundoora-2",
+"vic-bundoora-6",
+"vic-bundoora-8"
+],
+"status": "complete",
+"owner": "vic-bundoora-4",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-carrum": {
+"order": [
+"vic-carrum-1",
+"vic-carrum-5",
+"vic-carrum-8",
+"vic-carrum-6",
+"vic-carrum-7",
+"vic-carrum-4",
+"vic-carrum-3",
+"vic-carrum-2"
+],
+"status": "complete",
+"owner": "vic-carrum-1",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-caulfield": {
+"order": [
+"vic-caulfield-7",
+"vic-caulfield-5",
+"vic-caulfield-6",
+"vic-caulfield-2",
+"vic-caulfield-4",
+"vic-caulfield-1",
+"vic-caulfield-3"
+],
+"status": "complete",
+"owner": "vic-caulfield-7",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-clarinda": {
+"order": [
+"vic-clarinda-6",
+"vic-clarinda-5",
+"vic-clarinda-1",
+"vic-clarinda-7",
+"vic-clarinda-3",
+"vic-clarinda-2",
+"vic-clarinda-4"
+],
+"status": "complete",
+"owner": "vic-clarinda-6",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-cranbourne": {
+"order": [
+"vic-cranbourne-7",
+"vic-cranbourne-8",
+"vic-cranbourne-2",
+"vic-cranbourne-4",
+"vic-cranbourne-5",
+"vic-cranbourne-3",
+"vic-cranbourne-1",
+"vic-cranbourne-6"
+],
+"status": "complete",
+"owner": "vic-cranbourne-7",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-croydon": {
+"order": [
+"vic-croydon-7",
+"vic-croydon-4",
+"vic-croydon-3",
+"vic-croydon-5",
+"vic-croydon-1",
+"vic-croydon-2",
+"vic-croydon-8",
+"vic-croydon-6"
+],
+"status": "complete",
+"owner": "vic-croydon-7",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-dandenong": {
+"order": [
+"vic-dandenong-8",
+"vic-dandenong-4",
+"vic-dandenong-6",
+"vic-dandenong-1",
+"vic-dandenong-5",
+"vic-dandenong-3",
+"vic-dandenong-7",
+"vic-dandenong-2"
+],
+"status": "complete",
+"owner": "vic-dandenong-8",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-eildon": {
+"order": [
+"vic-eildon-3",
+"vic-eildon-4",
+"vic-eildon-2",
+"vic-eildon-1",
+"vic-eildon-7",
+"vic-eildon-5",
+"vic-eildon-8",
+"vic-eildon-6"
+],
+"status": "complete",
+"owner": "vic-eildon-3",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-eltham": {
+"order": [
+"vic-eltham-6",
+"vic-eltham-4",
+"vic-eltham-2",
+"vic-eltham-5",
+"vic-eltham-7",
+"vic-eltham-3",
+"vic-eltham-1"
+],
+"status": "complete",
+"owner": "vic-eltham-6",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-essendon": {
+"order": [
+"vic-essendon-1",
+"vic-essendon-3",
+"vic-essendon-2",
+"vic-essendon-7",
+"vic-essendon-5",
+"vic-essendon-4",
+"vic-essendon-6",
+"vic-essendon-8"
+],
+"status": "complete",
+"owner": "vic-essendon-1",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-eureka": {
+"order": [
+"vic-eureka-7",
+"vic-eureka-5",
+"vic-eureka-8",
+"vic-eureka-9",
+"vic-eureka-3",
+"vic-eureka-1",
+"vic-eureka-2",
+"vic-eureka-6",
+"vic-eureka-4"
+],
+"status": "complete",
+"owner": "vic-eureka-7",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-evelyn": {
+"order": [
+"vic-evelyn-6",
+"vic-evelyn-2",
+"vic-evelyn-4",
+"vic-evelyn-1",
+"vic-evelyn-3",
+"vic-evelyn-5",
+"vic-evelyn-7"
+],
+"status": "complete",
+"owner": "vic-evelyn-6",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-footscray": {
+"order": [
+"vic-footscray-6",
+"vic-footscray-9",
+"vic-footscray-13",
+"vic-footscray-14",
+"vic-footscray-3",
+"vic-footscray-4",
+"vic-footscray-10",
+"vic-footscray-1",
+"vic-footscray-8",
+"vic-footscray-11",
+"vic-footscray-5",
+"vic-footscray-12",
+"vic-footscray-7",
+"vic-footscray-2",
+"vic-footscray-15"
+],
+"status": "complete",
+"owner": "vic-footscray-6",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-frankston": {
+"order": [
+"vic-frankston-8",
+"vic-frankston-4",
+"vic-frankston-6",
+"vic-frankston-7",
+"vic-frankston-5",
+"vic-frankston-3",
+"vic-frankston-2",
+"vic-frankston-10",
+"vic-frankston-1",
+"vic-frankston-9",
+"vic-frankston-11"
+],
+"status": "complete",
+"owner": "vic-frankston-8",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-geelong": {
+"order": [
+"vic-geelong-5",
+"vic-geelong-3",
+"vic-geelong-2",
+"vic-geelong-7",
+"vic-geelong-1",
+"vic-geelong-4",
+"vic-geelong-6",
+"vic-geelong-8"
+],
+"status": "complete",
+"owner": "vic-geelong-5",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-gippsland-east": {
+"order": [
+"vic-gippsland-east-6",
+"vic-gippsland-east-5",
+"vic-gippsland-east-7",
+"vic-gippsland-east-4",
+"vic-gippsland-east-2",
+"vic-gippsland-east-3",
+"vic-gippsland-east-1"
+],
+"status": "complete",
+"owner": "vic-gippsland-east-6",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-gippsland-south": {
+"order": [
+"vic-gippsland-south-7",
+"vic-gippsland-south-4",
+"vic-gippsland-south-3",
+"vic-gippsland-south-1",
+"vic-gippsland-south-5",
+"vic-gippsland-south-2",
+"vic-gippsland-south-6"
+],
+"status": "complete",
+"owner": "vic-gippsland-south-7",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-glen-waverley": {
+"order": [
+"vic-glen-waverley-4",
+"vic-glen-waverley-5",
+"vic-glen-waverley-1",
+"vic-glen-waverley-3",
+"vic-glen-waverley-7",
+"vic-glen-waverley-2",
+"vic-glen-waverley-6"
+],
+"status": "complete",
+"owner": "vic-glen-waverley-4",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-greenvale": {
+"order": [
+"vic-greenvale-4",
+"vic-greenvale-7",
+"vic-greenvale-6",
+"vic-greenvale-9",
+"vic-greenvale-10",
+"vic-greenvale-3",
+"vic-greenvale-1",
+"vic-greenvale-5",
+"vic-greenvale-8",
+"vic-greenvale-2"
+],
+"status": "complete",
+"owner": "vic-greenvale-4",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-hastings": {
+"order": [
+"vic-hastings-7",
+"vic-hastings-5",
+"vic-hastings-6",
+"vic-hastings-4",
+"vic-hastings-3",
+"vic-hastings-1",
+"vic-hastings-2"
+],
+"status": "complete",
+"owner": "vic-hastings-7",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-hawthorn": {
+"order": [
+"vic-hawthorn-4",
+"vic-hawthorn-5",
+"vic-hawthorn-7",
+"vic-hawthorn-1",
+"vic-hawthorn-3",
+"vic-hawthorn-2",
+"vic-hawthorn-6"
+],
+"status": "complete",
+"owner": "vic-hawthorn-4",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-ivanhoe": {
+"order": [
+"vic-ivanhoe-5",
+"vic-ivanhoe-6",
+"vic-ivanhoe-4",
+"vic-ivanhoe-3",
+"vic-ivanhoe-1",
+"vic-ivanhoe-8",
+"vic-ivanhoe-7",
+"vic-ivanhoe-2"
+],
+"status": "complete",
+"owner": "vic-ivanhoe-5",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-kalkallo": {
+"order": [
+"vic-kalkallo-5",
+"vic-kalkallo-3",
+"vic-kalkallo-2",
+"vic-kalkallo-1",
+"vic-kalkallo-7",
+"vic-kalkallo-6",
+"vic-kalkallo-4",
+"vic-kalkallo-8"
+],
+"status": "complete",
+"owner": "vic-kalkallo-5",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-kew": {
+"order": [
+"vic-kew-5",
+"vic-kew-8",
+"vic-kew-7",
+"vic-kew-4",
+"vic-kew-10",
+"vic-kew-1",
+"vic-kew-2",
+"vic-kew-3",
+"vic-kew-9",
+"vic-kew-6"
+],
+"status": "complete",
+"owner": "vic-kew-5",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-kororoit": {
+"order": [
+"vic-kororoit-8",
+"vic-kororoit-2",
+"vic-kororoit-6",
+"vic-kororoit-1",
+"vic-kororoit-4",
+"vic-kororoit-7",
+"vic-kororoit-3",
+"vic-kororoit-9",
+"vic-kororoit-5"
+],
+"status": "complete",
+"owner": "vic-kororoit-8",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-lara": {
+"order": [
+"vic-lara-5",
+"vic-lara-3",
+"vic-lara-8",
+"vic-lara-7",
+"vic-lara-4",
+"vic-lara-2",
+"vic-lara-1",
+"vic-lara-6"
+],
+"status": "complete",
+"owner": "vic-lara-5",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-laverton": {
+"order": [
+"vic-laverton-3",
+"vic-laverton-4",
+"vic-laverton-8",
+"vic-laverton-2",
+"vic-laverton-7",
+"vic-laverton-5",
+"vic-laverton-1",
+"vic-laverton-6",
+"vic-laverton-9"
+],
+"status": "complete",
+"owner": "vic-laverton-3",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-lowan": {
+"order": [
+"vic-lowan-6",
+"vic-lowan-5",
+"vic-lowan-3",
+"vic-lowan-1",
+"vic-lowan-2",
+"vic-lowan-4",
+"vic-lowan-8",
+"vic-lowan-7"
+],
+"status": "complete",
+"owner": "vic-lowan-6",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-macedon": {
+"order": [
+"vic-macedon-9",
+"vic-macedon-6",
+"vic-macedon-5",
+"vic-macedon-1",
+"vic-macedon-8",
+"vic-macedon-2",
+"vic-macedon-4",
+"vic-macedon-7",
+"vic-macedon-3"
+],
+"status": "complete",
+"owner": "vic-macedon-9",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-malvern": {
+"order": [
+"vic-malvern-3",
+"vic-malvern-1",
+"vic-malvern-7",
+"vic-malvern-2",
+"vic-malvern-6",
+"vic-malvern-5",
+"vic-malvern-4"
+],
+"status": "complete",
+"owner": "vic-malvern-3",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-melbourne": {
+"order": [
+"vic-melbourne-9",
+"vic-melbourne-3",
+"vic-melbourne-7",
+"vic-melbourne-1",
+"vic-melbourne-4",
+"vic-melbourne-5",
+"vic-melbourne-2",
+"vic-melbourne-6",
+"vic-melbourne-8"
+],
+"status": "complete",
+"owner": "vic-melbourne-9",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-melton": {
+"order": [
+"vic-melton-11",
+"vic-melton-7",
+"vic-melton-1",
+"vic-melton-6",
+"vic-melton-8",
+"vic-melton-9",
+"vic-melton-3",
+"vic-melton-10",
+"vic-melton-4",
+"vic-melton-5",
+"vic-melton-2"
+],
+"status": "complete",
+"owner": "vic-melton-11",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-mildura": {
+"order": [
+"vic-mildura-2",
+"vic-mildura-1",
+"vic-mildura-4",
+"vic-mildura-6",
+"vic-mildura-7",
+"vic-mildura-5",
+"vic-mildura-3"
+],
+"status": "complete",
+"owner": "vic-mildura-2",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-mill-park": {
+"order": [
+"vic-mill-park-7",
+"vic-mill-park-3",
+"vic-mill-park-5",
+"vic-mill-park-2",
+"vic-mill-park-1",
+"vic-mill-park-4",
+"vic-mill-park-8",
+"vic-mill-park-6"
+],
+"status": "complete",
+"owner": "vic-mill-park-7",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-monbulk": {
+"order": [
+"vic-monbulk-4",
+"vic-monbulk-2",
+"vic-monbulk-1",
+"vic-monbulk-3",
+"vic-monbulk-5",
+"vic-monbulk-6",
+"vic-monbulk-7"
+],
+"status": "complete",
+"owner": "vic-monbulk-4",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-mordialloc": {
+"order": [
+"vic-mordialloc-5",
+"vic-mordialloc-3",
+"vic-mordialloc-4",
+"vic-mordialloc-1",
+"vic-mordialloc-7",
+"vic-mordialloc-6",
+"vic-mordialloc-8",
+"vic-mordialloc-2"
+],
+"status": "complete",
+"owner": "vic-mordialloc-5",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-mornington": {
+"order": [
+"vic-mornington-4",
+"vic-mornington-3",
+"vic-mornington-7",
+"vic-mornington-2",
+"vic-mornington-5",
+"vic-mornington-6",
+"vic-mornington-1"
+],
+"status": "complete",
+"owner": "vic-mornington-4",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-morwell": {
+"order": [
+"vic-morwell-7",
+"vic-morwell-1",
+"vic-morwell-5",
+"vic-morwell-4",
+"vic-morwell-2",
+"vic-morwell-3",
+"vic-morwell-6"
+],
+"status": "complete",
+"owner": "vic-morwell-7",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-mulgrave": {
+"order": [
+"vic-mulgrave-1",
+"vic-mulgrave-6",
+"vic-mulgrave-5",
+"vic-mulgrave-7",
+"vic-mulgrave-3",
+"vic-mulgrave-4",
+"vic-mulgrave-2",
+"vic-mulgrave-8"
+],
+"status": "complete",
+"owner": "vic-mulgrave-1",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-murray-plains": {
+"order": [
+"vic-murray-plains-4",
+"vic-murray-plains-3",
+"vic-murray-plains-2",
+"vic-murray-plains-5",
+"vic-murray-plains-7",
+"vic-murray-plains-1",
+"vic-murray-plains-6"
+],
+"status": "complete",
+"owner": "vic-murray-plains-4",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-narracan": {
+"order": [
+"vic-narracan-5",
+"vic-narracan-1",
+"vic-narracan-2",
+"vic-narracan-6",
+"vic-narracan-3",
+"vic-narracan-4"
+],
+"status": "complete",
+"owner": "vic-narracan-5",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-narre-warren-north": {
+"order": [
+"vic-narre-warren-north-2",
+"vic-narre-warren-north-3",
+"vic-narre-warren-north-4",
+"vic-narre-warren-north-1",
+"vic-narre-warren-north-6",
+"vic-narre-warren-north-7",
+"vic-narre-warren-north-5",
+"vic-narre-warren-north-8"
+],
+"status": "complete",
+"owner": "vic-narre-warren-north-2",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-narre-warren-south": {
+"order": [
+"vic-narre-warren-south-3",
+"vic-narre-warren-south-2",
+"vic-narre-warren-south-4",
+"vic-narre-warren-south-8",
+"vic-narre-warren-south-5",
+"vic-narre-warren-south-7",
+"vic-narre-warren-south-6",
+"vic-narre-warren-south-1"
+],
+"status": "complete",
+"owner": "vic-narre-warren-south-3",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-nepean": {
+"order": [
+"vic-nepean-4",
+"vic-nepean-9",
+"vic-nepean-8",
+"vic-nepean-5",
+"vic-nepean-6",
+"vic-nepean-2",
+"vic-nepean-1",
+"vic-nepean-3",
+"vic-nepean-7"
+],
+"status": "complete",
+"owner": "vic-nepean-4",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-niddrie": {
+"order": [
+"vic-niddrie-8",
+"vic-niddrie-3",
+"vic-niddrie-4",
+"vic-niddrie-11",
+"vic-niddrie-10",
+"vic-niddrie-1",
+"vic-niddrie-5",
+"vic-niddrie-2",
+"vic-niddrie-9",
+"vic-niddrie-7",
+"vic-niddrie-6"
+],
+"status": "complete",
+"owner": "vic-niddrie-8",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-northcote": {
+"order": [
+"vic-northcote-6",
+"vic-northcote-1",
+"vic-northcote-2",
+"vic-northcote-7",
+"vic-northcote-8",
+"vic-northcote-5",
+"vic-northcote-4",
+"vic-northcote-9",
+"vic-northcote-10",
+"vic-northcote-3"
+],
+"status": "complete",
+"owner": "vic-northcote-6",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-oakleigh": {
+"order": [
+"vic-oakleigh-4",
+"vic-oakleigh-5",
+"vic-oakleigh-3",
+"vic-oakleigh-2",
+"vic-oakleigh-1",
+"vic-oakleigh-6"
+],
+"status": "complete",
+"owner": "vic-oakleigh-4",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-ovens-valley": {
+"order": [
+"vic-ovens-valley-4",
+"vic-ovens-valley-2",
+"vic-ovens-valley-6",
+"vic-ovens-valley-1",
+"vic-ovens-valley-7",
+"vic-ovens-valley-5",
+"vic-ovens-valley-8",
+"vic-ovens-valley-9",
+"vic-ovens-valley-3"
+],
+"status": "complete",
+"owner": "vic-ovens-valley-4",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-pakenham": {
+"order": [
+"vic-pakenham-9",
+"vic-pakenham-3",
+"vic-pakenham-10",
+"vic-pakenham-2",
+"vic-pakenham-7",
+"vic-pakenham-1",
+"vic-pakenham-6",
+"vic-pakenham-8",
+"vic-pakenham-4",
+"vic-pakenham-5"
+],
+"status": "complete",
+"owner": "vic-pakenham-9",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-pascoe-vale": {
+"order": [
+"vic-pascoe-vale-4",
+"vic-pascoe-vale-6",
+"vic-pascoe-vale-10",
+"vic-pascoe-vale-3",
+"vic-pascoe-vale-8",
+"vic-pascoe-vale-2",
+"vic-pascoe-vale-1",
+"vic-pascoe-vale-5",
+"vic-pascoe-vale-7",
+"vic-pascoe-vale-9"
+],
+"status": "complete",
+"owner": "vic-pascoe-vale-4",
+"party": "ONP",
+"method": "template-text"
+},
+"vic-south-west-coast": {
+"order": [
+"vic-south-west-coast-2",
+"vic-south-west-coast-1",
+"vic-south-west-coast-5",
+"vic-south-west-coast-3",
+"vic-south-west-coast-4",
+"vic-south-west-coast-6"
+],
+"status": "complete",
+"owner": "vic-south-west-coast-2",
+"party": "ONP",
+"method": "manual-eye"
+}
+}
+},
+"1505": {
+"registrant": "VENDITTI-TAYLOR, Steven",
+"kind": "independent",
+"registered": "17 Nov 2026",
+"contests": {
+"vic-eureka": {
+"order": [
+"vic-eureka-9",
+"vic-eureka-8",
+"vic-eureka-1",
+"vic-eureka-7",
+"vic-eureka-6",
+"vic-eureka-3",
+"vic-eureka-5",
+"vic-eureka-2",
+"vic-eureka-4"
+],
+"status": "complete",
+"owner": "vic-eureka-9",
+"party": "IND",
+"method": "manual-eye"
+}
+}
+},
+"458": {
+"registrant": "Victorian Socialists",
+"kind": "party",
+"registered": "11 Nov 2026",
+"contests": {
+"vic-broadmeadows": {
+"order": [
+"vic-broadmeadows-1",
+"vic-broadmeadows-10",
+"vic-broadmeadows-4",
+"vic-broadmeadows-9",
+"vic-broadmeadows-6",
+"vic-broadmeadows-5",
+"vic-broadmeadows-2",
+"vic-broadmeadows-3",
+"vic-broadmeadows-7",
+"vic-broadmeadows-8"
+],
+"status": "complete",
+"owner": "vic-broadmeadows-1",
+"party": "VSP",
+"method": "manual-eye"
+}
+}
+},
+"431": {
+"registrant": "Victorian Socialists",
+"kind": "party",
+"registered": "11 Nov 2026",
+"contests": {
+"vic-melton": {
+"order": [
+"vic-melton-2",
+"vic-melton-4",
+"vic-melton-5",
+"vic-melton-8",
+"vic-melton-1",
+"vic-melton-3",
+"vic-melton-9",
+"vic-melton-10",
+"vic-melton-6",
+"vic-melton-7",
+"vic-melton-11"
+],
+"status": "complete",
+"owner": "vic-melton-2",
+"party": "VSP",
+"method": "manual-eye"
+}
+}
+},
+"1091": {
+"registrant": "Animal Justice Party",
+"kind": "party",
+"registered": "13 Nov 2026",
+"contests": {
+"vic-melton": {
+"order": [
+"vic-melton-5",
+"vic-melton-4",
+"vic-melton-2",
+"vic-melton-8",
+"vic-melton-6",
+"vic-melton-3",
+"vic-melton-9",
+"vic-melton-10",
+"vic-melton-7",
+"vic-melton-1",
+"vic-melton-11"
+],
+"status": "complete",
+"owner": "vic-melton-5",
+"party": "AJP",
+"method": "manual-eye"
+}
+}
+},
+"1190": {
+"registrant": "The Greens",
+"kind": "party",
+"registered": "14 Nov 2026",
+"contests": {
+"vic-ripon": {
+"order": [
+"vic-ripon-9",
+"vic-ripon-5",
+"vic-ripon-8",
+"vic-ripon-2",
+"vic-ripon-11",
+"vic-ripon-12",
+"vic-ripon-1",
+"vic-ripon-3",
+"vic-ripon-4",
+"vic-ripon-6",
+"vic-ripon-7",
+"vic-ripon-10"
+],
+"status": "complete",
+"owner": "vic-ripon-9",
+"party": "GRN",
+"method": "manual-eye"
+},
+"vic-murray-plains": {
+"order": [
+"vic-murray-plains-7",
+"vic-murray-plains-6",
+"vic-murray-plains-1",
+"vic-murray-plains-5",
+"vic-murray-plains-2",
+"vic-murray-plains-3",
+"vic-murray-plains-4"
+],
+"status": "complete",
+"owner": "vic-murray-plains-7",
+"party": "GRN",
+"method": "manual-eye"
+},
+"vic-lowan": {
+"order": [
+"vic-lowan-8",
+"vic-lowan-7",
+"vic-lowan-4",
+"vic-lowan-2",
+"vic-lowan-1",
+"vic-lowan-3",
+"vic-lowan-5",
+"vic-lowan-6"
+],
+"status": "complete",
+"owner": "vic-lowan-8",
+"party": "GRN",
+"method": "manual-eye"
+},
+"vic-mildura": {
+"order": [
+"vic-mildura-7",
+"vic-mildura-5",
+"vic-mildura-3",
+"vic-mildura-6",
+"vic-mildura-4",
+"vic-mildura-1",
+"vic-mildura-2"
+],
+"status": "complete",
+"owner": "vic-mildura-7",
+"party": "GRN",
+"method": "manual-eye"
+},
+"vic-mornington": {
+"order": [
+"vic-mornington-5",
+"vic-mornington-1",
+"vic-mornington-6",
+"vic-mornington-7",
+"vic-mornington-2",
+"vic-mornington-3",
+"vic-mornington-4"
+],
+"status": "complete",
+"owner": "vic-mornington-5",
+"party": "GRN",
+"method": "manual-eye"
+},
+"vic-morwell": {
+"order": [
+"vic-morwell-3",
+"vic-morwell-6",
+"vic-morwell-2",
+"vic-morwell-5",
+"vic-morwell-4",
+"vic-morwell-1",
+"vic-morwell-7"
+],
+"status": "complete",
+"owner": "vic-morwell-3",
+"party": "GRN",
+"method": "manual-eye"
+},
+"vic-nepean": {
+"order": [
+"vic-nepean-1",
+"vic-nepean-5",
+"vic-nepean-3",
+"vic-nepean-7",
+"vic-nepean-6",
+"vic-nepean-2",
+"vic-nepean-8",
+"vic-nepean-9",
+"vic-nepean-4"
+],
+"status": "complete",
+"owner": "vic-nepean-1",
+"party": "GRN",
+"method": "manual-eye"
+},
+"vic-ovens-valley": {
+"order": [
+"vic-ovens-valley-8",
+"vic-ovens-valley-5",
+"vic-ovens-valley-9",
+"vic-ovens-valley-3",
+"vic-ovens-valley-7",
+"vic-ovens-valley-1",
+"vic-ovens-valley-2",
+"vic-ovens-valley-6",
+"vic-ovens-valley-4"
+],
+"status": "complete",
+"owner": "vic-ovens-valley-8",
+"party": "GRN",
+"method": "manual-eye"
+},
+"vic-point-cook": {
+"order": [
+"vic-point-cook-6",
+"vic-point-cook-1",
+"vic-point-cook-2",
+"vic-point-cook-4",
+"vic-point-cook-8",
+"vic-point-cook-5",
+"vic-point-cook-3",
+"vic-point-cook-7",
+"vic-point-cook-9"
+],
+"status": "complete",
+"owner": "vic-point-cook-6",
+"party": "GRN",
+"method": "manual-eye"
+},
+"vic-polwarth": {
+"order": [
+"vic-polwarth-4",
+"vic-polwarth-1",
+"vic-polwarth-3",
+"vic-polwarth-2",
+"vic-polwarth-7",
+"vic-polwarth-5",
+"vic-polwarth-6"
+],
+"status": "complete",
+"owner": "vic-polwarth-4",
+"party": "GRN",
+"method": "manual-eye"
+},
+"vic-shepparton": {
+"order": [
+"vic-shepparton-3",
+"vic-shepparton-5",
+"vic-shepparton-4",
+"vic-shepparton-8",
+"vic-shepparton-6",
+"vic-shepparton-9",
+"vic-shepparton-1",
+"vic-shepparton-2",
+"vic-shepparton-7"
+],
+"status": "complete",
+"owner": "vic-shepparton-3",
+"party": "GRN",
+"method": "manual-eye"
+},
+"vic-south-barwon": {
+"order": [
+"vic-south-barwon-7",
+"vic-south-barwon-4",
+"vic-south-barwon-5",
+"vic-south-barwon-1",
+"vic-south-barwon-8",
+"vic-south-barwon-3",
+"vic-south-barwon-2",
+"vic-south-barwon-6"
+],
+"status": "complete",
+"owner": "vic-south-barwon-7",
+"party": "GRN",
+"method": "manual-eye"
+},
+"vic-south-west-coast": {
+"order": [
+"vic-south-west-coast-4",
+"vic-south-west-coast-6",
+"vic-south-west-coast-3",
+"vic-south-west-coast-5",
+"vic-south-west-coast-1",
+"vic-south-west-coast-2"
+],
+"status": "complete",
+"owner": "vic-south-west-coast-4",
+"party": "GRN",
+"method": "manual-eye"
+},
+"vic-tarneit": {
+"order": [
+"vic-tarneit-10",
+"vic-tarneit-3",
+"vic-tarneit-5",
+"vic-tarneit-8",
+"vic-tarneit-4",
+"vic-tarneit-2",
+"vic-tarneit-1",
+"vic-tarneit-11",
+"vic-tarneit-7",
+"vic-tarneit-12",
+"vic-tarneit-6",
+"vic-tarneit-9"
+],
+"status": "complete",
+"owner": "vic-tarneit-10",
+"party": "GRN",
+"method": "manual-eye"
+},
+"vic-bendigo-east": {
+"order": [
+"vic-bendigo-east-9",
+"vic-bendigo-east-2",
+"vic-bendigo-east-7",
+"vic-bendigo-east-3",
+"vic-bendigo-east-6",
+"vic-bendigo-east-8",
+"vic-bendigo-east-5",
+"vic-bendigo-east-1",
+"vic-bendigo-east-4"
+],
+"status": "complete",
+"owner": "vic-bendigo-east-9",
+"party": "GRN",
+"method": "manual-eye"
+},
+"vic-bendigo-west": {
+"order": [
+"vic-bendigo-west-5",
+"vic-bendigo-west-3",
+"vic-bendigo-west-1",
+"vic-bendigo-west-4",
+"vic-bendigo-west-2",
+"vic-bendigo-west-6",
+"vic-bendigo-west-7"
+],
+"status": "complete",
+"owner": "vic-bendigo-west-5",
+"party": "GRN",
+"method": "manual-eye"
+}
+}
+},
+"1028": {
+"registrant": "Victorian Socialists",
+"kind": "party",
+"registered": "13 Nov 2026",
+"contests": {
+"vic-bayswater": {
+"order": [
+"vic-bayswater-7",
+"vic-bayswater-2",
+"vic-bayswater-3",
+"vic-bayswater-5",
+"vic-bayswater-6",
+"vic-bayswater-4",
+"vic-bayswater-8",
+"vic-bayswater-1"
+],
+"status": "complete",
+"owner": "vic-bayswater-7",
+"party": "VSP",
+"method": "manual-eye"
+},
+"vic-bundoora": {
+"order": [
+"vic-bundoora-8",
+"vic-bundoora-2",
+"vic-bundoora-6",
+"vic-bundoora-7",
+"vic-bundoora-1",
+"vic-bundoora-3",
+"vic-bundoora-5",
+"vic-bundoora-4"
+],
+"status": "complete",
+"owner": "vic-bundoora-8",
+"party": "VSP",
+"method": "manual-eye"
+},
+"vic-glen-waverley": {
+"order": [
+"vic-glen-waverley-6",
+"vic-glen-waverley-2",
+"vic-glen-waverley-7",
+"vic-glen-waverley-3",
+"vic-glen-waverley-1",
+"vic-glen-waverley-5",
+"vic-glen-waverley-4"
+],
+"status": "complete",
+"owner": "vic-glen-waverley-6",
+"party": "VSP",
+"method": "manual-eye"
+},
+"vic-ringwood": {
+"order": [
+"vic-ringwood-9",
+"vic-ringwood-6",
+"vic-ringwood-8",
+"vic-ringwood-1",
+"vic-ringwood-5",
+"vic-ringwood-3",
+"vic-ringwood-2",
+"vic-ringwood-4",
+"vic-ringwood-7"
+],
+"status": "complete",
+"owner": "vic-ringwood-9",
+"party": "VSP",
+"method": "manual-eye"
+},
+"vic-eltham": {
+"order": [
+"vic-eltham-1",
+"vic-eltham-7",
+"vic-eltham-3",
+"vic-eltham-5",
+"vic-eltham-2",
+"vic-eltham-4",
+"vic-eltham-6"
+],
+"status": "complete",
+"owner": "vic-eltham-1",
+"party": "VSP",
+"method": "manual-eye"
+},
+"vic-bulleen": {
+"order": [
+"vic-bulleen-6",
+"vic-bulleen-2",
+"vic-bulleen-7",
+"vic-bulleen-1",
+"vic-bulleen-5",
+"vic-bulleen-4",
+"vic-bulleen-3",
+"vic-bulleen-8"
+],
+"status": "complete",
+"owner": "vic-bulleen-6",
+"party": "VSP",
+"method": "manual-eye"
+},
+"vic-warrandyte": {
+"order": [
+"vic-warrandyte-1",
+"vic-warrandyte-5",
+"vic-warrandyte-3",
+"vic-warrandyte-2",
+"vic-warrandyte-4",
+"vic-warrandyte-6"
+],
+"status": "complete",
+"owner": "vic-warrandyte-1",
+"party": "VSP",
+"method": "manual-eye"
+},
+"vic-croydon": {
+"order": [
+"vic-croydon-6",
+"vic-croydon-8",
+"vic-croydon-2",
+"vic-croydon-1",
+"vic-croydon-5",
+"vic-croydon-3",
+"vic-croydon-4",
+"vic-croydon-7"
+],
+"status": "complete",
+"owner": "vic-croydon-6",
+"party": "VSP",
+"method": "manual-eye"
+}
+}
+},
+"1026": {
+"registrant": "Victorian Socialists",
+"kind": "party",
+"registered": "13 Nov 2026",
+"contests": {
+"vic-bendigo-east": {
+"order": [
+"vic-bendigo-east-3",
+"vic-bendigo-east-9",
+"vic-bendigo-east-2",
+"vic-bendigo-east-8",
+"vic-bendigo-east-6",
+"vic-bendigo-east-7",
+"vic-bendigo-east-5",
+"vic-bendigo-east-1",
+"vic-bendigo-east-4"
+],
+"status": "complete",
+"owner": "vic-bendigo-east-3",
+"party": "VSP",
+"method": "manual-eye"
+},
+"vic-eildon": {
+"order": [
+"vic-eildon-6",
+"vic-eildon-5",
+"vic-eildon-8",
+"vic-eildon-7",
+"vic-eildon-1",
+"vic-eildon-2",
+"vic-eildon-4",
+"vic-eildon-3"
+],
+"status": "complete",
+"owner": "vic-eildon-6",
+"party": "VSP",
+"method": "manual-eye"
+},
+"vic-euroa": {
+"order": [
+"vic-euroa-7",
+"vic-euroa-4",
+"vic-euroa-3",
+"vic-euroa-5",
+"vic-euroa-1",
+"vic-euroa-2",
+"vic-euroa-6"
+],
+"status": "complete",
+"owner": "vic-euroa-7",
+"party": "VSP",
+"method": "manual-eye"
+},
+"vic-macedon": {
+"order": [
+"vic-macedon-3",
+"vic-macedon-4",
+"vic-macedon-7",
+"vic-macedon-2",
+"vic-macedon-1",
+"vic-macedon-5",
+"vic-macedon-8",
+"vic-macedon-6",
+"vic-macedon-9"
+],
+"status": "complete",
+"owner": "vic-macedon-3",
+"party": "VSP",
+"method": "manual-eye"
+},
+"vic-mildura": {
+"order": [
+"vic-mildura-3",
+"vic-mildura-7",
+"vic-mildura-5",
+"vic-mildura-6",
+"vic-mildura-4",
+"vic-mildura-1",
+"vic-mildura-2"
+],
+"status": "complete",
+"owner": "vic-mildura-3",
+"party": "VSP",
+"method": "manual-eye"
+},
+"vic-ovens-valley": {
+"order": [
+"vic-ovens-valley-3",
+"vic-ovens-valley-8",
+"vic-ovens-valley-9",
+"vic-ovens-valley-5",
+"vic-ovens-valley-7",
+"vic-ovens-valley-1",
+"vic-ovens-valley-2",
+"vic-ovens-valley-6",
+"vic-ovens-valley-4"
+],
+"status": "complete",
+"owner": "vic-ovens-valley-3",
+"party": "VSP",
+"method": "manual-eye"
+},
+"vic-shepparton": {
+"order": [
+"vic-shepparton-4",
+"vic-shepparton-3",
+"vic-shepparton-5",
+"vic-shepparton-8",
+"vic-shepparton-6",
+"vic-shepparton-9",
+"vic-shepparton-1",
+"vic-shepparton-2",
+"vic-shepparton-7"
+],
+"status": "complete",
+"owner": "vic-shepparton-4",
+"party": "VSP",
+"method": "manual-eye"
+}
+}
+},
+"1027": {
+"registrant": "Victorian Socialists",
+"kind": "party",
+"registered": "14 Nov 2026",
+"contests": {
+"vic-brunswick": {
+"order": [
+"vic-brunswick-1",
+"vic-brunswick-3",
+"vic-brunswick-5",
+"vic-brunswick-8",
+"vic-brunswick-6",
+"vic-brunswick-7",
+"vic-brunswick-2",
+"vic-brunswick-4"
+],
+"status": "complete",
+"owner": "vic-brunswick-1",
+"party": "VSP",
+"method": "manual-eye"
+},
+"vic-melbourne": {
+"order": [
+"vic-melbourne-8",
+"vic-melbourne-2",
+"vic-melbourne-6",
+"vic-melbourne-1",
+"vic-melbourne-4",
+"vic-melbourne-5",
+"vic-melbourne-7",
+"vic-melbourne-3",
+"vic-melbourne-9"
+],
+"status": "complete",
+"owner": "vic-melbourne-8",
+"party": "VSP",
+"method": "manual-eye"
+},
+"vic-northcote": {
+"order": [
+"vic-northcote-3",
+"vic-northcote-10",
+"vic-northcote-8",
+"vic-northcote-5",
+"vic-northcote-7",
+"vic-northcote-2",
+"vic-northcote-1",
+"vic-northcote-4",
+"vic-northcote-9",
+"vic-northcote-6"
+],
+"status": "complete",
+"owner": "vic-northcote-3",
+"party": "VSP",
+"method": "manual-eye"
+},
+"vic-pascoe-vale": {
+"order": [
+"vic-pascoe-vale-9",
+"vic-pascoe-vale-7",
+"vic-pascoe-vale-5",
+"vic-pascoe-vale-3",
+"vic-pascoe-vale-10",
+"vic-pascoe-vale-6",
+"vic-pascoe-vale-8",
+"vic-pascoe-vale-2",
+"vic-pascoe-vale-1",
+"vic-pascoe-vale-4"
+],
+"status": "complete",
+"owner": "vic-pascoe-vale-9",
+"party": "VSP",
+"method": "manual-eye"
+},
+"vic-richmond": {
+"order": [
+"vic-richmond-3",
+"vic-richmond-8",
+"vic-richmond-7",
+"vic-richmond-4",
+"vic-richmond-2",
+"vic-richmond-6",
+"vic-richmond-9",
+"vic-richmond-5",
+"vic-richmond-1"
+],
+"status": "complete",
+"owner": "vic-richmond-3",
+"party": "VSP",
+"method": "manual-eye"
+}
+}
+},
+"1029": {
+"registrant": "Victorian Socialists",
+"kind": "party",
+"registered": "13 Nov 2026",
+"contests": {
+"vic-berwick": {
+"order": [
+"vic-berwick-8",
+"vic-berwick-2",
+"vic-berwick-1",
+"vic-berwick-7",
+"vic-berwick-5",
+"vic-berwick-9",
+"vic-berwick-6",
+"vic-berwick-3",
+"vic-berwick-4"
+],
+"status": "complete",
+"owner": "vic-berwick-8",
+"party": "VSP",
+"method": "manual-eye"
+},
+"vic-carrum": {
+"order": [
+"vic-carrum-2",
+"vic-carrum-7",
+"vic-carrum-3",
+"vic-carrum-4",
+"vic-carrum-6",
+"vic-carrum-8",
+"vic-carrum-5",
+"vic-carrum-1"
+],
+"status": "complete",
+"owner": "vic-carrum-2",
+"party": "VSP",
+"method": "manual-eye"
+},
+"vic-frankston": {
+"order": [
+"vic-frankston-11",
+"vic-frankston-10",
+"vic-frankston-9",
+"vic-frankston-1",
+"vic-frankston-5",
+"vic-frankston-2",
+"vic-frankston-7",
+"vic-frankston-6",
+"vic-frankston-3",
+"vic-frankston-4",
+"vic-frankston-8"
+],
+"status": "complete",
+"owner": "vic-frankston-11",
+"party": "VSP",
+"method": "manual-eye"
+},
+"vic-mordialloc": {
+"order": [
+"vic-mordialloc-2",
+"vic-mordialloc-6",
+"vic-mordialloc-8",
+"vic-mordialloc-7",
+"vic-mordialloc-1",
+"vic-mordialloc-4",
+"vic-mordialloc-3",
+"vic-mordialloc-5"
+],
+"status": "complete",
+"owner": "vic-mordialloc-2",
+"party": "VSP",
+"method": "manual-eye"
+},
+"vic-rowville": {
+"order": [
+"vic-rowville-7",
+"vic-rowville-1",
+"vic-rowville-4",
+"vic-rowville-2",
+"vic-rowville-6",
+"vic-rowville-3",
+"vic-rowville-5"
+],
+"status": "complete",
+"owner": "vic-rowville-7",
+"party": "VSP",
+"method": "manual-eye"
+}
+}
+},
+"1031": {
+"registrant": "Victorian Socialists",
+"kind": "party",
+"registered": "13 Nov 2026",
+"contests": {
+"vic-ashwood": {
+"order": [
+"vic-ashwood-4",
+"vic-ashwood-2",
+"vic-ashwood-3",
+"vic-ashwood-6",
+"vic-ashwood-5",
+"vic-ashwood-1",
+"vic-ashwood-7"
+],
+"status": "complete",
+"owner": "vic-ashwood-4",
+"party": "VSP",
+"method": "manual-eye"
+},
+"vic-brighton": {
+"order": [
+"vic-brighton-5",
+"vic-brighton-8",
+"vic-brighton-4",
+"vic-brighton-2",
+"vic-brighton-6",
+"vic-brighton-3",
+"vic-brighton-7",
+"vic-brighton-1"
+],
+"status": "complete",
+"owner": "vic-brighton-5",
+"party": "VSP",
+"method": "manual-eye"
+},
+"vic-caulfield": {
+"order": [
+"vic-caulfield-3",
+"vic-caulfield-1",
+"vic-caulfield-4",
+"vic-caulfield-2",
+"vic-caulfield-6",
+"vic-caulfield-5",
+"vic-caulfield-7"
+],
+"status": "complete",
+"owner": "vic-caulfield-3",
+"party": "VSP",
+"method": "manual-eye"
+},
+"vic-hawthorn": {
+"order": [
+"vic-hawthorn-6",
+"vic-hawthorn-2",
+"vic-hawthorn-1",
+"vic-hawthorn-3",
+"vic-hawthorn-7",
+"vic-hawthorn-5",
+"vic-hawthorn-4"
+],
+"status": "complete",
+"owner": "vic-hawthorn-6",
+"party": "VSP",
+"method": "manual-eye"
+},
+"vic-malvern": {
+"order": [
+"vic-malvern-4",
+"vic-malvern-5",
+"vic-malvern-2",
+"vic-malvern-6",
+"vic-malvern-7",
+"vic-malvern-1",
+"vic-malvern-3"
+],
+"status": "complete",
+"owner": "vic-malvern-4",
+"party": "VSP",
+"method": "manual-eye"
+},
+"vic-sandringham": {
+"order": [
+"vic-sandringham-1",
+"vic-sandringham-2",
+"vic-sandringham-4",
+"vic-sandringham-3",
+"vic-sandringham-5"
+],
+"status": "complete",
+"owner": "vic-sandringham-1",
+"party": "VSP",
+"method": "manual-eye"
+}
+}
+},
+"1454": {
+"registrant": "SAID, Hassan",
+"kind": "independent",
+"registered": "17 Nov 2026",
+"contests": {
+"vic-greenvale": {
+"order": [
+"vic-greenvale-1",
+"vic-greenvale-2",
+"vic-greenvale-3",
+"vic-greenvale-8",
+"vic-greenvale-5",
+"vic-greenvale-10",
+"vic-greenvale-9",
+"vic-greenvale-6",
+"vic-greenvale-7",
+"vic-greenvale-4"
+],
+"status": "complete",
+"owner": "vic-greenvale-1",
+"party": "IND",
+"method": "manual-eye"
+}
+}
+},
+"747": {
+"registrant": "NELSON, Ron",
+"kind": "independent",
+"registered": "12 Nov 2026",
+"contests": {
+"vic-south-barwon": {
+"order": [
+"vic-south-barwon-2",
+"vic-south-barwon-3",
+"vic-south-barwon-6",
+"vic-south-barwon-8",
+"vic-south-barwon-1",
+"vic-south-barwon-7",
+"vic-south-barwon-4",
+"vic-south-barwon-5"
+],
+"status": "complete",
+"owner": "vic-south-barwon-2",
+"party": "IND",
+"method": "manual-eye"
+}
+}
+},
+"1241": {
+"registrant": "Victorian Socialists",
+"kind": "party",
+"registered": "16 Nov 2026",
+"contests": {
+"vic-niddrie": {
+"order": [
+"vic-niddrie-6",
+"vic-niddrie-9",
+"vic-niddrie-7",
+"vic-niddrie-11",
+"vic-niddrie-2",
+"vic-niddrie-1",
+"vic-niddrie-10",
+"vic-niddrie-5",
+"vic-niddrie-4",
+"vic-niddrie-3",
+"vic-niddrie-8"
+],
+"status": "complete",
+"owner": "vic-niddrie-6",
+"party": "VSP",
+"method": "manual-eye"
+}
+}
+},
+"1621": {
+"registrant": "The West Party",
+"kind": "party",
+"registered": "19 Nov 2026",
+"contests": {
+"vic-point-cook": {
+"order": [
+"vic-point-cook-2",
+"vic-point-cook-3",
+"vic-point-cook-5",
+"vic-point-cook-8",
+"vic-point-cook-6",
+"vic-point-cook-7",
+"vic-point-cook-9",
+"vic-point-cook-4",
+"vic-point-cook-1"
+],
+"status": "complete",
+"owner": "vic-point-cook-2",
+"party": "OTH",
+"method": "manual-eye"
+}
+}
+},
+"1356": {
+"registrant": "KERR, Maria",
+"kind": "independent",
+"registered": "16 Nov 2026",
+"contests": {
+"vic-sydenham": {
+"order": [
+"vic-sydenham-5",
+"vic-sydenham-2",
+"vic-sydenham-8",
+"vic-sydenham-1",
+"vic-sydenham-4",
+"vic-sydenham-6",
+"vic-sydenham-3",
+"vic-sydenham-9",
+"vic-sydenham-12",
+"vic-sydenham-11",
+"vic-sydenham-7",
+"vic-sydenham-10"
+],
+"status": "complete",
+"owner": "vic-sydenham-5",
+"party": "IND",
+"method": "manual-eye"
+}
+}
+},
+"1444": {
+"registrant": "DAVIES, Stephanie",
+"kind": "independent",
+"registered": "17 Nov 2026",
+"contests": {
+"vic-pakenham": {
+"order": [
+"vic-pakenham-10",
+"vic-pakenham-2",
+"vic-pakenham-3",
+"vic-pakenham-9",
+"vic-pakenham-8",
+"vic-pakenham-7",
+"vic-pakenham-5",
+"vic-pakenham-4",
+"vic-pakenham-1",
+"vic-pakenham-6"
+],
+"status": "complete",
+"owner": "vic-pakenham-10",
+"party": "IND",
+"method": "manual-eye"
+}
+}
+},
+"1521": {
+"registrant": "OGDEN, Lucas",
+"kind": "independent",
+"registered": "18 Nov 2026",
+"contests": {
+"vic-pakenham": {
+"order": [
+"vic-pakenham-4",
+"vic-pakenham-8",
+"vic-pakenham-5",
+"vic-pakenham-6",
+"vic-pakenham-2",
+"vic-pakenham-3",
+"vic-pakenham-7",
+"vic-pakenham-1",
+"vic-pakenham-10",
+"vic-pakenham-9"
+],
+"status": "complete",
+"owner": "vic-pakenham-4",
+"party": "IND",
+"method": "manual-eye"
+}
+}
+},
+"1620": {
+"registrant": "The West Party",
+"kind": "party",
+"registered": "19 Nov 2026",
+"contests": {
+"vic-sydenham": {
+"order": [
+"vic-sydenham-4",
+"vic-sydenham-1",
+"vic-sydenham-3",
+"vic-sydenham-2",
+"vic-sydenham-5",
+"vic-sydenham-7",
+"vic-sydenham-6",
+"vic-sydenham-8",
+"vic-sydenham-9",
+"vic-sydenham-11",
+"vic-sydenham-12",
+"vic-sydenham-10"
+],
+"status": "complete",
+"owner": "vic-sydenham-4",
+"party": "OTH",
+"method": "manual-eye"
+}
+}
+},
+"1069": {
+"registrant": "JANTEN, Kerry",
+"kind": "independent",
+"registered": "14 Nov 2026",
+"contests": {
+"vic-st-albans": {
+"order": [
+"vic-st-albans-6",
+"vic-st-albans-2",
+"vic-st-albans-3",
+"vic-st-albans-1",
+"vic-st-albans-4",
+"vic-st-albans-5",
+"vic-st-albans-8",
+"vic-st-albans-7",
+"vic-st-albans-9"
+],
+"status": "complete",
+"owner": "vic-st-albans-6",
+"party": "IND",
+"method": "manual-eye"
+}
+}
+},
+"1364": {
+"registrant": "AMANATIDIS, Jack",
+"kind": "independent",
+"registered": "16 Nov 2026",
+"contests": {
+"vic-brunswick": {
+"order": [
+"vic-brunswick-7",
+"vic-brunswick-8",
+"vic-brunswick-2",
+"vic-brunswick-4",
+"vic-brunswick-5",
+"vic-brunswick-1",
+"vic-brunswick-3",
+"vic-brunswick-6"
+],
+"status": "complete",
+"owner": "vic-brunswick-7",
+"party": "IND",
+"method": "manual-eye"
+}
+}
+},
+"1537": {
+"registrant": "The Republican",
+"kind": "party",
+"registered": "18 Nov 2026",
+"contests": {
+"vic-werribee": {
+"order": [
+"vic-werribee-10",
+"vic-werribee-9",
+"vic-werribee-5",
+"vic-werribee-1",
+"vic-werribee-6",
+"vic-werribee-3",
+"vic-werribee-4",
+"vic-werribee-7",
+"vic-werribee-8",
+"vic-werribee-2"
+],
+"status": "complete",
+"owner": "vic-werribee-10",
+"party": "OTH",
+"method": "manual-eye"
+}
+}
+},
+"1033": {
+"registrant": "IBRAHIM, Marcus",
+"kind": "independent",
+"registered": "13 Nov 2026",
+"contests": {
+"vic-footscray": {
+"order": [
+"vic-footscray-8",
+"vic-footscray-10",
+"vic-footscray-2",
+"vic-footscray-15",
+"vic-footscray-6",
+"vic-footscray-12",
+"vic-footscray-9",
+"vic-footscray-1",
+"vic-footscray-14",
+"vic-footscray-11",
+"vic-footscray-3",
+"vic-footscray-7",
+"vic-footscray-4",
+"vic-footscray-13",
+"vic-footscray-5"
+],
+"status": "complete",
+"owner": "vic-footscray-8",
+"party": "IND",
+"method": "manual-eye"
+}
+}
+},
+"1388": {
+"registrant": "MEDCRAFT, Steve Jack",
+"kind": "independent",
+"registered": "16 Nov 2026",
+"contests": {
+"vic-sunbury": {
+"order": [
+"vic-sunbury-9",
+"vic-sunbury-11",
+"vic-sunbury-3",
+"vic-sunbury-4",
+"vic-sunbury-8",
+"vic-sunbury-2",
+"vic-sunbury-7",
+"vic-sunbury-6",
+"vic-sunbury-10",
+"vic-sunbury-1",
+"vic-sunbury-5"
+],
+"status": "complete",
+"owner": "vic-sunbury-9",
+"party": "IND",
+"method": "manual-eye"
+}
+}
+},
+"1614": {
+"registrant": "The West Party",
+"kind": "party",
+"registered": "19 Nov 2026",
+"contests": {
+"vic-niddrie": {
+"order": [
+"vic-niddrie-11",
+"vic-niddrie-5",
+"vic-niddrie-1",
+"vic-niddrie-8",
+"vic-niddrie-4",
+"vic-niddrie-7",
+"vic-niddrie-9",
+"vic-niddrie-3",
+"vic-niddrie-2",
+"vic-niddrie-10",
+"vic-niddrie-6"
+],
+"status": "complete",
+"owner": "vic-niddrie-11",
+"party": "OTH",
+"method": "manual-eye"
+}
+}
+}
+}
+}

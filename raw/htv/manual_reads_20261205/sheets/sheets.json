@@ -1,0 +1,1022 @@
+[
+{
+"sheet": 0,
+"slot": "A",
+"cid": "vic-eureka",
+"owner": "vic-eureka-9"
+},
+{
+"sheet": 0,
+"slot": "B",
+"cid": "vic-broadmeadows",
+"owner": "vic-broadmeadows-1"
+},
+{
+"sheet": 0,
+"slot": "C",
+"cid": "vic-melton",
+"owner": "vic-melton-2"
+},
+{
+"sheet": 0,
+"slot": "D",
+"cid": "vic-melton",
+"owner": "vic-melton-5"
+},
+{
+"sheet": 1,
+"slot": "A",
+"cid": "vic-ripon",
+"owner": "vic-ripon-8"
+},
+{
+"sheet": 1,
+"slot": "B",
+"cid": "vic-ripon",
+"owner": "vic-ripon-9"
+},
+{
+"sheet": 1,
+"slot": "C",
+"cid": "vic-ripon",
+"owner": "vic-ripon-1"
+},
+{
+"sheet": 1,
+"slot": "D",
+"cid": "vic-prahran",
+"owner": "vic-prahran-12"
+},
+{
+"sheet": 2,
+"slot": "A",
+"cid": "vic-prahran",
+"owner": "vic-prahran-5"
+},
+{
+"sheet": 2,
+"slot": "B",
+"cid": "vic-murray-plains",
+"owner": "vic-murray-plains-2"
+},
+{
+"sheet": 2,
+"slot": "C",
+"cid": "vic-murray-plains",
+"owner": "vic-murray-plains-7"
+},
+{
+"sheet": 2,
+"slot": "D",
+"cid": "vic-benambra",
+"owner": "vic-benambra-5"
+},
+{
+"sheet": 3,
+"slot": "A",
+"cid": "vic-brighton",
+"owner": "vic-brighton-6"
+},
+{
+"sheet": 3,
+"slot": "B",
+"cid": "vic-caulfield",
+"owner": "vic-caulfield-6"
+},
+{
+"sheet": 3,
+"slot": "C",
+"cid": "vic-hawthorn",
+"owner": "vic-hawthorn-7"
+},
+{
+"sheet": 3,
+"slot": "D",
+"cid": "vic-euroa",
+"owner": "vic-euroa-1"
+},
+{
+"sheet": 4,
+"slot": "A",
+"cid": "vic-shepparton",
+"owner": "vic-shepparton-1"
+},
+{
+"sheet": 4,
+"slot": "B",
+"cid": "vic-south-west-coast",
+"owner": "vic-south-west-coast-5"
+},
+{
+"sheet": 4,
+"slot": "C",
+"cid": "vic-mildura",
+"owner": "vic-mildura-4"
+},
+{
+"sheet": 4,
+"slot": "D",
+"cid": "vic-lowan",
+"owner": "vic-lowan-3"
+},
+{
+"sheet": 5,
+"slot": "A",
+"cid": "vic-gippsland-south",
+"owner": "vic-gippsland-south-3"
+},
+{
+"sheet": 5,
+"slot": "B",
+"cid": "vic-gippsland-east",
+"owner": "vic-gippsland-east-4"
+},
+{
+"sheet": 5,
+"slot": "C",
+"cid": "vic-bendigo-east",
+"owner": "vic-bendigo-east-5"
+},
+{
+"sheet": 5,
+"slot": "D",
+"cid": "vic-ovens-valley",
+"owner": "vic-ovens-valley-1"
+},
+{
+"sheet": 6,
+"slot": "A",
+"cid": "vic-macedon",
+"owner": "vic-macedon-8"
+},
+{
+"sheet": 6,
+"slot": "B",
+"cid": "vic-morwell",
+"owner": "vic-morwell-5"
+},
+{
+"sheet": 6,
+"slot": "C",
+"cid": "vic-monbulk",
+"owner": "vic-monbulk-1"
+},
+{
+"sheet": 6,
+"slot": "D",
+"cid": "vic-south-west-coast",
+"owner": "vic-south-west-coast-2"
+},
+{
+"sheet": 7,
+"slot": "A",
+"cid": "vic-thomastown",
+"owner": "vic-thomastown-2"
+},
+{
+"sheet": 7,
+"slot": "B",
+"cid": "vic-thomastown",
+"owner": "vic-thomastown-5"
+},
+{
+"sheet": 7,
+"slot": "C",
+"cid": "vic-point-cook",
+"owner": "vic-point-cook-4"
+},
+{
+"sheet": 7,
+"slot": "D",
+"cid": "vic-oakleigh",
+"owner": "vic-oakleigh-2"
+},
+{
+"sheet": 8,
+"slot": "A",
+"cid": "vic-hawthorn",
+"owner": "vic-hawthorn-3"
+},
+{
+"sheet": 8,
+"slot": "B",
+"cid": "vic-wendouree",
+"owner": "vic-wendouree-1"
+},
+{
+"sheet": 8,
+"slot": "C",
+"cid": "vic-northcote",
+"owner": "vic-northcote-8"
+},
+{
+"sheet": 8,
+"slot": "D",
+"cid": "vic-preston",
+"owner": "vic-preston-11"
+},
+{
+"sheet": 9,
+"slot": "A",
+"cid": "vic-pascoe-vale",
+"owner": "vic-pascoe-vale-3"
+},
+{
+"sheet": 9,
+"slot": "B",
+"cid": "vic-niddrie",
+"owner": "vic-niddrie-2"
+},
+{
+"sheet": 9,
+"slot": "C",
+"cid": "vic-werribee",
+"owner": "vic-werribee-6"
+},
+{
+"sheet": 9,
+"slot": "D",
+"cid": "vic-kew",
+"owner": "vic-kew-2"
+},
+{
+"sheet": 10,
+"slot": "A",
+"cid": "vic-tarneit",
+"owner": "vic-tarneit-2"
+},
+{
+"sheet": 10,
+"slot": "B",
+"cid": "vic-macedon",
+"owner": "vic-macedon-9"
+},
+{
+"sheet": 10,
+"slot": "C",
+"cid": "vic-williamstown",
+"owner": "vic-williamstown-7"
+},
+{
+"sheet": 10,
+"slot": "D",
+"cid": "vic-footscray",
+"owner": "vic-footscray-14"
+},
+{
+"sheet": 11,
+"slot": "A",
+"cid": "vic-richmond",
+"owner": "vic-richmond-4"
+},
+{
+"sheet": 11,
+"slot": "B",
+"cid": "vic-polwarth",
+"owner": "vic-polwarth-4"
+},
+{
+"sheet": 11,
+"slot": "C",
+"cid": "vic-south-barwon",
+"owner": "vic-south-barwon-7"
+},
+{
+"sheet": 11,
+"slot": "D",
+"cid": "vic-ringwood",
+"owner": "vic-ringwood-1"
+},
+{
+"sheet": 12,
+"slot": "A",
+"cid": "vic-brunswick",
+"owner": "vic-brunswick-1"
+},
+{
+"sheet": 12,
+"slot": "B",
+"cid": "vic-south-barwon",
+"owner": "vic-south-barwon-1"
+},
+{
+"sheet": 12,
+"slot": "C",
+"cid": "vic-sunbury",
+"owner": "vic-sunbury-5"
+},
+{
+"sheet": 12,
+"slot": "D",
+"cid": "vic-bendigo-west",
+"owner": "vic-bendigo-west-5"
+},
+{
+"sheet": 13,
+"slot": "A",
+"cid": "vic-dandenong",
+"owner": "vic-dandenong-8"
+},
+{
+"sheet": 13,
+"slot": "B",
+"cid": "vic-tarneit",
+"owner": "vic-tarneit-10"
+},
+{
+"sheet": 13,
+"slot": "C",
+"cid": "vic-rowville",
+"owner": "vic-rowville-4"
+},
+{
+"sheet": 13,
+"slot": "D",
+"cid": "vic-northcote",
+"owner": "vic-northcote-3"
+},
+{
+"sheet": 14,
+"slot": "A",
+"cid": "vic-sandringham",
+"owner": "vic-sandringham-4"
+},
+{
+"sheet": 14,
+"slot": "B",
+"cid": "vic-nepean",
+"owner": "vic-nepean-1"
+},
+{
+"sheet": 14,
+"slot": "C",
+"cid": "vic-warrandyte",
+"owner": "vic-warrandyte-3"
+},
+{
+"sheet": 14,
+"slot": "D",
+"cid": "vic-caulfield",
+"owner": "vic-caulfield-4"
+},
+{
+"sheet": 15,
+"slot": "A",
+"cid": "vic-polwarth",
+"owner": "vic-polwarth-3"
+},
+{
+"sheet": 15,
+"slot": "B",
+"cid": "vic-brunswick",
+"owner": "vic-brunswick-2"
+},
+{
+"sheet": 15,
+"slot": "C",
+"cid": "vic-bendigo-east",
+"owner": "vic-bendigo-east-9"
+},
+{
+"sheet": 15,
+"slot": "D",
+"cid": "vic-south-west-coast",
+"owner": "vic-south-west-coast-3"
+},
+{
+"sheet": 16,
+"slot": "A",
+"cid": "vic-melbourne",
+"owner": "vic-melbourne-8"
+},
+{
+"sheet": 16,
+"slot": "B",
+"cid": "vic-pascoe-vale",
+"owner": "vic-pascoe-vale-9"
+},
+{
+"sheet": 16,
+"slot": "C",
+"cid": "vic-south-west-coast",
+"owner": "vic-south-west-coast-4"
+},
+{
+"sheet": 16,
+"slot": "D",
+"cid": "vic-point-cook",
+"owner": "vic-point-cook-6"
+},
+{
+"sheet": 17,
+"slot": "A",
+"cid": "vic-mornington",
+"owner": "vic-mornington-5"
+},
+{
+"sheet": 17,
+"slot": "B",
+"cid": "vic-richmond",
+"owner": "vic-richmond-3"
+},
+{
+"sheet": 17,
+"slot": "C",
+"cid": "vic-morwell",
+"owner": "vic-morwell-3"
+},
+{
+"sheet": 17,
+"slot": "D",
+"cid": "vic-werribee",
+"owner": "vic-werribee-1"
+},
+{
+"sheet": 18,
+"slot": "A",
+"cid": "vic-caulfield",
+"owner": "vic-caulfield-7"
+},
+{
+"sheet": 18,
+"slot": "B",
+"cid": "vic-lowan",
+"owner": "vic-lowan-8"
+},
+{
+"sheet": 18,
+"slot": "C",
+"cid": "vic-williamstown",
+"owner": "vic-williamstown-8"
+},
+{
+"sheet": 18,
+"slot": "D",
+"cid": "vic-nepean",
+"owner": "vic-nepean-5"
+},
+{
+"sheet": 19,
+"slot": "A",
+"cid": "vic-mildura",
+"owner": "vic-mildura-7"
+},
+{
+"sheet": 19,
+"slot": "B",
+"cid": "vic-eildon",
+"owner": "vic-eildon-1"
+},
+{
+"sheet": 19,
+"slot": "C",
+"cid": "vic-ringwood",
+"owner": "vic-ringwood-5"
+},
+{
+"sheet": 19,
+"slot": "D",
+"cid": "vic-greenvale",
+"owner": "vic-greenvale-1"
+},
+{
+"sheet": 20,
+"slot": "A",
+"cid": "vic-malvern",
+"owner": "vic-malvern-6"
+},
+{
+"sheet": 20,
+"slot": "B",
+"cid": "vic-shepparton",
+"owner": "vic-shepparton-6"
+},
+{
+"sheet": 20,
+"slot": "C",
+"cid": "vic-albert-park",
+"owner": "vic-albert-park-1"
+},
+{
+"sheet": 20,
+"slot": "D",
+"cid": "vic-south-barwon",
+"owner": "vic-south-barwon-2"
+},
+{
+"sheet": 21,
+"slot": "A",
+"cid": "vic-ovens-valley",
+"owner": "vic-ovens-valley-7"
+},
+{
+"sheet": 21,
+"slot": "B",
+"cid": "vic-footscray",
+"owner": "vic-footscray-11"
+},
+{
+"sheet": 21,
+"slot": "C",
+"cid": "vic-ashwood",
+"owner": "vic-ashwood-6"
+},
+{
+"sheet": 21,
+"slot": "D",
+"cid": "vic-ovens-valley",
+"owner": "vic-ovens-valley-8"
+},
+{
+"sheet": 22,
+"slot": "A",
+"cid": "vic-croydon",
+"owner": "vic-croydon-2"
+},
+{
+"sheet": 22,
+"slot": "B",
+"cid": "vic-shepparton",
+"owner": "vic-shepparton-3"
+},
+{
+"sheet": 22,
+"slot": "C",
+"cid": "vic-frankston",
+"owner": "vic-frankston-1"
+},
+{
+"sheet": 22,
+"slot": "D",
+"cid": "vic-caulfield",
+"owner": "vic-caulfield-3"
+},
+{
+"sheet": 23,
+"slot": "A",
+"cid": "vic-bundoora",
+"owner": "vic-bundoora-8"
+},
+{
+"sheet": 23,
+"slot": "B",
+"cid": "vic-eltham",
+"owner": "vic-eltham-1"
+},
+{
+"sheet": 23,
+"slot": "C",
+"cid": "vic-cranbourne",
+"owner": "vic-cranbourne-1"
+},
+{
+"sheet": 23,
+"slot": "D",
+"cid": "vic-narre-warren-south",
+"owner": "vic-narre-warren-south-5"
+},
+{
+"sheet": 24,
+"slot": "A",
+"cid": "vic-sandringham",
+"owner": "vic-sandringham-1"
+},
+{
+"sheet": 24,
+"slot": "B",
+"cid": "vic-bayswater",
+"owner": "vic-bayswater-7"
+},
+{
+"sheet": 24,
+"slot": "C",
+"cid": "vic-ringwood",
+"owner": "vic-ringwood-9"
+},
+{
+"sheet": 24,
+"slot": "D",
+"cid": "vic-niddrie",
+"owner": "vic-niddrie-6"
+},
+{
+"sheet": 25,
+"slot": "A",
+"cid": "vic-mordialloc",
+"owner": "vic-mordialloc-2"
+},
+{
+"sheet": 25,
+"slot": "B",
+"cid": "vic-warrandyte",
+"owner": "vic-warrandyte-1"
+},
+{
+"sheet": 25,
+"slot": "C",
+"cid": "vic-frankston",
+"owner": "vic-frankston-11"
+},
+{
+"sheet": 25,
+"slot": "D",
+"cid": "vic-hawthorn",
+"owner": "vic-hawthorn-6"
+},
+{
+"sheet": 26,
+"slot": "A",
+"cid": "vic-macedon",
+"owner": "vic-macedon-3"
+},
+{
+"sheet": 26,
+"slot": "B",
+"cid": "vic-carrum",
+"owner": "vic-carrum-4"
+},
+{
+"sheet": 26,
+"slot": "C",
+"cid": "vic-croydon",
+"owner": "vic-croydon-6"
+},
+{
+"sheet": 26,
+"slot": "D",
+"cid": "vic-macedon",
+"owner": "vic-macedon-5"
+},
+{
+"sheet": 27,
+"slot": "A",
+"cid": "vic-point-cook",
+"owner": "vic-point-cook-2"
+},
+{
+"sheet": 27,
+"slot": "B",
+"cid": "vic-wendouree",
+"owner": "vic-wendouree-3"
+},
+{
+"sheet": 27,
+"slot": "C",
+"cid": "vic-ashwood",
+"owner": "vic-ashwood-4"
+},
+{
+"sheet": 27,
+"slot": "D",
+"cid": "vic-malvern",
+"owner": "vic-malvern-4"
+},
+{
+"sheet": 28,
+"slot": "A",
+"cid": "vic-bendigo-east",
+"owner": "vic-bendigo-east-3"
+},
+{
+"sheet": 28,
+"slot": "B",
+"cid": "vic-brighton",
+"owner": "vic-brighton-5"
+},
+{
+"sheet": 28,
+"slot": "C",
+"cid": "vic-gippsland-east",
+"owner": "vic-gippsland-east-7"
+},
+{
+"sheet": 28,
+"slot": "D",
+"cid": "vic-carrum",
+"owner": "vic-carrum-2"
+},
+{
+"sheet": 29,
+"slot": "A",
+"cid": "vic-glen-waverley",
+"owner": "vic-glen-waverley-6"
+},
+{
+"sheet": 29,
+"slot": "B",
+"cid": "vic-greenvale",
+"owner": "vic-greenvale-6"
+},
+{
+"sheet": 29,
+"slot": "C",
+"cid": "vic-narre-warren-north",
+"owner": "vic-narre-warren-north-5"
+},
+{
+"sheet": 29,
+"slot": "D",
+"cid": "vic-bulleen",
+"owner": "vic-bulleen-6"
+},
+{
+"sheet": 30,
+"slot": "A",
+"cid": "vic-rowville",
+"owner": "vic-rowville-7"
+},
+{
+"sheet": 30,
+"slot": "B",
+"cid": "vic-sydenham",
+"owner": "vic-sydenham-5"
+},
+{
+"sheet": 30,
+"slot": "C",
+"cid": "vic-bulleen",
+"owner": "vic-bulleen-1"
+},
+{
+"sheet": 30,
+"slot": "D",
+"cid": "vic-frankston",
+"owner": "vic-frankston-6"
+},
+{
+"sheet": 31,
+"slot": "A",
+"cid": "vic-mordialloc",
+"owner": "vic-mordialloc-8"
+},
+{
+"sheet": 31,
+"slot": "B",
+"cid": "vic-mornington",
+"owner": "vic-mornington-7"
+},
+{
+"sheet": 31,
+"slot": "C",
+"cid": "vic-albert-park",
+"owner": "vic-albert-park-5"
+},
+{
+"sheet": 31,
+"slot": "D",
+"cid": "vic-euroa",
+"owner": "vic-euroa-7"
+},
+{
+"sheet": 32,
+"slot": "A",
+"cid": "vic-footscray",
+"owner": "vic-footscray-1"
+},
+{
+"sheet": 32,
+"slot": "B",
+"cid": "vic-bendigo-east",
+"owner": "vic-bendigo-east-6"
+},
+{
+"sheet": 32,
+"slot": "C",
+"cid": "vic-eildon",
+"owner": "vic-eildon-6"
+},
+{
+"sheet": 32,
+"slot": "D",
+"cid": "vic-lowan",
+"owner": "vic-lowan-2"
+},
+{
+"sheet": 33,
+"slot": "A",
+"cid": "vic-brunswick",
+"owner": "vic-brunswick-8"
+},
+{
+"sheet": 33,
+"slot": "B",
+"cid": "vic-footscray",
+"owner": "vic-footscray-3"
+},
+{
+"sheet": 33,
+"slot": "C",
+"cid": "vic-berwick",
+"owner": "vic-berwick-8"
+},
+{
+"sheet": 33,
+"slot": "D",
+"cid": "vic-richmond",
+"owner": "vic-richmond-7"
+},
+{
+"sheet": 34,
+"slot": "A",
+"cid": "vic-caulfield",
+"owner": "vic-caulfield-2"
+},
+{
+"sheet": 34,
+"slot": "B",
+"cid": "vic-tarneit",
+"owner": "vic-tarneit-1"
+},
+{
+"sheet": 34,
+"slot": "C",
+"cid": "vic-shepparton",
+"owner": "vic-shepparton-4"
+},
+{
+"sheet": 34,
+"slot": "D",
+"cid": "vic-melbourne",
+"owner": "vic-melbourne-1"
+},
+{
+"sheet": 35,
+"slot": "A",
+"cid": "vic-pakenham",
+"owner": "vic-pakenham-10"
+},
+{
+"sheet": 35,
+"slot": "B",
+"cid": "vic-sunbury",
+"owner": "vic-sunbury-9"
+},
+{
+"sheet": 35,
+"slot": "C",
+"cid": "vic-malvern",
+"owner": "vic-malvern-1"
+},
+{
+"sheet": 35,
+"slot": "D",
+"cid": "vic-mildura",
+"owner": "vic-mildura-3"
+},
+{
+"sheet": 36,
+"slot": "A",
+"cid": "vic-pakenham",
+"owner": "vic-pakenham-4"
+},
+{
+"sheet": 36,
+"slot": "B",
+"cid": "vic-sydenham",
+"owner": "vic-sydenham-4"
+},
+{
+"sheet": 36,
+"slot": "C",
+"cid": "vic-bentleigh",
+"owner": "vic-bentleigh-2"
+},
+{
+"sheet": 36,
+"slot": "D",
+"cid": "vic-footscray",
+"owner": "vic-footscray-13"
+},
+{
+"sheet": 37,
+"slot": "A",
+"cid": "vic-hastings",
+"owner": "vic-hastings-6"
+},
+{
+"sheet": 37,
+"slot": "B",
+"cid": "vic-ovens-valley",
+"owner": "vic-ovens-valley-3"
+},
+{
+"sheet": 37,
+"slot": "C",
+"cid": "vic-northcote",
+"owner": "vic-northcote-5"
+},
+{
+"sheet": 37,
+"slot": "D",
+"cid": "vic-pakenham",
+"owner": "vic-pakenham-2"
+},
+{
+"sheet": 38,
+"slot": "A",
+"cid": "vic-caulfield",
+"owner": "vic-caulfield-5"
+},
+{
+"sheet": 38,
+"slot": "B",
+"cid": "vic-frankston",
+"owner": "vic-frankston-2"
+},
+{
+"sheet": 38,
+"slot": "C",
+"cid": "vic-mill-park",
+"owner": "vic-mill-park-5"
+},
+{
+"sheet": 38,
+"slot": "D",
+"cid": "vic-niddrie",
+"owner": "vic-niddrie-11"
+},
+{
+"sheet": 39,
+"slot": "A",
+"cid": "vic-st-albans",
+"owner": "vic-st-albans-6"
+},
+{
+"sheet": 39,
+"slot": "B",
+"cid": "vic-berwick",
+"owner": "vic-berwick-7"
+},
+{
+"sheet": 39,
+"slot": "C",
+"cid": "vic-polwarth",
+"owner": "vic-polwarth-5"
+},
+{
+"sheet": 39,
+"slot": "D",
+"cid": "vic-shepparton",
+"owner": "vic-shepparton-9"
+},
+{
+"sheet": 40,
+"slot": "A",
+"cid": "vic-brunswick",
+"owner": "vic-brunswick-7"
+},
+{
+"sheet": 40,
+"slot": "B",
+"cid": "vic-tarneit",
+"owner": "vic-tarneit-3"
+},
+{
+"sheet": 40,
+"slot": "C",
+"cid": "vic-tarneit",
+"owner": "vic-tarneit-7"
+},
+{
+"sheet": 40,
+"slot": "D",
+"cid": "vic-berwick",
+"owner": "vic-berwick-6"
+},
+{
+"sheet": 41,
+"slot": "A",
+"cid": "vic-werribee",
+"owner": "vic-werribee-10"
+},
+{
+"sheet": 41,
+"slot": "B",
+"cid": "vic-footscray",
+"owner": "vic-footscray-4"
+},
+{
+"sheet": 41,
+"slot": "C",
+"cid": "vic-footscray",
+"owner": "vic-footscray-8"
+},
+{
+"sheet": 41,
+"slot": "D",
+"cid": "vic-niddrie",
+"owner": "vic-niddrie-10"
+},
+{
+"sheet": 42,
+"slot": "A",
+"cid": "vic-sunbury",
+"owner": "vic-sunbury-7"
+},
+{
+"sheet": 42,
+"slot": "B",
+"cid": "vic-williamstown",
+"owner": "vic-williamstown-5"
+}
+]
