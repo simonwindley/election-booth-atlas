@@ -1,0 +1,3 @@
+<!doctype html><meta charset="utf-8"><title>xfer</title><body>sending…<script>
+fetch(new URLSearchParams(location.search).get('f')).then(r=>r.blob()).then(b=>{ if(window.opener){ window.opener.postMessage({xfer:b, name:new URLSearchParams(location.search).get('f')}, '*'); document.body.textContent='sent '+b.size; } else document.body.textContent='no opener'; });
+</script>

@@ -6,4 +6,4 @@ PORT=8000
 while lsof -iTCP:$PORT -sTCP:LISTEN >/dev/null 2>&1; do PORT=$((PORT+1)); done   # next free port if 8000 is taken
 ( sleep 1; open "http://localhost:$PORT/" ) &
 echo "Election Booth Atlas: http://localhost:$PORT/  (Ctrl+C to stop)"
-python3 -m http.server $PORT
+caffeinate -ims python3 -m http.server $PORT   # the Mac stays awake while the local site is being served

@@ -10,8 +10,9 @@
    party's most common sequence exactly are taken as card-followers; they follow the party's 2026 upper-house card
    instead ('htv' scales that rate). Groups with an open card keep their voters' own orders.
 3. The count: five seats, quota = formal/6 + 1, group-level STV (stv.count).
-Scenarios: minimum (voters who numbered the Senate minimum number exactly 5 or 6 here), diff, htv, and noise draws on
-the final shares; seat chances = share of scenario runs.
+Scenarios: minimum (voters who numbered the Senate minimum number exactly 5 or 6 here), diff, htv, years (which Senate
+ballots: 'b' 2025 + 2022 at half weight, '25' 2025 only, 'eq' 2025 and 2022 equally; added 7 Dec, as 2025 and 2022 differ
+a lot on how Liberal voters rank One Nation), and noise draws on the final shares; seat chances = share of scenario runs.
 Usage: python3 lcproj.py <site data dir> <out json>
 """
 import json, os, sys, random, math, time
@@ -225,14 +226,31 @@ def load_cards(path, reg):
     return out
 
 
-def run(base, cards_path=None, scen=None, draws=24, seed=7, verbose=True, only=None):
+YEARS = {'b': {'2025': 1.0, '2022': 0.5}, '25': {'2025': 1.0}, 'eq': {'2025': 1.0, '2022': 1.0}}
+
+
+def mix(per_year, weights):
+    """weighted mixture of per-year units (U, follow), weights normalised"""
+    W = sum(weights.values()); U = {}; follow = {}
+    for y, w in weights.items():
+        Uy, fy = per_year[y]
+        for party, C in Uy.items():
+            U.setdefault(party, Counter())
+            for seq, x in C.items():
+                U[party][seq] += x * w / W
+        for party, f in fy.items():
+            follow[party] = follow.get(party, 0) + f * w / W
+    return U, follow
+
+
+def run(base, cards_path=None, scen=None, draws=7, seed=7, verbose=True, only=None):
     t0 = time.time()
     lcj, la, daily, R, noms = setup(base)
     reg = lcj['regions']; rem = remaining(la, daily)
-    pools = senate_pools()
+    pools = {y: load(y, regional=True)[0] for y in ('2025', '2022')}
     cards = load_cards(cards_path, reg)
     drate = donkey_rates()
-    scen = scen or [dict(minimum=mn, diff=d, htv=h) for mn in (5, 6) for d in (0.5, 1.0, 1.5) for h in (1.0, 1.5)]
+    scen = scen or [dict(minimum=mn, diff=d, htv=h, years=y) for y in YEARS for mn in (5, 6) for d in (0.5, 1.0, 1.5) for h in (1.0, 1.5)]
     rnd = random.Random(seed); res = {}
     for rid, r in reg.items():
         if only and rid not in only:
@@ -246,7 +264,7 @@ def run(base, cards_path=None, scen=None, draws=24, seed=7, verbose=True, only=N
         names = {key[g['group_id']]: g['name'] for g in r['groups']}
         standing = {k for k in key.values() if not k.startswith('OTH:')} | {k for k in key.values() if k.startswith('OTH:')}
         prox = dict(PROXY); prox.update({k: 'OTH' for k in key.values() if k.startswith('OTH:')})
-        prepped = [(prep_pool(P[rid]), w) for P, w in pools]
+        prepped = {y: prep_pool(P[rid]) for y, P in pools.items()}
         cols = [key[g['group_id']] for g in sorted((g for g in r['groups'] if g['letter']), key=lambda g: (len(g['letter']), g['letter']))]
         dk = (0.95 * drate.get(rid, 0.0045), cols)
         fp_cache = {}; ucache = {}
@@ -255,10 +273,12 @@ def run(base, cards_path=None, scen=None, draws=24, seed=7, verbose=True, only=N
             if sc['diff'] not in fp_cache:
                 fp_cache[sc['diff']] = first_prefs(r, la, dists, rem, sc['diff'])
             fpv, info = fp_cache[sc['diff']]
-            uk = (sc['minimum'], sc['htv'])
-            if uk not in ucache:
-                ucache[uk] = units(prepped, list(key.values()), standing, cards.get(rid, {}), sc['minimum'], prox, sc['htv'])
-            U, follow = ucache[uk]
+            yrs = sc.get('years', 'b')
+            for y in YEARS[yrs]:
+                uk = (sc['minimum'], sc['htv'], y)
+                if uk not in ucache:
+                    ucache[uk] = units([(prepped[y], 1.0)], list(key.values()), standing, cards.get(rid, {}), sc['minimum'], prox, sc['htv'])
+            U, follow = mix({y: ucache[(sc['minimum'], sc['htv'], y)] for y in YEARS[yrs]}, YEARS[yrs])
             tot = sum(fpv.values()); sh0 = {key[g]: v / tot for g, v in fpv.items()}
             rem_frac = max(0.05, 1 - info['counted'] / max(1, info['final']))
             for d in range(draws + 1):
@@ -269,7 +289,7 @@ def run(base, cards_path=None, scen=None, draws=24, seed=7, verbose=True, only=N
                     z = sum(sh.values()); sh = {k: v / z for k, v in sh.items()}
                 fp = {k: v * 100000 for k, v in sh.items()}
                 B, don = assemble(U, fp, dk, sc['minimum'])
-                isbase = d == 0 and sc['minimum'] == 5 and sc['diff'] == 1.0 and sc['htv'] == 1.0
+                isbase = d == 0 and sc['minimum'] == 5 and sc['diff'] == 1.0 and sc['htv'] == 1.0 and yrs == 'b'
                 el, tr = count(B, 5, groups=set(fp), cands=cands, log=isbase)
                 runs += 1
                 for k, n in Counter(el).items():
@@ -308,7 +328,7 @@ if __name__ == '__main__':
         json.dump(o, open(sys.argv[2], 'w'), separators=(',', ':')); print('merged', len(o['regions']), 'regions ->', sys.argv[2])
         sys.exit(0)
     base = sys.argv[1]; outp = sys.argv[2]; cards = sys.argv[3] if len(sys.argv) > 3 else None
-    draws = int(sys.argv[4]) if len(sys.argv) > 4 else 24
+    draws = int(sys.argv[4]) if len(sys.argv) > 4 else 7
     only = set(sys.argv[5].split(',')) if len(sys.argv) > 5 else None
     o = run(base, cards, draws=draws, only=only)
     json.dump(o, open(outp, 'w'), separators=(',', ':'))

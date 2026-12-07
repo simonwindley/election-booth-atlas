@@ -1,7 +1,7 @@
 """Keep the upper-house projection (site/data/live/lc_proj.json) in step with the count.
 
 The lower-house projection is worked out in the browser from every feed, so it moves on its own. The upper-house one is a full
-STV count re-run 300 times per region, so it runs here, in a second terminal beside live/vec_live.py:
+STV count re-run ~300 times per region (36 scenarios x 8), so it runs here, in a second terminal beside live/vec_live.py:
 
     python3 tools/lc_proj_loop.py            # check every 10 minutes; re-run when the upper-house count has moved
     python3 tools/lc_proj_loop.py --once     # one check (and re-run if needed), then stop
@@ -36,7 +36,7 @@ def run(push):
     os.makedirs(PARTS, exist_ok=True)
     for f in glob.glob(os.path.join(PARTS, '*.json')): os.remove(f)
     for rid in sorted(now):
-        t0 = time.time(); r = subprocess.run([sys.executable, 'lcproj.py', '../../site/data', os.path.join(PARTS, rid + '.json'), 'cards_vic2026_lc.json', '24', rid], cwd=A, capture_output=True, text=True)
+        t0 = time.time(); r = subprocess.run([sys.executable, 'lcproj.py', '../../site/data', os.path.join(PARTS, rid + '.json'), 'cards_vic2026_lc.json', '7', rid], cwd=A, capture_output=True, text=True)
         if r.returncode: print('  failed', rid, r.stderr[-400:]); return False
         print(f'  {rid} {time.time() - t0:.0f}s')
     tmp = OUT + '.new'
