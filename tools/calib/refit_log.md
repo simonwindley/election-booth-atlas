@@ -70,3 +70,27 @@
   NOT adopted: does not beat the current calibration at every smoothing setting; gain -0.018 below the 0.01 margin
   out-of-sample error 0.741 -> 0.759 (smoothing 160)
 
+- Mon 07 Dec 12:34 pm Melbourne (feed to Mon 07 Dec 12:32 pm; 82 two-candidate counts, 0 distributions)
+  NOT adopted: does not beat the current calibration at every smoothing setting; gain -0.021 below the 0.01 margin
+  out-of-sample error 0.735 -> 0.755 (smoothing 160)
+
+- Mon 07 Dec 1:44 pm Melbourne (feed to Mon 07 Dec 1:40 pm; 82 two-candidate counts, 0 distributions)
+  NOT adopted: does not beat the current calibration at every smoothing setting; gain -0.020 below the 0.01 margin
+  out-of-sample error 0.729 -> 0.749 (smoothing 160)
+
+- Mon 07 Dec 4:05 pm Melbourne (feed to Mon 07 Dec 4:04 pm; 82 two-candidate counts, 0 distributions)
+  NOT adopted: does not beat the current calibration at every smoothing setting; gain -0.016 below the 0.01 margin
+  out-of-sample error 0.729 -> 0.745 (smoothing 160)
+
+- Tue 08 Dec 9:15 am Melbourne (feed to Tue 08 Dec 9:14 am; 82 two-candidate counts, 0 distributions)
+  NOT adopted: does not beat the current calibration at every smoothing setting; gain -0.017 below the 0.01 margin
+  out-of-sample error 0.729 -> 0.746 (smoothing 160)
+
+- Tue 08 Dec 12:26 pm Melbourne (feed to Tue 08 Dec 12:25 pm; 82 two-candidate counts, 0 distributions)
+  NOT adopted: does not beat the current calibration at every smoothing setting; gain -0.017 below the 0.01 margin
+  out-of-sample error 0.747 -> 0.763 (smoothing 160)
+
+- Tue 08 Dec 4:26 pm Melbourne (feed to Tue 08 Dec 4:24 pm; 82 two-candidate counts, 0 distributions)
+  NOT adopted: does not beat the current calibration at every smoothing setting; gain -0.011 below the 0.01 margin
+  out-of-sample error 0.758 -> 0.769 (smoothing 160)
+
