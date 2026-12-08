@@ -246,17 +246,22 @@ def mix(per_year, weights):
 
 
 NO_TILT = {'ALP', 'GRN', 'LIB', 'NAT', 'ONP'}
+# which two parties the tilt scenario shifts between, and whose voters it leaves alone, by region (default: Labor v Greens,
+# minor parties only). Northern Metro's last seat is Greens v Socialists (added 8 Dec): every other party's voters are tilted.
+TILT_PAIR = {'vicr-northern-metropolitan': ('GRN', 'VSP')}
+TILT_KEEP = {'vicr-northern-metropolitan': {'GRN', 'VSP'}}
 
 
-def tilt_units(U, f):
-    """shift minor-party voters' Labor-v-Greens split: f > 0 moves that share of the ballots ranking Labor above the Greens
-    (or Labor and not the Greens) to the same ballot with the two swapped; f < 0 the reverse. Majors' own voters untouched."""
+def tilt_units(U, f, pair=('ALP', 'GRN'), keep=NO_TILT):
+    """shift voters' split between the two parties in pair: f > 0 moves that share of the ballots ranking pair[0] above
+    pair[1] (or pair[0] and not pair[1]) to the same ballot with the two swapped; f < 0 the reverse. Voters of the parties in
+    keep are untouched."""
     if not f:
         return U
-    a, g = ('ALP', 'GRN') if f > 0 else ('GRN', 'ALP')
+    a, g = pair if f > 0 else pair[::-1]
     out = {}
     for party, C in U.items():
-        if party in NO_TILT:
+        if party in keep:
             out[party] = C; continue
         N = Counter()
         for seq, x in C.items():
@@ -306,7 +311,7 @@ def run(base, cards_path=None, scen=None, draws=4, seed=7, verbose=True, only=No
                 if uk not in ucache:
                     ucache[uk] = units([(prepped[y], 1.0)], list(key.values()), standing, cards.get(rid, {}), sc['minimum'], prox, sc['htv'])
             U, follow = mix({y: ucache[(sc['minimum'], sc['htv'], y)] for y in YEARS[yrs]}, YEARS[yrs])
-            U = tilt_units(U, sc.get('tilt', 0.0))
+            U = tilt_units(U, sc.get('tilt', 0.0), TILT_PAIR.get(rid, ('ALP', 'GRN')), TILT_KEEP.get(rid, NO_TILT))
             tot = sum(fpv.values()); sh0 = {key[g]: v / tot for g, v in fpv.items()}
             rem_frac = max(0.05, 1 - info['counted'] / max(1, info['final']))
             for d in range(draws + 1):
