@@ -1,8 +1,16 @@
 {
- "fetched_at": "2026-12-09T16:04:28+00:00",
- "seconds": 823.0,
- "fetches": 277,
- "errors": [],
+ "fetched_at": "2026-12-09T19:42:24+00:00",
+ "seconds": 12773.1,
+ "fetches": 263,
+ "errors": [
+  "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/North-Eastern-Metropolitan-Region-results",
+  "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Northern-Metropolitan-Region-results",
+  "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Northern-Victoria-Region-results",
+  "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/South-Eastern-Metropolitan-Region-results",
+  "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Southern-Metropolitan-Region-results",
+  "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Western-Metropolitan-Region-results",
+  "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Western-Victoria-Region-results"
+ ],
  "districts": 88,
  "changed_booths": 0,
  "changed_contests": 0,
