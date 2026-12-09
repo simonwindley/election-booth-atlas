@@ -1,7 +1,7 @@
 {
- "fetched_at": "2026-12-09T10:57:05+00:00",
- "seconds": 3639.4,
- "fetches": 249,
+ "fetched_at": "2026-12-09T10:58:10+00:00",
+ "seconds": 3703.6,
+ "fetches": 269,
  "errors": [
   "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Geelong-District-results/Geelong-District-results-by-voting-centre",
   "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Geelong-District-results/Geelong-2CP-results-by-voting-centre",
@@ -9,8 +9,8 @@
   "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Gippsland-South-District-results"
  ],
  "districts": 88,
- "changed_booths": 2,
+ "changed_booths": 1,
  "changed_contests": 1,
  "interval": 300,
- "partial": true
+ "partial": false
 }
