@@ -1,9 +1,12 @@
 {
- "fetched_at": "2026-12-10T09:05:40+00:00",
- "seconds": 833.0,
- "fetches": 279,
+ "fetched_at": "2026-12-10T09:58:26+00:00",
+ "seconds": 2862.3,
+ "fetches": 151,
  "errors": [
-  "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Hastings-District-results/Hastings-results-distribution"
+  "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Hastings-District-results/Hastings-results-distribution",
+  "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Mordialloc-District-results",
+  "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Mornington-District-results",
+  "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Morwell-District-results"
  ],
  "districts": 88,
  "changed_booths": 0,
