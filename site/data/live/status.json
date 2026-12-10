@@ -1,14 +1,14 @@
 {
- "fetched_at": "2026-12-10T23:12:50+00:00",
- "seconds": 491.5,
- "fetches": 166,
+ "fetched_at": "2026-12-10T23:14:26+00:00",
+ "seconds": 586.8,
+ "fetches": 197,
  "errors": [
   "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Eildon-District-results/Eildon-results-distribution",
   "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Hastings-District-results/Hastings-results-distribution"
  ],
  "districts": 88,
- "changed_booths": 7,
- "changed_contests": 7,
+ "changed_booths": 4,
+ "changed_contests": 4,
  "interval": 300,
  "partial": true
 }
