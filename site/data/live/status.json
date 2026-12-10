@@ -1,13 +1,13 @@
 {
- "fetched_at": "2026-12-10T06:14:48+00:00",
- "seconds": 837.7,
+ "fetched_at": "2026-12-10T06:33:28+00:00",
+ "seconds": 816.8,
  "fetches": 277,
  "errors": [
   "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Sandringham-District-results/Sandringham-results-distribution"
  ],
  "districts": 88,
- "changed_booths": 1,
- "changed_contests": 1,
+ "changed_booths": 0,
+ "changed_contests": 0,
  "interval": 300,
  "partial": false
 }
