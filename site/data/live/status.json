@@ -1,8 +1,10 @@
 {
- "fetched_at": "2026-12-10T08:17:42+00:00",
- "seconds": 267.0,
- "fetches": 90,
- "errors": [],
+ "fetched_at": "2026-12-10T08:19:22+00:00",
+ "seconds": 366.9,
+ "fetches": 122,
+ "errors": [
+  "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Hastings-District-results/Hastings-results-distribution"
+ ],
  "districts": 88,
  "changed_booths": 1,
  "changed_contests": 1,
