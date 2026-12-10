@@ -1,14 +1,14 @@
 {
- "fetched_at": "2026-12-10T07:07:27+00:00",
- "seconds": 614.3,
- "fetches": 202,
+ "fetched_at": "2026-12-10T07:11:24+00:00",
+ "seconds": 851.9,
+ "fetches": 278,
  "errors": [
   "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Hastings-District-results/Hastings-results-distribution",
   "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Narracan-District-results/Narracan-results-distribution"
  ],
  "districts": 88,
- "changed_booths": 5,
- "changed_contests": 1,
+ "changed_booths": 0,
+ "changed_contests": 0,
  "interval": 300,
- "partial": true
+ "partial": false
 }
