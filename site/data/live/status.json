@@ -1,12 +1,8 @@
 {
- "fetched_at": "2026-12-11T00:34:11+00:00",
- "seconds": 814.2,
- "fetches": 281,
- "errors": [
-  "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Hastings-District-results/Hastings-results-distribution",
-  "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Shepparton-District-results/Shepparton-results-distribution",
-  "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Warrandyte-District-results/Warrandyte-results-distribution"
- ],
+ "fetched_at": "2026-12-11T00:53:07+00:00",
+ "seconds": 832.8,
+ "fetches": 284,
+ "errors": [],
  "districts": 88,
  "changed_booths": 0,
  "changed_contests": 0,
