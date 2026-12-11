@@ -1,7 +1,7 @@
 {
- "fetched_at": "2026-12-11T07:01:50+00:00",
- "seconds": 501.7,
- "fetches": 171,
+ "fetched_at": "2026-12-11T07:03:26+00:00",
+ "seconds": 597.0,
+ "fetches": 203,
  "errors": [
   "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Euroa-District-results/Euroa-results-distribution",
   "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Evelyn-District-results/Evelyn-results-distribution",
@@ -9,7 +9,7 @@
  ],
  "districts": 88,
  "changed_booths": 3,
- "changed_contests": 1,
+ "changed_contests": 2,
  "interval": 300,
  "partial": true
 }
