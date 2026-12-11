@@ -1,15 +1,15 @@
 {
- "fetched_at": "2026-12-11T07:20:49+00:00",
- "seconds": 395.2,
- "fetches": 132,
+ "fetched_at": "2026-12-11T07:50:57+00:00",
+ "seconds": 967.0,
+ "fetches": 317,
  "errors": [
   "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Euroa-District-results/Euroa-results-distribution",
   "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Evelyn-District-results/Evelyn-results-distribution",
-  "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Geelong-District-results/Geelong-results-distribution"
+  "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Melbourne-District-results/Melbourne-results-distribution"
  ],
  "districts": 88,
- "changed_booths": 3,
- "changed_contests": 3,
+ "changed_booths": 0,
+ "changed_contests": 0,
  "interval": 300,
- "partial": true
+ "partial": false
 }
