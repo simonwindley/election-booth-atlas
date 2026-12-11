@@ -1,13 +1,15 @@
 {
- "fetched_at": "2026-12-11T04:19:40+00:00",
- "seconds": 398.2,
- "fetches": 133,
+ "fetched_at": "2026-12-11T04:21:20+00:00",
+ "seconds": 498.1,
+ "fetches": 165,
  "errors": [
-  "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Clarinda-District-results/Clarinda-results-distribution"
+  "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Clarinda-District-results/Clarinda-results-distribution",
+  "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Lowan-District-results/Lowan-results-distribution",
+  "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Mildura-District-results/Mildura-results-distribution"
  ],
  "districts": 88,
- "changed_booths": 1,
- "changed_contests": 1,
+ "changed_booths": 2,
+ "changed_contests": 3,
  "interval": 300,
  "partial": true
 }
