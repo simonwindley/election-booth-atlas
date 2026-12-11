@@ -1,13 +1,13 @@
 {
- "fetched_at": "2026-12-11T22:04:05+00:00",
- "seconds": 947.0,
- "fetches": 319,
+ "fetched_at": "2026-12-11T22:05:13+00:00",
+ "seconds": 1015.2,
+ "fetches": 339,
  "errors": [
   "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Williamstown-District-results/Williamstown-results-distribution"
  ],
  "districts": 88,
  "changed_booths": 0,
- "changed_contests": 1,
+ "changed_contests": 0,
  "interval": 300,
- "partial": true
+ "partial": false
 }
