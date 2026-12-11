@@ -1,11 +1,11 @@
 {
- "fetched_at": "2026-12-11T02:17:17+00:00",
- "seconds": 101.6,
- "fetches": 35,
+ "fetched_at": "2026-12-11T02:18:56+00:00",
+ "seconds": 201.2,
+ "fetches": 68,
  "errors": [],
  "districts": 88,
- "changed_booths": 3,
- "changed_contests": 4,
+ "changed_booths": 2,
+ "changed_contests": 2,
  "interval": 300,
  "partial": true
 }
