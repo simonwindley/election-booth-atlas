@@ -341,10 +341,16 @@ def booth_rows(tables, names):
     return parse_booth_table(t)[0]
 
 
-def parse_distribution(rows):
+def parse_distribution(rows, names=()):
+    """names: the district's candidate names ('SURNAME, Given'); 2026 header cells add the party after the name, so each header is
+    matched to the longest name it starts with."""
     if len(rows) < 2:
         return []
-    cands = [c for c in rows[0][1:] if c and c.upper() != 'TOTAL']
+    def who(h):
+        h = (h or '').strip()
+        best = max((n for n in names if h == n or h.startswith(n + ' ')), key=len, default=None)
+        return best or h
+    cands = [who(c) for c in rows[0][1:] if c and c.upper() != 'TOTAL']
     out, count_no, excluded = [], 0, set()
     for i, c in enumerate(cands):
         out.append({'count_no': 0, 'candidate': c, 'transfer': 0, 'progressive_total': num(rows[1][i + 1]) if i + 1 < len(rows[1]) else None, 'excluded': 0})
@@ -352,9 +358,11 @@ def parse_distribution(rows):
     while i < len(rows):
         r = rows[i]
         m = re.match(r'Transfer of ([\d,]+) ballot papers of (.+?) \((\d+)(?:st|nd|rd|th) excluded candidate\)', r[0]) if r else None
-        if m:
+        m2 = re.match(r'([\d,]+) ballot papers transferred from (\d+)(?:st|nd|rd|th) excluded candidate,\s*(.+)$', r[0].strip()) if r and r[0] else None
+        if m or m2:
             count_no += 1
-            excl = m.group(2).strip()
+            excl = who((m.group(2) if m else m2.group(3)).strip())
+            m = m or m2
             prog = rows[i + 1] if i + 1 < len(rows) and rows[i + 1] and rows[i + 1][0].lower().startswith(('progressive', 'final')) else None
             for j, c in enumerate(cands):
                 if c in excluded:
@@ -530,8 +538,8 @@ def scrape_district(f, dslug, path, election_id, log=print, prev_c=None):
     if dist_path:
         d4 = f.get(dist_path)
         if d4:
-            t = next((t for t in parse_html(d4).tables if t and len(t) > 1 and t[1] and t[1][0].lower().startswith('total first preference')), [])
-            dop = [{**r, 'candidate_id': cand_ids.get(r.pop('candidate'), None)} for r in parse_distribution(t)]
+            t = next((t for t in parse_html(d4).tables if t and len(t) > 1 and t[1] and t[1][0].lower().startswith(('total first preference', 'first preference'))), [])
+            dop = [{**r, 'candidate_id': cand_ids.get(r.pop('candidate'), None)} for r in parse_distribution(t, list(cand_ids))]
     tcp3 = None
     if tcp3_href:
         try:
