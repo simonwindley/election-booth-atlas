@@ -1,11 +1,13 @@
 {
- "fetched_at": "2026-12-11T03:16:10+00:00",
- "seconds": 112.2,
- "fetches": 38,
- "errors": [],
+ "fetched_at": "2026-12-11T03:17:49+00:00",
+ "seconds": 211.9,
+ "fetches": 71,
+ "errors": [
+  "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Clarinda-District-results/Clarinda-results-distribution"
+ ],
  "districts": 88,
- "changed_booths": 1,
- "changed_contests": 1,
+ "changed_booths": 3,
+ "changed_contests": 3,
  "interval": 300,
  "partial": true
 }
