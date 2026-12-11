@@ -1,8 +1,10 @@
 {
- "fetched_at": "2026-12-11T08:23:14+00:00",
- "seconds": 197.3,
- "fetches": 65,
- "errors": [],
+ "fetched_at": "2026-12-11T08:26:02+00:00",
+ "seconds": 365.2,
+ "fetches": 122,
+ "errors": [
+  "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Essendon-District-results/Essendon-results-distribution"
+ ],
  "districts": 88,
  "changed_booths": 0,
  "changed_contests": 1,
