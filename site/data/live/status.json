@@ -1,15 +1,16 @@
 {
- "fetched_at": "2026-12-11T07:05:04+00:00",
- "seconds": 695.3,
- "fetches": 236,
+ "fetched_at": "2026-12-11T07:06:48+00:00",
+ "seconds": 799.6,
+ "fetches": 268,
  "errors": [
   "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Euroa-District-results/Euroa-results-distribution",
   "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Evelyn-District-results/Evelyn-results-distribution",
-  "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Melbourne-District-results/Melbourne-results-distribution"
+  "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Melbourne-District-results/Melbourne-results-distribution",
+  "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/St-Albans-District-results/St-Albans-results-distribution"
  ],
  "districts": 88,
- "changed_booths": 2,
- "changed_contests": 2,
+ "changed_booths": 1,
+ "changed_contests": 1,
  "interval": 300,
  "partial": true
 }
