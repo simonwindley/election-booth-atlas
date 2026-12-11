@@ -202,3 +202,7 @@
   NOT adopted: does not beat the current calibration at every smoothing setting; gain -0.316 below the 0.01 margin; AJP->ONP moves by a factor of 2.72 (limit 2.0)
   out-of-sample error 0.744 -> 1.060 (smoothing 10)
 
+- Fri 11 Dec 7:30 pm Melbourne (feed to Fri 11 Dec 7:29 pm; 32 two-candidate counts, 48 distributions)
+  NOT adopted: does not beat the current calibration at every smoothing setting; gain -0.271 below the 0.01 margin; ALP->ONP moves by a factor of 3.19 (limit 2.0)
+  out-of-sample error 0.717 -> 0.989 (smoothing 10)
+
