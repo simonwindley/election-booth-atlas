@@ -1,14 +1,14 @@
 {
- "fetched_at": "2026-12-11T03:04:45+00:00",
- "seconds": 604.3,
- "fetches": 204,
+ "fetched_at": "2026-12-11T03:06:18+00:00",
+ "seconds": 697.3,
+ "fetches": 236,
  "errors": [
   "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Mildura-District-results/Mildura-results-distribution",
   "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Murray-Plains-District-results/Murray-Plains-results-distribution"
  ],
  "districts": 88,
  "changed_booths": 2,
- "changed_contests": 2,
+ "changed_contests": 1,
  "interval": 300,
  "partial": true
 }
