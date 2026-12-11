@@ -1,17 +1,18 @@
 {
- "fetched_at": "2026-12-11T06:20:32+00:00",
- "seconds": 489.8,
- "fetches": 161,
+ "fetched_at": "2026-12-11T06:22:07+00:00",
+ "seconds": 584.5,
+ "fetches": 192,
  "errors": [
   "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Clarinda-District-results/Clarinda-results-distribution",
   "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Euroa-District-results/Euroa-results-distribution",
   "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Evelyn-District-results/Evelyn-results-distribution",
   "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ivanhoe-District-results/Ivanhoe-results-distribution",
   "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Melbourne-District-results/Melbourne-results-distribution",
-  "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Mildura-District-results/Mildura-results-distribution"
+  "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Mildura-District-results/Mildura-results-distribution",
+  "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Murray-Plains-District-results/Murray-Plains-results-distribution"
  ],
  "districts": 88,
- "changed_booths": 2,
+ "changed_booths": 3,
  "changed_contests": 3,
  "interval": 300,
  "partial": true
