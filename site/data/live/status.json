@@ -1,16 +1,11 @@
 {
- "fetched_at": "2026-12-11T04:07:59+00:00",
- "seconds": 876.2,
- "fetches": 295,
- "errors": [
-  "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Clarinda-District-results/Clarinda-results-distribution",
-  "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Mildura-District-results/Mildura-results-distribution",
-  "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Mulgrave-District-results/Mulgrave-results-distribution",
-  "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Murray-Plains-District-results/Murray-Plains-results-distribution"
- ],
+ "fetched_at": "2026-12-11T04:14:46+00:00",
+ "seconds": 103.9,
+ "fetches": 35,
+ "errors": [],
  "districts": 88,
- "changed_booths": 0,
- "changed_contests": 0,
+ "changed_booths": 3,
+ "changed_contests": 3,
  "interval": 300,
- "partial": false
+ "partial": true
 }
