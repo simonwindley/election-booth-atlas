@@ -1,13 +1,15 @@
 {
- "fetched_at": "2026-12-11T06:15:39+00:00",
- "seconds": 196.5,
- "fetches": 65,
+ "fetched_at": "2026-12-11T06:17:14+00:00",
+ "seconds": 292.2,
+ "fetches": 96,
  "errors": [
-  "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Clarinda-District-results/Clarinda-results-distribution"
+  "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Clarinda-District-results/Clarinda-results-distribution",
+  "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Euroa-District-results/Euroa-results-distribution",
+  "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Evelyn-District-results/Evelyn-results-distribution"
  ],
  "districts": 88,
- "changed_booths": 2,
- "changed_contests": 3,
+ "changed_booths": 3,
+ "changed_contests": 4,
  "interval": 300,
  "partial": true
 }
