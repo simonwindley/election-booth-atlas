@@ -1,12 +1,12 @@
 {
- "fetched_at": "2026-12-12T00:01:23+00:00",
- "seconds": 152.4,
- "fetches": 51,
+ "fetched_at": "2026-12-12T00:08:20+00:00",
+ "seconds": 569.3,
+ "fetches": 195,
  "errors": [
   "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Brunswick-District-results/Brunswick-results-distribution"
  ],
  "districts": 88,
- "changed_booths": 1,
+ "changed_booths": 0,
  "changed_contests": 1,
  "interval": 300,
  "partial": true
