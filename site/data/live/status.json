@@ -1,13 +1,11 @@
 {
- "fetched_at": "2026-12-14T14:12:48+00:00",
- "seconds": 722.1,
- "fetches": 189,
- "errors": [
-  "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Brighton-District-results"
- ],
+ "fetched_at": "2026-12-14T14:48:17+00:00",
+ "seconds": 1217.3,
+ "fetches": 363,
+ "errors": [],
  "districts": 88,
- "changed_booths": 42,
- "changed_contests": 1,
+ "changed_booths": 0,
+ "changed_contests": 0,
  "interval": 300,
- "partial": true
+ "partial": false
 }
