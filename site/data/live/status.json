@@ -1,13 +1,16 @@
 {
- "fetched_at": "2026-12-14T10:56:57+00:00",
- "seconds": 186.9,
- "fetches": 40,
+ "fetched_at": "2026-12-14T11:20:02+00:00",
+ "seconds": 1571.5,
+ "fetches": 357,
  "errors": [
-  "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Berwick-District-results/Berwick-results-distribution"
+  "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Berwick-District-results/Berwick-results-distribution",
+  "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ripon-District-results",
+  "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Northern-Victoria-Region-results/Northern-Victoria-Region-results-by-voting-centre",
+  "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Western-Metropolitan-Region-results/Western-Metropolitan-Region-results-by-voting-centre"
  ],
  "districts": 88,
- "changed_booths": 0,
+ "changed_booths": 1,
  "changed_contests": 1,
  "interval": 300,
- "partial": true
+ "partial": false
 }
