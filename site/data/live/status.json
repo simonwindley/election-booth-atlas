@@ -1,10 +1,12 @@
 {
- "fetched_at": "2026-12-14T13:04:19+00:00",
- "seconds": 152.7,
- "fetches": 41,
- "errors": [],
+ "fetched_at": "2026-12-14T13:06:38+00:00",
+ "seconds": 291.9,
+ "fetches": 72,
+ "errors": [
+  "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Caulfield-District-results/Caulfield-2CP-results-by-voting-centre"
+ ],
  "districts": 88,
- "changed_booths": 0,
+ "changed_booths": 28,
  "changed_contests": 1,
  "interval": 300,
  "partial": true
