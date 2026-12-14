@@ -1,12 +1,14 @@
 {
- "fetched_at": "2026-12-14T13:06:38+00:00",
- "seconds": 291.9,
- "fetches": 72,
+ "fetched_at": "2026-12-14T13:08:46+00:00",
+ "seconds": 419.8,
+ "fetches": 94,
  "errors": [
-  "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Caulfield-District-results/Caulfield-2CP-results-by-voting-centre"
+  "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Caulfield-District-results/Caulfield-2CP-results-by-voting-centre",
+  "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Eltham-District-results/Eltham-2CP-results-by-voting-centre",
+  "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Eltham-District-results/Eltham-results-distribution"
  ],
  "districts": 88,
- "changed_booths": 28,
+ "changed_booths": 27,
  "changed_contests": 1,
  "interval": 300,
  "partial": true
