@@ -1,16 +1,10 @@
 {
- "fetched_at": "2026-12-14T13:22:30+00:00",
- "seconds": 1244.0,
- "fetches": 296,
- "errors": [
-  "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Caulfield-District-results/Caulfield-2CP-results-by-voting-centre",
-  "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Eltham-District-results/Eltham-2CP-results-by-voting-centre",
-  "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Eltham-District-results/Eltham-results-distribution",
-  "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Essendon-District-results/Essendon-2CP-results-by-voting-centre",
-  "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Geelong-District-results"
- ],
+ "fetched_at": "2026-12-14T13:36:33+00:00",
+ "seconds": 304.6,
+ "fetches": 73,
+ "errors": [],
  "districts": 88,
- "changed_booths": 32,
+ "changed_booths": 28,
  "changed_contests": 1,
  "interval": 300,
  "partial": true
