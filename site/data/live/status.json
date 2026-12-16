@@ -1,10 +1,8 @@
 {
- "fetched_at": "2026-12-16T22:13:03+00:00",
- "seconds": 4214.7,
- "fetches": 364,
- "errors": [
-  "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Richmond-District-results/Richmond-2CP-results-by-voting-centre"
- ],
+ "fetched_at": "2026-12-16T22:37:11+00:00",
+ "seconds": 1145.1,
+ "fetches": 365,
+ "errors": [],
  "districts": 88,
  "changed_booths": 0,
  "changed_contests": 0,
