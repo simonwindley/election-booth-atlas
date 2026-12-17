@@ -2264,7 +2264,7 @@ const DASH = { house: 'la' };
 const LCPROJ = { j: null, at: null, loading: null };
 async function pollLcProj() {
   try { const r = await fetch(`${DATA}live/lc_proj.json?t=${Date.now()}`, { cache: 'no-store' }); if (!r.ok) return false;
-    const j = await r.json(); if (!j || !j.regions) return false; const ch = j.generated !== LCPROJ.at; LCPROJ.j = j; LCPROJ.at = j.generated; return ch; } catch (e) { return false; }
+    const j = await r.json(); if (!j || !j.regions) return false; const ch = j.generated !== LCPROJ.at; LCPROJ.j = j; LCPROJ.at = j.generated; lcPruneProj(); return ch; } catch (e) { return false; }
 }
 function ensureLcProj() { if (LCPROJ.j) return Promise.resolve(LCPROJ.j); if (!LCPROJ.loading) LCPROJ.loading = pollLcProj().then(() => LCPROJ.j); return LCPROJ.loading; }
 const lcpTitle = (w) => String(w || '').toLowerCase().replace(/(^|[\s\-'’])(\p{L})/gu, (m, a, b) => a + b.toUpperCase()).replace(/\bMc(\p{L})/gu, (m, b) => 'Mc' + b.toUpperCase());
@@ -2495,7 +2495,7 @@ async function pollLc() {
   try {
     const r = await fetch(`${DATA}live/lc_latest.json?t=${Date.now()}`, { cache: 'no-store' }); if (!r.ok) return false;
     const j = await r.json(); if (!j || !j.regions) return false;
-    const changed = j.fetched_at !== LIVE.lcAt; LIVE.lc = j; LIVE.lcAt = j.fetched_at; return changed;
+    const changed = j.fetched_at !== LIVE.lcAt; LIVE.lc = j; LIVE.lcAt = j.fetched_at; lcPruneProj(); return changed;
   } catch (e) { return false; }
 }
 function lcLive(rid) {
@@ -2506,9 +2506,17 @@ function lcLive(rid) {
   const sh = {}; for (const g of groups) sh[g.fam] = (sh[g.fam] || 0) + (g.votes || 0) / r.formal;
   const bs = Object.values(r.booths || {}), ord = bs.filter(b => b.type === 'ordinary');
   const early = bs.filter(b => b.type !== 'ordinary' && b.reported).length;
-  return { r, groups, sh, qv, bIn: ord.filter(b => b.reported).length, bAll: ord.length, early, pctEnrol: r.counted ? r.counted.pct_enrolment : null };
+  const declared = !!(r.declared && r.elected_members && r.elected_members.length);
+  const members = declared ? r.elected_members.slice().sort((a, b) => a.order - b.order).map(m => { const g = groups.find(x => x.group_id === m.group_id); return { ...m, g: g || { fam: lcParty(m.party_name), name: m.party_name, q: 0, group_id: m.group_id } }; }) : [];
+  return { r, groups, sh, qv, bIn: ord.filter(b => b.reported).length, bAll: ord.length, early, pctEnrol: r.counted ? r.counted.pct_enrolment : null, declared, members };
 }
 const LC_FAM = ['ONP', 'COAL', 'ALP', 'GRN'];
+// declared regions (VEC 'Elected members'): facts replace the projection
+const LC_ORD = ['1st', '2nd', '3rd', '4th', '5th'];
+function lcDeclared(rid) { const r = LIVE.lc && LIVE.lc.regions && LIVE.lc.regions[rid]; return !!(r && r.declared && r.elected_members && r.elected_members.length); }
+function lcAllDeclared() { const R = LIVE.lc && LIVE.lc.regions; const ks = R ? Object.keys(R) : []; return ks.length > 0 && ks.every(lcDeclared); }
+function lcPruneProj() { if (!LCPROJ.j || !LCPROJ.j.regions || !LIVE.lc) return; for (const rid of Object.keys(LCPROJ.j.regions)) if (lcDeclared(rid)) delete LCPROJ.j.regions[rid]; }
+function lcMemberName(m) { const [sn, gv] = String(m.name || '').split(','); return `${(gv || '').trim()} ${lcpTitle((sn || '').trim())}`.trim(); }
 function lcQuotaStrip(L) {
   const strip = h('div', { class: 'lcq', role: 'img', 'aria-label': L.groups.filter(g => g.q >= 0.1).map(g => `${g.name} ${g.q.toFixed(2)} quotas`).join(', ') });
   for (const g of L.groups) if (g.q > 0) strip.append(h('i', { style: `width:${Math.min(100, 100 * g.q / 6).toFixed(2)}%;background:${partyColor(g.fam)}`, title: `${g.letter ? g.letter + '. ' : ''}${g.name}: ${g.q.toFixed(2)} quotas` }));
@@ -2527,6 +2535,7 @@ function regionShape(rid, fill) {   // fill: a colour, or a function cid -> colo
 }
 // five seats per region read off the first-preference quotas so far: a full quota fills a seat (solid); the rest go to the largest part-quotas (faded)
 function lcSeatsSoFar(L) {
+  if (L.declared) return { full: L.members.map(m => m.g), part: [], open: 0 };
   const full = [], part = []; let n = 0;
   for (const g of L.groups) { const f = Math.floor(g.q); for (let i = 0; i < f && n < 5; i++, n++) full.push(g); }
   const rest = L.groups.map(g => ({ g, rem: g.q - Math.floor(g.q) })).sort((a, b) => b.rem - a.rem);
@@ -2542,7 +2551,7 @@ async function drawY26Lc(box) {
   const regions = Object.entries(LCX.regions).sort((a, b) => a[1].name.localeCompare(b[1].name));
   const live = regions.map(([rid, reg]) => ({ rid, reg, L: lcLive(rid) })).filter(x => x.L);
   if (live.length) {
-    box.append(lcRegionCards(live), h('p', { class: 'hint', style: 'margin:-6px 0 0' }, 'The count so far. Map: each electorate shaded by who leads it in the lower house after preferences (the Atlas projection). Dots: the region\'s five upper-house seats read off first-preference quotas so far, solid for each full quota, faded for the largest part-quotas left. Not a prediction: preferences decide. Click a region for its count by group.'));
+    box.append(lcRegionCards(live), h('p', { class: 'hint', style: 'margin:-6px 0 0' }, lcAllDeclared() ? 'Map: each electorate shaded by who won it in the lower house. Dots: the region\'s five members elected, in order. Click a region for its result.' : 'The count so far. Map: each electorate shaded by who leads it in the lower house after preferences (the Atlas projection). Dots: the region\'s five upper-house seats read off first-preference quotas so far, solid for each full quota, faded for the largest part-quotas left. Not a prediction: preferences decide. Click a region for its count by group.'));
     return;
   }
   const grid = h('div', { class: 'lcgrid' }), shapes = [];
@@ -2591,12 +2600,12 @@ function lcRegionCards(rows) {
     const who = (g) => { const n = noms.find(y => g.letter ? y.letter === g.letter : !y.letter && y.candidates.some(c => g.name.toLowerCase().startsWith(String(c.surname).toLowerCase()))); const i = used.get(g.group_id) || 0; used.set(g.group_id, i + 1);
       const c = n && (g.letter ? n.candidates[i] : n.candidates.find(c => g.name.toLowerCase().startsWith(String(c.surname).toLowerCase()))); return c ? `${c.given} ${tc(c.surname)}${g.letter ? `, ${['1st', '2nd', '3rd', '4th', '5th'][i] || (i + 1) + 'th'} on the ticket` : ''}` : g.name; };
     const dots = h('div', { class: 'lcdots', role: 'img', 'aria-label': `On first-preference quotas so far: ${seats.full.map(lab).join(', ') || 'no full quotas'}${seats.part.length ? '; then ' + seats.part.map(lab).join(', ') : ''}` },
-      ...seats.full.map(g => h('i', { style: `background:${partyColor(g.fam)}`, title: `${who(g)} (${g.name}): a full quota on first preferences (${g.q.toFixed(2)} quotas)` })),
+      ...seats.full.map((g, i) => h('i', { style: `background:${partyColor(g.fam)}`, title: L.declared ? `${lcMemberName(L.members[i])} (${L.members[i].party_name}): elected ${LC_ORD[i]}` : `${who(g)} (${g.name}): a full quota on first preferences (${g.q.toFixed(2)} quotas)` })),
       ...seats.part.map(g => h('i', { class: 'part', style: `background:${partyColor(g.fam)}`, title: `${who(g)} (${g.name}): in the running on ${g.q.toFixed(2)} quotas; preferences decide` })),
       ...Array.from({ length: seats.open }, () => h('i', { class: 'open' })));
     const qtxt = L.groups.filter(g => g.q >= 0.5).slice(0, 4).map(g => `${PARTY_SHORT[g.fam] !== 'OTH' ? PARTY_SHORT[g.fam] : g.name.split(' ')[0]} ${g.q.toFixed(2)}`).join(' · ');
     const card = h('button', { type: 'button', class: 'lccard', 'aria-expanded': 'false', onclick: () => toggleLcDetail(grid, card, x.rid, dots), title: `${x.reg.name} Region: click for the count by group` },
-      h('div', { class: 'nm' }, x.reg.name), h('div', { class: 'sub' }, `${L.pctEnrol != null ? L.pctEnrol + '% counted' : ''} · ${L.bIn}/${L.bAll} booths`), h('div', { class: 'lcdq', style: 'margin:6px 0 0' }, 'Lower house, by electorate (after preferences):'), shp, h('div', { class: 'lcdq', style: 'margin:0 0 2px' }, 'Upper house, 5 seats (first-preference quotas):'), dots, h('div', { class: 'lcdq' }, qtxt));
+      h('div', { class: 'nm' }, x.reg.name), h('div', { class: 'sub' }, L.declared ? 'Declared' : `${L.pctEnrol != null ? L.pctEnrol + '% counted' : ''} · ${L.bIn}/${L.bAll} booths`), h('div', { class: 'lcdq', style: 'margin:6px 0 0' }, 'Lower house, by electorate (after preferences):'), shp, h('div', { class: 'lcdq', style: 'margin:0 0 2px' }, L.declared ? 'Upper house, 5 seats (elected):' : 'Upper house, 5 seats (first-preference quotas):'), dots, h('div', { class: 'lcdq' }, qtxt));
     grid.append(card);
   }
   locatorSvg([]).then(() => { for (const [el2, rid, fill] of shapes) el2.innerHTML = regionShape(rid, fill); }).catch(() => {});
@@ -2604,6 +2613,7 @@ function lcRegionCards(rows) {
 }
 // one region's seats on first-preference quotas: each full quota a seat for that group's next candidate; the rest open, with who's in the running
 function lcSeatPlan(rid, L) {
+  if (L.declared) return { full: L.members.map((m, i) => ({ g: m.g, who: lcMemberName(m), nth: i, elected: true })), open: 0, contenders: [] };
   const noms = (LCX.noms && LCX.noms.regions[rid]) || [];
   const tc = (w) => String(w || '').toLowerCase().replace(/(^|[\s\-'’])(\p{L})/gu, (m, a, b) => a + b.toUpperCase()).replace(/\bMc(\p{L})/gu, (m, b) => 'Mc' + b.toUpperCase());
   const cand = (g, i) => { const n = noms.find(y => g.letter ? y.letter === g.letter : !y.letter && y.candidates.some(c => g.name.toLowerCase().startsWith(String(c.surname).toLowerCase())));
@@ -2628,7 +2638,7 @@ function lcCouncilStrip(rows) {
       tip.append(h('div', {}, h('strong', {}, `${it.region}: decided on preferences`)), h('div', { class: 'k' }, `${it.plan.open} of the region's 5 seats have no full quota yet. In the running, by part-quotas left:`));
       for (const c of it.plan.contenders) tip.append(h('div', { class: 'row' }, h('span', { class: 'chip' }, h('i', { style: `background:${partyColor(c.g.fam)}` }), `${c.who} (${niceParty(c.g.name).replace(/ Victoria$/, '')})`), h('b', {}, c.rem.toFixed(2))));
     } else {
-      tip.append(h('div', {}, h('strong', {}, it.s.who)), h('div', { class: 'k' }, `${niceParty(it.s.g.name).replace(/ Victoria$/, '')}, ${it.region} · ${['1st', '2nd', '3rd', '4th', '5th'][it.s.nth] || ''} on the ticket`), h('div', { class: 'k' }, `a full quota on first preferences (${it.s.g.q.toFixed(2)} quotas for the group)`));
+      tip.append(h('div', {}, h('strong', {}, it.s.who)), h('div', { class: 'k' }, it.s.elected ? `${niceParty(it.s.g.name).replace(/ Victoria$/, '')}, ${it.region} · elected ${LC_ORD[it.s.nth] || ''}` : `${niceParty(it.s.g.name).replace(/ Victoria$/, '')}, ${it.region} · ${['1st', '2nd', '3rd', '4th', '5th'][it.s.nth] || ''} on the ticket`), it.s.elected ? '' : h('div', { class: 'k' }, `a full quota on first preferences (${it.s.g.q.toFixed(2)} quotas for the group)`));
     }
     tip.hidden = false; const pr = strip.parentElement.getBoundingClientRect(), r = ev.currentTarget.getBoundingClientRect();
     tip.style.left = Math.max(0, Math.min(pr.width - 300, r.left - pr.left - 120)) + 'px'; tip.style.top = (r.bottom - pr.top + 6) + 'px';
@@ -2640,10 +2650,10 @@ function lcCouncilStrip(rows) {
     strip.append(box);
   }
   if (items.length === 40) strip.append(h('div', { class: 'maj', style: `left:calc(${100 * 21 / 40}% - 1px)` }, h('span', { style: 'left:-24px' }, 'majority 21')));
-  const counts = h('div', { class: 'strip-counts' }, h('span', { class: 'lbl' }, 'Full quotas so far:'), ...ORDER.filter(f => tally[f] && f !== 'OPEN').map(f => h('span', { class: 'chip' }, h('i', { style: `background:${partyColor(f)}` }), `${PARTY_NAME[f] || f} `, h('b', {}, tally[f]))),
+  const counts = h('div', { class: 'strip-counts' }, h('span', { class: 'lbl' }, lcAllDeclared() ? 'Elected:' : 'Full quotas so far:'), ...ORDER.filter(f => tally[f] && f !== 'OPEN').map(f => h('span', { class: 'chip' }, h('i', { style: `background:${partyColor(f)}` }), `${PARTY_NAME[f] || f} `, h('b', {}, tally[f]))),
     tally.OPEN ? h('span', { class: 'chip' }, h('i', { style: 'background:var(--line);border:1px dashed var(--fg-3)' }), 'Decided on preferences ', h('b', {}, tally.OPEN)) : '');
   return h('div', { class: 'strip-panel lcstrip', style: 'margin:6px 0 14px' }, counts, strip, tip,
-    h('p', { class: 'hint', style: 'margin:4px 0 0' }, 'The 40 Council seats read off first-preference quotas so far: a seat in party colour for every full quota, lined up from each end; grey where no group has a full quota yet and preferences will decide. Hover a grey seat for who is in the running. Not a prediction: the VEC distributes preferences over the next two weeks.'));
+    h('p', { class: 'hint', style: 'margin:4px 0 0' }, lcAllDeclared() ? 'The 40 members elected, by party, as declared by the VEC. Hover a seat for who; click it for the region.' : 'The 40 Council seats read off first-preference quotas so far: a seat in party colour for every full quota, lined up from each end; grey where no group has a full quota yet and preferences will decide. Hover a grey seat for who is in the running. Not a prediction: the VEC distributes preferences over the next two weeks.'));
 }
 function lcLivePanel() {
   const regions = Object.entries(LCX.regions).sort((a, b) => a[1].name.localeCompare(b[1].name));
@@ -2667,12 +2677,12 @@ function lcLivePanel() {
   }
   const anyEarly = rows.some(x => x.L.early);
   const at = LIVE.lc.fetched_at ? fmtTime(LIVE.lc.fetched_at) : '';
-  return h('div', { class: 'panel' }, h('h3', {}, 'The upper-house count so far'),
-    h('div', { class: 'hint' }, `First preferences counted in all ${rows.length} regions${at ? ', to ' + at : ''}. ${anyEarly ? 'Election-day booths plus the early and postal votes counted so far.' : 'Election-day booths only so far: no early or postal votes have been counted for the upper house yet.'} Change: against the same region in 2022.`),
+  return h('div', { class: 'panel' }, h('h3', {}, lcAllDeclared() ? 'The upper house: elected' : 'The upper-house count so far'),
+    h('div', { class: 'hint' }, lcAllDeclared() ? 'All eight regions declared by the VEC. First preferences: the final count. Change: against the same region in 2022.' : `First preferences counted in all ${rows.length} regions${at ? ', to ' + at : ''}. ${anyEarly ? 'Election-day booths plus the early and postal votes counted so far.' : 'Election-day booths only so far: no early or postal votes have been counted for the upper house yet.'} Change: against the same region in 2022.`),
     state, rows.length === 8 ? lcCouncilStrip(rows) : '', lcRegionCards(rows),
-    h('p', { class: 'hint', style: 'margin:-6px 0 12px' }, 'Two houses on each card. Map: the region\'s electorates, each shaded by who leads it in the lower house after preferences (the Atlas projection), deep once called, pale while counting, grey before a count. Dots: the region\'s five upper-house seats read off the first-preference quotas so far, solid for each full quota, faded for the largest part-quotas left, where preferences will decide. Not a prediction: the VEC distributes upper-house preferences over the next two weeks.'),
+    h('p', { class: 'hint', style: 'margin:-6px 0 12px' }, lcAllDeclared() ? 'Two houses on each card. Map: the region\'s electorates, each shaded by who won it in the lower house. Dots: the region\'s five members elected, in order.' : 'Two houses on each card. Map: the region\'s electorates, each shaded by who leads it in the lower house after preferences (the Atlas projection), deep once called, pale while counting, grey before a count. Dots: the region\'s five upper-house seats read off the first-preference quotas so far, solid for each full quota, faded for the largest part-quotas left, where preferences will decide. Not a prediction: the VEC distributes upper-house preferences over the next two weeks.'),
     h('div', { class: 'tablewrap' }, t),
-    h('p', { class: 'hint', style: 'margin-top:8px' }, 'Five seats per region. A quota is one sixth of the formal vote, plus one; the strip is each group\'s first-preference vote measured in quotas, with a line at every quota. Who fills the seats is decided on preferences, which the VEC counts over the next two weeks. Click a region for its count by group.'));
+    h('p', { class: 'hint', style: 'margin-top:8px' }, lcAllDeclared() ? 'Five seats per region. A quota is one sixth of the formal vote, plus one; the strip is each group\'s first-preference vote measured in quotas, with a line at every quota. Click a region for its result.' : 'Five seats per region. A quota is one sixth of the formal vote, plus one; the strip is each group\'s first-preference vote measured in quotas, with a line at every quota. Who fills the seats is decided on preferences, which the VEC counts over the next two weeks. Click a region for its count by group.'));
 }
 async function renderDashLc(eid) {
   let box = el('dash-lc'); if (!box) { box = h('div', { id: 'dash-lc' }); el('dash-head').after(box); }
@@ -4245,6 +4255,7 @@ function lcRegionVal(eid, cid, have) {
     return { v: d, text: `${d >= 0 ? '+' : '−'}${(100 * Math.abs(d)).toFixed(1)} pts (upper ${pct(us)}, lower ${pct(ls)}, ${fmt(L.n)} booths)` };
   }
   if (m === 'lcseats') {
+    if (live && live.declared) { const n = live.members.filter(m => m.g.fam === p).length; return { v: n, text: `${n} won` }; }
     if (live) { const R = LCPROJ.j && LCPROJ.j.regions[cid]; if (!R || !R.base) return { v: null };
       let e = 0; for (const [k, ch] of Object.entries(R.chance)) { const g = lcpGroup(cid, k); if ((g ? g.fam : 'OTH') === p) e += ch.reduce((a, c) => a + c, 0); }
       const n = lcpFive(cid).filter(x => { const g = lcpGroup(cid, x.k); return (g ? g.fam : 'OTH') === p; }).length;
@@ -4300,6 +4311,11 @@ async function renderLcMap() {
     map.setFeatureState({ source: 'contests', id: cid }, { color, fresh: false });
     if (live26 && LCPROJ.j) { const sq = lcFiveSquares(cid, 13); if (sq) { const box = h('div', { style: 'width:max-content;padding:4px 5px;background:var(--surface);border:1px solid var(--line);border-radius:8px;box-shadow:0 1px 3px rgba(0,0,0,.2);cursor:pointer' }, sq);
       box.addEventListener('click', () => selectRegion(eid, cid)); const mk = new maplibregl.Marker({ element: box, anchor: 'center' }).setLngLat(labelPoint(f)).addTo(map); LC.markers.push(mk); } }
+    { const Ld = live26 && lcDeclared(cid) ? lcLive(cid) : null;   // 2026, declared: the members elected
+      if (Ld) { const box = h('div', { style: 'display:flex;width:max-content;gap:3px;padding:3px 4px;background:var(--surface);border:1px solid var(--line);border-radius:12px;box-shadow:0 1px 3px rgba(0,0,0,.2);cursor:pointer' });
+        Ld.members.forEach((m, i) => box.append(h('i', { style: `display:block;width:12px;height:12px;border-radius:50%;background:${partyColor(m.g.fam)};border:1.5px solid var(--surface)`, title: `${lcMemberName(m)} (${m.party_name}), elected ${LC_ORD[i]}` })));
+        box.addEventListener('click', () => selectRegion(eid, cid));
+        const mk = new maplibregl.Marker({ element: box, anchor: 'center' }).setLngLat(labelPoint(f)).addTo(map); LC.markers.push(mk); } }
     // elected members as a row of dots at the region's label point
     const res = (LC.resultBy.get(eid + '|' + cid) || []).slice().sort((a, b) => a.order_elected - b.order_elected);
     if (res.length) {
@@ -4309,8 +4325,8 @@ async function renderLcMap() {
       const m = new maplibregl.Marker({ element: box, anchor: 'center' }).setLngLat(labelPoint(f)).addTo(map); LC.markers.push(m);
     }
   }
-  const pnm = subOn() ? subName(state.sub) : PARTY_NAME[state.party], when = live26 ? `Counted to ${LIVE.lc ? fmtTime(LIVE.lc.fetched_at) : 'now'}.` : '';
-  const sqNote = live26 ? ' Squares: our projected five in each region, in the order elected; solid likely (90%+), paler leaning, hatched a toss-up. Click a region for its count and projection.' : have ? ' Dots: the members elected, in order.' : '';
+  const pnm = subOn() ? subName(state.sub) : PARTY_NAME[state.party], when = live26 ? (lcAllDeclared() ? 'Declared by the VEC.' : `Counted to ${LIVE.lc ? fmtTime(LIVE.lc.fetched_at) : 'now'}.`) : '';
+  const sqNote = live26 && lcAllDeclared() ? ' Dots: the members elected, in order.' : live26 ? ' Squares: our projected five in each region, in the order elected; solid likely (90%+), paler leaning, hatched a toss-up. Click a region for its count and projection.' : have ? ' Dots: the members elected, in order.' : '';
   if (lm !== 'lclead') {
     const lg = lm === 'lc' ? legendRamp(`${pnm}: upper-house primary vote, by region`, [mix(css('--map-bg'), pcol, 0.12), pcol], ['0%', pct(smax, 0)], `Above and below the line together. ${when}${sqNote}`, null)
       : lm === 'lcgap' ? legendRamp(`${pnm}: upper house minus lower house, by region`, [NEG(), css('--surface-2'), pcol], [pts(-glim, 0) + ' pts', '0', pts(glim, 0) + ' pts'], `${lcBoothsOn() ? 'The same voters at the same election-day booths, added up across each region\'s electorates. ' + when : 'No upper-house booth figures for this election (2010 on, and the 2026 count).'}${sqNote}`, null)
@@ -4349,19 +4365,21 @@ function selectRegion(eid, cid, fly) {
 }
 function lcLiveNodes(cid) {   // tonight's count for one region: progress, quota strip, groups, against 2022
   const L = lcLive(cid); if (!L) return []; const r = L.r, p22 = LC.loaded ? lcShares('vic2022', cid) : null, out = [];
-  out.push(h('div', { class: 'hint' }, `${fmt(r.formal)} formal · ${fmt(r.informal)} informal (${pct(r.informal / (r.formal + r.informal))}) · ${L.pctEnrol != null ? L.pctEnrol + '% of enrolment' : ''} · ${L.bIn} of ${L.bAll} election-day booths${L.early ? ' + early/postal' : ''} · quota so far ${fmt(L.qv)}. Counted to ${fmtTime(LIVE.lc.fetched_at)}.`));
-  out.push(h('div', { style: 'margin:10px 0 4px' }, lcQuotaStrip(L)), h('div', { class: 'hint' }, 'Each group\'s first preferences in quotas, with a line at every quota. Five seats; preferences decide who fills them, counted by the VEC over the next two weeks.'));
+  if (L.declared) out.push(h('h3', {}, 'Elected, in order'), h('div', { class: 'tablewrap' }, h('table', { class: 'data' }, h('tbody', {}, ...L.members.map((m, i) => h('tr', {}, h('td', { class: 'num', style: 'width:24px' }, i + 1),
+    h('td', {}, h('span', { class: 'chip' }, h('i', { style: `background:${partyColor(m.g.fam)}` }), lcMemberName(m))), h('td', { class: 'hint' }, m.party_name)))))));
+  out.push(h('div', { class: 'hint' }, L.declared ? `${fmt(r.formal)} formal · ${fmt(r.informal)} informal (${pct(r.informal / (r.formal + r.informal))}) · ${L.pctEnrol != null ? L.pctEnrol + '% of enrolment · ' : ''}quota ${fmt(L.qv)}. Declared by the VEC.` : `${fmt(r.formal)} formal · ${fmt(r.informal)} informal (${pct(r.informal / (r.formal + r.informal))}) · ${L.pctEnrol != null ? L.pctEnrol + '% of enrolment' : ''} · ${L.bIn} of ${L.bAll} election-day booths${L.early ? ' + early/postal' : ''} · quota so far ${fmt(L.qv)}. Counted to ${fmtTime(LIVE.lc.fetched_at)}.`));
+  out.push(h('div', { style: 'margin:10px 0 4px' }, lcQuotaStrip(L)), h('div', { class: 'hint' }, L.declared ? 'Each group\'s first preferences in quotas, with a line at every quota.' : 'Each group\'s first preferences in quotas, with a line at every quota. Five seats; preferences decide who fills them, counted by the VEC over the next two weeks.'));
   out.push(h('h3', {}, 'First preferences by group'), h('div', { class: 'tablewrap' }, h('table', { class: 'data' }, h('thead', {}, h('tr', {}, h('th', {}, 'Group'), h('th', { class: 'num' }, 'Votes'), h('th', { class: 'num' }, '%'), h('th', { class: 'num' }, 'Quotas'), h('th', { class: 'num' }, 'Above the line'))),
-    h('tbody', {}, ...L.groups.map(g => h('tr', {}, h('td', {}, h('span', { class: 'chip' }, h('i', { style: `background:${partyColor(g.fam)}` }), `${g.letter ? g.letter + '. ' : ''}${g.name}`)), h('td', { class: 'num' }, fmt(g.votes)), h('td', { class: 'num' }, pct(g.votes / r.formal)), h('td', { class: 'num' }, g.q.toFixed(2)), h('td', { class: 'num' }, g.votes ? pct(g.atl / g.votes, 0) : '–')))))));
+    h('tbody', {}, ...L.groups.map(g => h('tr', {}, h('td', {}, h('span', { class: 'chip' }, h('i', { style: `background:${partyColor(g.fam)}` }), `${g.letter ? g.letter + '. ' : ''}${g.name}`)), h('td', { class: 'num' }, fmt(g.votes)), h('td', { class: 'num' }, pct(g.votes / r.formal)), h('td', { class: 'num' }, g.q.toFixed(2)), h('td', { class: 'num' }, g.votes && g.atl != null ? pct(g.atl / g.votes, 0) : '–')))))));
   if (p22) out.push(h('h3', {}, 'Against 2022'), h('div', { class: 'tablewrap' }, h('table', { class: 'data' }, h('thead', {}, h('tr', {}, h('th', {}, ''), ...LC_FAM.map(f => h('th', { class: 'num' }, PARTY_NAME[f])))),
-    h('tbody', {}, h('tr', {}, h('td', {}, '2026 so far'), ...LC_FAM.map(f => h('td', { class: 'num' }, pct(L.sh[f] || 0)))), h('tr', {}, h('td', {}, '2022 final'), ...LC_FAM.map(f => h('td', { class: 'num' }, p22[f] ? pct(p22[f].share) : '–')))))));
+    h('tbody', {}, h('tr', {}, h('td', {}, L.declared ? '2026' : '2026 so far'), ...LC_FAM.map(f => h('td', { class: 'num' }, pct(L.sh[f] || 0)))), h('tr', {}, h('td', {}, '2022 final'), ...LC_FAM.map(f => h('td', { class: 'num' }, p22[f] ? pct(p22[f].share) : '–')))))));
   return out;
 }
 function renderRegionDetail(eid, cid) {
   const c = LC.contestBy.get(eid + '|' + cid), e = idx.electionById.get(eid), root = el('detail'); root.innerHTML = '';
   if (!c && eid === LIVE.election && lcLive(cid)) {
     const nm = lcLive(cid).r.name;
-    root.append(h('h2', {}, nm, ' ', watchBtn(cid, nm + ' Region')), h('div', { class: 'meta' }, `${e.name} · Legislative Council region · count in progress`),
+    root.append(h('h2', {}, nm, ' ', watchBtn(cid, nm + ' Region')), h('div', { class: 'meta' }, `${e.name} · Legislative Council region · ${lcLive(cid).declared ? 'declared' : 'count in progress'}`),
       h('div', { style: 'margin:6px 0 10px' }, h('a', { class: 'btn seatlink', href: '#region/' + cid.replace(/^vicr-/, ''), title: `${nm} Region: the count, our projection step by step, who's standing and past results`, onclick: (ev) => { ev.preventDefault(); openRegion(cid); } }, `Go to the ${nm} Region page →`)));
     if (LCPROJ.j && LCPROJ.j.regions[cid]) { const five = lcpFive(cid), con = lcpContest(cid);
       root.append(h('h3', {}, 'Our projection'), h('div', { class: 'tablewrap' }, h('table', { class: 'data' }, h('tbody', {}, ...five.map((s, i) => h('tr', {}, h('td', { class: 'num', style: 'width:20px' }, i + 1), h('td', {}, h('span', { class: 'chip ' + lcpTier(s.ch) }, h('i', { style: `background:${lcpColor(cid, s.k)}` }), s.who || lcpName(cid, s.k))), h('td', { class: 'hint' }, lcpShort(cid, s.k)), h('td', { class: 'num' }, `${Math.round(100 * s.ch)}%`)))))),
@@ -6106,7 +6124,7 @@ function drawRegion(root, rid) {
     mapCta('See every booth and the count on the map', () => regionOnMap(rid)))));
   const liveLc = lcLive(rid) ? lcLiveNodes(rid) : null;
   const projLc = liveLc ? lcProjNodes(rid) : [];
-  const secs = [...(liveLc ? [['count', 'The count']] : []), ...(projLc.length ? [['proj', 'Projection']] : []), ['ballot', "Who's standing"], ['how', 'How it works'], ['history', 'Past results'], ['seats', 'Electorates']];
+  const secs = [...(liveLc ? [['count', lcDeclared(rid) ? 'The result' : 'The count']] : []), ...(projLc.length ? [['proj', 'Projection']] : []), ['ballot', "Who's standing"], ['how', 'How it works'], ['history', 'Past results'], ['seats', 'Electorates']];
   const nav = h('nav', { class: 'snav', 'aria-label': 'On this page' }, h('div', { class: 'wrap' }, ...secs.map(([id, t], i) => h('a', { href: '#', 'data-id': id, class: i === 0 ? 'on' : '', onclick: (ev) => { ev.preventDefault(); const t2 = root.querySelector('#s-' + id); if (t2) t2.scrollIntoView({ behavior: 'smooth' }); for (const a of nav.querySelectorAll('a')) a.classList.toggle('on', a === ev.currentTarget); } }, t))));
   root.append(nav);
   const body = h('div', { class: 'wrap', style: 'padding-bottom:56px' }); root.append(body);
@@ -6118,7 +6136,7 @@ function drawRegion(root, rid) {
     const vw = root.closest('.view'); const el = vw && getComputedStyle(vw).overflowY !== 'visible' ? vw : window; const fn = () => requestAnimationFrame(spy);
     el.addEventListener('scroll', fn, { passive: true }); SEAT_SPY[key] = { el, fn }; }
   const sec = (id, n, title, sub) => { const s = h('section', { class: 'sec', id: 's-' + id }, h('h2', {}, h('span', { class: 'bnum r' + ((n % 3) + 1), style: 'width:40px;height:40px;font-size:20px' }, String(n)), title), sub ? h('p', { class: 'sub' }, sub) : ''); body.append(s); return s; };
-  if (liveLc) { const s0 = h('section', { class: 'sec', id: 's-count' }, h('h2', {}, 'The count so far'), ...liveLc); body.append(s0); }
+  if (liveLc) { const s0 = h('section', { class: 'sec', id: 's-count' }, h('h2', {}, lcDeclared(rid) ? 'The result' : 'The count so far'), ...liveLc); body.append(s0); }
   if (projLc.length) body.append(h('section', { class: 'sec', id: 's-proj' }, h('h2', {}, 'Our projection'), ...projLc));
   // 1 the ballot
   const s1 = sec('ballot', 1, "Who's standing in 2026", nCand ? `${nCand} candidates in ${nGrp} groups${noms.some(g => !g.letter) ? ', plus ungrouped candidates' : ''}, in the order drawn for the ballot paper (VEC, captured ${LCX.noms.captured}).` : 'Nominations not loaded yet.');
