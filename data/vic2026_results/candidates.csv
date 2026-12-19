@@ -1,0 +1,735 @@
+election_id,contest_id,candidate_id,surname,given_name,party_name,party_ab_src,party,ballot_position,elected
+vic2026,vic-albert-park,vic-albert-park-1,Dragwidge,Georgie,,,IND,1,0
+vic2026,vic-albert-park,vic-albert-park-2,Semmens,Sonya,The Greens,,GRN,2,0
+vic2026,vic-albert-park,vic-albert-park-3,Cook,Andrew,Liberal,,LIB,3,1
+vic2026,vic-albert-park,vic-albert-park-4,Taylor,Nina,Australian Labor Party,,ALP,4,0
+vic2026,vic-albert-park,vic-albert-park-5,King,Adrian William,,,IND,5,0
+vic2026,vic-albert-park,vic-albert-park-6,Lindrum,Tam,One Nation Victoria,,ONP,6,0
+vic2026,vic-albert-park,vic-albert-park-7,Bolger,Colleen,Victorian Socialists,,VSP,7,0
+vic2026,vic-ashwood,vic-ashwood-1,Uwimana,Enid,Family First,,FFP,1,0
+vic2026,vic-ashwood,vic-ashwood-2,Randall,Tim,The Greens,,GRN,2,0
+vic2026,vic-ashwood,vic-ashwood-3,Fregon,Matt,Australian Labor Party,,ALP,3,0
+vic2026,vic-ashwood,vic-ashwood-4,Van Der Eynden,Jacob,Victorian Socialists,,VSP,4,0
+vic2026,vic-ashwood,vic-ashwood-5,Zographos,Theo,Liberal,,LIB,5,1
+vic2026,vic-ashwood,vic-ashwood-6,Joshi,Hitendra K.,,,IND,6,0
+vic2026,vic-ashwood,vic-ashwood-7,Mitchell,Steven,One Nation Victoria,,ONP,7,0
+vic2026,vic-bass,vic-bass-1,Jobe,Chris,Victorian Socialists,,VSP,1,0
+vic2026,vic-bass,vic-bass-2,Thorn,Sophie,The Greens,,GRN,2,0
+vic2026,vic-bass,vic-bass-3,Schellekens,Nikole,One Nation Victoria,,ONP,3,0
+vic2026,vic-bass,vic-bass-4,Halstead,Rochelle,Liberal,,LIB,4,1
+vic2026,vic-bass,vic-bass-5,Cauneac,Ben,Family First,,FFP,5,0
+vic2026,vic-bass,vic-bass-6,Buckingham,Chris,Australian Labor Party,,ALP,6,0
+vic2026,vic-bayswater,vic-bayswater-1,Bleakney,Kayte,One Nation Victoria,,ONP,1,0
+vic2026,vic-bayswater,vic-bayswater-2,Kennedy,Jess,The Greens,,GRN,2,0
+vic2026,vic-bayswater,vic-bayswater-3,Buxton,Julie,Australian Labor Party,,ALP,3,0
+vic2026,vic-bayswater,vic-bayswater-4,Kitchen,David,Liberal,,LIB,4,1
+vic2026,vic-bayswater,vic-bayswater-5,Clarke,Mathew,,,IND,5,0
+vic2026,vic-bayswater,vic-bayswater-6,Hubbard,Naomi,Labour DLP,,DLP,6,0
+vic2026,vic-bayswater,vic-bayswater-7,Ferguson,Alec,Victorian Socialists,,VSP,7,0
+vic2026,vic-bayswater,vic-bayswater-8,Coombes,Gary,Family First,,FFP,8,0
+vic2026,vic-bellarine,vic-bellarine-1,Whitehead,Callum,Liberal,,LIB,1,1
+vic2026,vic-bellarine,vic-bellarine-2,Marchant,Alison,Australian Labor Party,,ALP,2,0
+vic2026,vic-bellarine,vic-bellarine-3,Mcrae,Ross,One Nation Victoria,,ONP,3,0
+vic2026,vic-bellarine,vic-bellarine-4,Keogh,Ronan,Victorian Socialists,,VSP,4,0
+vic2026,vic-bellarine,vic-bellarine-5,Lockhart,Kate,,,IND,5,0
+vic2026,vic-bellarine,vic-bellarine-6,Manuell,Guy,Family First,,FFP,6,0
+vic2026,vic-bellarine,vic-bellarine-7,Williams,Dom,Socialist Alliance,,OTH,7,0
+vic2026,vic-bellarine,vic-bellarine-8,Pope,Mitch,The Greens,,GRN,8,0
+vic2026,vic-benambra,vic-benambra-1,Fuery,Mike,Animal Justice Party,,AJP,1,0
+vic2026,vic-benambra,vic-benambra-2,Parton,Graham,The Greens,,GRN,2,0
+vic2026,vic-benambra,vic-benambra-3,Young,Oliver,Australian Labor Party,,ALP,3,0
+vic2026,vic-benambra,vic-benambra-4,Vangalen,Alex,Victorian Socialists,,VSP,4,0
+vic2026,vic-benambra,vic-benambra-5,Mckeeman,Lachie,,,IND,5,0
+vic2026,vic-benambra,vic-benambra-6,Martin,Steve,Liberal,,LIB,6,1
+vic2026,vic-benambra,vic-benambra-7,Sheppard,Kellie,One Nation Victoria,,ONP,7,0
+vic2026,vic-benambra,vic-benambra-8,Pepper,Evette,Family First,,FFP,8,0
+vic2026,vic-benambra,vic-benambra-9,Quilty,Tim,Libertarian (formerly Liberal Democrats),,LDP,9,0
+vic2026,vic-bendigo-east,vic-bendigo-east-1,John,Des,Family First,,FFP,1,0
+vic2026,vic-bendigo-east,vic-bendigo-east-2,Dunn,Bonnie,Animal Justice Party,,AJP,2,0
+vic2026,vic-bendigo-east,vic-bendigo-east-3,Norsen,Denali,Victorian Socialists,,VSP,3,0
+vic2026,vic-bendigo-east,vic-bendigo-east-4,Hawken,Cheryl,One Nation Victoria,,ONP,4,0
+vic2026,vic-bendigo-east,vic-bendigo-east-5,Lethlean,Andrew,The Nationals,,NAT,5,1
+vic2026,vic-bendigo-east,vic-bendigo-east-6,Wright,Liz,,,IND,6,0
+vic2026,vic-bendigo-east,vic-bendigo-east-7,Hoskins,Kristie,,,IND,7,0
+vic2026,vic-bendigo-east,vic-bendigo-east-8,Rickwood,Tim,Australian Labor Party,,ALP,8,0
+vic2026,vic-bendigo-east,vic-bendigo-east-9,Tolhurst,Michael,The Greens,,GRN,9,0
+vic2026,vic-bendigo-west,vic-bendigo-west-1,Shalevski,Tayne,Victorian Socialists,,VSP,1,0
+vic2026,vic-bendigo-west,vic-bendigo-west-2,Hutchings,David,The Nationals,,NAT,2,1
+vic2026,vic-bendigo-west,vic-bendigo-west-3,Tranter,Debra,Animal Justice Party,,AJP,3,0
+vic2026,vic-bendigo-west,vic-bendigo-west-4,Baldwin,Brenton,Australian Labor Party,,ALP,4,0
+vic2026,vic-bendigo-west,vic-bendigo-west-5,Shaw,Liza,The Greens,,GRN,5,0
+vic2026,vic-bendigo-west,vic-bendigo-west-6,Harisopoulos,Christos,Family First,,FFP,6,0
+vic2026,vic-bendigo-west,vic-bendigo-west-7,Morgan,Ellen,One Nation Victoria,,ONP,7,0
+vic2026,vic-bentleigh,vic-bentleigh-1,Putt,Tynan,Liberal,,LIB,1,1
+vic2026,vic-bentleigh,vic-bentleigh-2,Vainoras,Tony,Citizens Party,,ACP,2,0
+vic2026,vic-bentleigh,vic-bentleigh-3,Lonsing,Herbert,One Nation Victoria,,ONP,3,0
+vic2026,vic-bentleigh,vic-bentleigh-4,Proctor,Claire,The Greens,,GRN,4,0
+vic2026,vic-bentleigh,vic-bentleigh-5,Staikos,Nick,Australian Labor Party,,ALP,5,0
+vic2026,vic-bentleigh,vic-bentleigh-6,Kruger,Liam,Victorian Socialists,,VSP,6,0
+vic2026,vic-berwick,vic-berwick-1,Khan,Rana,Australian Labor Party,,ALP,1,0
+vic2026,vic-berwick,vic-berwick-2,De Silva,Roshan,The Greens,,GRN,2,0
+vic2026,vic-berwick,vic-berwick-3,De Paolis,Vincenzo,Family First,,FFP,3,0
+vic2026,vic-berwick,vic-berwick-4,Piastrino,Michael,One Nation Victoria,,ONP,4,0
+vic2026,vic-berwick,vic-berwick-5,Battin,Brad,Liberal,,LIB,5,1
+vic2026,vic-berwick,vic-berwick-6,Dowling,Scott,Citizens Party,,ACP,6,0
+vic2026,vic-berwick,vic-berwick-7,John,David,,,IND,7,0
+vic2026,vic-berwick,vic-berwick-8,Amarasiri Gunawardana,Nalinda,Victorian Socialists,,VSP,8,0
+vic2026,vic-berwick,vic-berwick-9,King,Ethelyn,Libertarian (formerly Liberal Democrats),,LDP,9,0
+vic2026,vic-box-hill,vic-box-hill-1,Qin,Aaron,The Greens,,GRN,1,0
+vic2026,vic-box-hill,vic-box-hill-2,Cheung,Heena,,,IND,2,0
+vic2026,vic-box-hill,vic-box-hill-3,Baker,Jamie,One Nation Victoria,,ONP,3,0
+vic2026,vic-box-hill,vic-box-hill-4,Houguet,Sally,Liberal,,LIB,4,1
+vic2026,vic-box-hill,vic-box-hill-5,Mcgrath,Sue-Ellen,Labour DLP,,DLP,5,0
+vic2026,vic-box-hill,vic-box-hill-6,Hamer,Paul,Australian Labor Party,,ALP,6,0
+vic2026,vic-box-hill,vic-box-hill-7,Afaj,Saravina,Victorian Socialists,,VSP,7,0
+vic2026,vic-box-hill,vic-box-hill-8,Fagg,Peter,Family First,,FFP,8,0
+vic2026,vic-brighton,vic-brighton-1,Fagan,Alexander,One Nation Victoria,,ONP,1,0
+vic2026,vic-brighton,vic-brighton-2,Casley,John,,,IND,2,0
+vic2026,vic-brighton,vic-brighton-3,Hain,Anthony,Libertarian (formerly Liberal Democrats),,LDP,3,0
+vic2026,vic-brighton,vic-brighton-4,Mullahy,Bridget,Australian Labor Party,,ALP,4,0
+vic2026,vic-brighton,vic-brighton-5,Smith,Jessica,Victorian Socialists,,VSP,5,0
+vic2026,vic-brighton,vic-brighton-6,Newbury,James,Liberal,,LIB,6,1
+vic2026,vic-brighton,vic-brighton-7,Vincent,Barry,Family First,,FFP,7,0
+vic2026,vic-brighton,vic-brighton-8,Bain,Ebony,The Greens,,GRN,8,0
+vic2026,vic-broadmeadows,vic-broadmeadows-1,Yolbulan,Mutullah Can,Victorian Socialists,,VSP,1,0
+vic2026,vic-broadmeadows,vic-broadmeadows-2,El Youssef,Mohamad,,,IND,2,0
+vic2026,vic-broadmeadows,vic-broadmeadows-3,Duzova,Baris,Liberal,,LIB,3,0
+vic2026,vic-broadmeadows,vic-broadmeadows-4,Nasim,Maryam,The Greens,,GRN,4,1
+vic2026,vic-broadmeadows,vic-broadmeadows-5,Elmustapha,Mohamad,,,IND,5,0
+vic2026,vic-broadmeadows,vic-broadmeadows-6,Matthews-Ward,Kathleen,Australian Labor Party,,ALP,6,0
+vic2026,vic-broadmeadows,vic-broadmeadows-7,Wilson,Russell,Family First,,FFP,7,0
+vic2026,vic-broadmeadows,vic-broadmeadows-8,Keirs,Ethan,One Nation Victoria,,ONP,8,0
+vic2026,vic-broadmeadows,vic-broadmeadows-9,Unicomb,Rachel,Animal Justice Party,,AJP,9,0
+vic2026,vic-broadmeadows,vic-broadmeadows-10,Bolton,Sue,Socialist Alliance,,OTH,10,0
+vic2026,vic-brunswick,vic-brunswick-1,Farmer,Naomi,Victorian Socialists,,VSP,1,0
+vic2026,vic-brunswick,vic-brunswick-2,Margelis,John,Liberal,,LIB,2,0
+vic2026,vic-brunswick,vic-brunswick-3,Pulford,Adam,The Greens,,GRN,3,1
+vic2026,vic-brunswick,vic-brunswick-4,Helman,Adam,One Nation Victoria,,ONP,4,0
+vic2026,vic-brunswick,vic-brunswick-5,Rose,India,Animal Justice Party,,AJP,5,0
+vic2026,vic-brunswick,vic-brunswick-6,Steger,Gabe,Australian Labor Party,,ALP,6,0
+vic2026,vic-brunswick,vic-brunswick-7,Amanatidis,Jack,,,IND,7,0
+vic2026,vic-brunswick,vic-brunswick-8,Yuan,Melissa,,,IND,8,0
+vic2026,vic-bulleen,vic-bulleen-1,Rublee,Greg,,,IND,1,0
+vic2026,vic-bulleen,vic-bulleen-2,Lightbody,Tomas,The Greens,,GRN,2,0
+vic2026,vic-bulleen,vic-bulleen-3,Harvey,Bradley,Family First,,FFP,3,0
+vic2026,vic-bulleen,vic-bulleen-4,Guy,Matthew,Liberal,,LIB,4,1
+vic2026,vic-bulleen,vic-bulleen-5,Paliouras,Amanda,,,IND,5,0
+vic2026,vic-bulleen,vic-bulleen-6,Tafidis,Dimitrios,Victorian Socialists,,VSP,6,0
+vic2026,vic-bulleen,vic-bulleen-7,Dale,Tim,Australian Labor Party,,ALP,7,0
+vic2026,vic-bulleen,vic-bulleen-8,Athari,Mahdi,One Nation Victoria,,ONP,8,0
+vic2026,vic-bundoora,vic-bundoora-1,Murphy-Webster,Melissa,,,IND,1,0
+vic2026,vic-bundoora,vic-bundoora-2,Laitala,Nina,The Greens,,GRN,2,0
+vic2026,vic-bundoora,vic-bundoora-3,Parr,Chris,Liberal,,LIB,3,1
+vic2026,vic-bundoora,vic-bundoora-4,Whalley,Bruce,One Nation Victoria,,ONP,4,0
+vic2026,vic-bundoora,vic-bundoora-5,Rancie,Rae,Family First,,FFP,5,0
+vic2026,vic-bundoora,vic-bundoora-6,Nicolosi,Chloe,Animal Justice Party,,AJP,6,0
+vic2026,vic-bundoora,vic-bundoora-7,Brooks,Colin,Australian Labor Party,,ALP,7,0
+vic2026,vic-bundoora,vic-bundoora-8,Sanyal,Sagar,Victorian Socialists,,VSP,8,0
+vic2026,vic-carrum,vic-carrum-1,Mathews,Joshua,One Nation Victoria,,ONP,1,0
+vic2026,vic-carrum,vic-carrum-2,Ababneh,Reema,Victorian Socialists,,VSP,2,0
+vic2026,vic-carrum,vic-carrum-3,Moore,Carolyn,Animal Justice Party,,AJP,3,0
+vic2026,vic-carrum,vic-carrum-4,Mackenzie,Harley,Legalise Cannabis Victoria,,LCP,4,0
+vic2026,vic-carrum,vic-carrum-5,Smith,Trevor,Libertarian (formerly Liberal Democrats),,LDP,5,0
+vic2026,vic-carrum,vic-carrum-6,Kilkenny,Sonya,Australian Labor Party,,ALP,6,0
+vic2026,vic-carrum,vic-carrum-7,Pegrum,Zoe,The Greens,,GRN,7,0
+vic2026,vic-carrum,vic-carrum-8,Shelley,Jeff,Liberal,,LIB,8,1
+vic2026,vic-caulfield,vic-caulfield-1,Dolejší,Angel,The Greens,,GRN,1,0
+vic2026,vic-caulfield,vic-caulfield-2,Shroot,Yaakov Ziv,,,IND,2,0
+vic2026,vic-caulfield,vic-caulfield-3,Ababneh,Malak,Victorian Socialists,,VSP,3,0
+vic2026,vic-caulfield,vic-caulfield-4,Stafrace,Mikaela,Australian Labor Party,,ALP,4,0
+vic2026,vic-caulfield,vic-caulfield-5,Gilbert,Geneviève,Family First,,FFP,5,0
+vic2026,vic-caulfield,vic-caulfield-6,Southwick,David,Liberal,,LIB,6,1
+vic2026,vic-caulfield,vic-caulfield-7,Abelman,Michael,One Nation Victoria,,ONP,7,0
+vic2026,vic-clarinda,vic-clarinda-1,Roche,Liam,Libertarian (formerly Liberal Democrats),,LDP,1,0
+vic2026,vic-clarinda,vic-clarinda-2,Boyd-Eedle,Conor,The Greens,,GRN,2,0
+vic2026,vic-clarinda,vic-clarinda-3,Tak,Meng Heang,Australian Labor Party,,ALP,3,0
+vic2026,vic-clarinda,vic-clarinda-4,Message,Kit,Victorian Socialists,,VSP,4,0
+vic2026,vic-clarinda,vic-clarinda-5,White,Caroline,,,IND,5,0
+vic2026,vic-clarinda,vic-clarinda-6,Bain,Gavin,One Nation Victoria,,ONP,6,0
+vic2026,vic-clarinda,vic-clarinda-7,Paganis,John,Liberal,,LIB,7,1
+vic2026,vic-cranbourne,vic-cranbourne-1,Urquiola,Liam,Legalise Cannabis Victoria,,LCP,1,0
+vic2026,vic-cranbourne,vic-cranbourne-2,Baird,Craig,Libertarian (formerly Liberal Democrats),,LDP,2,0
+vic2026,vic-cranbourne,vic-cranbourne-3,Mercer,Annalise,The Greens,,GRN,3,0
+vic2026,vic-cranbourne,vic-cranbourne-4,Tripodi,Gino,Liberal,,LIB,4,1
+vic2026,vic-cranbourne,vic-cranbourne-5,Richards,Pauline,Australian Labor Party,,ALP,5,0
+vic2026,vic-cranbourne,vic-cranbourne-6,Yunis,Reem,Victorian Socialists,,VSP,6,0
+vic2026,vic-cranbourne,vic-cranbourne-7,Hirst,Andrew,One Nation Victoria,,ONP,7,0
+vic2026,vic-cranbourne,vic-cranbourne-8,Foreman,Shane,Family First,,FFP,8,0
+vic2026,vic-croydon,vic-croydon-1,Farr,Richard,Australian Labor Party,,ALP,1,0
+vic2026,vic-croydon,vic-croydon-2,Vanderwolf,David,,,IND,2,0
+vic2026,vic-croydon,vic-croydon-3,Schwab,Nathan,Libertarian (formerly Liberal Democrats),,LDP,3,0
+vic2026,vic-croydon,vic-croydon-4,Thomas,Nofoao,Family First,,FFP,4,0
+vic2026,vic-croydon,vic-croydon-5,Wooldridge,Toby,Liberal,,LIB,5,1
+vic2026,vic-croydon,vic-croydon-6,Grimshaw,Beth,Victorian Socialists,,VSP,6,0
+vic2026,vic-croydon,vic-croydon-7,Brindley,Glenn,One Nation Victoria,,ONP,7,0
+vic2026,vic-croydon,vic-croydon-8,Fernando,Lini,The Greens,,GRN,8,0
+vic2026,vic-dandenong,vic-dandenong-1,Billings,William,Liberal,,LIB,1,0
+vic2026,vic-dandenong,vic-dandenong-2,Mcmahon,Jack,Victorian Socialists,,VSP,2,0
+vic2026,vic-dandenong,vic-dandenong-3,Khan,Arshad Ali,,,IND,3,0
+vic2026,vic-dandenong,vic-dandenong-4,Harvey,Jacqueline,Family First,,FFP,4,0
+vic2026,vic-dandenong,vic-dandenong-5,Williams,Gabrielle,Australian Labor Party,,ALP,5,1
+vic2026,vic-dandenong,vic-dandenong-6,Forte,Jordan,Libertarian (formerly Liberal Democrats),,LDP,6,0
+vic2026,vic-dandenong,vic-dandenong-7,D'Arcy,Catherine,The Greens,,GRN,7,0
+vic2026,vic-dandenong,vic-dandenong-8,Wright,Glenda,One Nation Victoria,,ONP,8,0
+vic2026,vic-eildon,vic-eildon-1,Ward,Tom,,,IND,1,0
+vic2026,vic-eildon,vic-eildon-2,Mcleish,Cindy,Liberal,,LIB,2,1
+vic2026,vic-eildon,vic-eildon-3,Barber,Tim,One Nation Victoria,,ONP,3,0
+vic2026,vic-eildon,vic-eildon-4,Mosely,Joshua,Family First,,FFP,4,0
+vic2026,vic-eildon,vic-eildon-5,Gulpilil,Talia,The Greens,,GRN,5,0
+vic2026,vic-eildon,vic-eildon-6,Little,Dylan,Victorian Socialists,,VSP,6,0
+vic2026,vic-eildon,vic-eildon-7,Gibson,Kevin,Australian Labor Party,,ALP,7,0
+vic2026,vic-eildon,vic-eildon-8,Bond,Chloe,Animal Justice Party,,AJP,8,0
+vic2026,vic-eltham,vic-eltham-1,Riches,Maeve,Victorian Socialists,,VSP,1,0
+vic2026,vic-eltham,vic-eltham-2,Byrnes,Paul,Liberal,,LIB,2,1
+vic2026,vic-eltham,vic-eltham-3,Brooksby,Louise,Animal Justice Party,,AJP,3,0
+vic2026,vic-eltham,vic-eltham-4,Marasea,Steven,Libertarian (formerly Liberal Democrats),,LDP,4,0
+vic2026,vic-eltham,vic-eltham-5,Ward,Vicki,Australian Labor Party,,ALP,5,0
+vic2026,vic-eltham,vic-eltham-6,Weatherley,Jessie,One Nation Victoria,,ONP,6,0
+vic2026,vic-eltham,vic-eltham-7,Busbridge,Rachel,The Greens,,GRN,7,0
+vic2026,vic-essendon,vic-essendon-1,Barnes,John,One Nation Victoria,,ONP,1,0
+vic2026,vic-essendon,vic-essendon-2,Adams,Ava,,,IND,2,0
+vic2026,vic-essendon,vic-essendon-3,Le Deux,Tommy,Liberal,,LIB,3,1
+vic2026,vic-essendon,vic-essendon-4,Mohamud,Anab,,,IND,4,0
+vic2026,vic-essendon,vic-essendon-5,Theodosis,Kat,Australian Labor Party,,ALP,5,0
+vic2026,vic-essendon,vic-essendon-6,Williams,James,The Greens,,GRN,6,0
+vic2026,vic-essendon,vic-essendon-7,Yildiz,Oscar,,,IND,7,0
+vic2026,vic-essendon,vic-essendon-8,Kedem,Michal,Victorian Socialists,,VSP,8,0
+vic2026,vic-eureka,vic-eureka-1,Zivkovic,Belinda,,,IND,1,0
+vic2026,vic-eureka,vic-eureka-2,Mccoll,Sam,The Greens,,GRN,2,0
+vic2026,vic-eureka,vic-eureka-3,Settle,Michaela,Australian Labor Party,,ALP,3,0
+vic2026,vic-eureka,vic-eureka-4,Raven,Andy,Victorian Socialists,,VSP,4,0
+vic2026,vic-eureka,vic-eureka-5,Harkness,Ian Maxwell,Family First,,FFP,5,0
+vic2026,vic-eureka,vic-eureka-6,Morrison,Wendy,Animal Justice Party,,AJP,6,0
+vic2026,vic-eureka,vic-eureka-7,Ballinger,Paul,One Nation Victoria,,ONP,7,1
+vic2026,vic-eureka,vic-eureka-8,Muir,Emma,Liberal,,LIB,8,0
+vic2026,vic-eureka,vic-eureka-9,Venditti-Taylor,Steven,,,IND,9,0
+vic2026,vic-euroa,vic-euroa-1,Cleeland,Annabelle,The Nationals,,NAT,1,1
+vic2026,vic-euroa,vic-euroa-2,Taouk,Moussa,Family First,,FFP,2,0
+vic2026,vic-euroa,vic-euroa-3,Regan,Alysia,The Greens,,GRN,3,0
+vic2026,vic-euroa,vic-euroa-4,Kelly,Karina,Animal Justice Party,,AJP,4,0
+vic2026,vic-euroa,vic-euroa-5,Kelly,Julian,Australian Labor Party,,ALP,5,0
+vic2026,vic-euroa,vic-euroa-6,Campbell,Steve,One Nation Victoria,,ONP,6,0
+vic2026,vic-euroa,vic-euroa-7,Lyle,Zoe,Victorian Socialists,,VSP,7,0
+vic2026,vic-evelyn,vic-evelyn-1,Sherlock,Analise,Australian Labor Party,,ALP,1,0
+vic2026,vic-evelyn,vic-evelyn-2,O'Brien,Michelle,Family First,,FFP,2,0
+vic2026,vic-evelyn,vic-evelyn-3,Henley,Andrew,The Greens,,GRN,3,0
+vic2026,vic-evelyn,vic-evelyn-4,Vallence,Bridget,Liberal,,LIB,4,1
+vic2026,vic-evelyn,vic-evelyn-5,Heald,Jan,Animal Justice Party,,AJP,5,0
+vic2026,vic-evelyn,vic-evelyn-6,Killey,Daniel,One Nation Victoria,,ONP,6,0
+vic2026,vic-evelyn,vic-evelyn-7,Scanlon,James,Victorian Socialists,,VSP,7,0
+vic2026,vic-footscray,vic-footscray-1,Dinh,Hai,,,IND,1,0
+vic2026,vic-footscray,vic-footscray-2,Pereyra,Elena,The Greens,,GRN,2,1
+vic2026,vic-footscray,vic-footscray-3,Nguyen,Minh Quan,The West Party,,OTH,3,0
+vic2026,vic-footscray,vic-footscray-4,Felate,Andualem,The Republican,,OTH,4,0
+vic2026,vic-footscray,vic-footscray-5,Hess,Kristina,I'm Voting to Avoid the Fine,,OTH,5,0
+vic2026,vic-footscray,vic-footscray-6,Lopez,Alexander,One Nation Victoria,,ONP,6,0
+vic2026,vic-footscray,vic-footscray-7,Lewis,Daniel,Free Palestine,,OTH,7,0
+vic2026,vic-footscray,vic-footscray-8,Ibrahim,Marcus,,,IND,8,0
+vic2026,vic-footscray,vic-footscray-9,Flores,Ana,Family First,,FFP,9,0
+vic2026,vic-footscray,vic-footscray-10,Hall,Katie,Australian Labor Party,,ALP,10,0
+vic2026,vic-footscray,vic-footscray-11,Marsh,Jess,,,IND,11,0
+vic2026,vic-footscray,vic-footscray-12,Calder,Daryle,Climate Action Now,,OTH,12,0
+vic2026,vic-footscray,vic-footscray-13,Cumming,Catherine,,,IND,13,0
+vic2026,vic-footscray,vic-footscray-14,Chang,Tim,Liberal,,LIB,14,0
+vic2026,vic-footscray,vic-footscray-15,Duff,Jasmine,Victorian Socialists,,VSP,15,0
+vic2026,vic-frankston,vic-frankston-1,Knipe,Jeff,Legalise Cannabis Victoria,,LCP,1,0
+vic2026,vic-frankston,vic-frankston-2,Kelsall,Henry,,,IND,2,0
+vic2026,vic-frankston,vic-frankston-3,Barry,Nicola,,,IND,3,0
+vic2026,vic-frankston,vic-frankston-4,Nicholes,Peter,Family First,,FFP,4,0
+vic2026,vic-frankston,vic-frankston-5,Edbrooke,Paul,Australian Labor Party,,ALP,5,0
+vic2026,vic-frankston,vic-frankston-6,Abraham,Chrysten,,,IND,6,0
+vic2026,vic-frankston,vic-frankston-7,Ambry,Bree,Liberal,,LIB,7,1
+vic2026,vic-frankston,vic-frankston-8,Stafford,Paul,One Nation Victoria,,ONP,8,0
+vic2026,vic-frankston,vic-frankston-9,Harman,Julie,Animal Justice Party,,AJP,9,0
+vic2026,vic-frankston,vic-frankston-10,Goulas,Katie,The Greens,,GRN,10,0
+vic2026,vic-frankston,vic-frankston-11,Cheeseman,Andrew,Victorian Socialists,,VSP,11,0
+vic2026,vic-geelong,vic-geelong-1,Flynn,Emilie,The Greens,,GRN,1,0
+vic2026,vic-geelong,vic-geelong-2,Pobjoy,Andy,Liberal,,LIB,2,1
+vic2026,vic-geelong,vic-geelong-3,Bengtsson,Maria,Family First,,FFP,3,0
+vic2026,vic-geelong,vic-geelong-4,Macpherson,Pippa,Animal Justice Party,,AJP,4,0
+vic2026,vic-geelong,vic-geelong-5,De Lorenzo,John,One Nation Victoria,,ONP,5,0
+vic2026,vic-geelong,vic-geelong-6,Grull,Brenden,Socialist Alliance,,OTH,6,0
+vic2026,vic-geelong,vic-geelong-7,Couzens,Christine,Australian Labor Party,,ALP,7,0
+vic2026,vic-geelong,vic-geelong-8,Vanderpol,Bree,Victorian Socialists,,VSP,8,0
+vic2026,vic-gippsland-east,vic-gippsland-east-1,Espeseth,Amy,Victorian Socialists,,VSP,1,0
+vic2026,vic-gippsland-east,vic-gippsland-east-2,Stephens,Sonny,Australian Labor Party,,ALP,2,0
+vic2026,vic-gippsland-east,vic-gippsland-east-3,Munro,Ash,The Greens,,GRN,3,0
+vic2026,vic-gippsland-east,vic-gippsland-east-4,Rendell,Gemma,The Nationals,,NAT,4,1
+vic2026,vic-gippsland-east,vic-gippsland-east-5,Waters,Alison,Family First,,FFP,5,0
+vic2026,vic-gippsland-east,vic-gippsland-east-6,Goodman,Steve,One Nation Victoria,,ONP,6,0
+vic2026,vic-gippsland-east,vic-gippsland-east-7,Muir,Ricky,"Shooters, Fishers and Farmers Party Victoria",,SFF,7,0
+vic2026,vic-gippsland-south,vic-gippsland-south-1,Barry-Macaulay,Amy,Australian Labor Party,,ALP,1,0
+vic2026,vic-gippsland-south,vic-gippsland-south-2,Mcauliffe,Jessica,Animal Justice Party,,AJP,2,0
+vic2026,vic-gippsland-south,vic-gippsland-south-3,O'Brien,Danny,The Nationals,,NAT,3,1
+vic2026,vic-gippsland-south,vic-gippsland-south-4,Schuhmann,Phillip,,,IND,4,0
+vic2026,vic-gippsland-south,vic-gippsland-south-5,Evans,Zave,The Greens,,GRN,5,0
+vic2026,vic-gippsland-south,vic-gippsland-south-6,Mcgennisken,Lachie,Victorian Socialists,,VSP,6,0
+vic2026,vic-gippsland-south,vic-gippsland-south-7,Wilkie,Bianca,One Nation Victoria,,ONP,7,0
+vic2026,vic-glen-waverley,vic-glen-waverley-1,Sun,Jacky,Liberal,,LIB,1,1
+vic2026,vic-glen-waverley,vic-glen-waverley-2,White,Toyo,The Greens,,GRN,2,0
+vic2026,vic-glen-waverley,vic-glen-waverley-3,Nadarajah,Segar,Labour DLP,,DLP,3,0
+vic2026,vic-glen-waverley,vic-glen-waverley-4,Cox,Brad,One Nation Victoria,,ONP,4,0
+vic2026,vic-glen-waverley,vic-glen-waverley-5,Dobie,Anna,Family First,,FFP,5,0
+vic2026,vic-glen-waverley,vic-glen-waverley-6,Siow,Nicholas,Victorian Socialists,,VSP,6,0
+vic2026,vic-glen-waverley,vic-glen-waverley-7,Mullahy,John,Australian Labor Party,,ALP,7,0
+vic2026,vic-greenvale,vic-greenvale-1,Said,Hassan,,,IND,1,0
+vic2026,vic-greenvale,vic-greenvale-2,Smelov,Kirill,Victorian Socialists,,VSP,2,0
+vic2026,vic-greenvale,vic-greenvale-3,Mcginness,Declan,The Greens,,GRN,3,0
+vic2026,vic-greenvale,vic-greenvale-4,Moore,Chris,One Nation Victoria,,ONP,4,0
+vic2026,vic-greenvale,vic-greenvale-5,Zoughaib,Yehya,,,IND,5,0
+vic2026,vic-greenvale,vic-greenvale-6,Yohanna,Mazen,Citizens Party,,ACP,6,0
+vic2026,vic-greenvale,vic-greenvale-7,Titheridge,Michael,Family First,,FFP,7,0
+vic2026,vic-greenvale,vic-greenvale-8,Furina,Rosanna,Animal Justice Party,,AJP,8,0
+vic2026,vic-greenvale,vic-greenvale-9,Overend,Jim,Liberal,,LIB,9,1
+vic2026,vic-greenvale,vic-greenvale-10,Walters,Iwan,Australian Labor Party,,ALP,10,0
+vic2026,vic-hastings,vic-hastings-1,Coulson,Chloe,Animal Justice Party,,AJP,1,0
+vic2026,vic-hastings,vic-hastings-2,Denman,Michael,Victorian Socialists,,VSP,2,0
+vic2026,vic-hastings,vic-hastings-3,Willoughby,Isaac,The Greens,,GRN,3,0
+vic2026,vic-hastings,vic-hastings-4,Mercurio,Paul,Australian Labor Party,,ALP,4,0
+vic2026,vic-hastings,vic-hastings-5,Schiefler,Frank,Liberal,,LIB,5,1
+vic2026,vic-hastings,vic-hastings-6,Smart,Jason,,,IND,6,0
+vic2026,vic-hastings,vic-hastings-7,Angelico,Peter,One Nation Victoria,,ONP,7,0
+vic2026,vic-hawthorn,vic-hawthorn-1,Crosby,Clive,Australian Labor Party,,ALP,1,0
+vic2026,vic-hawthorn,vic-hawthorn-2,Rocha,Kylie,The Greens,,GRN,2,0
+vic2026,vic-hawthorn,vic-hawthorn-3,Ibuki,Shima,,,IND,3,0
+vic2026,vic-hawthorn,vic-hawthorn-4,Pribilovics,Paul,One Nation Victoria,,ONP,4,0
+vic2026,vic-hawthorn,vic-hawthorn-5,Nicoll,Adam,Family First,,FFP,5,0
+vic2026,vic-hawthorn,vic-hawthorn-6,Mcenearney,Tess,Victorian Socialists,,VSP,6,0
+vic2026,vic-hawthorn,vic-hawthorn-7,Pesutto,John,Liberal,,LIB,7,1
+vic2026,vic-ivanhoe,vic-ivanhoe-1,Kennedy,Michelle,,,IND,1,0
+vic2026,vic-ivanhoe,vic-ivanhoe-2,Milne,Ben,Victorian Socialists,,VSP,2,0
+vic2026,vic-ivanhoe,vic-ivanhoe-3,Carbines,Anthony,Australian Labor Party,,ALP,3,0
+vic2026,vic-ivanhoe,vic-ivanhoe-4,Lopez Rios,Oscar,Liberal,,LIB,4,1
+vic2026,vic-ivanhoe,vic-ivanhoe-5,Hutchinson,Wayne,One Nation Victoria,,ONP,5,0
+vic2026,vic-ivanhoe,vic-ivanhoe-6,Casonato,Ren,Family First,,FFP,6,0
+vic2026,vic-ivanhoe,vic-ivanhoe-7,Crawley,Nina,The Greens,,GRN,7,0
+vic2026,vic-ivanhoe,vic-ivanhoe-8,Bergman,Dora,,,IND,8,0
+vic2026,vic-kalkallo,vic-kalkallo-1,Spence,Ros,Australian Labor Party,,ALP,1,0
+vic2026,vic-kalkallo,vic-kalkallo-2,Dadisho,Eddie,Liberal,,LIB,2,1
+vic2026,vic-kalkallo,vic-kalkallo-3,Dobson,Jeanette,Family First,,FFP,3,0
+vic2026,vic-kalkallo,vic-kalkallo-4,Lynch,Matthew,Animal Justice Party,,AJP,4,0
+vic2026,vic-kalkallo,vic-kalkallo-5,Steans,Troy,One Nation Victoria,,ONP,5,0
+vic2026,vic-kalkallo,vic-kalkallo-6,Tiwari,Payal,The Greens,,GRN,6,0
+vic2026,vic-kalkallo,vic-kalkallo-7,Islam,Rebeca,,,IND,7,0
+vic2026,vic-kalkallo,vic-kalkallo-8,Millett,Courtney,Victorian Socialists,,VSP,8,0
+vic2026,vic-kew,vic-kew-1,Liang,Man,,,IND,1,0
+vic2026,vic-kew,vic-kew-2,Torney,Sophie,,,IND,2,0
+vic2026,vic-kew,vic-kew-3,Carter,Jackie,The Greens,,GRN,3,0
+vic2026,vic-kew,vic-kew-4,Sun,David,Australian Labor Party,,ALP,4,0
+vic2026,vic-kew,vic-kew-5,Laird,David,One Nation Victoria,,ONP,5,0
+vic2026,vic-kew,vic-kew-6,Lincolne,Samantha,Victorian Socialists,,VSP,6,0
+vic2026,vic-kew,vic-kew-7,Wilson,Jess,Liberal,,LIB,7,1
+vic2026,vic-kew,vic-kew-8,Seeley,Ann,Family First,,FFP,8,0
+vic2026,vic-kew,vic-kew-9,Hales,Juliet,Animal Justice Party,,AJP,9,0
+vic2026,vic-kew,vic-kew-10,Davis,Finlay,,,IND,10,0
+vic2026,vic-kororoit,vic-kororoit-1,Southern,Donna,The West Party,,OTH,1,0
+vic2026,vic-kororoit,vic-kororoit-2,Patterson,Nick,Family First,,FFP,2,0
+vic2026,vic-kororoit,vic-kororoit-3,Mcdonald,Joyce,The Greens,,GRN,3,0
+vic2026,vic-kororoit,vic-kororoit-4,Pidi,Divya,The Republican,,OTH,4,0
+vic2026,vic-kororoit,vic-kororoit-5,Hassan,Rayan,Victorian Socialists,,VSP,5,0
+vic2026,vic-kororoit,vic-kororoit-6,Chakoma,Jack,Liberal,,LIB,6,1
+vic2026,vic-kororoit,vic-kororoit-7,Grigorovitch,Luba,Australian Labor Party,,ALP,7,0
+vic2026,vic-kororoit,vic-kororoit-8,Melnikov,Seva,One Nation Victoria,,ONP,8,0
+vic2026,vic-kororoit,vic-kororoit-9,Kandpal,Vasundhara,Animal Justice Party,,AJP,9,0
+vic2026,vic-lara,vic-lara-1,Hathway,Sarah,Socialist Alliance,,OTH,1,0
+vic2026,vic-lara,vic-lara-2,Long,Samantha,Animal Justice Party,,AJP,2,0
+vic2026,vic-lara,vic-lara-3,Uwizeyimana,Tina,Family First,,FFP,3,0
+vic2026,vic-lara,vic-lara-4,Slater,Theresa,The Greens,,GRN,4,0
+vic2026,vic-lara,vic-lara-5,Spyros,Steven,One Nation Victoria,,ONP,5,1
+vic2026,vic-lara,vic-lara-6,Randall,Oliver,Victorian Socialists,,VSP,6,0
+vic2026,vic-lara,vic-lara-7,George,Ella,Australian Labor Party,,ALP,7,0
+vic2026,vic-lara,vic-lara-8,Beddoe,Tim,Liberal,,LIB,8,0
+vic2026,vic-laverton,vic-laverton-1,Nguyen,Lucy,The Greens,,GRN,1,0
+vic2026,vic-laverton,vic-laverton-2,Mendelsohn,Emma,The West Party,,OTH,2,0
+vic2026,vic-laverton,vic-laverton-3,Paredes,Rufo,One Nation Victoria,,ONP,3,0
+vic2026,vic-laverton,vic-laverton-4,Garcia,Jo,Family First,,FFP,4,0
+vic2026,vic-laverton,vic-laverton-5,Connolly,Sarah,Australian Labor Party,,ALP,5,1
+vic2026,vic-laverton,vic-laverton-6,Mansouri Jajaee,Shohre,Animal Justice Party,,AJP,6,0
+vic2026,vic-laverton,vic-laverton-7,Chittedi,Suchithra,The Republican,,OTH,7,0
+vic2026,vic-laverton,vic-laverton-8,Noune,Ghada,Liberal,,LIB,8,0
+vic2026,vic-laverton,vic-laverton-9,Rudd,Van Thanh,Victorian Socialists,,VSP,9,0
+vic2026,vic-lowan,vic-lowan-1,Butler,Kieran,,,IND,1,0
+vic2026,vic-lowan,vic-lowan-2,Hyslop,Karen,Australian Democrats,,DEM,2,0
+vic2026,vic-lowan,vic-lowan-3,Kealy,Emma,The Nationals,,NAT,3,1
+vic2026,vic-lowan,vic-lowan-4,Pavlovich,Sue,Australian Labor Party,,ALP,4,0
+vic2026,vic-lowan,vic-lowan-5,Elmes,Lee-Ann,Family First,,FFP,5,0
+vic2026,vic-lowan,vic-lowan-6,Partridge,Andrew,One Nation Victoria,,ONP,6,0
+vic2026,vic-lowan,vic-lowan-7,Downey,Jos,Victorian Socialists,,VSP,7,0
+vic2026,vic-lowan,vic-lowan-8,Moran,Jeff,The Greens,,GRN,8,0
+vic2026,vic-macedon,vic-macedon-1,Bonanno,Dom,,,IND,1,0
+vic2026,vic-macedon,vic-macedon-2,Death,Annette,Australian Labor Party,,ALP,2,0
+vic2026,vic-macedon,vic-macedon-3,Wilson,Catherine,Victorian Socialists,,VSP,3,0
+vic2026,vic-macedon,vic-macedon-4,Mcrae Mcleod,Marley,The Greens,,GRN,4,0
+vic2026,vic-macedon,vic-macedon-5,Seton,Michael,,,IND,5,0
+vic2026,vic-macedon,vic-macedon-6,Mayne,Bernadette,Family First,,FFP,6,0
+vic2026,vic-macedon,vic-macedon-7,Korinfsky,Natalie,Animal Justice Party,,AJP,7,0
+vic2026,vic-macedon,vic-macedon-8,Kendall,Kate,Liberal,,LIB,8,1
+vic2026,vic-macedon,vic-macedon-9,Parolin,Damien,One Nation Victoria,,ONP,9,0
+vic2026,vic-malvern,vic-malvern-1,Segal,David,Libertarian (formerly Liberal Democrats),,LDP,1,0
+vic2026,vic-malvern,vic-malvern-2,Martin,Peter,Australian Labor Party,,ALP,2,0
+vic2026,vic-malvern,vic-malvern-3,Bode,Edward,One Nation Victoria,,ONP,3,0
+vic2026,vic-malvern,vic-malvern-4,Leonard,Gavin,Victorian Socialists,,VSP,4,0
+vic2026,vic-malvern,vic-malvern-5,Katsikis,Georgia,The Greens,,GRN,5,0
+vic2026,vic-malvern,vic-malvern-6,Zigouras,Christina,,,IND,6,0
+vic2026,vic-malvern,vic-malvern-7,Hamer,Amelia,Liberal,,LIB,7,1
+vic2026,vic-melbourne,vic-melbourne-1,Tuckfield,Rowan,,,IND,1,0
+vic2026,vic-melbourne,vic-melbourne-2,Sandell,Ellen,The Greens,,GRN,2,1
+vic2026,vic-melbourne,vic-melbourne-3,Mccathie,Rob,Libertarian (formerly Liberal Democrats),,LDP,3,0
+vic2026,vic-melbourne,vic-melbourne-4,Griffiths,Davydd,Australian Labor Party,,ALP,4,0
+vic2026,vic-melbourne,vic-melbourne-5,Yusuf,Mohamed,,,IND,5,0
+vic2026,vic-melbourne,vic-melbourne-6,Jones,Naomi,Animal Justice Party,,AJP,6,0
+vic2026,vic-melbourne,vic-melbourne-7,Camillo,Rafael,Liberal,,LIB,7,0
+vic2026,vic-melbourne,vic-melbourne-8,Van Den Lamb,Jordan,Victorian Socialists,,VSP,8,0
+vic2026,vic-melbourne,vic-melbourne-9,Courtis,Phillip,One Nation Victoria,,ONP,9,0
+vic2026,vic-melton,vic-melton-1,Legro,Hayden,The West Party,,OTH,1,0
+vic2026,vic-melton,vic-melton-2,Kelly,Daire,Victorian Socialists,,VSP,2,0
+vic2026,vic-melton,vic-melton-3,Faruq,M.D. Omor,,,IND,3,0
+vic2026,vic-melton,vic-melton-4,Levchenkova,Veronika,The Greens,,GRN,4,0
+vic2026,vic-melton,vic-melton-5,Adin-James,Fiona,Animal Justice Party,,AJP,5,0
+vic2026,vic-melton,vic-melton-6,Bingham,Jarrod,Liberal,,LIB,6,1
+vic2026,vic-melton,vic-melton-7,West,Marlene,Family First,,FFP,7,0
+vic2026,vic-melton,vic-melton-8,Borg,Broden,Australian Labor Party,,ALP,8,0
+vic2026,vic-melton,vic-melton-9,Perera,Jason Spencer,,,IND,9,0
+vic2026,vic-melton,vic-melton-10,Fraser,Jason,,,IND,10,0
+vic2026,vic-melton,vic-melton-11,Katselis,Matthew,One Nation Victoria,,ONP,11,0
+vic2026,vic-mildura,vic-mildura-1,Ntahomvukiye,Joselyne,Family First,,FFP,1,0
+vic2026,vic-mildura,vic-mildura-2,Cooper,Guy,One Nation Victoria,,ONP,2,0
+vic2026,vic-mildura,vic-mildura-3,Nayef,Renee,Victorian Socialists,,VSP,3,0
+vic2026,vic-mildura,vic-mildura-4,Benham,Jade,The Nationals,,NAT,4,1
+vic2026,vic-mildura,vic-mildura-5,Fries,Vanessa,Animal Justice Party,,AJP,5,0
+vic2026,vic-mildura,vic-mildura-6,Zigouras,Stella,Australian Labor Party,,ALP,6,0
+vic2026,vic-mildura,vic-mildura-7,Clements,Katie,The Greens,,GRN,7,0
+vic2026,vic-mill-park,vic-mill-park-1,Nealy,Elizabeth,Australian Labor Party,,ALP,1,0
+vic2026,vic-mill-park,vic-mill-park-2,Drysdale,Joel,Liberal,,LIB,2,1
+vic2026,vic-mill-park,vic-mill-park-3,Van Der End,Kath,Family First,,FFP,3,0
+vic2026,vic-mill-park,vic-mill-park-4,Zacharias,Binoy,The Greens,,GRN,4,0
+vic2026,vic-mill-park,vic-mill-park-5,Mclindon,Aidan,,,IND,5,0
+vic2026,vic-mill-park,vic-mill-park-6,Lambourn,Jesse,Victorian Socialists,,VSP,6,0
+vic2026,vic-mill-park,vic-mill-park-7,Tsoutsoulis,Arthur,One Nation Victoria,,ONP,7,0
+vic2026,vic-mill-park,vic-mill-park-8,Levens,Eve,Animal Justice Party,,AJP,8,0
+vic2026,vic-monbulk,vic-monbulk-1,Fitzmaurice,Clare,Liberal,,LIB,1,1
+vic2026,vic-monbulk,vic-monbulk-2,Manners,Craig,Family First,,FFP,2,0
+vic2026,vic-monbulk,vic-monbulk-3,De Martino,Daniela,Australian Labor Party,,ALP,3,0
+vic2026,vic-monbulk,vic-monbulk-4,Dowell,Adrian,One Nation Victoria,,ONP,4,0
+vic2026,vic-monbulk,vic-monbulk-5,Blair,Merran,The Greens,,GRN,5,0
+vic2026,vic-monbulk,vic-monbulk-6,Wormald,Alyssa,Animal Justice Party,,AJP,6,0
+vic2026,vic-monbulk,vic-monbulk-7,Briggs,Noah,Victorian Socialists,,VSP,7,0
+vic2026,vic-mordialloc,vic-mordialloc-1,O'Halloran,Paul,Liberal,,LIB,1,1
+vic2026,vic-mordialloc,vic-mordialloc-2,Hossain,Mahee,Victorian Socialists,,VSP,2,0
+vic2026,vic-mordialloc,vic-mordialloc-3,Potucek,Lily,Family First,,FFP,3,0
+vic2026,vic-mordialloc,vic-mordialloc-4,Versteegen,Rachel,Libertarian (formerly Liberal Democrats),,LDP,4,0
+vic2026,vic-mordialloc,vic-mordialloc-5,Ticehurst,Nadia,One Nation Victoria,,ONP,5,0
+vic2026,vic-mordialloc,vic-mordialloc-6,Breskin,Alex,The Greens,,GRN,6,0
+vic2026,vic-mordialloc,vic-mordialloc-7,Richardson,Tim,Australian Labor Party,,ALP,7,0
+vic2026,vic-mordialloc,vic-mordialloc-8,Thompson,Renee,Legalise Cannabis Victoria,,LCP,8,0
+vic2026,vic-mornington,vic-mornington-1,Brownlie,Gene,Victorian Socialists,,VSP,1,0
+vic2026,vic-mornington,vic-mornington-2,Macdonald,Kerry,Australian Labor Party,,ALP,2,0
+vic2026,vic-mornington,vic-mornington-3,Crewther,Chris,Liberal,,LIB,3,1
+vic2026,vic-mornington,vic-mornington-4,Beards,Ashli,One Nation Victoria,,ONP,4,0
+vic2026,vic-mornington,vic-mornington-5,Titcher,Kai,The Greens,,GRN,5,0
+vic2026,vic-mornington,vic-mornington-6,Goffin,Melissa,,,IND,6,0
+vic2026,vic-mornington,vic-mornington-7,Maher,Adrian,,,IND,7,0
+vic2026,vic-morwell,vic-morwell-1,Clarke,Brendan,Family First,,FFP,1,0
+vic2026,vic-morwell,vic-morwell-2,Lund,Tracie,Australian Labor Party,,ALP,2,0
+vic2026,vic-morwell,vic-morwell-3,Hine,Rochelle,The Greens,,GRN,3,0
+vic2026,vic-morwell,vic-morwell-4,Mcphee,Ross,Labour DLP,,DLP,4,0
+vic2026,vic-morwell,vic-morwell-5,Cameron,Martin,The Nationals,,NAT,5,1
+vic2026,vic-morwell,vic-morwell-6,Acreman,Natalie,Victorian Socialists,,VSP,6,0
+vic2026,vic-morwell,vic-morwell-7,Murphy,Casey,One Nation Victoria,,ONP,7,0
+vic2026,vic-mulgrave,vic-mulgrave-1,Rebbechi,Cody,One Nation Victoria,,ONP,1,0
+vic2026,vic-mulgrave,vic-mulgrave-2,Schofield,Paul J,The Greens,,GRN,2,0
+vic2026,vic-mulgrave,vic-mulgrave-3,Tran,Charles,Liberal,,LIB,3,1
+vic2026,vic-mulgrave,vic-mulgrave-4,Foster,Eden,Australian Labor Party,,ALP,4,0
+vic2026,vic-mulgrave,vic-mulgrave-5,Theodossopoulou,Fotini,Libertarian (formerly Liberal Democrats),,LDP,5,0
+vic2026,vic-mulgrave,vic-mulgrave-6,Dobrzynski,Stewart,Family First,,FFP,6,0
+vic2026,vic-mulgrave,vic-mulgrave-7,Cook,Ian,,,IND,7,0
+vic2026,vic-mulgrave,vic-mulgrave-8,Buchanan,Connor,Victorian Socialists,,VSP,8,0
+vic2026,vic-murray-plains,vic-murray-plains-1,Collard,Peita,Animal Justice Party,,AJP,1,0
+vic2026,vic-murray-plains,vic-murray-plains-2,Hosking,Brett,The Nationals,,NAT,2,1
+vic2026,vic-murray-plains,vic-murray-plains-3,Mcdonald,Ewan,Family First,,FFP,3,0
+vic2026,vic-murray-plains,vic-murray-plains-4,Smith,Garner,One Nation Victoria,,ONP,4,0
+vic2026,vic-murray-plains,vic-murray-plains-5,Grundy,Christine,Australian Labor Party,,ALP,5,0
+vic2026,vic-murray-plains,vic-murray-plains-6,Sanif,Asyiqin,Victorian Socialists,,VSP,6,0
+vic2026,vic-murray-plains,vic-murray-plains-7,Cook,Zoe,The Greens,,GRN,7,0
+vic2026,vic-narracan,vic-narracan-1,Dethlefs,Geoff,Family First,,FFP,1,0
+vic2026,vic-narracan,vic-narracan-2,Farnham,Wayne,Liberal,,LIB,2,1
+vic2026,vic-narracan,vic-narracan-3,Weaver,Alyssa,The Greens,,GRN,3,0
+vic2026,vic-narracan,vic-narracan-4,Page,Moss,Victorian Socialists,,VSP,4,0
+vic2026,vic-narracan,vic-narracan-5,Lucas,Ben,One Nation Victoria,,ONP,5,0
+vic2026,vic-narracan,vic-narracan-6,Langley,Jannette,Australian Labor Party,,ALP,6,0
+vic2026,vic-narre-warren-north,vic-narre-warren-north-1,Nathanielsz,Shemane,Liberal,,LIB,1,1
+vic2026,vic-narre-warren-north,vic-narre-warren-north-2,Crutchfield,Sebastian,One Nation Victoria,,ONP,2,0
+vic2026,vic-narre-warren-north,vic-narre-warren-north-3,Utoyo,Joshua,Libertarian (formerly Liberal Democrats),,LDP,3,0
+vic2026,vic-narre-warren-north,vic-narre-warren-north-4,Emmanuel,Cristina,Family First,,FFP,4,0
+vic2026,vic-narre-warren-north,vic-narre-warren-north-5,Leahy,Martin,Legalise Cannabis Victoria,,LCP,5,0
+vic2026,vic-narre-warren-north,vic-narre-warren-north-6,Wilson,Belinda,Australian Labor Party,,ALP,6,0
+vic2026,vic-narre-warren-north,vic-narre-warren-north-7,Perry,Hayley,The Greens,,GRN,7,0
+vic2026,vic-narre-warren-north,vic-narre-warren-north-8,Mccracken,Lachlan,Victorian Socialists,,VSP,8,0
+vic2026,vic-narre-warren-south,vic-narre-warren-south-1,Mccracken,Bailey,Victorian Socialists,,VSP,1,0
+vic2026,vic-narre-warren-south,vic-narre-warren-south-2,Currie,Alan,Family First,,FFP,2,0
+vic2026,vic-narre-warren-south,vic-narre-warren-south-3,Hammond,Trevor,One Nation Victoria,,ONP,3,0
+vic2026,vic-narre-warren-south,vic-narre-warren-south-4,Denker,Lydia,Libertarian (formerly Liberal Democrats),,LDP,4,0
+vic2026,vic-narre-warren-south,vic-narre-warren-south-5,Watson,Scott,,,IND,5,0
+vic2026,vic-narre-warren-south,vic-narre-warren-south-6,Nambu,Jill,The Greens,,GRN,6,0
+vic2026,vic-narre-warren-south,vic-narre-warren-south-7,Koomen,Stefan,Australian Labor Party,,ALP,7,0
+vic2026,vic-narre-warren-south,vic-narre-warren-south-8,Peterson,Norliah,Liberal,,LIB,8,1
+vic2026,vic-nepean,vic-nepean-1,Healy,Sianan,The Greens,,GRN,1,0
+vic2026,vic-nepean,vic-nepean-2,Snowball,Surbhi,Australian Labor Party,,ALP,2,0
+vic2026,vic-nepean,vic-nepean-3,Champion,Tamara,Animal Justice Party,,AJP,3,0
+vic2026,vic-nepean,vic-nepean-4,Hercus,Darren,One Nation Victoria,,ONP,4,0
+vic2026,vic-nepean,vic-nepean-5,Robbins,Kim,,,IND,5,0
+vic2026,vic-nepean,vic-nepean-6,Toscano,Joseph,,,IND,6,0
+vic2026,vic-nepean,vic-nepean-7,Willcocks,Seth,Victorian Socialists,,VSP,7,0
+vic2026,vic-nepean,vic-nepean-8,Marsh,Anthony,Liberal,,LIB,8,1
+vic2026,vic-nepean,vic-nepean-9,Brown,Mike,Family First,,FFP,9,0
+vic2026,vic-niddrie,vic-niddrie-1,Sfameni,Sam,,,IND,1,0
+vic2026,vic-niddrie,vic-niddrie-2,Carroll,Ben,Australian Labor Party,,ALP,2,0
+vic2026,vic-niddrie,vic-niddrie-3,Theodorou,George,Family First,,FFP,3,0
+vic2026,vic-niddrie,vic-niddrie-4,Byrne,Samantha,Liberal,,LIB,4,1
+vic2026,vic-niddrie,vic-niddrie-5,Mete,Domenic,Labour DLP,,DLP,5,0
+vic2026,vic-niddrie,vic-niddrie-6,Laws,Brendan,Victorian Socialists,,VSP,6,0
+vic2026,vic-niddrie,vic-niddrie-7,Haselgrove,Salomae,Animal Justice Party,,AJP,7,0
+vic2026,vic-niddrie,vic-niddrie-8,Taverna,Jason,One Nation Victoria,,ONP,8,0
+vic2026,vic-niddrie,vic-niddrie-9,Nguyen,Lana,The Greens,,GRN,9,0
+vic2026,vic-niddrie,vic-niddrie-10,Chittedi,Karthik Reddy,The Republican,,OTH,10,0
+vic2026,vic-niddrie,vic-niddrie-11,Patrikeos,Brett,The West Party,,OTH,11,0
+vic2026,vic-northcote,vic-northcote-1,Cimbaro,Richard,Family First,,FFP,1,0
+vic2026,vic-northcote,vic-northcote-2,Penman,Jim,Libertarian (formerly Liberal Democrats),,LDP,2,0
+vic2026,vic-northcote,vic-northcote-3,Larkin,Kath,Victorian Socialists,,VSP,3,0
+vic2026,vic-northcote,vic-northcote-4,Pilley,Clive,I'm Voting to Avoid the Fine,,OTH,4,0
+vic2026,vic-northcote,vic-northcote-5,Hillman,Ian,,,IND,5,0
+vic2026,vic-northcote,vic-northcote-6,Bradbury,Christopher,One Nation Victoria,,ONP,6,0
+vic2026,vic-northcote,vic-northcote-7,Awad,Lynda,Liberal,,LIB,7,0
+vic2026,vic-northcote,vic-northcote-8,Theophanous,Kat,Australian Labor Party,,ALP,8,0
+vic2026,vic-northcote,vic-northcote-9,Kafel,Hannah,Free Palestine,,OTH,9,0
+vic2026,vic-northcote,vic-northcote-10,Gome,Campbell,The Greens,,GRN,10,1
+vic2026,vic-oakleigh,vic-oakleigh-1,Hsieh,Hsiang-Han,The Greens,,GRN,1,0
+vic2026,vic-oakleigh,vic-oakleigh-2,Dimopoulos,Steve,Australian Labor Party,,ALP,2,0
+vic2026,vic-oakleigh,vic-oakleigh-3,Jung,Martin,Liberal,,LIB,3,1
+vic2026,vic-oakleigh,vic-oakleigh-4,Carter,Brooke,One Nation Victoria,,ONP,4,0
+vic2026,vic-oakleigh,vic-oakleigh-5,Grinter,Matthew,Family First,,FFP,5,0
+vic2026,vic-oakleigh,vic-oakleigh-6,Bugter,Rowdy,Victorian Socialists,,VSP,6,0
+vic2026,vic-ovens-valley,vic-ovens-valley-1,Mccurdy,Tim,The Nationals,,NAT,1,1
+vic2026,vic-ovens-valley,vic-ovens-valley-2,Fidge,Julian,Libertarian (formerly Liberal Democrats),,LDP,2,0
+vic2026,vic-ovens-valley,vic-ovens-valley-3,Murphy,Bronwyn,Victorian Socialists,,VSP,3,0
+vic2026,vic-ovens-valley,vic-ovens-valley-4,Rouel,James,One Nation Victoria,,ONP,4,0
+vic2026,vic-ovens-valley,vic-ovens-valley-5,Manning,Steve,,,IND,5,0
+vic2026,vic-ovens-valley,vic-ovens-valley-6,Norton-Smith,Carol,Family First,,FFP,6,0
+vic2026,vic-ovens-valley,vic-ovens-valley-7,Smith,Jennifer,Australian Labor Party,,ALP,7,0
+vic2026,vic-ovens-valley,vic-ovens-valley-8,Gilbert,Benjamin,The Greens,,GRN,8,0
+vic2026,vic-ovens-valley,vic-ovens-valley-9,Litchfield,Sue,Animal Justice Party,,AJP,9,0
+vic2026,vic-pakenham,vic-pakenham-1,Hamalainen,Jesse,Labour DLP,,DLP,1,0
+vic2026,vic-pakenham,vic-pakenham-2,French,Raymond,,,IND,2,0
+vic2026,vic-pakenham,vic-pakenham-3,Hands,Kate,Libertarian (formerly Liberal Democrats),,LDP,3,0
+vic2026,vic-pakenham,vic-pakenham-4,Ogden,Lucas,,,IND,4,0
+vic2026,vic-pakenham,vic-pakenham-5,Grigg,Stephanie,Victorian Socialists,,VSP,5,0
+vic2026,vic-pakenham,vic-pakenham-6,Soliven,Alessandra,Australian Labor Party,,ALP,6,0
+vic2026,vic-pakenham,vic-pakenham-7,Dyson,Radmila,Liberal,,LIB,7,1
+vic2026,vic-pakenham,vic-pakenham-8,Yawari,Nasser,The Greens,,GRN,8,0
+vic2026,vic-pakenham,vic-pakenham-9,Pickering,Warren,One Nation Victoria,,ONP,9,0
+vic2026,vic-pakenham,vic-pakenham-10,Davies,Stephanie,,,IND,10,0
+vic2026,vic-pascoe-vale,vic-pascoe-vale-1,Hickey,Amanda,Free Palestine,,OTH,1,0
+vic2026,vic-pascoe-vale,vic-pascoe-vale-2,Lawrence,Stuart,Climate Action Now,,OTH,2,0
+vic2026,vic-pascoe-vale,vic-pascoe-vale-3,Cianflone,Anthony,Australian Labor Party,,ALP,3,0
+vic2026,vic-pascoe-vale,vic-pascoe-vale-4,Ganci,Rosemarie Pauline,One Nation Victoria,,ONP,4,0
+vic2026,vic-pascoe-vale,vic-pascoe-vale-5,Panopoulos,Angelica,The Greens,,GRN,5,1
+vic2026,vic-pascoe-vale,vic-pascoe-vale-6,Ashton,Kathrine,Family First,,FFP,6,0
+vic2026,vic-pascoe-vale,vic-pascoe-vale-7,Andrewartha,Jacob,Socialist Alliance,,OTH,7,0
+vic2026,vic-pascoe-vale,vic-pascoe-vale-8,Haupt,Kerry,I'm Voting to Avoid the Fine,,OTH,8,0
+vic2026,vic-pascoe-vale,vic-pascoe-vale-9,Shamsili,Yasemin,Victorian Socialists,,VSP,9,0
+vic2026,vic-pascoe-vale,vic-pascoe-vale-10,Taggar,Rohit,Liberal,,LIB,10,0
+vic2026,vic-point-cook,vic-point-cook-1,Laine,Taylor,Victorian Socialists,,VSP,1,0
+vic2026,vic-point-cook,vic-point-cook-2,Grech,Mark,The West Party,,OTH,2,0
+vic2026,vic-point-cook,vic-point-cook-3,Kelly,Paul,Labour DLP,,DLP,3,0
+vic2026,vic-point-cook,vic-point-cook-4,Hilakari,Mathew,Australian Labor Party,,ALP,4,0
+vic2026,vic-point-cook,vic-point-cook-5,Alle,Kirti,The Republican,,OTH,5,0
+vic2026,vic-point-cook,vic-point-cook-6,Krishna Pandi,Ponraj,The Greens,,GRN,6,0
+vic2026,vic-point-cook,vic-point-cook-7,Meure,Keith,Family First,,FFP,7,0
+vic2026,vic-point-cook,vic-point-cook-8,Reddy,Raja,Liberal,,LIB,8,1
+vic2026,vic-point-cook,vic-point-cook-9,Reid,Cameron,One Nation Victoria,,ONP,9,0
+vic2026,vic-polwarth,vic-polwarth-1,Tolley,Lula,Victorian Socialists,,VSP,1,0
+vic2026,vic-polwarth,vic-polwarth-2,Riordan,Richard,Liberal,,LIB,2,1
+vic2026,vic-polwarth,vic-polwarth-3,Hussein,Hutch,Australian Labor Party,,ALP,3,0
+vic2026,vic-polwarth,vic-polwarth-4,Holden,Jesse,The Greens,,GRN,4,0
+vic2026,vic-polwarth,vic-polwarth-5,Carbins,Brenton,Citizens Party,,ACP,5,0
+vic2026,vic-polwarth,vic-polwarth-6,Malcolm,Anna,One Nation Victoria,,ONP,6,0
+vic2026,vic-polwarth,vic-polwarth-7,Colla,Vince,Family First,,FFP,7,0
+vic2026,vic-prahran,vic-prahran-1,Finnigan,Tosh-Jake,,,IND,1,0
+vic2026,vic-prahran,vic-prahran-2,O'Neill,G. Daniel,Animal Justice Party,,AJP,2,0
+vic2026,vic-prahran,vic-prahran-3,Leeton Watts,George,,,IND,3,0
+vic2026,vic-prahran,vic-prahran-4,Westaway,Rachel,Liberal,,LIB,4,1
+vic2026,vic-prahran,vic-prahran-5,Menadue,Alan,,,IND,5,0
+vic2026,vic-prahran,vic-prahran-6,Wong,Nicholas,Climate Action Now,,OTH,6,0
+vic2026,vic-prahran,vic-prahran-7,Jones,Daniel,Free Palestine,,OTH,7,0
+vic2026,vic-prahran,vic-prahran-8,Dicks,Max,,,IND,8,0
+vic2026,vic-prahran,vic-prahran-9,Doueihi,Clayton,Victorian Socialists,,VSP,9,0
+vic2026,vic-prahran,vic-prahran-10,Jonas,Morgan,Safety Victoria – Violent Crime Prevention,,OTH,10,0
+vic2026,vic-prahran,vic-prahran-11,Virsu,Shaun,One Nation Victoria,,ONP,11,0
+vic2026,vic-prahran,vic-prahran-12,Hopper,Meghan,Australian Labor Party,,ALP,12,0
+vic2026,vic-prahran,vic-prahran-13,Di Camillo,Angelica,The Greens,,GRN,13,0
+vic2026,vic-preston,vic-preston-1,Date,Tim,I'm Voting to Avoid the Fine,,OTH,1,0
+vic2026,vic-preston,vic-preston-2,Chin,Zheng,,,IND,2,0
+vic2026,vic-preston,vic-preston-3,Al Katranji,Hamza,Liberal,,LIB,3,0
+vic2026,vic-preston,vic-preston-4,Valencia,Julio,Family First,,FFP,4,0
+vic2026,vic-preston,vic-preston-5,Fowles,William,,,IND,5,0
+vic2026,vic-preston,vic-preston-6,Sangarya,Loki,The Greens,,GRN,6,1
+vic2026,vic-preston,vic-preston-7,Ashmore,Serena,Victorian Socialists,,VSP,7,0
+vic2026,vic-preston,vic-preston-8,Bryant,Mark,Free Palestine,,OTH,8,0
+vic2026,vic-preston,vic-preston-9,Guardiani,Franco,One Nation Victoria,,ONP,9,0
+vic2026,vic-preston,vic-preston-10,Dower,Simon,Climate Action Now,,OTH,10,0
+vic2026,vic-preston,vic-preston-11,Lambert,Nathan,Australian Labor Party,,ALP,11,0
+vic2026,vic-richmond,vic-richmond-1,Rindfleish,Harrison,One Nation Victoria,,ONP,1,0
+vic2026,vic-richmond,vic-richmond-2,Aponso,Charles,Liberal,,LIB,2,0
+vic2026,vic-richmond,vic-richmond-3,Dite,Chris,Victorian Socialists,,VSP,3,0
+vic2026,vic-richmond,vic-richmond-4,Mckenzie,Sarah,Australian Labor Party,,ALP,4,0
+vic2026,vic-richmond,vic-richmond-5,Maynard,Christine,,,IND,5,0
+vic2026,vic-richmond,vic-richmond-6,Gray,Bernadette,Libertarian (formerly Liberal Democrats),,LDP,6,0
+vic2026,vic-richmond,vic-richmond-7,Pead-Philipson,Jack,Australian Democrats,,DEM,7,0
+vic2026,vic-richmond,vic-richmond-8,De Vietri,Gabrielle,The Greens,,GRN,8,1
+vic2026,vic-richmond,vic-richmond-9,Meyer,David,,,IND,9,0
+vic2026,vic-ringwood,vic-ringwood-1,Halse,Rachel,Australian Labor Party,,ALP,1,0
+vic2026,vic-ringwood,vic-ringwood-2,Mcgowan,Nick,Liberal,,LIB,2,1
+vic2026,vic-ringwood,vic-ringwood-3,Norton,Christopher William,Labour DLP,,DLP,3,0
+vic2026,vic-ringwood,vic-ringwood-4,Huang,Elaine,Family First,,FFP,4,0
+vic2026,vic-ringwood,vic-ringwood-5,Cutts,Prue,,,IND,5,0
+vic2026,vic-ringwood,vic-ringwood-6,Mills,Amy,The Greens,,GRN,6,0
+vic2026,vic-ringwood,vic-ringwood-7,O'Connor,John,One Nation Victoria,,ONP,7,0
+vic2026,vic-ringwood,vic-ringwood-8,Walker,Lyndon,Animal Justice Party,,AJP,8,0
+vic2026,vic-ringwood,vic-ringwood-9,Gardner,Jack,Victorian Socialists,,VSP,9,0
+vic2026,vic-ripon,vic-ripon-1,Wojtkowski,Krzysztof,"Shooters, Fishers and Farmers Party Victoria",,SFF,1,0
+vic2026,vic-ripon,vic-ripon-2,Quince,Bernard,,,IND,2,0
+vic2026,vic-ripon,vic-ripon-3,Mcgrath,Mark,Family First,,FFP,3,0
+vic2026,vic-ripon,vic-ripon-4,Skruzny,Ronald,Labour DLP,,DLP,4,0
+vic2026,vic-ripon,vic-ripon-5,Brennan-Jones,Taylah,Victorian Socialists,,VSP,5,0
+vic2026,vic-ripon,vic-ripon-6,Barry,Jeff,Libertarian (formerly Liberal Democrats),,LDP,6,0
+vic2026,vic-ripon,vic-ripon-7,Andrei,Trevor Scott,,,IND,7,0
+vic2026,vic-ripon,vic-ripon-8,Haylett,Martha,Australian Labor Party,,ALP,8,0
+vic2026,vic-ripon,vic-ripon-9,Drylie,Tim,The Greens,,GRN,9,0
+vic2026,vic-ripon,vic-ripon-10,Buxton,Donna,One Nation Victoria,,ONP,10,0
+vic2026,vic-ripon,vic-ripon-11,Read,Megan,Liberal,,LIB,11,1
+vic2026,vic-ripon,vic-ripon-12,Armstrong,Jo,The Nationals,,NAT,12,0
+vic2026,vic-rowville,vic-rowville-1,Massey,David,The Greens,,GRN,1,0
+vic2026,vic-rowville,vic-rowville-2,Williams,Max,Liberal,,LIB,2,1
+vic2026,vic-rowville,vic-rowville-3,Dobrzynski,Fiona,Family First,,FFP,3,0
+vic2026,vic-rowville,vic-rowville-4,Shahbaz,Muhammad,Australian Labor Party,,ALP,4,0
+vic2026,vic-rowville,vic-rowville-5,Watt,Bradley,One Nation Victoria,,ONP,5,0
+vic2026,vic-rowville,vic-rowville-6,Robson,Scott,Libertarian (formerly Liberal Democrats),,LDP,6,0
+vic2026,vic-rowville,vic-rowville-7,Hiemstra,Lars,Victorian Socialists,,VSP,7,0
+vic2026,vic-sandringham,vic-sandringham-1,Stevenson,Lauren,Victorian Socialists,,VSP,1,0
+vic2026,vic-sandringham,vic-sandringham-2,Fotakis,Timon,The Greens,,GRN,2,0
+vic2026,vic-sandringham,vic-sandringham-3,Rowswell,Brad,Liberal,,LIB,3,1
+vic2026,vic-sandringham,vic-sandringham-4,Sagris-Desmond,Anastasia,Australian Labor Party,,ALP,4,0
+vic2026,vic-sandringham,vic-sandringham-5,Blight,Anthony,One Nation Victoria,,ONP,5,0
+vic2026,vic-shepparton,vic-shepparton-1,Sali,Shane,The Nationals,,NAT,1,1
+vic2026,vic-shepparton,vic-shepparton-2,White,Alison,Family First,,FFP,2,0
+vic2026,vic-shepparton,vic-shepparton-3,Verney,Grace,The Greens,,GRN,3,0
+vic2026,vic-shepparton,vic-shepparton-4,Hocking,Karen,Victorian Socialists,,VSP,4,0
+vic2026,vic-shepparton,vic-shepparton-5,Costa,Lou,,,IND,5,0
+vic2026,vic-shepparton,vic-shepparton-6,Fin,Cayla,Australian Labor Party,,ALP,6,0
+vic2026,vic-shepparton,vic-shepparton-7,Bryant,Phillip,One Nation Victoria,,ONP,7,0
+vic2026,vic-shepparton,vic-shepparton-8,Murphy-Ginger,Faith,Animal Justice Party,,AJP,8,0
+vic2026,vic-shepparton,vic-shepparton-9,Varkey,Johnson,,,IND,9,0
+vic2026,vic-south-barwon,vic-south-barwon-1,Thistleton,Rebecca,Australian Labor Party,,ALP,1,0
+vic2026,vic-south-barwon,vic-south-barwon-2,Nelson,Ron,,,IND,2,0
+vic2026,vic-south-barwon,vic-south-barwon-3,Barron,Alan,Family First,,FFP,3,0
+vic2026,vic-south-barwon,vic-south-barwon-4,Hedley,Freya,Socialist Alliance,,OTH,4,0
+vic2026,vic-south-barwon,vic-south-barwon-5,Gorman,Madilyn,Victorian Socialists,,VSP,5,0
+vic2026,vic-south-barwon,vic-south-barwon-6,Geard,Josh,One Nation Victoria,,ONP,6,0
+vic2026,vic-south-barwon,vic-south-barwon-7,Scherrer,Izzy,The Greens,,GRN,7,0
+vic2026,vic-south-barwon,vic-south-barwon-8,Pettit,Libby,Liberal,,LIB,8,1
+vic2026,vic-south-west-coast,vic-south-west-coast-1,Buchan,Tamhas,Family First,,FFP,1,0
+vic2026,vic-south-west-coast,vic-south-west-coast-2,Hughes,Richard,One Nation Victoria,,ONP,2,0
+vic2026,vic-south-west-coast,vic-south-west-coast-3,Govanstone,Andrew,Australian Labor Party,,ALP,3,0
+vic2026,vic-south-west-coast,vic-south-west-coast-4,Watts,Silver Rose,The Greens,,GRN,4,0
+vic2026,vic-south-west-coast,vic-south-west-coast-5,Britnell,Roma,Liberal,,LIB,5,1
+vic2026,vic-south-west-coast,vic-south-west-coast-6,Sheppard,Hera,Victorian Socialists,,VSP,6,0
+vic2026,vic-st-albans,vic-st-albans-1,Walker,Luân,The West Party,,OTH,1,0
+vic2026,vic-st-albans,vic-st-albans-2,Huynh,Thuc Bao,The Greens,,GRN,2,0
+vic2026,vic-st-albans,vic-st-albans-3,Nguyen,Leanna,Victorian Socialists,,VSP,3,0
+vic2026,vic-st-albans,vic-st-albans-4,Suleyman,Natalie,Australian Labor Party,,ALP,4,1
+vic2026,vic-st-albans,vic-st-albans-5,Dunstan,Rob,Liberal,,LIB,5,0
+vic2026,vic-st-albans,vic-st-albans-6,Janten,Kerry,,,IND,6,0
+vic2026,vic-st-albans,vic-st-albans-7,Hakizimana,Alex,Family First,,FFP,7,0
+vic2026,vic-st-albans,vic-st-albans-8,Cowell,John,One Nation Victoria,,ONP,8,0
+vic2026,vic-st-albans,vic-st-albans-9,Davinder Kaur,,The Republican,,OTH,9,0
+vic2026,vic-sunbury,vic-sunbury-1,Bremner,Adam,Victorian Socialists,,VSP,1,0
+vic2026,vic-sunbury,vic-sunbury-2,Dabrowski,Elita,One Nation Victoria,,ONP,2,0
+vic2026,vic-sunbury,vic-sunbury-3,Vine,Geoff,The West Party,,OTH,3,0
+vic2026,vic-sunbury,vic-sunbury-4,Cottom,Simmone,Liberal,,LIB,4,1
+vic2026,vic-sunbury,vic-sunbury-5,Bull,Josh,Australian Labor Party,,ALP,5,0
+vic2026,vic-sunbury,vic-sunbury-6,Mohr,Rohanna,Animal Justice Party,,AJP,6,0
+vic2026,vic-sunbury,vic-sunbury-7,Bethi,Bhasker Reddy,The Republican,,OTH,7,0
+vic2026,vic-sunbury,vic-sunbury-8,Stafford,John,Labour DLP,,DLP,8,0
+vic2026,vic-sunbury,vic-sunbury-9,Medcraft,Steve Jack,,,IND,9,0
+vic2026,vic-sunbury,vic-sunbury-10,Granger-Brown,Lauren,The Greens,,GRN,10,0
+vic2026,vic-sunbury,vic-sunbury-11,Batres,Elmer,Family First,,FFP,11,0
+vic2026,vic-sydenham,vic-sydenham-1,Vandenberg,Ashleigh,,,IND,1,0
+vic2026,vic-sydenham,vic-sydenham-2,Croes,Nancy G,Family First,,FFP,2,0
+vic2026,vic-sydenham,vic-sydenham-3,Lankala Kenderla,Laxmi,The Republican,,OTH,3,0
+vic2026,vic-sydenham,vic-sydenham-4,Lancashire,Bruce,The West Party,,OTH,4,0
+vic2026,vic-sydenham,vic-sydenham-5,Kerr,Maria,,,IND,5,0
+vic2026,vic-sydenham,vic-sydenham-6,Bauch,Joh,One Nation Victoria,,ONP,6,0
+vic2026,vic-sydenham,vic-sydenham-7,Moussi,Nathalie,Liberal,,LIB,7,1
+vic2026,vic-sydenham,vic-sydenham-8,Sinclair,Brandon,Labour DLP,,DLP,8,0
+vic2026,vic-sydenham,vic-sydenham-9,Poon,Bruce,Animal Justice Party,,AJP,9,0
+vic2026,vic-sydenham,vic-sydenham-10,Rasic,Uros,Australian Labor Party,,ALP,10,0
+vic2026,vic-sydenham,vic-sydenham-11,Jane,Maggie,The Greens,,GRN,11,0
+vic2026,vic-sydenham,vic-sydenham-12,Khan,Shania,Victorian Socialists,,VSP,12,0
+vic2026,vic-tarneit,vic-tarneit-1,Moinuddin,Aijaz,,,IND,1,0
+vic2026,vic-tarneit,vic-tarneit-2,Wight,Dylan,Australian Labor Party,,ALP,2,0
+vic2026,vic-tarneit,vic-tarneit-3,Islam,SM Zaberul,,,IND,3,0
+vic2026,vic-tarneit,vic-tarneit-4,Elsbury,Andrew,The West Party,,OTH,4,0
+vic2026,vic-tarneit,vic-tarneit-5,Van Keulen,Leah,Victorian Socialists,,VSP,5,0
+vic2026,vic-tarneit,vic-tarneit-6,Niyongabire,Horizana,Family First,,FFP,6,0
+vic2026,vic-tarneit,vic-tarneit-7,Ahmed,Rahima Ibrahim,,,IND,7,0
+vic2026,vic-tarneit,vic-tarneit-8,Rahn,Maurita,Animal Justice Party,,AJP,8,0
+vic2026,vic-tarneit,vic-tarneit-9,Villagonzalo,Walter,One Nation Victoria,,ONP,9,0
+vic2026,vic-tarneit,vic-tarneit-10,Rifai,A. Raheem,The Greens,,GRN,10,0
+vic2026,vic-tarneit,vic-tarneit-11,Upparlapalle,Venkat Ram,Liberal,,LIB,11,1
+vic2026,vic-tarneit,vic-tarneit-12,Sudhagani,Sindhu,The Republican,,OTH,12,0
+vic2026,vic-thomastown,vic-thomastown-1,Rancie,Rob,Family First,,FFP,1,0
+vic2026,vic-thomastown,vic-thomastown-2,Stojcevski,Belinda,Liberal,,LIB,2,1
+vic2026,vic-thomastown,vic-thomastown-3,Anthony,Nadia,One Nation Victoria,,ONP,3,0
+vic2026,vic-thomastown,vic-thomastown-4,Reddy,Priya,Victorian Socialists,,VSP,4,0
+vic2026,vic-thomastown,vic-thomastown-5,Halfpenny,Bronwyn,Australian Labor Party,,ALP,5,0
+vic2026,vic-thomastown,vic-thomastown-6,Trewella,Gavin,The Greens,,GRN,6,0
+vic2026,vic-warrandyte,vic-warrandyte-1,Stanley,John,Victorian Socialists,,VSP,1,0
+vic2026,vic-warrandyte,vic-warrandyte-2,Werner,Nicole,Liberal,,LIB,2,1
+vic2026,vic-warrandyte,vic-warrandyte-3,Paterson,Rebecca,Australian Labor Party,,ALP,3,0
+vic2026,vic-warrandyte,vic-warrandyte-4,Schwab,Caleb,Libertarian (formerly Liberal Democrats),,LDP,4,0
+vic2026,vic-warrandyte,vic-warrandyte-5,Muradian,Vanessa,The Greens,,GRN,5,0
+vic2026,vic-warrandyte,vic-warrandyte-6,Burnside,Mark,One Nation Victoria,,ONP,6,0
+vic2026,vic-wendouree,vic-wendouree-1,Addison,Juliana,Australian Labor Party,,ALP,1,0
+vic2026,vic-wendouree,vic-wendouree-2,Robinson,Stuart,One Nation Victoria,,ONP,2,0
+vic2026,vic-wendouree,vic-wendouree-3,Byrne,Ruth,Family First,,FFP,3,0
+vic2026,vic-wendouree,vic-wendouree-4,Meagher,Chris,Victorian Socialists,,VSP,4,0
+vic2026,vic-wendouree,vic-wendouree-5,Ronan,Gav,Liberal,,LIB,5,1
+vic2026,vic-wendouree,vic-wendouree-6,Collins,Melissa,Animal Justice Party,,AJP,6,0
+vic2026,vic-wendouree,vic-wendouree-7,Burns,Ellen,The Greens,,GRN,7,0
+vic2026,vic-werribee,vic-werribee-1,Hopper,Paul,The West Party,,OTH,1,0
+vic2026,vic-werribee,vic-werribee-2,Kumar,Tushar,The Greens,,GRN,2,0
+vic2026,vic-werribee,vic-werribee-3,Pateras,Paul,One Nation Victoria,,ONP,3,0
+vic2026,vic-werribee,vic-werribee-4,Clark,Reece,Liberal,,LIB,4,1
+vic2026,vic-werribee,vic-werribee-5,Emerson,Matt,Family First,,FFP,5,0
+vic2026,vic-werribee,vic-werribee-6,Lister,John,Australian Labor Party,,ALP,6,0
+vic2026,vic-werribee,vic-werribee-7,Orchard,Jeremy,Labour DLP,,DLP,7,0
+vic2026,vic-werribee,vic-werribee-8,Munro,Sue,Victorian Socialists,,VSP,8,0
+vic2026,vic-werribee,vic-werribee-9,Raizada,Monica Sharma,,,IND,9,0
+vic2026,vic-werribee,vic-werribee-10,Kayagurla,Sandhya,The Republican,,OTH,10,0
+vic2026,vic-williamstown,vic-williamstown-1,Martin,Oskar,Victorian Socialists,,VSP,1,0
+vic2026,vic-williamstown,vic-williamstown-2,Hocking,Ben,The Greens,,GRN,2,1
+vic2026,vic-williamstown,vic-williamstown-3,O'Regan,Bruce,Family First,,FFP,3,0
+vic2026,vic-williamstown,vic-williamstown-4,Loughnan,Catherine,One Nation Victoria,,ONP,4,0
+vic2026,vic-williamstown,vic-williamstown-5,Yarra,Sagar Reddy,The Republican,,OTH,5,0
+vic2026,vic-williamstown,vic-williamstown-6,Gannon,Gill,The West Party,,OTH,6,0
+vic2026,vic-williamstown,vic-williamstown-7,Horne,Melissa,Australian Labor Party,,ALP,7,0
+vic2026,vic-williamstown,vic-williamstown-8,Briffa,Tony,,,IND,8,0
+vic2026,vic-williamstown,vic-williamstown-9,Lindemann,Paul,Liberal,,LIB,9,0
+vic2026,vic-yan-yean,vic-yan-yean-1,Kathage,Lauren,Australian Labor Party,,ALP,1,0
+vic2026,vic-yan-yean,vic-yan-yean-2,Johnson,Jeremy,One Nation Victoria,,ONP,2,0
+vic2026,vic-yan-yean,vic-yan-yean-3,Bell,Andrew,Victorian Socialists,,VSP,3,0
+vic2026,vic-yan-yean,vic-yan-yean-4,Hall,James,Family First,,FFP,4,0
+vic2026,vic-yan-yean,vic-yan-yean-5,Okatan,Sinan,Animal Justice Party,,AJP,5,0
+vic2026,vic-yan-yean,vic-yan-yean-6,Dow,Amanda,Liberal,,LIB,6,1
+vic2026,vic-yan-yean,vic-yan-yean-7,Mohammed,Gufran,The Greens,,GRN,7,0
+vic2026,vic-yan-yean,vic-yan-yean-8,Cheers,Troy,Libertarian (formerly Liberal Democrats),,LDP,8,0

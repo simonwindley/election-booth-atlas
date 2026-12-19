@@ -74,3 +74,6 @@ tools/backups/**/*.sqlite
 tools/calib/node_modules/
 site/index_fit.html
 tools/calib/runs/
+data/elections_*.sqlite
+data/elections_*.sqlite-journal
+data/senate/dop/*.zip

@@ -16,6 +16,7 @@ ELECTIONS = {
     'vic2014': ('state', '2014-11-29', 'Victorian state election 2014'),
     'vic2018': ('state', '2018-11-24', 'Victorian state election 2018'),
     'vic2022': ('state', '2022-11-26', 'Victorian state election 2022'),
+    'vic2026': ('state', '2026-11-28', 'Victorian state election 2026'),
     'vic2023n': ('state', '2023-01-28', 'Narracan supplementary election 2023'),
     'fed2004': ('federal', '2004-10-09', 'Federal election 2004'),
     'fed2007': ('federal', '2007-11-24', 'Federal election 2007'),
@@ -66,7 +67,8 @@ def main(db_path, data_dir):
         old = pd.read_csv(f'{data_dir}/venues/aec_old_booth_venue.csv')
         ab = pd.concat([ab[~ab.election_id.isin(old.election_id.unique())], old[old.venue_id.notna()][['election_id', 'booth_id', 'venue_id']]], ignore_index=True)
     ab.to_sql('aec_booth_venue', con, index=False)
-    pd.read_csv(f'{data_dir}/venues/geocoded.csv').to_sql('geocoded', con, index=False)
+    gc = [pd.read_csv(f'{data_dir}/venues/geocoded.csv')] + ([pd.read_csv(f'{data_dir}/venues/geocoded_vic2026.csv')] if os.path.exists(f'{data_dir}/venues/geocoded_vic2026.csv') else [])   # + 2026 booths placed from the VEC's venue list
+    pd.concat(gc, ignore_index=True).to_sql('geocoded', con, index=False)
     if os.path.exists(f'{data_dir}/senate/senators_elected.csv'):
         pd.read_csv(f'{data_dir}/senate/senators_elected.csv').to_sql('senators_elected', con, index=False)
     # booth -> venue, lat, lon for every election: AEC booths via their own venue ids, VEC via the match table
