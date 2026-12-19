@@ -869,6 +869,8 @@ table.data th.pcol, table.data td.pcol { text-align: left; }
 .lcp-ab .bar { display: flex; height: 14px; border-radius: 4px; overflow: hidden; background: var(--surface-2, #EEE9DF); }
 .lcp-ab .bar i { display: block; height: 100%; }
 @media (max-width: 640px) { .lcp-bars, .lcp-ab { grid-template-columns: minmax(90px, 130px) 1fr 44px; font-size: 13px; } }
+.lcc-cands .cbc-row.cur .cbc-name { font-weight: 700; }
+.cbc-modes { display: inline-flex; gap: 6px; }
 </style>
 
 </head>
@@ -2270,6 +2272,14 @@ async function pollLcOff() {
 }
 // ---- every earlier upper-house count, 2006-2022 (site/data/lc_cbc.json.gz, from tools/lc_official_cbc.py past): {election: {region: count}}
 const LCCBC = { j: null, loading: null };
+// candidate-level detail for the count by count, fetched only when someone switches to Candidates
+const LCCAND = { off: null, past: null, p: {} };
+function ensureLcCand(past) {
+  const k = past ? 'past' : 'off'; if (LCCAND[k]) return Promise.resolve(LCCAND[k]);
+  if (!LCCAND.p[k]) LCCAND.p[k] = (past ? loadGz('lc_cbc_cand') : fetch(`${DATA}live/lc_official_cand.json?t=${Date.now()}`, { cache: 'no-store' }).then(r => r.ok ? r.json() : null))
+    .then(j => (LCCAND[k] = j || {})).catch(() => (LCCAND[k] = {}));
+  return LCCAND.p[k];
+}
 function ensureLcCbc() { if (LCCBC.j) return Promise.resolve(LCCBC.j); if (!LCCBC.loading) LCCBC.loading = loadGz('lc_cbc').then(j => (LCCBC.j = j || {})).catch(() => (LCCBC.j = {})); return LCCBC.loading; }
 const lcYear = (eid) => { const e = idx.electionById && idx.electionById.get(eid); return e ? shortName(e).replace(/\D+/g, '') : String(eid).replace(/\D+/g, ''); };
 function lcPrevEid(eid, cid) {   // the upper-house election before this one for the region, if we hold it
@@ -2375,6 +2385,8 @@ function lcStepper(rid, autoplay, eid) {   // eid: an earlier election's real co
   const scale = Math.max(2.2, ...snaps.flatMap(S => Object.values(S.q).filter(v => v != null))) * 1.04;
   const seatAt = []; snaps.forEach((S, i) => { while (seatAt.length < S.el.length) seatAt.push({ k: S.el[seatAt.length], i }); });
   const st = { k: 0 }; let timer = null, anim = null;
+  st.mode = OFF && CBC_STATE.get('lcmode') === 'c' ? 'c' : 'g';   // groups or candidates (the official counts only)
+  const candData = () => { const src = PAST ? LCCAND.past && LCCAND.past[eid] : LCCAND.off && LCCAND.off.regions; return src ? src[rid] : null; };
   const wrap = h('div', { class: 'cbc lcc' });
   const stopAll = () => { if (timer) { clearInterval(timer); timer = null; } if (anim) { cancelAnimationFrame(anim); anim = null; } };
   const elCount = (i) => { const e = {}; for (const k of snaps[i].el) e[k] = (e[k] || 0) + 1; return e; };
@@ -2425,6 +2437,29 @@ function lcStepper(rid, autoplay, eid) {   // eid: an earlier election's real co
     const ex = S.ex || 0; rows.append(h('div', { class: 'cbc-row lcc-ex' }, h('span', { class: 'cbc-name hint' }, 'Exhausted'), h('div', { class: 'cbc-track' }, h('i', { class: 'cbc-base', style: `width:${(100 * ex / scale).toFixed(2)}%;background:var(--fg-3)` })), h('span', { class: 'cbc-num' }, qs(ex))));
     return rows;
   };
+  // candidates: one row per candidate, grouped by party in the groups' order and coloured by party; bars in quotas, figures in votes
+  const candChart = (i) => {
+    const C = candData(); if (!C) return h('div', { class: 'hint', style: 'padding:8px 0' }, 'Loading the candidates…');
+    if (!C.ord) { const gi = (k) => { const x = order.indexOf(k); return x < 0 ? 999 : x; };
+      C.ord = C.cands.map((c, ix) => ix).sort((a, b) => gi(C.cands[a][0]) - gi(C.cands[b][0]) || C.cv[0][b] - C.cv[0][a] || a - b);   // within a party: most first preferences first (the ticket's top)
+      C.scale = Math.max(1.2, ...C.cv.flat().map(v => v / QV)) * 1.04; }
+    const sc = C.scale, V = C.cv[i], PV = i ? C.cv[i - 1] : null, act = i ? steps[i - 1] : null, who = i ? C.sc[i - 1] : -1, moving = !!(act && (act[0] === 'exclude' || act[0] === 'surplus'));
+    const rows = h('div', { class: 'cbc-rows lcc-rows lcc-cands' });
+    for (let qn = 1; qn <= Math.floor(sc); qn++) rows.append(h('div', { class: 'cbc-need lcc-q', style: `left:calc(var(--cbc-name) + 6px + (100% - var(--cbc-name) - var(--cbc-num) - 12px) * ${(qn / sc).toFixed(4)})` }, h('span', {}, qn === 1 ? '1 quota' : String(qn))));
+    for (const ix of C.ord) {
+      const [k, name] = C.cands[ix], v = V[ix] / QV, pv = PV ? PV[ix] / QV : null;
+      const out = C.cx[ix] != null && C.cx[ix] < i, leaving = C.cx[ix] === i, el = C.ce[ix] != null && C.ce[ix] <= i;
+      const add = moving && ix !== who && pv != null ? Math.max(0, v - pv) : 0, base = out || leaving ? 0 : Math.max(0, v - add), gain = PV && moving && ix !== who ? V[ix] - PV[ix] : 0;
+      const track = h('div', { class: 'cbc-track' }, h('i', { class: 'cbc-base', style: `width:${(100 * base / sc).toFixed(2)}%;background:${col(k)}` }),
+        h('i', { class: 'cbc-add', style: `left:${(100 * base / sc).toFixed(2)}%;width:${(100 * add / sc).toFixed(2)}%;background:${moving ? col(act[1]) : 'transparent'}` }));
+      const num = out ? h('span', { class: 'cbc-num muted' }, `out, step ${C.cx[ix]}`)
+        : leaving ? h('span', { class: 'cbc-num neg' }, `−${fmt(PV[ix])} · out`)
+        : h('span', { class: 'cbc-num' }, h('b', {}, fmt(V[ix])), h('small', {}, gain >= 1 ? ` +${fmt(gain)}` : ''));
+      rows.append(h('div', { class: 'cbc-row' + (out ? ' gone' : '') + (leaving ? ' leaving' : '') + (el ? ' won' : '') + (ix === who ? ' cur' : ''), title: `${name} (${nm(k)})` },
+        h('span', { class: 'cbc-name' }, h('span', { class: 'chip' }, h('i', { style: `background:${col(k)}` }), name + (el ? ' ✓' : ''))), track, num));
+    }
+    const ex = snaps[i].ex || 0; rows.append(h('div', { class: 'cbc-row lcc-ex' }, h('span', { class: 'cbc-name hint' }, 'Exhausted'), h('div', { class: 'cbc-track' }, h('i', { class: 'cbc-base', style: `width:${(100 * ex / sc).toFixed(2)}%;background:var(--fg-3)` })), h('span', { class: 'cbc-num' }, fmt(Math.round(ex * QV)))));
+    return h('div', {}, h('div', { class: 'hint', style: 'margin:2px 0 6px' }, 'One row per candidate, grouped by party: the votes each holds (bars in quotas). ✓ elected; striped: votes that arrived at this step; the step\'s own candidate in bold.'), rows); };
   const capSlot = h('div', { class: 'cbc-cap', 'aria-live': 'polite' }), chartSlot = h('div'), seatSlot = h('div');
   const animOn = () => CBC_STATE.has('anim') ? CBC_STATE.get('anim') : !(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches);
   // the move from step i-1 to step i: every bar slides from where it was; an excluded group counts down while the others count up
@@ -2469,12 +2504,19 @@ function lcStepper(rid, autoplay, eid) {   // eid: an earlier election's real co
         flowRows.push(tr); return tr; })))));
   if (CBC_STATE.get('flowsOpen')) flows.open = true;
   function setCtl(k) { flowRows.forEach((r, n) => r.classList.toggle('cur', n + 1 === k)); bPrev.disabled = k === 0; bNext.disabled = k >= N; range.value = String(k); kLab.textContent = k === 0 ? 'First preferences' : `Step ${k} of ${N}`; bPlay.textContent = timer ? 'Pause' : (k >= N ? 'Replay' : 'Play'); }
-  function show(k) { st.k = Math.max(0, Math.min(k, N)); capSlot.textContent = caption(st.k); seatSlot.replaceChildren(seatsRow(st.k)); chartSlot.replaceChildren(rowsChart(st.k)); setCtl(st.k); }
-  function step() { if (st.k >= N) return; if (!animOn()) { show(st.k + 1); return; } st.k++; animateTo(st.k); }
+  function show(k) { st.k = Math.max(0, Math.min(k, N)); capSlot.textContent = caption(st.k); seatSlot.replaceChildren(seatsRow(st.k)); chartSlot.replaceChildren(st.mode === 'c' ? candChart(st.k) : rowsChart(st.k)); setCtl(st.k); }
+  function step() { if (st.k >= N) return; if (!animOn() || st.mode === 'c') { show(st.k + 1); return; } st.k++; animateTo(st.k); }
   function play() { stopAll(); if (st.k >= N) show(0); timer = setInterval(() => { if (!wrap.isConnected) { stopAll(); return; } if (st.k >= N) { stopAll(); setCtl(st.k); return; } step(); }, animOn() ? 1700 : 900); step(); setCtl(st.k); }
   const animBtn = h('button', { type: 'button', class: 'cbc-tab cbc-anim' + (animOn() ? ' on' : ''), 'aria-pressed': String(animOn()), title: 'Show the votes counting across, one step at a time',
     onclick: (ev) => { stopAll(); const v = !animOn(); CBC_STATE.set('anim', v); ev.currentTarget.classList.toggle('on', v); ev.currentTarget.setAttribute('aria-pressed', String(v)); ev.currentTarget.textContent = v ? 'Count up: on' : 'Count up: off'; show(st.k); } }, animOn() ? 'Count up: on' : 'Count up: off');
-  wrap.append(seatSlot, h('div', { class: 'cbc-tabs' }, h('span', { class: 'cbc-tab on' }, 'Rows'), animBtn), h('div', { class: 'cbc-ctl' }, bPrev, bPlay, bNext, range, kLab), capSlot, chartSlot,
+  const modeBtn = (m, label, title) => h('button', { type: 'button', class: 'cbc-tab cbc-mode' + (st.mode === m ? ' on' : ''), 'data-m': m, 'aria-pressed': String(st.mode === m), title,
+    onclick: (ev) => { stopAll(); st.mode = m; CBC_STATE.set('lcmode', m);
+      for (const b of ev.currentTarget.parentElement.querySelectorAll('.cbc-mode')) { const on = b.dataset.m === m; b.classList.toggle('on', on); b.setAttribute('aria-pressed', String(on)); }
+      if (m === 'c' && !candData()) ensureLcCand(PAST).then(() => { if (wrap.isConnected && st.mode === 'c') show(st.k); });
+      show(st.k); } }, label);
+  const modes = OFF ? h('span', { class: 'cbc-modes', role: 'group', 'aria-label': 'Show' }, modeBtn('g', 'Groups', 'One row per group (party)'), modeBtn('c', 'Candidates', 'One row per candidate: follow each one out of the count')) : h('span', { class: 'cbc-tab on' }, 'Rows');
+  if (st.mode === 'c' && !candData()) ensureLcCand(PAST).then(() => { if (wrap.isConnected && st.mode === 'c') show(st.k); });
+  wrap.append(seatSlot, h('div', { class: 'cbc-tabs' }, modes, animBtn), h('div', { class: 'cbc-ctl' }, bPrev, bPlay, bNext, range, kLab), capSlot, chartSlot,
     h('p', { class: 'hint', style: 'margin-top:6px' }, OFF ? (PAST ? 'Group voting tickets: before 2026, a vote above the line followed its group\'s registered ticket, so most preferences went where the parties sent them. ' : '') + 'The VEC\'s count, in quotas: each group\'s line is the votes held by its candidates still in the count. Each line is a quota. One step for each candidate elected, excluded or passing on a surplus; the VEC runs each transfer as several counts, one per transfer value, and the step says which. Striped: votes that arrived at that step. Source: the VEC\'s distribution of preferences.' : 'Our projected count (the middle scenario), in quotas. Each line is a quota. A group that fills a seat keeps any surplus for its next candidate; when a group is excluded its votes go to the next group its voters numbered (striped: just arrived), or exhaust. The VEC counts the real preferences over the next two weeks.'), flows);
   show(0); if (autoplay) setTimeout(play, 500);
   const stop = () => { stopAll(); setCtl(st.k); };

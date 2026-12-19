@@ -62,6 +62,7 @@ def build(d, Q, look):
         return {'q': q, 'el': list(el), 'ex': round(float(PT.at[n, 'Exhausted'] / Q), 4) if 'Exhausted' in PT else 0.0}
 
     snaps, steps, elc = [snap(1)], [], []
+    snapn, scol = [1], []   # the VEC count behind each snapshot; the candidate behind each step
 
     def elect(n):
         for c in sorted(el_at.get(n, []), key=lambda c: -PT.at[n, c]):
@@ -69,7 +70,7 @@ def build(d, Q, look):
                 continue
             k = key(c); before = gval(n, k)
             status[c] = 'el'; nel[k] += 1; el.append(k)
-            steps.append(['quota' if PT.at[n, c] >= Q else 'fill', k, round(float(before), 3), label(c), n, n]); snaps.append(snap(n))
+            steps.append(['quota' if PT.at[n, c] >= Q else 'fill', k, round(float(before), 3), label(c), n, n]); snaps.append(snap(n)); snapn.append(n); scol.append(c)
             elc.append(c)
 
     elect(1)
@@ -90,18 +91,28 @@ def build(d, Q, look):
         qv = (PT.at[n - 1, c] - (Q if kind == 'Surplus' else 0)) / Q
         if kind == 'Exclusion':
             status[c] = 'out'
-        steps.append(['exclude' if kind == 'Exclusion' else 'surplus', k, round(float(qv), 4), label(c), n, b]); snaps.append(snap(b))
+        steps.append(['exclude' if kind == 'Exclusion' else 'surplus', k, round(float(qv), 6), label(c), n, b]); snaps.append(snap(b)); snapn.append(b); scol.append(c)
         for x in range(n, b + 1):
             elect(x)
         n = b + 1
     elect(N)
     elected_cols = elc
-    return {'snaps': snaps, 'steps': steps, 'quota': Q, 'elected': el, 'exhausted': snaps[-1]['ex'], 'official': True, 'counts': N}, elected_cols
+    # candidate detail (loaded by the site only when asked for): ballot order, each candidate's votes at every snapshot,
+    # the snapshot each was excluded / elected at, and the candidate behind each step
+    ballot = [c for c in d['column'].unique() if c in status]
+    ix = {c: i for i, c in enumerate(ballot)}
+    cx, ce = [None] * len(ballot), [None] * len(ballot)
+    for i, (st, c) in enumerate(zip(steps, scol)):
+        if st[0] == 'exclude': cx[ix[c]] = i + 1
+        elif st[0] in ('quota', 'fill'): ce[ix[c]] = i + 1
+    assert len(snapn) == len(snaps)
+    cand = {'cands': [[key(c), label(c)] for c in ballot], 'cv': [[int(round(float(PT.at[n, c]))) for c in ballot] for n in snapn], 'cx': cx, 'ce': ce, 'sc': [ix[c] for c in scol]}
+    return {'snaps': snaps, 'steps': steps, 'quota': Q, 'elected': el, 'exhausted': snaps[-1]['ex'], 'official': True, 'counts': N, '_cand': cand}, elected_cols
 
 
 def past(out='site/data/lc_cbc.json.gz'):
     from src.parties import canon_from_name
-    res = {}
+    res, cand = {}, {}
     for y in (2006, 2010, 2014, 2018, 2022):
         eid = f'vic{y}'
         D = pd.read_csv(f'data/{eid}/lc_dop.csv'); C = pd.read_csv(f'data/{eid}/lc_candidates.csv'); K = pd.read_csv(f'data/{eid}/lc_contests.csv')
@@ -124,10 +135,15 @@ def past(out='site/data/lc_cbc.json.gz'):
             B['groups'] = {k: v for k, v in groups.items() if k in B['snaps'][0]['q']}
             ok = len(B['elected']) == 5
             print(f'{eid} {rid}: {B["counts"]} counts -> {len(B["steps"])} steps; elected ' + ', '.join(f"{label(c)} ({groups[look[c]]['party']})" for c in ecols) + ('' if ok else '  <-- CHECK'))
+            cand.setdefault(eid, {})[rid] = B.pop('_cand')
             res[eid][rid] = B
     with gzip.open(out, 'wt') as f:
         json.dump(res, f, separators=(',', ':'))
     print('wrote', out, os.path.getsize(out), 'bytes')
+    out2 = out.replace('lc_cbc', 'lc_cbc_cand')
+    with gzip.open(out2, 'wt') as f:
+        json.dump(cand, f, separators=(',', ':'))
+    print('wrote', out2, os.path.getsize(out2), 'bytes')
 
 
 def y2026(src, out='site/data/live/lc_official.json'):
@@ -175,9 +191,14 @@ def y2026(src, out='site/data/live/lc_official.json'):
         got = [label(c) for c in ecols]
         same = [ck(*w.split(',', 1)) if ',' in w else w for w in want] == [ck(*c.split(',', 1)) for c in ecols]
         print(f'{region}: {B["counts"]} counts -> {len(B["steps"])} steps; elected {got} | VEC page {want} | {"MATCH" if same else "CHECK ORDER/NAMES"}')
+        res.setdefault('cand', {})[rid] = B.pop('_cand')
         res['regions'][rid] = {'base': B}
+    cand = res.pop('cand', {})
     json.dump(res, open(out, 'w'), separators=(',', ':'))
     print('wrote', out, os.path.getsize(out), 'bytes')
+    out2 = out.replace('lc_official', 'lc_official_cand')
+    json.dump({'generated': res['generated'], 'regions': cand}, open(out2, 'w'), separators=(',', ':'))
+    print('wrote', out2, os.path.getsize(out2), 'bytes')
 
 
 if __name__ == '__main__':
