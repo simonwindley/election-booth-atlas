@@ -2,66 +2,66 @@
  "method": "member_effects measures the open-seat penalty on the party's first-preference share; seat_swing_deviation measures seats on\nthe two-party-preferred count with the last margin held constant, and finds a much smaller effect. This decomposes the gap.\nFor every seat whose member's party was Labor or the Coalition, the change in each quantity is measured against the same\nparty's seats with a veteran member standing again at the same election (election x party baseline, as in member_effects):",
  "all": {
   "fp_party": {
-   "open_minus_veteran": -2.67,
-   "lo": -3.55,
-   "hi": -1.77,
-   "n_open": 100
+   "open_minus_veteran": -2.71,
+   "lo": -3.67,
+   "hi": -1.78,
+   "n_open": 120
   },
   "fp_other_major": {
-   "open_minus_veteran": 0.12,
-   "lo": -0.68,
-   "hi": 0.89,
-   "n_open": 100
+   "open_minus_veteran": -0.14,
+   "lo": -0.98,
+   "hi": 0.56,
+   "n_open": 120
   },
   "fp_minor": {
-   "open_minus_veteran": 2.55,
-   "lo": 1.39,
-   "hi": 3.69,
-   "n_open": 100
+   "open_minus_veteran": 2.85,
+   "lo": 1.75,
+   "hi": 3.96,
+   "n_open": 120
   },
   "n_candidates": {
-   "open_minus_veteran": 0.65,
-   "lo": 0.25,
-   "hi": 1.03,
-   "n_open": 100
+   "open_minus_veteran": 0.52,
+   "lo": 0.16,
+   "hi": 0.86,
+   "n_open": 120
   },
   "tpp_party": {
-   "open_minus_veteran": -1.07,
-   "lo": -1.72,
-   "hi": -0.43,
-   "n_open": 83
+   "open_minus_veteran": -1.08,
+   "lo": -1.78,
+   "hi": -0.46,
+   "n_open": 95
   }
  },
  "state": {
   "fp_party": {
-   "open_minus_veteran": -2.25,
-   "lo": -3.43,
-   "hi": -1.22,
-   "n_open": 69
+   "open_minus_veteran": -2.39,
+   "lo": -3.55,
+   "hi": -1.24,
+   "n_open": 89
   },
   "fp_other_major": {
-   "open_minus_veteran": -0.24,
-   "lo": -1.28,
-   "hi": 0.75,
-   "n_open": 69
+   "open_minus_veteran": -0.51,
+   "lo": -1.45,
+   "hi": 0.41,
+   "n_open": 89
   },
   "fp_minor": {
-   "open_minus_veteran": 2.5,
-   "lo": 1.09,
-   "hi": 3.94,
-   "n_open": 69
+   "open_minus_veteran": 2.9,
+   "lo": 1.55,
+   "hi": 4.24,
+   "n_open": 89
   },
   "n_candidates": {
-   "open_minus_veteran": 0.5,
-   "lo": 0.12,
-   "hi": 0.89,
-   "n_open": 69
+   "open_minus_veteran": 0.36,
+   "lo": -0.0,
+   "hi": 0.71,
+   "n_open": 89
   },
   "tpp_party": {
-   "open_minus_veteran": -0.81,
-   "lo": -1.61,
-   "hi": 0.09,
-   "n_open": 59
+   "open_minus_veteran": -0.86,
+   "lo": -1.63,
+   "hi": 0.03,
+   "n_open": 71
   }
  },
  "federal": {
@@ -90,159 +90,149 @@
    "n_open": 31
   },
   "tpp_party": {
-   "open_minus_veteran": -1.72,
-   "lo": -2.45,
-   "hi": -0.97,
+   "open_minus_veteran": -1.73,
+   "lo": -2.48,
+   "hi": -0.95,
    "n_open": 24
   }
  },
  "labor_seats": {
   "fp_party": {
-   "open_minus_veteran": -2.5,
-   "lo": -3.69,
-   "hi": -1.46,
-   "n_open": 63
+   "open_minus_veteran": -2.32,
+   "lo": -3.28,
+   "hi": -1.32,
+   "n_open": 76
   },
   "fp_other_major": {
-   "open_minus_veteran": 0.13,
-   "lo": -0.84,
-   "hi": 1.09,
-   "n_open": 63
+   "open_minus_veteran": -0.48,
+   "lo": -1.48,
+   "hi": 0.44,
+   "n_open": 76
   },
   "fp_minor": {
-   "open_minus_veteran": 2.37,
-   "lo": 1.03,
-   "hi": 3.84,
-   "n_open": 63
+   "open_minus_veteran": 2.8,
+   "lo": 1.61,
+   "hi": 4.05,
+   "n_open": 76
   },
   "n_candidates": {
-   "open_minus_veteran": 0.41,
-   "lo": -0.05,
-   "hi": 0.89,
-   "n_open": 63
+   "open_minus_veteran": 0.22,
+   "lo": -0.24,
+   "hi": 0.66,
+   "n_open": 76
   },
   "tpp_party": {
-   "open_minus_veteran": -0.69,
-   "lo": -1.57,
-   "hi": 0.18,
-   "n_open": 53
+   "open_minus_veteran": -0.85,
+   "lo": -1.62,
+   "hi": -0.05,
+   "n_open": 63
   }
  },
  "coalition_seats": {
   "fp_party": {
-   "open_minus_veteran": -2.98,
-   "lo": -4.31,
-   "hi": -1.58,
-   "n_open": 37
+   "open_minus_veteran": -3.38,
+   "lo": -5.15,
+   "hi": -1.64,
+   "n_open": 44
   },
   "fp_other_major": {
-   "open_minus_veteran": 0.11,
-   "lo": -1.02,
-   "hi": 1.25,
-   "n_open": 37
+   "open_minus_veteran": 0.45,
+   "lo": -0.66,
+   "hi": 1.59,
+   "n_open": 44
   },
   "fp_minor": {
-   "open_minus_veteran": 2.87,
-   "lo": 1.14,
-   "hi": 4.78,
-   "n_open": 37
+   "open_minus_veteran": 2.93,
+   "lo": 0.96,
+   "hi": 4.89,
+   "n_open": 44
   },
   "n_candidates": {
-   "open_minus_veteran": 1.05,
-   "lo": 0.45,
-   "hi": 1.61,
-   "n_open": 37
+   "open_minus_veteran": 1.04,
+   "lo": 0.52,
+   "hi": 1.58,
+   "n_open": 44
   },
   "tpp_party": {
-   "open_minus_veteran": -1.75,
-   "lo": -2.61,
-   "hi": -0.93,
-   "n_open": 30
+   "open_minus_veteran": -1.54,
+   "lo": -2.36,
+   "hi": -0.79,
+   "n_open": 32
   }
  },
  "long_serving": {
   "fp_party": {
-   "open_minus_veteran": -3.39,
-   "lo": -4.61,
-   "hi": -2.14,
-   "n_open": 65
+   "open_minus_veteran": -3.42,
+   "lo": -4.73,
+   "hi": -2.2,
+   "n_open": 77
   },
   "fp_other_major": {
-   "open_minus_veteran": 0.76,
-   "lo": -0.31,
-   "hi": 1.74,
-   "n_open": 65
+   "open_minus_veteran": 0.48,
+   "lo": -0.47,
+   "hi": 1.41,
+   "n_open": 77
   },
   "fp_minor": {
-   "open_minus_veteran": 2.64,
-   "lo": 1.24,
-   "hi": 3.99,
-   "n_open": 65
+   "open_minus_veteran": 2.93,
+   "lo": 1.54,
+   "hi": 4.38,
+   "n_open": 77
   },
   "n_candidates": {
-   "open_minus_veteran": 0.61,
-   "lo": 0.08,
-   "hi": 1.14,
-   "n_open": 65
+   "open_minus_veteran": 0.62,
+   "lo": 0.17,
+   "hi": 1.05,
+   "n_open": 77
   },
   "tpp_party": {
-   "open_minus_veteran": -1.4,
-   "lo": -2.26,
-   "hi": -0.53,
-   "n_open": 56
+   "open_minus_veteran": -1.51,
+   "lo": -2.34,
+   "hi": -0.74,
+   "n_open": 64
   }
  },
  "short_serving": {
   "fp_party": {
-   "open_minus_veteran": -1.42,
-   "lo": -2.53,
-   "hi": -0.33,
-   "n_open": 35
+   "open_minus_veteran": -1.34,
+   "lo": -2.34,
+   "hi": -0.39,
+   "n_open": 43
   },
   "fp_other_major": {
-   "open_minus_veteran": -0.93,
-   "lo": -2.02,
-   "hi": 0.12,
-   "n_open": 35
+   "open_minus_veteran": -1.22,
+   "lo": -2.36,
+   "hi": -0.03,
+   "n_open": 43
   },
   "fp_minor": {
-   "open_minus_veteran": 2.35,
-   "lo": 0.75,
-   "hi": 3.99,
-   "n_open": 35
+   "open_minus_veteran": 2.56,
+   "lo": 1.06,
+   "hi": 4.03,
+   "n_open": 43
   },
   "n_candidates": {
-   "open_minus_veteran": 0.74,
-   "lo": 0.25,
-   "hi": 1.27,
-   "n_open": 35
+   "open_minus_veteran": 0.35,
+   "lo": -0.12,
+   "hi": 0.82,
+   "n_open": 43
   },
   "tpp_party": {
-   "open_minus_veteran": -0.34,
-   "lo": -1.29,
-   "hi": 0.64,
-   "n_open": 27
+   "open_minus_veteran": -0.16,
+   "lo": -1.06,
+   "hi": 0.77,
+   "n_open": 31
   }
  },
  "tpp_with_margin": {
   "open": [
-   -1.06,
-   -1.71,
-   -0.42
+   -1.09,
+   -1.72,
+   -0.46
   ],
-  "per_pt_margin": -0.072,
-  "mean_margin_open": 11.2,
+  "per_pt_margin": -0.079,
+  "mean_margin_open": 10.8,
   "mean_margin_veteran": 10.9,
-  "n": 392
- },
- "findings": [
-  "When a Labor or Coalition member retires, their party's first-preference vote falls about 2.7 points relative to the same party's seats where a veteran stands again (state 2.3, federal 3.6).",
-  "Almost none of it goes to the other major party (+0.1). It goes to the Greens, independents and minor parties (+2.6), and open seats draw more candidates (+0.65 on average).",
-  "Because much of that vote flows back on preferences, the two-party cost is smaller: about 1.1 points (state 0.8, federal 1.7).",
-  "It is not regression to the mean: retiring members' seats had about the same margins as veterans' (11.2 v 10.9 points), and holding the margin constant leaves the penalty at 1.1.",
-  "The earlier gap was a baseline difference: seat_swing_deviation measured open seats against all seats, and veterans themselves run about 0.4 ahead of that. Measured against veterans, the two analyses agree (about 1 point on the two-party count).",
-  "Longer careers leave bigger holes: retirements after three or more terms cost about 3.4 points of first preferences (1.4 two-party), after one or two terms about 1.4 (0.3).",
-  "Coalition retirements cost more on the two-party count than Labor ones (about 1.8 v 0.7), with the first-preference loss similar (3.0 v 2.5)."
- ],
- "headline": "A retiring member costs ~2.7 pts of first preferences, nearly all to minors and independents; ~1.1 pts survives to the two-party count. Not regression to the mean."
+  "n": 421
+ }
 }

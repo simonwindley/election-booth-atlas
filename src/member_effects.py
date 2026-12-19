@@ -28,7 +28,7 @@ import numpy as np
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 GROUP = {'LIB': 'COAL', 'NAT': 'COAL', 'LCP': 'COAL'}
-SERIES = {'state': ['vic1999', 'vic2002', 'vic2006', 'vic2010', 'vic2014', 'vic2018', 'vic2022'],
+SERIES = {'state': ['vic1999', 'vic2002', 'vic2006', 'vic2010', 'vic2014', 'vic2018', 'vic2022', 'vic2026'],
           'federal': ['fed2004', 'fed2007', 'fed2010', 'fed2013', 'fed2016', 'fed2019', 'fed2022', 'fed2025']}
 # by-elections that changed the member mid-term and are not loaded as elections of their own
 # (seat name, the general election after which it happened, new member's surname, party group)
@@ -42,6 +42,10 @@ BYELECTIONS = [
     ('Northcote', 'vic2014', 'Thorpe', 'GRN'),
     ('Gippsland', 'fed2007', 'Chester', 'COAL'), ('Higgins', 'fed2007', "O'Dwyer", 'COAL'), ('Batman', 'fed2016', 'Kearney', 'ALP'),
     ('Aston', 'fed2022', 'Doyle', 'ALP'),
+    # 2022-26 term (these are loaded as elections too, but the member at dissolution comes from here): Narracan's deferred
+    # 2022 vote (supplementary election, Jan 2023) and the five by-elections
+    ('Narracan', 'vic2022', 'Farnham', 'COAL'), ('Mulgrave', 'vic2022', 'Foster', 'ALP'), ('Warrandyte', 'vic2022', 'Werner', 'COAL'),
+    ('Prahran', 'vic2022', 'Westaway', 'COAL'), ('Werribee', 'vic2022', 'Lister', 'ALP'), ('Nepean', 'vic2022', 'Marsh', 'COAL'),
 ]
 
 
@@ -89,10 +93,10 @@ def history(cands, shares):
                 if e != t1 or nm not in seats0:
                     continue
                 win0 = [x for x in cands[(t0, nm)] if x['el']]
-                if len(win0) != 1:
-                    continue
-                mem = dict(win0[0]); via = 'general'
                 by = [b for b in BYELECTIONS if b[0] == nm and b[1] == t0]
+                if len(win0) != 1 and not by:   # (Narracan 2022: no general-election winner; the supplementary election supplies the member)
+                    continue
+                mem = dict(win0[0]) if win0 else {}; via = 'general'
                 if by:
                     mem = {'sur': norm(by[0][2]), 'giv': '', 'name': by[0][2], 'grp': by[0][3]}; via = 'by-election'
                 # was the member already the member before the previous election?

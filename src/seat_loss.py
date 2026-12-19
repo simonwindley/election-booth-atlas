@@ -41,7 +41,7 @@ import numpy as np
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 GROUP = {'LIB': 'COAL', 'NAT': 'COAL', 'LCP': 'COAL'}
-SERIES = {'state': ['vic1999', 'vic2002', 'vic2006', 'vic2010', 'vic2014', 'vic2018', 'vic2022'],
+SERIES = {'state': ['vic1999', 'vic2002', 'vic2006', 'vic2010', 'vic2014', 'vic2018', 'vic2022', 'vic2026'],
           'federal': ['fed2004', 'fed2007', 'fed2010', 'fed2013', 'fed2016', 'fed2019', 'fed2022', 'fed2025']}
 GOV_BEFORE = {'vic2002': 'ALP', 'vic2006': 'ALP', 'vic2010': 'ALP', 'vic2014': 'COAL', 'vic2018': 'ALP', 'vic2022': 'ALP', 'vic2026': 'ALP',
               'fed2007': 'COAL', 'fed2010': 'ALP', 'fed2013': 'ALP', 'fed2016': 'COAL', 'fed2019': 'COAL', 'fed2022': 'COAL', 'fed2025': 'ALP'}

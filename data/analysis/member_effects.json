@@ -1,67 +1,67 @@
 {
  "method": "For every seat contested under the same name at two consecutive general elections of the same level, the party of the\nmember at dissolution (the winner last time, or a by-election winner since) is followed: its share of first preferences\nthen and now, and what happened to the member:",
  "all": {
-  "n": 609,
+  "n": 688,
   "counts": {
-   "sophomore_gain": 62,
-   "sophomore_held": 74,
-   "sophomore_byelection": 16,
-   "open": 112,
-   "veteran": 345,
+   "sophomore_gain": 68,
+   "sophomore_held": 88,
+   "sophomore_byelection": 21,
+   "open": 133,
+   "veteran": 378,
    "switched": 4,
    "not_contested": 0
   },
   "sophomore_gain": {
-   "pts": 3.52,
-   "lo": 2.46,
-   "hi": 4.66
+   "pts": 3.29,
+   "lo": 2.24,
+   "hi": 4.48
   },
   "sophomore_held": {
-   "pts": 1.73,
-   "lo": 0.63,
-   "hi": 2.86
+   "pts": 1.93,
+   "lo": 0.91,
+   "hi": 3.02
   },
   "sophomore_byelection": {
-   "pts": -0.7,
-   "lo": -3.94,
-   "hi": 2.14
+   "pts": 0.51,
+   "lo": -2.3,
+   "hi": 3.03
   },
   "open": {
    "pts": -2.85,
-   "lo": -3.75,
-   "hi": -1.9
+   "lo": -3.77,
+   "hi": -1.85
   }
  },
  "state": {
-  "n": 392,
+  "n": 471,
   "counts": {
-   "sophomore_gain": 48,
-   "sophomore_held": 46,
-   "sophomore_byelection": 13,
-   "open": 77,
-   "veteran": 208,
+   "sophomore_gain": 54,
+   "sophomore_held": 60,
+   "sophomore_byelection": 18,
+   "open": 98,
+   "veteran": 241,
    "switched": 2,
    "not_contested": 0
   },
   "sophomore_gain": {
-   "pts": 4.2,
-   "lo": 2.83,
-   "hi": 5.57
+   "pts": 3.85,
+   "lo": 2.59,
+   "hi": 5.14
   },
   "sophomore_held": {
-   "pts": 1.62,
-   "lo": 0.02,
-   "hi": 2.99
+   "pts": 1.95,
+   "lo": 0.61,
+   "hi": 3.31
   },
   "sophomore_byelection": {
-   "pts": -1.49,
-   "lo": -5.16,
-   "hi": 1.8
+   "pts": 0.18,
+   "lo": -2.97,
+   "hi": 3.05
   },
   "open": {
-   "pts": -2.56,
-   "lo": -3.78,
-   "hi": -1.36
+   "pts": -2.62,
+   "lo": -3.73,
+   "hi": -1.45
   }
  },
  "federal": {
@@ -97,159 +97,165 @@
   }
  },
  "party_ALP": {
-  "n": 357,
+  "n": 406,
   "counts": {
-   "sophomore_gain": 30,
-   "sophomore_held": 42,
-   "sophomore_byelection": 10,
-   "open": 68,
-   "veteran": 207,
+   "sophomore_gain": 32,
+   "sophomore_held": 53,
+   "sophomore_byelection": 12,
+   "open": 81,
+   "veteran": 228,
    "switched": 1,
    "not_contested": 0
   },
   "sophomore_gain": {
-   "pts": 3.52,
-   "lo": 2.27,
-   "hi": 4.79
+   "pts": 3.4,
+   "lo": 2.2,
+   "hi": 4.68
   },
   "sophomore_held": {
-   "pts": 1.39,
-   "lo": 0.01,
-   "hi": 2.74
+   "pts": 1.54,
+   "lo": 0.39,
+   "hi": 2.63
   },
   "sophomore_byelection": {
-   "pts": -1.38,
-   "lo": -3.96,
-   "hi": 0.95
+   "pts": -1.37,
+   "lo": -3.45,
+   "hi": 0.64
   },
   "open": {
-   "pts": -2.55,
-   "lo": -3.66,
-   "hi": -1.38
+   "pts": -2.39,
+   "lo": -3.43,
+   "hi": -1.3
   }
  },
  "party_COAL": {
-  "n": 228,
+  "n": 255,
   "counts": {
-   "sophomore_gain": 23,
-   "sophomore_held": 31,
-   "sophomore_byelection": 5,
-   "open": 42,
-   "veteran": 127,
+   "sophomore_gain": 26,
+   "sophomore_held": 34,
+   "sophomore_byelection": 8,
+   "open": 49,
+   "veteran": 138,
    "switched": 3,
    "not_contested": 0
   },
   "sophomore_gain": {
-   "pts": 4.02,
-   "lo": 2.04,
-   "hi": 6.2
+   "pts": 3.59,
+   "lo": 1.69,
+   "hi": 5.56
   },
   "sophomore_held": {
-   "pts": 2.28,
-   "lo": 0.44,
-   "hi": 4.28
+   "pts": 2.63,
+   "lo": 0.66,
+   "hi": 4.67
   },
   "sophomore_byelection": {
-   "pts": -0.29,
-   "lo": -8.56,
-   "hi": 6.92
+   "pts": 2.83,
+   "lo": -2.81,
+   "hi": 8.01
   },
   "open": {
-   "pts": -3.14,
-   "lo": -4.88,
-   "hi": -1.6
+   "pts": -3.54,
+   "lo": -5.4,
+   "hi": -1.75
   }
  },
  "leave_one_out": {
   "fed2007": {
+   "sophomore_gain": 3.29,
+   "sophomore_held": 1.93,
+   "sophomore_byelection": 0.51,
+   "open": -2.85
+  },
+  "fed2010": {
+   "sophomore_gain": 3.45,
+   "sophomore_held": 1.94,
+   "sophomore_byelection": 0.38,
+   "open": -2.72
+  },
+  "fed2013": {
+   "sophomore_gain": 3.34,
+   "sophomore_held": 1.87,
+   "sophomore_byelection": 0.52,
+   "open": -2.79
+  },
+  "fed2016": {
+   "sophomore_gain": 3.5,
+   "sophomore_held": 2.19,
+   "sophomore_byelection": 0.55,
+   "open": -2.85
+  },
+  "fed2019": {
+   "sophomore_gain": 3.27,
+   "sophomore_held": 1.8,
+   "sophomore_byelection": 0.48,
+   "open": -2.87
+  },
+  "fed2022": {
+   "sophomore_gain": 3.09,
+   "sophomore_held": 1.88,
+   "sophomore_byelection": 0.47,
+   "open": -2.92
+  },
+  "fed2025": {
+   "sophomore_gain": 3.56,
+   "sophomore_held": 1.93,
+   "sophomore_byelection": 0.32,
+   "open": -2.77
+  },
+  "vic2002": {
+   "sophomore_gain": 3.29,
+   "sophomore_held": 1.93,
+   "sophomore_byelection": 0.46,
+   "open": -2.84
+  },
+  "vic2006": {
+   "sophomore_gain": 3.34,
+   "sophomore_held": 1.74,
+   "sophomore_byelection": 0.41,
+   "open": -3.12
+  },
+  "vic2010": {
+   "sophomore_gain": 2.9,
+   "sophomore_held": 2.15,
+   "sophomore_byelection": 1.38,
+   "open": -2.77
+  },
+  "vic2014": {
+   "sophomore_gain": 3.17,
+   "sophomore_held": 1.94,
+   "sophomore_byelection": 1.07,
+   "open": -2.83
+  },
+  "vic2018": {
+   "sophomore_gain": 3.34,
+   "sophomore_held": 2.08,
+   "sophomore_byelection": 0.66,
+   "open": -2.99
+  },
+  "vic2022": {
+   "sophomore_gain": 2.97,
+   "sophomore_held": 1.98,
+   "sophomore_byelection": 0.52,
+   "open": -2.73
+  },
+  "vic2026": {
    "sophomore_gain": 3.52,
    "sophomore_held": 1.73,
    "sophomore_byelection": -0.7,
    "open": -2.85
-  },
-  "fed2010": {
-   "sophomore_gain": 3.7,
-   "sophomore_held": 1.72,
-   "sophomore_byelection": -1.06,
-   "open": -2.69
-  },
-  "fed2013": {
-   "sophomore_gain": 3.58,
-   "sophomore_held": 1.64,
-   "sophomore_byelection": -0.68,
-   "open": -2.78
-  },
-  "fed2016": {
-   "sophomore_gain": 3.77,
-   "sophomore_held": 2.02,
-   "sophomore_byelection": -0.65,
-   "open": -2.86
-  },
-  "fed2019": {
-   "sophomore_gain": 3.5,
-   "sophomore_held": 1.56,
-   "sophomore_byelection": -0.72,
-   "open": -2.87
-  },
-  "fed2022": {
-   "sophomore_gain": 3.31,
-   "sophomore_held": 1.65,
-   "sophomore_byelection": -0.74,
-   "open": -2.93
-  },
-  "fed2025": {
-   "sophomore_gain": 3.83,
-   "sophomore_held": 1.71,
-   "sophomore_byelection": -1.05,
-   "open": -2.76
-  },
-  "vic2002": {
-   "sophomore_gain": 3.52,
-   "sophomore_held": 1.73,
-   "sophomore_byelection": -0.87,
-   "open": -2.82
-  },
-  "vic2006": {
-   "sophomore_gain": 3.65,
-   "sophomore_held": 1.49,
-   "sophomore_byelection": -0.8,
-   "open": -3.17
-  },
-  "vic2010": {
-   "sophomore_gain": 3.1,
-   "sophomore_held": 1.94,
-   "sophomore_byelection": 0.13,
-   "open": -2.76
-  },
-  "vic2014": {
-   "sophomore_gain": 3.42,
-   "sophomore_held": 1.72,
-   "sophomore_byelection": -0.19,
-   "open": -2.82
-  },
-  "vic2018": {
-   "sophomore_gain": 3.62,
-   "sophomore_held": 1.87,
-   "sophomore_byelection": -0.88,
-   "open": -3.02
-  },
-  "vic2022": {
-   "sophomore_gain": 3.2,
-   "sophomore_held": 1.75,
-   "sophomore_byelection": -0.67,
-   "open": -2.7
   }
  },
  "booth": {
-  "seats": 109,
-  "gap_pts": -0.93,
-  "lo": -1.94,
-  "hi": -0.0,
+  "seats": 113,
+  "gap_pts": -0.98,
+  "lo": -1.95,
+  "hi": -0.07,
   "by_category": {
-   "sophomore_held": 0.72,
-   "veteran": -1.14,
    "sophomore_gain": -1.72,
-   "sophomore_byelection": -0.45
+   "veteran": -1.2,
+   "sophomore_byelection": -1.39,
+   "sophomore_held": 0.75
   },
   "seats_detail": [
    {
@@ -814,6 +820,54 @@
     "n_c": 12,
     "n_t": 3,
     "transferred_same_party": -0.07930299969358691,
+    "transferred_other_party": null
+   },
+   {
+    "to": "vic2026",
+    "seat": "Evelyn",
+    "party": "COAL",
+    "category": "veteran",
+    "continuing": -0.08230819062826122,
+    "transferred": -0.03615660962861247,
+    "n_c": 14,
+    "n_t": 3,
+    "transferred_same_party": null,
+    "transferred_other_party": null
+   },
+   {
+    "to": "vic2026",
+    "seat": "Kew",
+    "party": "COAL",
+    "category": "sophomore_held",
+    "continuing": 0.08838575894343435,
+    "transferred": 0.07684344485576812,
+    "n_c": 14,
+    "n_t": 3,
+    "transferred_same_party": null,
+    "transferred_other_party": null
+   },
+   {
+    "to": "vic2026",
+    "seat": "Mulgrave",
+    "party": "ALP",
+    "category": "sophomore_byelection",
+    "continuing": -0.21199002317752164,
+    "transferred": -0.17000466834896133,
+    "n_c": 11,
+    "n_t": 3,
+    "transferred_same_party": -0.17000466834896133,
+    "transferred_other_party": null
+   },
+   {
+    "to": "vic2026",
+    "seat": "Oakleigh",
+    "party": "ALP",
+    "category": "veteran",
+    "continuing": -0.1913005470493031,
+    "transferred": -0.16606523240431556,
+    "n_c": 17,
+    "n_t": 3,
+    "transferred_same_party": null,
     "transferred_other_party": null
    },
    {
@@ -1562,158 +1616,158 @@
    }
   ],
   "gap_same_party": {
-   "seats": 69,
-   "pts": 0.29,
-   "lo": -0.6,
-   "hi": 1.18
+   "seats": 70,
+   "pts": 0.22,
+   "lo": -0.69,
+   "hi": 1.11
   },
   "gap_other_party": {
    "seats": 39,
    "pts": -3.03,
-   "lo": -5.2,
-   "hi": -1.11
+   "lo": -5.25,
+   "hi": -1.07
   }
  },
  "tenure": {
   "all": {
-   "n": 609,
+   "n": 688,
    "counts": {
-    "sophomore": 152,
-    "stand_3": 91,
-    "stand_4": 44,
-    "stand_5plus": 27,
-    "open_1": 22,
-    "open_2": 24,
-    "open_3": 26,
-    "open_4plus": 40,
-    "stand_2": 183
+    "sophomore": 177,
+    "stand_3": 109,
+    "stand_4": 48,
+    "stand_5plus": 28,
+    "open_1": 25,
+    "open_2": 30,
+    "open_3": 32,
+    "open_4plus": 46,
+    "stand_2": 193
    },
    "sophomore": {
-    "pts": 2.3,
-    "lo": 1.42,
-    "hi": 3.21
+    "pts": 2.13,
+    "lo": 1.22,
+    "hi": 3.03
    },
    "stand_3": {
-    "pts": 0.62,
-    "lo": -0.31,
-    "hi": 1.68
+    "pts": -0.21,
+    "lo": -1.17,
+    "hi": 0.91
    },
    "stand_4": {
-    "pts": -0.43,
-    "lo": -1.62,
-    "hi": 0.74
+    "pts": -0.52,
+    "lo": -1.66,
+    "hi": 0.75
    },
    "stand_5plus": {
-    "pts": 0.21,
-    "lo": -1.62,
-    "hi": 1.89
+    "pts": -0.21,
+    "lo": -1.87,
+    "hi": 1.49
    },
    "open_1": {
-    "pts": 0.03,
-    "lo": -1.62,
-    "hi": 1.73
+    "pts": -0.42,
+    "lo": -2.08,
+    "hi": 1.11
    },
    "open_2": {
-    "pts": -2.68,
-    "lo": -4.21,
-    "hi": -0.91
+    "pts": -2.13,
+    "lo": -3.68,
+    "hi": -0.64
    },
    "open_3": {
-    "pts": -3.58,
-    "lo": -5.79,
-    "hi": -1.5
+    "pts": -3.69,
+    "lo": -5.74,
+    "hi": -1.66
    },
    "open_4plus": {
-    "pts": -3.01,
-    "lo": -4.56,
-    "hi": -1.32
+    "pts": -3.86,
+    "lo": -5.55,
+    "hi": -2.05
    },
    "member_value": {
     "2_terms": {
-     "pts": 2.68,
-     "lo": 0.91,
-     "hi": 4.21
+     "pts": 2.13,
+     "lo": 0.64,
+     "hi": 3.68
     },
     "3_terms": {
-     "pts": 4.2,
-     "lo": 2.23,
-     "hi": 6.28
+     "pts": 3.48,
+     "lo": 1.53,
+     "hi": 5.63
     },
     "4plus_terms": {
-     "pts": 2.57,
-     "lo": 0.81,
-     "hi": 4.27
+     "pts": 3.34,
+     "lo": 1.45,
+     "hi": 5.31
     }
    }
   },
   "uncensored": {
-   "n": 408,
+   "n": 486,
    "counts": {
-    "sophomore": 152,
-    "stand_3": 50,
-    "stand_4": 26,
-    "stand_5plus": 12,
-    "open_1": 12,
-    "open_2": 9,
-    "open_3": 11,
-    "open_4plus": 15,
-    "stand_2": 121
+    "sophomore": 177,
+    "stand_3": 68,
+    "stand_4": 30,
+    "stand_5plus": 13,
+    "open_1": 15,
+    "open_2": 15,
+    "open_3": 17,
+    "open_4plus": 20,
+    "stand_2": 131
    },
    "sophomore": {
-    "pts": 2.15,
-    "lo": 1.03,
-    "hi": 3.35
+    "pts": 1.91,
+    "lo": 0.83,
+    "hi": 2.99
    },
    "stand_3": {
-    "pts": -0.03,
-    "lo": -1.43,
-    "hi": 1.48
+    "pts": -1.13,
+    "lo": -2.54,
+    "hi": 0.29
    },
    "stand_4": {
-    "pts": -0.67,
-    "lo": -2.19,
-    "hi": 0.95
+    "pts": -0.65,
+    "lo": -2.1,
+    "hi": 0.81
    },
    "stand_5plus": {
-    "pts": 1.2,
-    "lo": -1.11,
-    "hi": 3.58
+    "pts": 0.49,
+    "lo": -1.66,
+    "hi": 2.65
    },
    "open_1": {
-    "pts": 0.03,
-    "lo": -1.67,
-    "hi": 1.8
+    "pts": -0.6,
+    "lo": -2.52,
+    "hi": 1.03
    },
    "open_2": {
-    "pts": -3.56,
-    "lo": -7.02,
-    "hi": 0.09
+    "pts": -2.32,
+    "lo": -4.98,
+    "hi": 0.13
    },
    "open_3": {
-    "pts": -4.2,
-    "lo": -7.78,
-    "hi": -0.78
+    "pts": -4.06,
+    "lo": -7.23,
+    "hi": -0.66
    },
    "open_4plus": {
-    "pts": -3.36,
-    "lo": -5.6,
-    "hi": -1.06
+    "pts": -4.67,
+    "lo": -7.49,
+    "hi": -1.73
    },
    "member_value": {
     "2_terms": {
-     "pts": 3.56,
-     "lo": -0.09,
-     "hi": 7.02
+     "pts": 2.32,
+     "lo": -0.13,
+     "hi": 4.98
     },
     "3_terms": {
-     "pts": 4.18,
-     "lo": 0.53,
-     "hi": 7.75
+     "pts": 2.93,
+     "lo": -0.41,
+     "hi": 6.22
     },
     "4plus_terms": {
-     "pts": 2.7,
-     "lo": 0.12,
-     "hi": 5.23
+     "pts": 4.01,
+     "lo": 1.1,
+     "hi": 6.85
     }
    }
   },
@@ -1724,7 +1778,7 @@
     "member": "Ted Baillieu",
     "party": "COAL",
     "role": "Opposition leader",
-    "residual_pts": 1.2,
+    "residual_pts": 1.34,
     "change_pts": 6.39
    },
    {
@@ -1733,7 +1787,7 @@
     "member": "Steve Bracks",
     "party": "ALP",
     "role": "Premier",
-    "residual_pts": 2.25,
+    "residual_pts": 2.22,
     "change_pts": -2.94
    },
    {
@@ -1742,7 +1796,7 @@
     "member": "John Brumby",
     "party": "ALP",
     "role": "Premier",
-    "residual_pts": 2.0,
+    "residual_pts": 2.54,
     "change_pts": -5.36
    },
    {
@@ -1751,7 +1805,7 @@
     "member": "Ted Baillieu",
     "party": "COAL",
     "role": "Opposition leader",
-    "residual_pts": 1.37,
+    "residual_pts": 1.92,
     "change_pts": 4.83
    },
    {
@@ -1760,7 +1814,7 @@
     "member": "Daniel Andrews",
     "party": "ALP",
     "role": "Opposition leader",
-    "residual_pts": -4.28,
+    "residual_pts": -3.77,
     "change_pts": -2.84
    },
    {
@@ -1769,7 +1823,7 @@
     "member": "Denis Napthine",
     "party": "COAL",
     "role": "Premier",
-    "residual_pts": 10.75,
+    "residual_pts": 11.39,
     "change_pts": 7.69
    },
    {
@@ -1778,7 +1832,7 @@
     "member": "Matthew Guy",
     "party": "COAL",
     "role": "Opposition leader",
-    "residual_pts": 0.47,
+    "residual_pts": 0.24,
     "change_pts": -4.02
    },
    {
@@ -1787,7 +1841,7 @@
     "member": "Daniel Andrews",
     "party": "ALP",
     "role": "Premier",
-    "residual_pts": 4.27,
+    "residual_pts": 4.07,
     "change_pts": 8.89
    },
    {
@@ -1796,7 +1850,7 @@
     "member": "Matthew Guy",
     "party": "COAL",
     "role": "Opposition leader",
-    "residual_pts": -2.33,
+    "residual_pts": -2.47,
     "change_pts": -4.12
    },
    {
@@ -1805,7 +1859,7 @@
     "member": "Daniel Andrews",
     "party": "ALP",
     "role": "Premier",
-    "residual_pts": 0.95,
+    "residual_pts": 1.06,
     "change_pts": -5.73
    },
    {
@@ -1814,7 +1868,7 @@
     "member": "Bill SHORTEN",
     "party": "ALP",
     "role": "Opposition leader",
-    "residual_pts": 0.27,
+    "residual_pts": 0.76,
     "change_pts": 2.62
    },
    {
@@ -1823,15 +1877,15 @@
     "member": "Bill SHORTEN",
     "party": "ALP",
     "role": "Opposition leader",
-    "residual_pts": -3.56,
+    "residual_pts": -3.72,
     "change_pts": -3.46
    }
   ],
   "leaders_summary": {
    "n": 12,
-   "mean": 1.11,
-   "premier_mean": 4.04,
-   "opposition_mean": -0.98
+   "mean": 1.3,
+   "premier_mean": 4.26,
+   "opposition_mean": -0.81
   }
  },
  "outlook_2026": [
@@ -1846,7 +1900,7 @@
    "terms_at_least": false,
    "retiring": false,
    "not_on_declared_list": false,
-   "expected_pts": 1.62,
+   "expected_pts": 1.95,
    "confidence": "moderate"
   },
   {
@@ -1874,7 +1928,7 @@
    "terms_at_least": false,
    "retiring": true,
    "not_on_declared_list": false,
-   "expected_pts": -2.68,
+   "expected_pts": -2.13,
    "confidence": "moderate"
   },
   {
@@ -1888,7 +1942,7 @@
    "terms_at_least": false,
    "retiring": true,
    "not_on_declared_list": false,
-   "expected_pts": -2.68,
+   "expected_pts": -2.13,
    "confidence": "moderate"
   },
   {
@@ -1902,7 +1956,7 @@
    "terms_at_least": false,
    "retiring": false,
    "not_on_declared_list": false,
-   "expected_pts": 1.62,
+   "expected_pts": 1.95,
    "confidence": "moderate"
   },
   {
@@ -1916,7 +1970,7 @@
    "terms_at_least": false,
    "retiring": true,
    "not_on_declared_list": false,
-   "expected_pts": -3.01,
+   "expected_pts": -3.86,
    "confidence": "moderate"
   },
   {
@@ -1930,7 +1984,7 @@
    "terms_at_least": true,
    "retiring": true,
    "not_on_declared_list": false,
-   "expected_pts": -3.01,
+   "expected_pts": -3.86,
    "confidence": "moderate"
   },
   {
@@ -1944,7 +1998,7 @@
    "terms_at_least": false,
    "retiring": true,
    "not_on_declared_list": false,
-   "expected_pts": -3.01,
+   "expected_pts": -3.86,
    "confidence": "moderate"
   },
   {
@@ -2014,7 +2068,7 @@
    "terms_at_least": false,
    "retiring": false,
    "not_on_declared_list": false,
-   "expected_pts": 1.62,
+   "expected_pts": 1.95,
    "confidence": "moderate"
   },
   {
@@ -2028,7 +2082,7 @@
    "terms_at_least": false,
    "retiring": true,
    "not_on_declared_list": false,
-   "expected_pts": -2.68,
+   "expected_pts": -2.13,
    "confidence": "moderate"
   },
   {
@@ -2126,7 +2180,7 @@
    "terms_at_least": false,
    "retiring": true,
    "not_on_declared_list": false,
-   "expected_pts": -3.58,
+   "expected_pts": -3.69,
    "confidence": "moderate"
   },
   {
@@ -2182,7 +2236,7 @@
    "terms_at_least": false,
    "retiring": true,
    "not_on_declared_list": false,
-   "expected_pts": -3.58,
+   "expected_pts": -3.69,
    "confidence": "moderate"
   },
   {
@@ -2210,7 +2264,7 @@
    "terms_at_least": false,
    "retiring": false,
    "not_on_declared_list": false,
-   "expected_pts": 1.62,
+   "expected_pts": 1.95,
    "confidence": "moderate"
   },
   {
@@ -2280,7 +2334,7 @@
    "terms_at_least": false,
    "retiring": true,
    "not_on_declared_list": false,
-   "expected_pts": -3.01,
+   "expected_pts": -3.86,
    "confidence": "moderate"
   },
   {
@@ -2308,7 +2362,7 @@
    "terms_at_least": false,
    "retiring": false,
    "not_on_declared_list": false,
-   "expected_pts": 1.62,
+   "expected_pts": 1.95,
    "confidence": "moderate"
   },
   {
@@ -2322,7 +2376,7 @@
    "terms_at_least": false,
    "retiring": false,
    "not_on_declared_list": false,
-   "expected_pts": 1.62,
+   "expected_pts": 1.95,
    "confidence": "moderate"
   },
   {
@@ -2336,7 +2390,7 @@
    "terms_at_least": false,
    "retiring": false,
    "not_on_declared_list": false,
-   "expected_pts": 4.2,
+   "expected_pts": 3.85,
    "confidence": "moderate"
   },
   {
@@ -2350,7 +2404,7 @@
    "terms_at_least": false,
    "retiring": false,
    "not_on_declared_list": false,
-   "expected_pts": 4.2,
+   "expected_pts": 3.85,
    "confidence": "moderate"
   },
   {
@@ -2392,7 +2446,7 @@
    "terms_at_least": false,
    "retiring": false,
    "not_on_declared_list": false,
-   "expected_pts": 1.62,
+   "expected_pts": 1.95,
    "confidence": "moderate"
   },
   {
@@ -2406,7 +2460,7 @@
    "terms_at_least": false,
    "retiring": false,
    "not_on_declared_list": false,
-   "expected_pts": 1.62,
+   "expected_pts": 1.95,
    "confidence": "moderate"
   },
   {
@@ -2420,7 +2474,7 @@
    "terms_at_least": false,
    "retiring": false,
    "not_on_declared_list": false,
-   "expected_pts": 1.62,
+   "expected_pts": 1.95,
    "confidence": "moderate"
   },
   {
@@ -2462,7 +2516,7 @@
    "terms_at_least": false,
    "retiring": true,
    "not_on_declared_list": false,
-   "expected_pts": -3.58,
+   "expected_pts": -3.69,
    "confidence": "moderate"
   },
   {
@@ -2476,7 +2530,7 @@
    "terms_at_least": false,
    "retiring": true,
    "not_on_declared_list": false,
-   "expected_pts": -3.01,
+   "expected_pts": -3.86,
    "confidence": "moderate"
   },
   {
@@ -2504,7 +2558,7 @@
    "terms_at_least": false,
    "retiring": true,
    "not_on_declared_list": false,
-   "expected_pts": -2.68,
+   "expected_pts": -2.13,
    "confidence": "moderate"
   },
   {
@@ -2518,7 +2572,7 @@
    "terms_at_least": false,
    "retiring": false,
    "not_on_declared_list": false,
-   "expected_pts": 4.2,
+   "expected_pts": 3.85,
    "confidence": "moderate"
   },
   {
@@ -2532,7 +2586,7 @@
    "terms_at_least": false,
    "retiring": true,
    "not_on_declared_list": false,
-   "expected_pts": -3.01,
+   "expected_pts": -3.86,
    "confidence": "moderate"
   },
   {
@@ -2546,7 +2600,7 @@
    "terms_at_least": false,
    "retiring": false,
    "not_on_declared_list": false,
-   "expected_pts": 1.62,
+   "expected_pts": 1.95,
    "confidence": "moderate"
   },
   {
@@ -2574,7 +2628,7 @@
    "terms_at_least": false,
    "retiring": false,
    "not_on_declared_list": false,
-   "expected_pts": 1.62,
+   "expected_pts": 1.95,
    "confidence": "moderate"
   },
   {
@@ -2588,7 +2642,7 @@
    "terms_at_least": false,
    "retiring": false,
    "not_on_declared_list": false,
-   "expected_pts": 4.2,
+   "expected_pts": 3.85,
    "confidence": "moderate"
   },
   {
@@ -2602,7 +2656,7 @@
    "terms_at_least": false,
    "retiring": false,
    "not_on_declared_list": false,
-   "expected_pts": -1.49,
+   "expected_pts": 0.18,
    "confidence": "low"
   },
   {
@@ -2616,7 +2670,7 @@
    "terms_at_least": false,
    "retiring": true,
    "not_on_declared_list": false,
-   "expected_pts": -3.58,
+   "expected_pts": -3.69,
    "confidence": "moderate"
   },
   {
@@ -2630,7 +2684,7 @@
    "terms_at_least": false,
    "retiring": false,
    "not_on_declared_list": false,
-   "expected_pts": 1.62,
+   "expected_pts": 1.95,
    "confidence": "moderate"
   },
   {
@@ -2644,7 +2698,7 @@
    "terms_at_least": false,
    "retiring": false,
    "not_on_declared_list": false,
-   "expected_pts": 1.62,
+   "expected_pts": 1.95,
    "confidence": "moderate"
   },
   {
@@ -2658,7 +2712,7 @@
    "terms_at_least": false,
    "retiring": false,
    "not_on_declared_list": true,
-   "expected_pts": -2.68,
+   "expected_pts": -2.13,
    "confidence": "moderate"
   },
   {
@@ -2672,7 +2726,7 @@
    "terms_at_least": false,
    "retiring": false,
    "not_on_declared_list": false,
-   "expected_pts": -1.49,
+   "expected_pts": 0.18,
    "confidence": "low"
   },
   {
@@ -2742,7 +2796,7 @@
    "terms_at_least": false,
    "retiring": true,
    "not_on_declared_list": false,
-   "expected_pts": 0.03,
+   "expected_pts": -0.42,
    "confidence": "moderate"
   },
   {
@@ -2756,7 +2810,7 @@
    "terms_at_least": false,
    "retiring": false,
    "not_on_declared_list": false,
-   "expected_pts": 1.62,
+   "expected_pts": 1.95,
    "confidence": "moderate"
   },
   {
@@ -2770,7 +2824,7 @@
    "terms_at_least": false,
    "retiring": false,
    "not_on_declared_list": false,
-   "expected_pts": 1.62,
+   "expected_pts": 1.95,
    "confidence": "moderate"
   },
   {
@@ -2798,7 +2852,7 @@
    "terms_at_least": false,
    "retiring": false,
    "not_on_declared_list": false,
-   "expected_pts": -1.49,
+   "expected_pts": 0.18,
    "confidence": "low"
   },
   {
@@ -2812,7 +2866,7 @@
    "terms_at_least": false,
    "retiring": false,
    "not_on_declared_list": false,
-   "expected_pts": 1.62,
+   "expected_pts": 1.95,
    "confidence": "moderate"
   },
   {
@@ -2826,7 +2880,7 @@
    "terms_at_least": false,
    "retiring": false,
    "not_on_declared_list": false,
-   "expected_pts": 4.2,
+   "expected_pts": 3.85,
    "confidence": "moderate"
   },
   {
@@ -2840,7 +2894,7 @@
    "terms_at_least": false,
    "retiring": false,
    "not_on_declared_list": true,
-   "expected_pts": 0.03,
+   "expected_pts": -0.42,
    "confidence": "moderate"
   },
   {
@@ -2854,7 +2908,7 @@
    "terms_at_least": false,
    "retiring": false,
    "not_on_declared_list": false,
-   "expected_pts": 4.2,
+   "expected_pts": 3.85,
    "confidence": "moderate"
   },
   {
@@ -2868,7 +2922,7 @@
    "terms_at_least": false,
    "retiring": true,
    "not_on_declared_list": false,
-   "expected_pts": -3.58,
+   "expected_pts": -3.69,
    "confidence": "moderate"
   },
   {
@@ -2896,7 +2950,7 @@
    "terms_at_least": false,
    "retiring": true,
    "not_on_declared_list": false,
-   "expected_pts": 0.03,
+   "expected_pts": -0.42,
    "confidence": "moderate"
   },
   {
@@ -2910,7 +2964,7 @@
    "terms_at_least": false,
    "retiring": false,
    "not_on_declared_list": true,
-   "expected_pts": -2.68,
+   "expected_pts": -2.13,
    "confidence": "moderate"
   },
   {
@@ -2966,7 +3020,7 @@
    "terms_at_least": false,
    "retiring": true,
    "not_on_declared_list": false,
-   "expected_pts": -3.58,
+   "expected_pts": -3.69,
    "confidence": "moderate"
   },
   {
@@ -2980,7 +3034,7 @@
    "terms_at_least": false,
    "retiring": false,
    "not_on_declared_list": false,
-   "expected_pts": 1.62,
+   "expected_pts": 1.95,
    "confidence": "moderate"
   },
   {
@@ -3008,7 +3062,7 @@
    "terms_at_least": false,
    "retiring": false,
    "not_on_declared_list": false,
-   "expected_pts": -1.49,
+   "expected_pts": 0.18,
    "confidence": "low"
   },
   {
@@ -3036,7 +3090,7 @@
    "terms_at_least": false,
    "retiring": false,
    "not_on_declared_list": false,
-   "expected_pts": -1.49,
+   "expected_pts": 0.18,
    "confidence": "low"
   },
   {
@@ -3064,7 +3118,7 @@
    "terms_at_least": false,
    "retiring": false,
    "not_on_declared_list": false,
-   "expected_pts": 1.62,
+   "expected_pts": 1.95,
    "confidence": "moderate"
   }
  ]

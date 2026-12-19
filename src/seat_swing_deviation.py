@@ -25,7 +25,7 @@ from src.seat_loss import load, tpp_swing, SERIES
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 DEMOG_FOR = {'vic2002': 'vic_la_2001', 'vic2006': 'vic_la_2001', 'vic2010': 'vic_la_2001', 'vic2014': 'vic_la_2013', 'vic2018': 'vic_la_2013',
-             'vic2022': 'vic_la_2022', 'fed2007': 'fed_2003', 'fed2022': 'fed_2021', 'fed2025': 'fed_2024'}
+             'vic2022': 'vic_la_2022', 'vic2026': 'vic_la_2022', 'fed2007': 'fed_2003', 'fed2022': 'fed_2021', 'fed2025': 'fed_2024'}
 DEMOG_KEYS = ['bachelor_or_higher', 'rented', 'age_65_plus', 'born_overseas', 'unemployment_rate']
 
 

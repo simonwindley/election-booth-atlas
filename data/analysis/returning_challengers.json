@@ -1,46 +1,52 @@
 {
  "method": "For every seat contested at two consecutive general elections of the same level (state 2002-2022, federal 2007-2025),\neach party that lost the seat last time and stands again is followed. Its candidate is either:",
  "counts": {
-  "COAL new v member": 380,
-  "COAL second v member": 38,
-  "ALP new v member": 228,
-  "ALP new v open": 38,
-  "ALP second v member": 37,
-  "GRN new v member": 510,
-  "GRN second v member": 45,
-  "COAL new v open": 68,
+  "COAL new v member": 429,
+  "COAL second v member": 40,
+  "ALP new v member": 249,
+  "ALP new v open": 46,
+  "ALP second v member": 39,
+  "GRN new v member": 563,
+  "GRN second v member": 55,
+  "COAL new v open": 82,
   "CDP second v member": 1,
-  "GRN new v open": 88,
+  "GRN new v open": 106,
   "ACP new v member": 16,
   "ACP second v member": 12,
   "ACP new v open": 3,
   "COAL second v open": 10,
-  "GRN second v open": 14,
+  "GRN second v open": 16,
   "ALP second v open": 5,
   "COAL third_plus v member": 2,
-  "FFP new v member": 178,
-  "FFP second v open": 5,
-  "FFP second v member": 11,
-  "FFP new v open": 26,
+  "FFP new v member": 226,
+  "FFP second v open": 8,
+  "FFP second v member": 16,
+  "FFP new v open": 40,
   "GRN third_plus v member": 9,
   "GRN third_plus v open": 2,
   "ALP third_plus v open": 1,
-  "DLP new v member": 17,
-  "AJP new v member": 56,
-  "AJP new v open": 14,
-  "SFF new v member": 2,
-  "VSP new v open": 2,
+  "DLP new v member": 23,
+  "AJP new v member": 79,
+  "AJP new v open": 23,
+  "SFF new v member": 3,
+  "VSP new v open": 5,
   "RUA new v member": 18,
   "DHJ new v member": 9,
-  "AJP second v open": 1,
-  "DLP new v open": 2,
-  "AJP second v member": 4,
+  "AJP second v open": 3,
+  "DLP new v open": 6,
+  "AJP second v member": 10,
   "SFF new v open": 2,
-  "LDP new v member": 12,
+  "LDP new v member": 15,
   "RUA new v open": 6,
   "VSP second v open": 1,
-  "VSP new v member": 4,
+  "VSP new v member": 21,
   "DLP second v member": 1,
+  "LDP new v open": 3,
+  "ONP new v open": 7,
+  "SFF second v open": 1,
+  "ONP new v member": 36,
+  "VSP second v member": 4,
+  "LDP second v member": 7,
   "DEM new v member": 26,
   "DEM second v member": 2,
   "SAP new v member": 6,
@@ -50,8 +56,6 @@
   "SAP second v member": 4,
   "FFP third_plus v open": 1,
   "DEM third_plus v member": 1,
-  "LDP new v open": 1,
-  "LDP second v member": 6,
   "FRP second v member": 1,
   "FRP new v member": 4,
   "ACP third_plus v member": 3,
@@ -67,126 +71,123 @@
   "FRP new v open": 1,
   "SAP new v open": 1,
   "UAP new v member": 33,
-  "ONP new v member": 35,
-  "VSP second v member": 2,
   "DHJ new v open": 1,
   "UAP new v open": 5,
   "ONP second v open": 1,
-  "ONP new v open": 4,
   "CYA new v open": 1,
   "ONP second v member": 2,
   "VSP third_plus v member": 1
  },
  "vote": {
   "ALP+COAL": {
-   "n": 807,
-   "n_second": 90,
+   "n": 903,
+   "n_second": 94,
    "n_third_plus": 3,
-   "n_open": 122,
+   "n_open": 144,
    "n_returning_open": 16,
    "second_v_member": {
-    "pts": 0.49,
-    "lo": -0.28,
-    "hi": 1.34
+    "pts": 0.46,
+    "lo": -0.36,
+    "hi": 1.32
    },
    "third_plus_v_member": {
-    "pts": -0.62,
-    "lo": -2.33,
-    "hi": 0.95
+    "pts": -0.56,
+    "lo": -2.17,
+    "hi": 0.85
    },
    "open_seat": {
-    "pts": 0.13,
-    "lo": -0.56,
-    "hi": 0.89
+    "pts": -0.13,
+    "lo": -0.82,
+    "hi": 0.56
    },
    "returning_in_open_seat": {
-    "pts": 0.68,
-    "lo": -1.1,
-    "hi": 2.56
+    "pts": 0.86,
+    "lo": -0.84,
+    "hi": 2.82
    },
    "v_first_term_member_who_won_it": {
-    "pts": -2.02,
-    "lo": -2.94,
-    "hi": -1.01
+    "pts": -2.05,
+    "lo": -2.96,
+    "hi": -1.15
    },
    "v_other_first_term_member": {
-    "pts": -0.31,
-    "lo": -1.15,
-    "hi": 0.51
+    "pts": -0.57,
+    "lo": -1.4,
+    "hi": 0.21
    }
   },
   "GRN": {
-   "n": 668,
-   "n_second": 59,
+   "n": 751,
+   "n_second": 71,
    "n_third_plus": 11,
-   "n_open": 104,
-   "n_returning_open": 16,
+   "n_open": 124,
+   "n_returning_open": 18,
    "second_v_member": {
-    "pts": -0.29,
-    "lo": -0.68,
-    "hi": 0.15
+    "pts": -0.11,
+    "lo": -0.52,
+    "hi": 0.31
    },
    "third_plus_v_member": {
-    "pts": 0.92,
-    "lo": -0.72,
-    "hi": 2.68
+    "pts": 0.94,
+    "lo": -0.77,
+    "hi": 2.51
    },
    "open_seat": {
-    "pts": -0.07,
-    "lo": -0.5,
-    "hi": 0.37
+    "pts": -0.0,
+    "lo": -0.41,
+    "hi": 0.4
    },
    "returning_in_open_seat": {
-    "pts": 0.7,
-    "lo": -0.46,
-    "hi": 2.09
+    "pts": 0.49,
+    "lo": -0.68,
+    "hi": 1.76
    },
    "v_first_term_member_who_won_it": {
-    "pts": -0.79,
-    "lo": -1.31,
-    "hi": -0.24
+    "pts": -0.76,
+    "lo": -1.3,
+    "hi": -0.26
    },
    "v_other_first_term_member": {
-    "pts": 0.18,
-    "lo": -0.34,
-    "hi": 0.71
+    "pts": 0.29,
+    "lo": -0.19,
+    "hi": 0.8
    }
   },
   "ALP+COAL state": {
-   "n": 521,
-   "n_second": 53,
+   "n": 617,
+   "n_second": 57,
    "n_third_plus": 2,
-   "n_open": 81,
+   "n_open": 103,
    "n_returning_open": 8,
    "second_v_member": {
-    "pts": 0.47,
-    "lo": -0.62,
-    "hi": 1.62
+    "pts": 0.42,
+    "lo": -0.78,
+    "hi": 1.67
    },
    "third_plus_v_member": {
-    "pts": 0.52,
-    "lo": -0.22,
-    "hi": 1.25
+    "pts": 0.47,
+    "lo": -0.34,
+    "hi": 1.16
    },
    "open_seat": {
-    "pts": -0.19,
-    "lo": -1.19,
-    "hi": 0.76
+    "pts": -0.49,
+    "lo": -1.37,
+    "hi": 0.36
    },
    "returning_in_open_seat": {
-    "pts": 1.6,
-    "lo": -1.03,
-    "hi": 4.91
+    "pts": 1.81,
+    "lo": -0.91,
+    "hi": 4.78
    },
    "v_first_term_member_who_won_it": {
-    "pts": -2.28,
-    "lo": -3.51,
-    "hi": -1.09
+    "pts": -2.3,
+    "lo": -3.53,
+    "hi": -1.13
    },
    "v_other_first_term_member": {
-    "pts": -0.79,
-    "lo": -1.84,
-    "hi": 0.24
+    "pts": -1.07,
+    "lo": -2.03,
+    "hi": -0.12
    }
   },
   "ALP+COAL federal": {
@@ -229,41 +230,41 @@
  },
  "vote_by_closeness": {
   "returning_close_last_time": {
-   "pts": 0.55,
-   "lo": -0.33,
-   "hi": 1.44
+   "pts": 0.52,
+   "lo": -0.31,
+   "hi": 1.31
   },
   "returning_not_close": {
-   "pts": -0.15,
-   "lo": -1.21,
-   "hi": 0.9
+   "pts": -0.49,
+   "lo": -1.57,
+   "hi": 0.57
   }
  },
  "former_members": {
   "former_member_back": {
-   "pts": -0.26,
-   "lo": -2.16,
-   "hi": 1.65
+   "pts": -0.3,
+   "lo": -2.07,
+   "hi": 1.57
   },
   "other_returning": {
    "pts": 0.58,
-   "lo": -0.13,
-   "hi": 1.41
+   "lo": -0.2,
+   "hi": 1.44
   },
   "v_first_term_member_who_won_it": {
-   "pts": -1.92,
-   "lo": -2.9,
-   "hi": -0.81
+   "pts": -1.96,
+   "lo": -2.94,
+   "hi": -0.99
   },
   "v_other_first_term_member": {
-   "pts": -0.31,
-   "lo": -1.18,
-   "hi": 0.47
+   "pts": -0.57,
+   "lo": -1.4,
+   "hi": 0.17
   },
   "open_seat": {
-   "pts": 0.15,
-   "lo": -0.51,
-   "hi": 0.88
+   "pts": -0.08,
+   "lo": -0.73,
+   "hi": 0.57
   },
   "n_former": 9,
   "former_won": 4,
@@ -343,39 +344,39 @@
   ]
  },
  "winning": {
-  "n": 726,
-  "wins": 62,
-  "per_pt_deficit": -0.654,
-  "per_pt_swing": 0.614,
-  "returning_odds_ratio": 0.73,
+  "n": 805,
+  "wins": 107,
+  "per_pt_deficit": -0.49,
+  "per_pt_swing": 0.433,
+  "returning_odds_ratio": 1.02,
   "returning_ci": [
-   0.3,
-   1.72
+   0.5,
+   1.92
   ],
-  "returning_worth_pts": -0.48,
-  "open_odds_ratio": 2.29,
+  "returning_worth_pts": 0.04,
+  "open_odds_ratio": 2.14,
   "open_ci": [
-   0.78,
-   6.04
+   1.03,
+   4.21
   ]
  },
  "win_rates": [
   {
    "type": "new",
    "opp": "member",
-   "n": 172,
-   "won": 36
+   "n": 185,
+   "won": 40
   },
   {
    "type": "new",
    "opp": "open",
-   "n": 25,
-   "won": 4
+   "n": 31,
+   "won": 8
   },
   {
    "type": "second",
    "opp": "member",
-   "n": 33,
+   "n": 34,
    "won": 13
   },
   {
@@ -399,31 +400,31 @@
  ],
  "member_side": {
   "returning_challenger": {
-   "pts": 0.81,
-   "lo": -0.09,
-   "hi": 1.71
+   "pts": 0.67,
+   "lo": -0.21,
+   "hi": 1.57
   }
  },
  "independents": [
   {
    "try": "2nd",
-   "n": 48,
-   "mean_change_pts": -0.44,
-   "median_change_pts": -0.19,
-   "share_up": 0.46,
+   "n": 57,
+   "mean_change_pts": -0.61,
+   "median_change_pts": -0.2,
+   "share_up": 0.4,
    "won": 1,
    "strong_10plus": {
-    "n": 13,
-    "mean_change_pts": -1.23,
+    "n": 15,
+    "mean_change_pts": -1.79,
     "won": 1
    }
   },
   {
    "try": "3rd+",
-   "n": 18,
-   "mean_change_pts": 0.61,
-   "median_change_pts": -0.24,
-   "share_up": 0.44,
+   "n": 21,
+   "mean_change_pts": 0.46,
+   "median_change_pts": -0.27,
+   "share_up": 0.38,
    "won": 0,
    "strong_10plus": {
     "n": 2,
@@ -460,6 +461,19 @@
    "former_member": false
   },
   {
+   "level": "state",
+   "from": "vic2022",
+   "to": "vic2026",
+   "seat": "Kew",
+   "name": "Sophie Torney",
+   "try": 2,
+   "share0": 0.211,
+   "share1": 0.2131,
+   "won": false,
+   "opp": "member",
+   "former_member": false
+  },
+  {
    "level": "federal",
    "from": "fed2022",
    "to": "fed2025",
@@ -468,6 +482,19 @@
    "try": 3,
    "share0": 0.1929,
    "share1": 0.3138,
+   "won": false,
+   "opp": "member",
+   "former_member": false
+  },
+  {
+   "level": "state",
+   "from": "vic2022",
+   "to": "vic2026",
+   "seat": "Mulgrave",
+   "name": "Ian Cook",
+   "try": 2,
+   "share0": 0.1801,
+   "share1": 0.0694,
    "won": false,
    "opp": "member",
    "former_member": false
@@ -683,148 +710,836 @@
  ],
  "returning_2026": [
   {
+   "seat": "Murray Plains",
+   "candidate": "Garner Smith",
+   "party": "ONP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ONP",
+     "share": 0.4419,
+     "won": false
+    }
+   ],
+   "last_share": 0.4419,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Morwell",
+   "candidate": "Casey Murphy",
+   "party": "ONP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ONP",
+     "share": 0.4042,
+     "won": false
+    }
+   ],
+   "last_share": 0.4042,
+   "opponent": "member standing again"
+  },
+  {
    "seat": "Mildura",
-   "candidate": "Ali Cupper",
+   "candidate": "Guy Cooper",
+   "party": "ONP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ONP",
+     "share": 0.3894,
+     "won": false
+    }
+   ],
+   "last_share": 0.3894,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Gippsland East",
+   "candidate": "Steve Goodman",
+   "party": "ONP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ONP",
+     "share": 0.3687,
+     "won": false
+    }
+   ],
+   "last_share": 0.3687,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Euroa",
+   "candidate": "Steve Campbell",
+   "party": "ONP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ONP",
+     "share": 0.3378,
+     "won": false
+    }
+   ],
+   "last_share": 0.3378,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Lowan",
+   "candidate": "Andrew Partridge",
+   "party": "ONP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ONP",
+     "share": 0.336,
+     "won": false
+    }
+   ],
+   "last_share": 0.336,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Ripon",
+   "candidate": "Donna Buxton",
+   "party": "ONP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ONP",
+     "share": 0.3281,
+     "won": false
+    }
+   ],
+   "last_share": 0.3281,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Pakenham",
+   "candidate": "Warren Pickering",
+   "party": "ONP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ONP",
+     "share": 0.3228,
+     "won": false
+    }
+   ],
+   "last_share": 0.3228,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Benambra",
+   "candidate": "Lachie McKeeman",
    "party": "IND",
    "tries_in_seat": 1,
    "history": [
     {
-     "election": "vic2022",
+     "election": "vic2026",
      "party": "IND",
-     "share": 0.3386,
+     "share": 0.317,
      "won": false
-    },
-    {
-     "election": "vic2018",
-     "party": "IND",
-     "share": 0.3274,
-     "won": true
     }
    ],
-   "last_share": 0.3386,
+   "last_share": 0.317,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Bass",
+   "candidate": "Nikole Schellekens",
+   "party": "ONP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ONP",
+     "share": 0.3128,
+     "won": false
+    }
+   ],
+   "last_share": 0.3128,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Shepparton",
+   "candidate": "Phillip Bryant",
+   "party": "ONP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ONP",
+     "share": 0.3091,
+     "won": false
+    }
+   ],
+   "last_share": 0.3091,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Eildon",
+   "candidate": "Tim Barber",
+   "party": "ONP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ONP",
+     "share": 0.3084,
+     "won": false
+    }
+   ],
+   "last_share": 0.3084,
    "opponent": "member standing again"
   },
   {
+   "seat": "Melton",
+   "candidate": "Matthew Katselis",
+   "party": "ONP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ONP",
+     "share": 0.3065,
+     "won": false
+    }
+   ],
+   "last_share": 0.3065,
+   "opponent": "open seat"
+  },
+  {
    "seat": "Sunbury",
-   "candidate": "Simmone Cottom",
+   "candidate": "Elita Dabrowski",
+   "party": "ONP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ONP",
+     "share": 0.3062,
+     "won": false
+    }
+   ],
+   "last_share": 0.3062,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Hastings",
+   "candidate": "Peter Angelico",
+   "party": "ONP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ONP",
+     "share": 0.2978,
+     "won": false
+    }
+   ],
+   "last_share": 0.2978,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Ovens Valley",
+   "candidate": "James Rouel",
+   "party": "ONP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ONP",
+     "share": 0.293,
+     "won": false
+    }
+   ],
+   "last_share": 0.293,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Yan Yean",
+   "candidate": "Jeremy Johnson",
+   "party": "ONP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ONP",
+     "share": 0.2909,
+     "won": false
+    }
+   ],
+   "last_share": 0.2909,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "South-West Coast",
+   "candidate": "Richard Hughes",
+   "party": "ONP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ONP",
+     "share": 0.2788,
+     "won": false
+    }
+   ],
+   "last_share": 0.2788,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Eureka",
+   "candidate": "Emma Muir",
    "party": "LIB",
    "tries_in_seat": 1,
    "history": [
     {
-     "election": "vic2022",
+     "election": "vic2026",
      "party": "LIB",
-     "share": 0.3155,
+     "share": 0.2752,
      "won": false
     }
    ],
-   "last_share": 0.3155,
+   "last_share": 0.2752,
    "opponent": "member standing again"
   },
   {
-   "seat": "Northcote",
-   "candidate": "Campbell Gome",
-   "party": "GRN",
-   "tries_in_seat": 1,
-   "history": [
-    {
-     "election": "vic2022",
-     "party": "GRN",
-     "share": 0.3001,
-     "won": false
-    }
-   ],
-   "last_share": 0.3001,
-   "opponent": "member standing again"
-  },
-  {
-   "seat": "Macedon",
-   "candidate": "Dom Bonanno",
-   "party": "IND",
-   "tries_in_seat": 1,
-   "history": [
-    {
-     "election": "vic2022",
-     "party": "LIB",
-     "share": 0.2997,
-     "won": false
-    }
-   ],
-   "last_share": 0.2997,
-   "opponent": "open seat"
-  },
-  {
-   "seat": "Polwarth",
-   "candidate": "Hutch Hussein",
+   "seat": "Narre Warren South",
+   "candidate": "Stefan Koomen",
    "party": "ALP",
    "tries_in_seat": 1,
    "history": [
     {
-     "election": "vic2022",
+     "election": "vic2026",
      "party": "ALP",
-     "share": 0.2931,
+     "share": 0.2731,
      "won": false
     }
    ],
-   "last_share": 0.2931,
-   "opponent": "member standing again"
+   "last_share": 0.2731,
+   "opponent": "own party holds"
   },
   {
-   "seat": "Broadmeadows",
-   "candidate": "Baris Duzova",
+   "seat": "Mill Park",
+   "candidate": "Arthur Tsoutsoulis",
+   "party": "ONP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ONP",
+     "share": 0.2711,
+     "won": false
+    }
+   ],
+   "last_share": 0.2711,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Benambra",
+   "candidate": "Kellie Sheppard",
+   "party": "ONP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ONP",
+     "share": 0.2705,
+     "won": false
+    }
+   ],
+   "last_share": 0.2705,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Laverton",
+   "candidate": "Ghada Noune",
    "party": "LIB",
    "tries_in_seat": 1,
    "history": [
     {
-     "election": "vic2022",
+     "election": "vic2026",
      "party": "LIB",
-     "share": 0.2313,
+     "share": 0.2613,
      "won": false
     }
    ],
-   "last_share": 0.2313,
+   "last_share": 0.2613,
    "opponent": "member standing again"
   },
   {
-   "seat": "Pascoe Vale",
-   "candidate": "Angelica Panopoulos",
+   "seat": "Sydenham",
+   "candidate": "Joh Bauch",
+   "party": "ONP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ONP",
+     "share": 0.2609,
+     "won": false
+    }
+   ],
+   "last_share": 0.2609,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "St Albans",
+   "candidate": "Rob Dunstan",
+   "party": "LIB",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "LIB",
+     "share": 0.2594,
+     "won": false
+    }
+   ],
+   "last_share": 0.2594,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Dandenong",
+   "candidate": "William Billings",
+   "party": "LIB",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "LIB",
+     "share": 0.2551,
+     "won": false
+    }
+   ],
+   "last_share": 0.2551,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Evelyn",
+   "candidate": "Daniel Killey",
+   "party": "ONP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ONP",
+     "share": 0.254,
+     "won": false
+    }
+   ],
+   "last_share": 0.254,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Carrum",
+   "candidate": "Joshua Mathews",
+   "party": "ONP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ONP",
+     "share": 0.2475,
+     "won": false
+    }
+   ],
+   "last_share": 0.2475,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Cranbourne",
+   "candidate": "Andrew Hirst",
+   "party": "ONP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ONP",
+     "share": 0.2465,
+     "won": false
+    }
+   ],
+   "last_share": 0.2465,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Kalkallo",
+   "candidate": "Troy Steans",
+   "party": "ONP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ONP",
+     "share": 0.2453,
+     "won": false
+    }
+   ],
+   "last_share": 0.2453,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Bendigo West",
+   "candidate": "Ellen Morgan",
+   "party": "ONP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ONP",
+     "share": 0.2386,
+     "won": false
+    }
+   ],
+   "last_share": 0.2386,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Hawthorn",
+   "candidate": "Shima Ibuki",
+   "party": "IND",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "IND",
+     "share": 0.2383,
+     "won": false
+    }
+   ],
+   "last_share": 0.2383,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Narre Warren North",
+   "candidate": "Sebastian Crutchfield",
+   "party": "ONP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ONP",
+     "share": 0.238,
+     "won": false
+    }
+   ],
+   "last_share": 0.238,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Werribee",
+   "candidate": "Paul Pateras",
+   "party": "ONP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ONP",
+     "share": 0.2349,
+     "won": false
+    }
+   ],
+   "last_share": 0.2349,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Wendouree",
+   "candidate": "Stuart Robinson",
+   "party": "ONP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ONP",
+     "share": 0.2332,
+     "won": false
+    }
+   ],
+   "last_share": 0.2332,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Greenvale",
+   "candidate": "Chris Moore",
+   "party": "ONP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ONP",
+     "share": 0.2328,
+     "won": false
+    }
+   ],
+   "last_share": 0.2328,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Mill Park",
+   "candidate": "Elizabeth Nealy",
+   "party": "ALP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ALP",
+     "share": 0.2321,
+     "won": false
+    }
+   ],
+   "last_share": 0.2321,
+   "opponent": "own party holds"
+  },
+  {
+   "seat": "Albert Park",
+   "candidate": "Sonya Semmens",
    "party": "GRN",
    "tries_in_seat": 1,
    "history": [
     {
-     "election": "vic2022",
+     "election": "vic2026",
      "party": "GRN",
-     "share": 0.2243,
+     "share": 0.2302,
      "won": false
     }
    ],
-   "last_share": 0.2243,
+   "last_share": 0.2302,
    "opponent": "member standing again"
   },
   {
-   "seat": "Footscray",
-   "candidate": "Elena Pereyra",
-   "party": "GRN",
+   "seat": "Richmond",
+   "candidate": "Charles Aponso",
+   "party": "LIB",
    "tries_in_seat": 1,
    "history": [
     {
-     "election": "vic2022",
-     "party": "GRN",
-     "share": 0.2242,
+     "election": "vic2026",
+     "party": "LIB",
+     "share": 0.2284,
      "won": false
     }
    ],
-   "last_share": 0.2242,
+   "last_share": 0.2284,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Narre Warren South",
+   "candidate": "Trevor Hammond",
+   "party": "ONP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ONP",
+     "share": 0.222,
+     "won": false
+    }
+   ],
+   "last_share": 0.222,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Bendigo East",
+   "candidate": "Cheryl Hawken",
+   "party": "ONP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ONP",
+     "share": 0.2215,
+     "won": false
+    }
+   ],
+   "last_share": 0.2215,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Macedon",
+   "candidate": "Damien Parolin",
+   "party": "ONP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ONP",
+     "share": 0.2206,
+     "won": false
+    }
+   ],
+   "last_share": 0.2206,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Melbourne",
+   "candidate": "Rafael Camillo",
+   "party": "LIB",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "LIB",
+     "share": 0.2202,
+     "won": false
+    }
+   ],
+   "last_share": 0.2202,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Monbulk",
+   "candidate": "Adrian Dowell",
+   "party": "ONP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ONP",
+     "share": 0.2198,
+     "won": false
+    }
+   ],
+   "last_share": 0.2198,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Williamstown",
+   "candidate": "Paul Lindemann",
+   "party": "LIB",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "LIB",
+     "share": 0.2178,
+     "won": false
+    }
+   ],
+   "last_share": 0.2178,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Niddrie",
+   "candidate": "Jason Taverna",
+   "party": "ONP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ONP",
+     "share": 0.2138,
+     "won": false
+    }
+   ],
+   "last_share": 0.2138,
    "opponent": "member standing again"
   },
   {
    "seat": "Kew",
    "candidate": "Sophie Torney",
    "party": "IND",
-   "tries_in_seat": 1,
+   "tries_in_seat": 2,
    "history": [
+    {
+     "election": "vic2026",
+     "party": "IND",
+     "share": 0.2131,
+     "won": false
+    },
     {
      "election": "vic2022",
      "party": "IND",
+     "share": 0.211,
+     "won": false
+    }
+   ],
+   "last_share": 0.2131,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Kororoit",
+   "candidate": "Seva Melnikov",
+   "party": "ONP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ONP",
+     "share": 0.2129,
+     "won": false
+    }
+   ],
+   "last_share": 0.2129,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Geelong",
+   "candidate": "Emilie Flynn",
+   "party": "GRN",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "GRN",
+     "share": 0.2125,
+     "won": false
+    }
+   ],
+   "last_share": 0.2125,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Thomastown",
+   "candidate": "Nadia Anthony",
+   "party": "ONP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ONP",
+     "share": 0.212,
+     "won": false
+    }
+   ],
+   "last_share": 0.212,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Point Cook",
+   "candidate": "Cameron Reid",
+   "party": "ONP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ONP",
+     "share": 0.2113,
+     "won": false
+    }
+   ],
+   "last_share": 0.2113,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Frankston",
+   "candidate": "Paul Stafford",
+   "party": "ONP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ONP",
      "share": 0.211,
      "won": false
     }
@@ -833,27 +1548,17 @@
    "opponent": "member standing again"
   },
   {
-   "seat": "Mulgrave",
-   "candidate": "Ian Cook",
-   "party": "IND",
-   "tries_in_seat": 1,
-   "history": [
-    {
-     "election": "vic2022",
-     "party": "IND",
-     "share": 0.1801,
-     "won": false
-    }
-   ],
-   "last_share": 0.1801,
-   "opponent": "member standing again"
-  },
-  {
    "seat": "Oakleigh",
    "candidate": "Hsiang-Han Hsieh",
    "party": "GRN",
-   "tries_in_seat": 1,
+   "tries_in_seat": 2,
    "history": [
+    {
+     "election": "vic2026",
+     "party": "GRN",
+     "share": 0.2059,
+     "won": false
+    },
     {
      "election": "vic2022",
      "party": "GRN",
@@ -861,31 +1566,683 @@
      "won": false
     }
    ],
-   "last_share": 0.1657,
+   "last_share": 0.2059,
    "opponent": "member standing again"
   },
   {
-   "seat": "Eureka",
-   "candidate": "Sam McColl",
+   "seat": "Sydenham",
+   "candidate": "Uros Rasic",
+   "party": "ALP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ALP",
+     "share": 0.2058,
+     "won": false
+    }
+   ],
+   "last_share": 0.2058,
+   "opponent": "own party holds"
+  },
+  {
+   "seat": "Polwarth",
+   "candidate": "Anna Malcolm",
+   "party": "ONP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ONP",
+     "share": 0.2056,
+     "won": false
+    }
+   ],
+   "last_share": 0.2056,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Ovens Valley",
+   "candidate": "Steve Manning",
+   "party": "IND",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "IND",
+     "share": 0.2032,
+     "won": false
+    }
+   ],
+   "last_share": 0.2032,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Bayswater",
+   "candidate": "Kayte Bleakney",
+   "party": "ONP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ONP",
+     "share": 0.2025,
+     "won": false
+    }
+   ],
+   "last_share": 0.2025,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Nepean",
+   "candidate": "Darren Hercus",
+   "party": "ONP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ONP",
+     "share": 0.1971,
+     "won": false
+    }
+   ],
+   "last_share": 0.1971,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Tarneit",
+   "candidate": "Walter Villagonzalo",
+   "party": "ONP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ONP",
+     "share": 0.1966,
+     "won": false
+    }
+   ],
+   "last_share": 0.1966,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Melton",
+   "candidate": "Broden Borg",
+   "party": "ALP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ALP",
+     "share": 0.1961,
+     "won": false
+    }
+   ],
+   "last_share": 0.1961,
+   "opponent": "own party holds"
+  },
+  {
+   "seat": "Bendigo West",
+   "candidate": "Brenton Baldwin",
+   "party": "ALP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ALP",
+     "share": 0.1956,
+     "won": false
+    }
+   ],
+   "last_share": 0.1956,
+   "opponent": "own party holds"
+  },
+  {
+   "seat": "South Barwon",
+   "candidate": "Josh Geard",
+   "party": "ONP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ONP",
+     "share": 0.1955,
+     "won": false
+    }
+   ],
+   "last_share": 0.1955,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Ivanhoe",
+   "candidate": "Nina Crawley",
    "party": "GRN",
    "tries_in_seat": 1,
    "history": [
     {
-     "election": "vic2022",
+     "election": "vic2026",
      "party": "GRN",
-     "share": 0.108,
+     "share": 0.1947,
      "won": false
     }
    ],
-   "last_share": 0.108,
+   "last_share": 0.1947,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Berwick",
+   "candidate": "Michael Piastrino",
+   "party": "ONP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ONP",
+     "share": 0.1929,
+     "won": false
+    }
+   ],
+   "last_share": 0.1929,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Broadmeadows",
+   "candidate": "Baris Duzova",
+   "party": "LIB",
+   "tries_in_seat": 2,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "LIB",
+     "share": 0.1923,
+     "won": false
+    },
+    {
+     "election": "vic2022",
+     "party": "LIB",
+     "share": 0.2313,
+     "won": false
+    }
+   ],
+   "last_share": 0.1923,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Monbulk",
+   "candidate": "Merran Blair",
+   "party": "GRN",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "GRN",
+     "share": 0.1915,
+     "won": false
+    }
+   ],
+   "last_share": 0.1915,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Footscray",
+   "candidate": "Tim Chang",
+   "party": "LIB",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "LIB",
+     "share": 0.1914,
+     "won": false
+    }
+   ],
+   "last_share": 0.1914,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Laverton",
+   "candidate": "Lucy Nguyen",
+   "party": "GRN",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "GRN",
+     "share": 0.1908,
+     "won": false
+    }
+   ],
+   "last_share": 0.1908,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Bellarine",
+   "candidate": "Ross McRae",
+   "party": "ONP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ONP",
+     "share": 0.1898,
+     "won": false
+    }
+   ],
+   "last_share": 0.1898,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Polwarth",
+   "candidate": "Jesse Holden",
+   "party": "GRN",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "GRN",
+     "share": 0.1894,
+     "won": false
+    }
+   ],
+   "last_share": 0.1894,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "South Barwon",
+   "candidate": "Izzy Scherrer",
+   "party": "GRN",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "GRN",
+     "share": 0.1867,
+     "won": false
+    }
+   ],
+   "last_share": 0.1867,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Croydon",
+   "candidate": "Glenn Brindley",
+   "party": "ONP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ONP",
+     "share": 0.1853,
+     "won": false
+    }
+   ],
+   "last_share": 0.1853,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Bayswater",
+   "candidate": "Julie Buxton",
+   "party": "ALP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ALP",
+     "share": 0.1848,
+     "won": false
+    }
+   ],
+   "last_share": 0.1848,
+   "opponent": "own party holds"
+  },
+  {
+   "seat": "Richmond",
+   "candidate": "Sarah McKenzie",
+   "party": "ALP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ALP",
+     "share": 0.1831,
+     "won": false
+    }
+   ],
+   "last_share": 0.1831,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Essendon",
+   "candidate": "Katerine Theodosis",
+   "party": "ALP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ALP",
+     "share": 0.1826,
+     "won": false
+    }
+   ],
+   "last_share": 0.1826,
+   "opponent": "own party holds"
+  },
+  {
+   "seat": "St Albans",
+   "candidate": "John Cowell",
+   "party": "ONP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ONP",
+     "share": 0.1814,
+     "won": false
+    }
+   ],
+   "last_share": 0.1814,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Rowville",
+   "candidate": "Bradley Watt",
+   "party": "ONP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ONP",
+     "share": 0.1807,
+     "won": false
+    }
+   ],
+   "last_share": 0.1807,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Bundoora",
+   "candidate": "Bruce Whalley",
+   "party": "ONP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ONP",
+     "share": 0.1806,
+     "won": false
+    }
+   ],
+   "last_share": 0.1806,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Ringwood",
+   "candidate": "Rachel Halse",
+   "party": "ALP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ALP",
+     "share": 0.1804,
+     "won": false
+    }
+   ],
+   "last_share": 0.1804,
+   "opponent": "own party holds"
+  },
+  {
+   "seat": "Ashwood",
+   "candidate": "Tim Randall",
+   "party": "GRN",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "GRN",
+     "share": 0.1797,
+     "won": false
+    }
+   ],
+   "last_share": 0.1797,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Brighton",
+   "candidate": "Ebony Bain",
+   "party": "GRN",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "GRN",
+     "share": 0.1795,
+     "won": false
+    }
+   ],
+   "last_share": 0.1795,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Brunswick",
+   "candidate": "Naomi Farmer",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.1794,
+     "won": false
+    }
+   ],
+   "last_share": 0.1794,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Broadmeadows",
+   "candidate": "Ethan Keirs",
+   "party": "ONP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ONP",
+     "share": 0.179,
+     "won": false
+    }
+   ],
+   "last_share": 0.179,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Bendigo West",
+   "candidate": "Liza Shaw",
+   "party": "GRN",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "GRN",
+     "share": 0.174,
+     "won": false
+    }
+   ],
+   "last_share": 0.174,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "South Barwon",
+   "candidate": "Rebecca Thistleton",
+   "party": "ALP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ALP",
+     "share": 0.1723,
+     "won": false
+    }
+   ],
+   "last_share": 0.1723,
+   "opponent": "own party holds"
+  },
+  {
+   "seat": "Bellarine",
+   "candidate": "Mitch Pope",
+   "party": "GRN",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "GRN",
+     "share": 0.172,
+     "won": false
+    }
+   ],
+   "last_share": 0.172,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Box Hill",
+   "candidate": "Aaron Qin",
+   "party": "GRN",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "GRN",
+     "share": 0.1719,
+     "won": false
+    }
+   ],
+   "last_share": 0.1719,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Eltham",
+   "candidate": "Rachel Busbridge",
+   "party": "GRN",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "GRN",
+     "share": 0.1708,
+     "won": false
+    }
+   ],
+   "last_share": 0.1708,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Dandenong",
+   "candidate": "Glenda Wright",
+   "party": "ONP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ONP",
+     "share": 0.1706,
+     "won": false
+    }
+   ],
+   "last_share": 0.1706,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Essendon",
+   "candidate": "James Williams",
+   "party": "GRN",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "GRN",
+     "share": 0.1702,
+     "won": false
+    }
+   ],
+   "last_share": 0.1702,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Sandringham",
+   "candidate": "Timon Fotakis",
+   "party": "GRN",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "GRN",
+     "share": 0.17,
+     "won": false
+    }
+   ],
+   "last_share": 0.17,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Bendigo East",
+   "candidate": "Tim Rickwood",
+   "party": "ALP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ALP",
+     "share": 0.1685,
+     "won": false
+    }
+   ],
+   "last_share": 0.1685,
+   "opponent": "own party holds"
+  },
+  {
+   "seat": "Ringwood",
+   "candidate": "Amy Mills",
+   "party": "GRN",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "GRN",
+     "share": 0.1646,
+     "won": false
+    }
+   ],
+   "last_share": 0.1646,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Melbourne",
+   "candidate": "Davydd Griffiths",
+   "party": "ALP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ALP",
+     "share": 0.1639,
+     "won": false
+    }
+   ],
+   "last_share": 0.1639,
    "opponent": "member standing again"
   },
   {
    "seat": "Wendouree",
    "candidate": "Ellen Burns",
    "party": "GRN",
-   "tries_in_seat": 1,
+   "tries_in_seat": 2,
    "history": [
+    {
+     "election": "vic2026",
+     "party": "GRN",
+     "share": 0.1616,
+     "won": false
+    },
     {
      "election": "vic2022",
      "party": "GRN",
@@ -893,107 +2250,337 @@
      "won": false
     }
    ],
-   "last_share": 0.104,
+   "last_share": 0.1616,
    "opponent": "member standing again"
   },
   {
-   "seat": "Evelyn",
-   "candidate": "Andrew Henley",
-   "party": "GRN",
+   "seat": "Mornington",
+   "candidate": "Ashli Beards",
+   "party": "ONP",
    "tries_in_seat": 1,
    "history": [
     {
-     "election": "vic2022",
-     "party": "GRN",
-     "share": 0.0928,
+     "election": "vic2026",
+     "party": "ONP",
+     "share": 0.1598,
      "won": false
     }
    ],
-   "last_share": 0.0928,
+   "last_share": 0.1598,
    "opponent": "member standing again"
   },
   {
-   "seat": "Bendigo East",
-   "candidate": "Michael Tolhurst",
-   "party": "GRN",
+   "seat": "Brunswick",
+   "candidate": "Gabriel Steger",
+   "party": "ALP",
    "tries_in_seat": 1,
    "history": [
     {
-     "election": "vic2022",
-     "party": "GRN",
-     "share": 0.0866,
+     "election": "vic2026",
+     "party": "ALP",
+     "share": 0.1594,
      "won": false
     }
    ],
-   "last_share": 0.0866,
+   "last_share": 0.1594,
    "opponent": "open seat"
   },
   {
-   "seat": "Kew",
-   "candidate": "Jackie Carter",
+   "seat": "Bundoora",
+   "candidate": "Nina Laitala",
    "party": "GRN",
    "tries_in_seat": 1,
    "history": [
     {
-     "election": "vic2022",
+     "election": "vic2026",
      "party": "GRN",
-     "share": 0.0829,
+     "share": 0.1591,
      "won": false
     }
    ],
-   "last_share": 0.0829,
+   "last_share": 0.1591,
    "opponent": "member standing again"
   },
   {
-   "seat": "Clarinda",
-   "candidate": "Caroline White",
-   "party": "IND",
+   "seat": "Northcote",
+   "candidate": "Lynda Awad",
+   "party": "LIB",
    "tries_in_seat": 1,
    "history": [
     {
-     "election": "vic2022",
-     "party": "IND",
-     "share": 0.0781,
+     "election": "vic2026",
+     "party": "LIB",
+     "share": 0.1589,
      "won": false
     }
    ],
-   "last_share": 0.0781,
+   "last_share": 0.1589,
    "opponent": "member standing again"
   },
   {
-   "seat": "Ovens Valley",
-   "candidate": "Julian Fidge",
-   "party": "LDP",
-   "tries_in_seat": 3,
+   "seat": "Williamstown",
+   "candidate": "Catherine Loughnan",
+   "party": "ONP",
+   "tries_in_seat": 1,
    "history": [
     {
-     "election": "vic2022",
-     "party": "LDP",
-     "share": 0.0742,
-     "won": false
-    },
-    {
-     "election": "vic2018",
-     "party": "OTH",
-     "share": 0.0859,
-     "won": false
-    },
-    {
-     "election": "vic2014",
-     "party": "OTH",
-     "share": 0.0936,
+     "election": "vic2026",
+     "party": "ONP",
+     "share": 0.1589,
      "won": false
     }
    ],
-   "last_share": 0.0742,
+   "last_share": 0.1589,
    "opponent": "member standing again"
+  },
+  {
+   "seat": "Macedon",
+   "candidate": "Annette Death",
+   "party": "ALP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ALP",
+     "share": 0.1582,
+     "won": false
+    }
+   ],
+   "last_share": 0.1582,
+   "opponent": "own party holds"
+  },
+  {
+   "seat": "Croydon",
+   "candidate": "Richard Farr",
+   "party": "ALP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ALP",
+     "share": 0.1566,
+     "won": false
+    }
+   ],
+   "last_share": 0.1566,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Frankston",
+   "candidate": "Katie Goulas",
+   "party": "GRN",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "GRN",
+     "share": 0.1539,
+     "won": false
+    }
+   ],
+   "last_share": 0.1539,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Croydon",
+   "candidate": "Lini Fernando",
+   "party": "GRN",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "GRN",
+     "share": 0.1525,
+     "won": false
+    }
+   ],
+   "last_share": 0.1525,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Rowville",
+   "candidate": "Muhammad Shahbaz",
+   "party": "ALP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ALP",
+     "share": 0.1513,
+     "won": false
+    }
+   ],
+   "last_share": 0.1513,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Berwick",
+   "candidate": "Rana Khan",
+   "party": "ALP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ALP",
+     "share": 0.1494,
+     "won": false
+    }
+   ],
+   "last_share": 0.1494,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Bayswater",
+   "candidate": "Jess Kennedy",
+   "party": "GRN",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "GRN",
+     "share": 0.1481,
+     "won": false
+    }
+   ],
+   "last_share": 0.1481,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Laverton",
+   "candidate": "Rufo Paredes",
+   "party": "ONP",
+   "tries_in_seat": 2,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ONP",
+     "share": 0.1481,
+     "won": false
+    },
+    {
+     "election": "vic2022",
+     "party": "IND",
+     "share": 0.0096,
+     "won": false
+    }
+   ],
+   "last_share": 0.1481,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Malvern",
+   "candidate": "Georgia Katsikis",
+   "party": "GRN",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "GRN",
+     "share": 0.1473,
+     "won": false
+    }
+   ],
+   "last_share": 0.1473,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Eureka",
+   "candidate": "Sam McColl",
+   "party": "GRN",
+   "tries_in_seat": 2,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "GRN",
+     "share": 0.1472,
+     "won": false
+    },
+    {
+     "election": "vic2022",
+     "party": "GRN",
+     "share": 0.108,
+     "won": false
+    }
+   ],
+   "last_share": 0.1472,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Mulgrave",
+   "candidate": "Cody Rebbechi",
+   "party": "ONP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ONP",
+     "share": 0.147,
+     "won": false
+    }
+   ],
+   "last_share": 0.147,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Bulleen",
+   "candidate": "Tim Dale",
+   "party": "ALP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ALP",
+     "share": 0.1469,
+     "won": false
+    }
+   ],
+   "last_share": 0.1469,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Dandenong",
+   "candidate": "Catherine D'Arcy",
+   "party": "GRN",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "GRN",
+     "share": 0.1465,
+     "won": false
+    }
+   ],
+   "last_share": 0.1465,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Bass",
+   "candidate": "Chris Buckingham",
+   "party": "ALP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ALP",
+     "share": 0.1464,
+     "won": false
+    }
+   ],
+   "last_share": 0.1464,
+   "opponent": "own party holds"
   },
   {
    "seat": "Northcote",
    "candidate": "Kath Larkin",
    "party": "VSP",
-   "tries_in_seat": 1,
+   "tries_in_seat": 2,
    "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.1455,
+     "won": false
+    },
     {
      "election": "vic2022",
      "party": "VSP",
@@ -1001,181 +2588,37 @@
      "won": false
     }
    ],
-   "last_share": 0.0651,
+   "last_share": 0.1455,
    "opponent": "member standing again"
   },
   {
-   "seat": "Werribee",
-   "candidate": "Paul Hopper",
-   "party": "OTH",
-   "tries_in_seat": 1,
-   "history": [
-    {
-     "election": "vic2022",
-     "party": "IND",
-     "share": 0.059,
-     "won": false
-    }
-   ],
-   "last_share": 0.059,
-   "opponent": "member standing again"
-  },
-  {
-   "seat": "Albert Park",
-   "candidate": "Georgie Dragwidge",
-   "party": "IND",
-   "tries_in_seat": 1,
-   "history": [
-    {
-     "election": "vic2022",
-     "party": "IND",
-     "share": 0.0587,
-     "won": false
-    }
-   ],
-   "last_share": 0.0587,
-   "opponent": "member standing again"
-  },
-  {
-   "seat": "Melton",
-   "candidate": "Jarrod Bingham",
-   "party": "LIB",
-   "tries_in_seat": 2,
-   "history": [
-    {
-     "election": "vic2022",
-     "party": "IND",
-     "share": 0.0581,
-     "won": false
-    },
-    {
-     "election": "vic2018",
-     "party": "IND",
-     "share": 0.0676,
-     "won": false
-    }
-   ],
-   "last_share": 0.0581,
-   "opponent": "open seat"
-  },
-  {
-   "seat": "Morwell",
-   "candidate": "Rochelle Hine",
+   "seat": "Mordialloc",
+   "candidate": "Alex Breskin",
    "party": "GRN",
    "tries_in_seat": 1,
    "history": [
     {
-     "election": "vic2022",
+     "election": "vic2026",
      "party": "GRN",
-     "share": 0.0423,
+     "share": 0.1449,
      "won": false
     }
    ],
-   "last_share": 0.0423,
-   "opponent": "member standing again"
-  },
-  {
-   "seat": "Evelyn",
-   "candidate": "Jan Heald",
-   "party": "AJP",
-   "tries_in_seat": 1,
-   "history": [
-    {
-     "election": "vic2022",
-     "party": "AJP",
-     "share": 0.0417,
-     "won": false
-    }
-   ],
-   "last_share": 0.0417,
-   "opponent": "member standing again"
-  },
-  {
-   "seat": "Werribee",
-   "candidate": "Sue Munro",
-   "party": "VSP",
-   "tries_in_seat": 1,
-   "history": [
-    {
-     "election": "vic2022",
-     "party": "VSP",
-     "share": 0.036,
-     "won": false
-    }
-   ],
-   "last_share": 0.036,
-   "opponent": "member standing again"
-  },
-  {
-   "seat": "Frankston",
-   "candidate": "Chrysten Abraham",
-   "party": "IND",
-   "tries_in_seat": 1,
-   "history": [
-    {
-     "election": "vic2022",
-     "party": "LDP",
-     "share": 0.0356,
-     "won": false
-    }
-   ],
-   "last_share": 0.0356,
-   "opponent": "member standing again"
-  },
-  {
-   "seat": "Greenvale",
-   "candidate": "Rosanna Furina",
-   "party": "AJP",
-   "tries_in_seat": 1,
-   "history": [
-    {
-     "election": "vic2022",
-     "party": "AJP",
-     "share": 0.0344,
-     "won": false
-    }
-   ],
-   "last_share": 0.0344,
-   "opponent": "member standing again"
-  },
-  {
-   "seat": "Eureka",
-   "candidate": "Wendy Morrison",
-   "party": "AJP",
-   "tries_in_seat": 1,
-   "history": [
-    {
-     "election": "vic2022",
-     "party": "AJP",
-     "share": 0.0336,
-     "won": false
-    }
-   ],
-   "last_share": 0.0336,
-   "opponent": "member standing again"
-  },
-  {
-   "seat": "Eildon",
-   "candidate": "Chloe Bond",
-   "party": "AJP",
-   "tries_in_seat": 1,
-   "history": [
-    {
-     "election": "vic2022",
-     "party": "AJP",
-     "share": 0.0316,
-     "won": false
-    }
-   ],
-   "last_share": 0.0316,
+   "last_share": 0.1449,
    "opponent": "member standing again"
   },
   {
    "seat": "Morwell",
    "candidate": "Tracie Lund",
    "party": "ALP",
-   "tries_in_seat": 3,
+   "tries_in_seat": 4,
    "history": [
+    {
+     "election": "vic2026",
+     "party": "ALP",
+     "share": 0.1429,
+     "won": false
+    },
     {
      "election": "vic2022",
      "party": "IND",
@@ -1195,15 +2638,2509 @@
      "won": false
     }
    ],
-   "last_share": 0.0279,
+   "last_share": 0.1429,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Narre Warren South",
+   "candidate": "Jill Nambu",
+   "party": "GRN",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "GRN",
+     "share": 0.1428,
+     "won": false
+    }
+   ],
+   "last_share": 0.1428,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Sandringham",
+   "candidate": "Anastasia Sagris-Desmond",
+   "party": "ALP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ALP",
+     "share": 0.1428,
+     "won": false
+    }
+   ],
+   "last_share": 0.1428,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Clarinda",
+   "candidate": "Gavin Bain",
+   "party": "ONP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ONP",
+     "share": 0.1412,
+     "won": false
+    }
+   ],
+   "last_share": 0.1412,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Nepean",
+   "candidate": "Sianan Healy",
+   "party": "GRN",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "GRN",
+     "share": 0.1397,
+     "won": false
+    }
+   ],
+   "last_share": 0.1397,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Mordialloc",
+   "candidate": "Nadia Ticehurst",
+   "party": "ONP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ONP",
+     "share": 0.1393,
+     "won": false
+    }
+   ],
+   "last_share": 0.1393,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Preston",
+   "candidate": "Serena Ashmore",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.1391,
+     "won": false
+    }
+   ],
+   "last_share": 0.1391,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Footscray",
+   "candidate": "Jasmine Duff",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.1387,
+     "won": false
+    }
+   ],
+   "last_share": 0.1387,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Pakenham",
+   "candidate": "Alessandra Soliven",
+   "party": "ALP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ALP",
+     "share": 0.1387,
+     "won": false
+    }
+   ],
+   "last_share": 0.1387,
+   "opponent": "own party holds"
+  },
+  {
+   "seat": "Caulfield",
+   "candidate": "Mikaela Stafrace",
+   "party": "ALP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ALP",
+     "share": 0.1386,
+     "won": false
+    }
+   ],
+   "last_share": 0.1386,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Warrandyte",
+   "candidate": "Vanessa Muradian",
+   "party": "GRN",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "GRN",
+     "share": 0.1379,
+     "won": false
+    }
+   ],
+   "last_share": 0.1379,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Narre Warren North",
+   "candidate": "Hayley Perry",
+   "party": "GRN",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "GRN",
+     "share": 0.1347,
+     "won": false
+    }
+   ],
+   "last_share": 0.1347,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Bass",
+   "candidate": "Sophie Thorn",
+   "party": "GRN",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "GRN",
+     "share": 0.1345,
+     "won": false
+    }
+   ],
+   "last_share": 0.1345,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Polwarth",
+   "candidate": "Hutch Hussein",
+   "party": "ALP",
+   "tries_in_seat": 2,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ALP",
+     "share": 0.1341,
+     "won": false
+    },
+    {
+     "election": "vic2022",
+     "party": "ALP",
+     "share": 0.2931,
+     "won": false
+    }
+   ],
+   "last_share": 0.1341,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Bentleigh",
+   "candidate": "Herbert Lonsing",
+   "party": "ONP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ONP",
+     "share": 0.1327,
+     "won": false
+    }
+   ],
+   "last_share": 0.1327,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Preston",
+   "candidate": "Franco Guardiani",
+   "party": "ONP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ONP",
+     "share": 0.1318,
+     "won": false
+    }
+   ],
+   "last_share": 0.1318,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Warrandyte",
+   "candidate": "Mark Burnside",
+   "party": "ONP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ONP",
+     "share": 0.1309,
+     "won": false
+    }
+   ],
+   "last_share": 0.1309,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Eildon",
+   "candidate": "Talia Gulpilil",
+   "party": "GRN",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "GRN",
+     "share": 0.1302,
+     "won": false
+    }
+   ],
+   "last_share": 0.1302,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Oakleigh",
+   "candidate": "Brooke Carter",
+   "party": "ONP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ONP",
+     "share": 0.1287,
+     "won": false
+    }
+   ],
+   "last_share": 0.1287,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Evelyn",
+   "candidate": "Andrew Henley",
+   "party": "GRN",
+   "tries_in_seat": 2,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "GRN",
+     "share": 0.1275,
+     "won": false
+    },
+    {
+     "election": "vic2022",
+     "party": "GRN",
+     "share": 0.0928,
+     "won": false
+    }
+   ],
+   "last_share": 0.1275,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Glen Waverley",
+   "candidate": "Toyo White",
+   "party": "GRN",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "GRN",
+     "share": 0.1274,
+     "won": false
+    }
+   ],
+   "last_share": 0.1274,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Lara",
+   "candidate": "Theresa Slater",
+   "party": "GRN",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "GRN",
+     "share": 0.1273,
+     "won": false
+    }
+   ],
+   "last_share": 0.1273,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Prahran",
+   "candidate": "Meghan Hopper",
+   "party": "ALP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ALP",
+     "share": 0.1261,
+     "won": false
+    }
+   ],
+   "last_share": 0.1261,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Bulleen",
+   "candidate": "Mahdi Athari",
+   "party": "ONP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ONP",
+     "share": 0.126,
+     "won": false
+    }
+   ],
+   "last_share": 0.126,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Evelyn",
+   "candidate": "Analise Sherlock",
+   "party": "ALP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ALP",
+     "share": 0.1254,
+     "won": false
+    }
+   ],
+   "last_share": 0.1254,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Pakenham",
+   "candidate": "Nasser Yawari",
+   "party": "GRN",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "GRN",
+     "share": 0.1253,
+     "won": false
+    }
+   ],
+   "last_share": 0.1253,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Cranbourne",
+   "candidate": "Annalise Mercer",
+   "party": "GRN",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "GRN",
+     "share": 0.1238,
+     "won": false
+    }
+   ],
+   "last_share": 0.1238,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Bulleen",
+   "candidate": "Tomas Lightbody",
+   "party": "GRN",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "GRN",
+     "share": 0.1226,
+     "won": false
+    }
+   ],
+   "last_share": 0.1226,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Carrum",
+   "candidate": "Zoe Pegrum",
+   "party": "GRN",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "GRN",
+     "share": 0.1222,
+     "won": false
+    }
+   ],
+   "last_share": 0.1222,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Bendigo East",
+   "candidate": "Michael Tolhurst",
+   "party": "GRN",
+   "tries_in_seat": 2,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "GRN",
+     "share": 0.1219,
+     "won": false
+    },
+    {
+     "election": "vic2022",
+     "party": "GRN",
+     "share": 0.0866,
+     "won": false
+    }
+   ],
+   "last_share": 0.1219,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Brighton",
+   "candidate": "Bridget Mullahy",
+   "party": "ALP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ALP",
+     "share": 0.1218,
+     "won": false
+    }
+   ],
+   "last_share": 0.1218,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Rowville",
+   "candidate": "Dave Massey",
+   "party": "GRN",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "GRN",
+     "share": 0.1216,
+     "won": false
+    }
+   ],
+   "last_share": 0.1216,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Essendon",
+   "candidate": "John Barnes",
+   "party": "ONP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ONP",
+     "share": 0.1208,
+     "won": false
+    }
+   ],
+   "last_share": 0.1208,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "South-West Coast",
+   "candidate": "Andrew Govanstone",
+   "party": "ALP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ALP",
+     "share": 0.1191,
+     "won": false
+    }
+   ],
+   "last_share": 0.1191,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Hastings",
+   "candidate": "Isaac Willoughby",
+   "party": "GRN",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "GRN",
+     "share": 0.1174,
+     "won": false
+    }
+   ],
+   "last_share": 0.1174,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Clarinda",
+   "candidate": "Conor Boyd-Eedle",
+   "party": "GRN",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "GRN",
+     "share": 0.1173,
+     "won": false
+    }
+   ],
+   "last_share": 0.1173,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Pascoe Vale",
+   "candidate": "Yasemin Shamsili",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.1154,
+     "won": false
+    }
+   ],
+   "last_share": 0.1154,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Melton",
+   "candidate": "Veronika Levchenkova",
+   "party": "GRN",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "GRN",
+     "share": 0.113,
+     "won": false
+    }
+   ],
+   "last_share": 0.113,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Mill Park",
+   "candidate": "Binoy Zacharias",
+   "party": "GRN",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "GRN",
+     "share": 0.1118,
+     "won": false
+    }
+   ],
+   "last_share": 0.1118,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Mulgrave",
+   "candidate": "Paul Schofield",
+   "party": "GRN",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "GRN",
+     "share": 0.1117,
+     "won": false
+    }
+   ],
+   "last_share": 0.1117,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Ringwood",
+   "candidate": "John O'Connor",
+   "party": "ONP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ONP",
+     "share": 0.1109,
+     "won": false
+    }
+   ],
+   "last_share": 0.1109,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Hawthorn",
+   "candidate": "Kylie Rocha",
+   "party": "GRN",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "GRN",
+     "share": 0.1106,
+     "won": false
+    }
+   ],
+   "last_share": 0.1106,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Gippsland South",
+   "candidate": "Amy Barry-Macaulay",
+   "party": "ALP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ALP",
+     "share": 0.1085,
+     "won": false
+    }
+   ],
+   "last_share": 0.1085,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Greenvale",
+   "candidate": "Declan McGinness",
+   "party": "GRN",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "GRN",
+     "share": 0.1082,
+     "won": false
+    }
+   ],
+   "last_share": 0.1082,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Kororoit",
+   "candidate": "Joyce McDonald",
+   "party": "GRN",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "GRN",
+     "share": 0.1072,
+     "won": false
+    }
+   ],
+   "last_share": 0.1072,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Mornington",
+   "candidate": "Kai Titcher",
+   "party": "GRN",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "GRN",
+     "share": 0.1071,
+     "won": false
+    }
+   ],
+   "last_share": 0.1071,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Kalkallo",
+   "candidate": "Payal Tiwari",
+   "party": "GRN",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "GRN",
+     "share": 0.1061,
+     "won": false
+    }
+   ],
+   "last_share": 0.1061,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Werribee",
+   "candidate": "Tushar Kumar",
+   "party": "GRN",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "GRN",
+     "share": 0.1061,
+     "won": false
+    }
+   ],
+   "last_share": 0.1061,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Gippsland South",
+   "candidate": "Zave Evans",
+   "party": "GRN",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "GRN",
+     "share": 0.1054,
+     "won": false
+    }
+   ],
+   "last_share": 0.1054,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Mornington",
+   "candidate": "Kerry Macdonald",
+   "party": "ALP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ALP",
+     "share": 0.1041,
+     "won": false
+    }
+   ],
+   "last_share": 0.1041,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Sandringham",
+   "candidate": "Anthony Blight",
+   "party": "ONP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ONP",
+     "share": 0.1037,
+     "won": false
+    }
+   ],
+   "last_share": 0.1037,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Richmond",
+   "candidate": "Chris Dite",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.1031,
+     "won": false
+    }
+   ],
+   "last_share": 0.1031,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Albert Park",
+   "candidate": "Tammy Lindrum",
+   "party": "ONP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ONP",
+     "share": 0.1012,
+     "won": false
+    }
+   ],
+   "last_share": 0.1012,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Glen Waverley",
+   "candidate": "Brad Cox",
+   "party": "ONP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ONP",
+     "share": 0.1006,
+     "won": false
+    }
+   ],
+   "last_share": 0.1006,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Yan Yean",
+   "candidate": "Gufran Mohammed",
+   "party": "GRN",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "GRN",
+     "share": 0.0993,
+     "won": false
+    }
+   ],
+   "last_share": 0.0993,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Ripon",
+   "candidate": "Tim Drylie",
+   "party": "GRN",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "GRN",
+     "share": 0.098,
+     "won": false
+    }
+   ],
+   "last_share": 0.098,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Thomastown",
+   "candidate": "Priya Reddy",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.0973,
+     "won": false
+    }
+   ],
+   "last_share": 0.0973,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Sunbury",
+   "candidate": "Lauren Granger-Brown",
+   "party": "GRN",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "GRN",
+     "share": 0.0971,
+     "won": false
+    }
+   ],
+   "last_share": 0.0971,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Sydenham",
+   "candidate": "Maggie Jane",
+   "party": "GRN",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "GRN",
+     "share": 0.0959,
+     "won": false
+    }
+   ],
+   "last_share": 0.0959,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Eildon",
+   "candidate": "Kevin Gibson",
+   "party": "ALP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ALP",
+     "share": 0.0955,
+     "won": false
+    }
+   ],
+   "last_share": 0.0955,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Niddrie",
+   "candidate": "Lana Nguyen",
+   "party": "GRN",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "GRN",
+     "share": 0.0941,
+     "won": false
+    }
+   ],
+   "last_share": 0.0941,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Gippsland East",
+   "candidate": "Ash Munro",
+   "party": "GRN",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "GRN",
+     "share": 0.094,
+     "won": false
+    }
+   ],
+   "last_share": 0.094,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Morwell",
+   "candidate": "Rochelle Hine",
+   "party": "GRN",
+   "tries_in_seat": 2,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "GRN",
+     "share": 0.0932,
+     "won": false
+    },
+    {
+     "election": "vic2022",
+     "party": "GRN",
+     "share": 0.0423,
+     "won": false
+    }
+   ],
+   "last_share": 0.0932,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Essendon",
+   "candidate": "Oscar Yildiz",
+   "party": "IND",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "IND",
+     "share": 0.0918,
+     "won": false
+    }
+   ],
+   "last_share": 0.0918,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Footscray",
+   "candidate": "Alexander Lopez",
+   "party": "ONP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ONP",
+     "share": 0.0906,
+     "won": false
+    }
+   ],
+   "last_share": 0.0906,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Ashwood",
+   "candidate": "Steven Mitchell",
+   "party": "ONP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ONP",
+     "share": 0.0891,
+     "won": false
+    }
+   ],
+   "last_share": 0.0891,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Box Hill",
+   "candidate": "Jamie Baker",
+   "party": "ONP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ONP",
+     "share": 0.0844,
+     "won": false
+    }
+   ],
+   "last_share": 0.0844,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Brighton",
+   "candidate": "Alexander Fagan",
+   "party": "ONP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ONP",
+     "share": 0.0834,
+     "won": false
+    }
+   ],
+   "last_share": 0.0834,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Lowan",
+   "candidate": "Jeff Moran",
+   "party": "GRN",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "GRN",
+     "share": 0.0833,
+     "won": false
+    }
+   ],
+   "last_share": 0.0833,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Caulfield",
+   "candidate": "Michael Abelman",
+   "party": "ONP",
+   "tries_in_seat": 2,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ONP",
+     "share": 0.0828,
+     "won": false
+    },
+    {
+     "election": "vic2022",
+     "party": "LDP",
+     "share": 0.0182,
+     "won": false
+    }
+   ],
+   "last_share": 0.0828,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Lowan",
+   "candidate": "Sue Pavlovich",
+   "party": "ALP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ALP",
+     "share": 0.0823,
+     "won": false
+    }
+   ],
+   "last_share": 0.0823,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Ripon",
+   "candidate": "Jo Armstrong",
+   "party": "NAT",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "NAT",
+     "share": 0.0822,
+     "won": false
+    }
+   ],
+   "last_share": 0.0822,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Werribee",
+   "candidate": "Paul Hopper",
+   "party": "OTH",
+   "tries_in_seat": 2,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "OTH",
+     "share": 0.0803,
+     "won": false
+    },
+    {
+     "election": "vic2022",
+     "party": "IND",
+     "share": 0.059,
+     "won": false
+    }
+   ],
+   "last_share": 0.0803,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Essendon",
+   "candidate": "Michal Kedem",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.0802,
+     "won": false
+    }
+   ],
+   "last_share": 0.0802,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Kew",
+   "candidate": "Jackie Carter",
+   "party": "GRN",
+   "tries_in_seat": 2,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "GRN",
+     "share": 0.0797,
+     "won": false
+    },
+    {
+     "election": "vic2022",
+     "party": "GRN",
+     "share": 0.0829,
+     "won": false
+    }
+   ],
+   "last_share": 0.0797,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Gippsland East",
+   "candidate": "Sonny Stephens",
+   "party": "ALP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ALP",
+     "share": 0.0791,
+     "won": false
+    }
+   ],
+   "last_share": 0.0791,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Williamstown",
+   "candidate": "Gil Gannon",
+   "party": "OTH",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "OTH",
+     "share": 0.0778,
+     "won": false
+    }
+   ],
+   "last_share": 0.0778,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Clarinda",
+   "candidate": "Caroline White",
+   "party": "IND",
+   "tries_in_seat": 2,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "IND",
+     "share": 0.0767,
+     "won": false
+    },
+    {
+     "election": "vic2022",
+     "party": "IND",
+     "share": 0.0781,
+     "won": false
+    }
+   ],
+   "last_share": 0.0767,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Williamstown",
+   "candidate": "Tony Briffa",
+   "party": "IND",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "IND",
+     "share": 0.0759,
+     "won": false
+    }
+   ],
+   "last_share": 0.0759,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Hawthorn",
+   "candidate": "Clive Crosby",
+   "party": "ALP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ALP",
+     "share": 0.0751,
+     "won": false
+    }
+   ],
+   "last_share": 0.0751,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Mildura",
+   "candidate": "Katie Clements",
+   "party": "GRN",
+   "tries_in_seat": 2,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "GRN",
+     "share": 0.075,
+     "won": false
+    },
+    {
+     "election": "vic2022",
+     "party": "GRN",
+     "share": 0.0234,
+     "won": false
+    }
+   ],
+   "last_share": 0.075,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Euroa",
+   "candidate": "Alysia Regan",
+   "party": "GRN",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "GRN",
+     "share": 0.0742,
+     "won": false
+    }
+   ],
+   "last_share": 0.0742,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Broadmeadows",
+   "candidate": "Mutullah Can Yolbulan",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.0729,
+     "won": false
+    }
+   ],
+   "last_share": 0.0729,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Nepean",
+   "candidate": "Kim Robbins",
+   "party": "IND",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "IND",
+     "share": 0.0729,
+     "won": false
+    }
+   ],
+   "last_share": 0.0729,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Mornington",
+   "candidate": "Melissa Goffin",
+   "party": "IND",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "IND",
+     "share": 0.072,
+     "won": false
+    }
+   ],
+   "last_share": 0.072,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Prahran",
+   "candidate": "Shaun Virsu",
+   "party": "ONP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ONP",
+     "share": 0.0716,
+     "won": false
+    }
+   ],
+   "last_share": 0.0716,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Williamstown",
+   "candidate": "Oskar Martin",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.0713,
+     "won": false
+    }
+   ],
+   "last_share": 0.0713,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "St Albans",
+   "candidate": "Leanna Nguyen",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.071,
+     "won": false
+    }
+   ],
+   "last_share": 0.071,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Mulgrave",
+   "candidate": "Ian Cook",
+   "party": "IND",
+   "tries_in_seat": 2,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "IND",
+     "share": 0.0694,
+     "won": false
+    },
+    {
+     "election": "vic2022",
+     "party": "IND",
+     "share": 0.1801,
+     "won": false
+    }
+   ],
+   "last_share": 0.0694,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Laverton",
+   "candidate": "Van Thanh Rudd",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.0668,
+     "won": false
+    }
+   ],
+   "last_share": 0.0668,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Malvern",
+   "candidate": "Edward Bode",
+   "party": "ONP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ONP",
+     "share": 0.0653,
+     "won": false
+    }
+   ],
+   "last_share": 0.0653,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Kew",
+   "candidate": "David Sun",
+   "party": "ALP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ALP",
+     "share": 0.0643,
+     "won": false
+    }
+   ],
+   "last_share": 0.0643,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Murray Plains",
+   "candidate": "Christine Grundy",
+   "party": "ALP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ALP",
+     "share": 0.0631,
+     "won": false
+    }
+   ],
+   "last_share": 0.0631,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Ringwood",
+   "candidate": "Prue Cutts",
+   "party": "IND",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "IND",
+     "share": 0.062,
+     "won": false
+    }
+   ],
+   "last_share": 0.062,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Eildon",
+   "candidate": "Tom Ward",
+   "party": "IND",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "IND",
+     "share": 0.0609,
+     "won": false
+    }
+   ],
+   "last_share": 0.0609,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Richmond",
+   "candidate": "Harrison Rindfleish",
+   "party": "ONP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ONP",
+     "share": 0.0605,
+     "won": false
+    }
+   ],
+   "last_share": 0.0605,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Sunbury",
+   "candidate": "Adam Bremner",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.0604,
+     "won": false
+    }
+   ],
+   "last_share": 0.0604,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Ivanhoe",
+   "candidate": "Ben Milne",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.0596,
+     "won": false
+    }
+   ],
+   "last_share": 0.0596,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Shepparton",
+   "candidate": "Cayla Fin",
+   "party": "ALP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ALP",
+     "share": 0.059,
+     "won": false
+    }
+   ],
+   "last_share": 0.059,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Malvern",
+   "candidate": "Christina Zigouras",
+   "party": "IND",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "IND",
+     "share": 0.0581,
+     "won": false
+    }
+   ],
+   "last_share": 0.0581,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Murray Plains",
+   "candidate": "Zoe Cook",
+   "party": "GRN",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "GRN",
+     "share": 0.0576,
+     "won": false
+    }
+   ],
+   "last_share": 0.0576,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Hawthorn",
+   "candidate": "Paul Pribilovics",
+   "party": "ONP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ONP",
+     "share": 0.0554,
+     "won": false
+    }
+   ],
+   "last_share": 0.0554,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Ivanhoe",
+   "candidate": "Michelle Kennedy",
+   "party": "IND",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "IND",
+     "share": 0.0554,
+     "won": false
+    }
+   ],
+   "last_share": 0.0554,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Kew",
+   "candidate": "David Laird",
+   "party": "ONP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ONP",
+     "share": 0.055,
+     "won": false
+    }
+   ],
+   "last_share": 0.055,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Albert Park",
+   "candidate": "Georgie Dragwidge",
+   "party": "IND",
+   "tries_in_seat": 2,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "IND",
+     "share": 0.0547,
+     "won": false
+    },
+    {
+     "election": "vic2022",
+     "party": "IND",
+     "share": 0.0587,
+     "won": false
+    }
+   ],
+   "last_share": 0.0547,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "South Barwon",
+   "candidate": "Ron Nelson",
+   "party": "IND",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "IND",
+     "share": 0.054,
+     "won": false
+    }
+   ],
+   "last_share": 0.054,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Werribee",
+   "candidate": "Sue Munro",
+   "party": "VSP",
+   "tries_in_seat": 2,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.0533,
+     "won": false
+    },
+    {
+     "election": "vic2022",
+     "party": "VSP",
+     "share": 0.036,
+     "won": false
+    }
+   ],
+   "last_share": 0.0533,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Broadmeadows",
+   "candidate": "Sue Bolton",
+   "party": "SAP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "OTH",
+     "share": 0.0525,
+     "won": false
+    }
+   ],
+   "last_share": 0.0525,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Kororoit",
+   "candidate": "Rayan Hassan",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.0514,
+     "won": false
+    }
+   ],
+   "last_share": 0.0514,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Footscray",
+   "candidate": "Jess Marsh",
+   "party": "IND",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "IND",
+     "share": 0.0508,
+     "won": false
+    }
+   ],
+   "last_share": 0.0508,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Bendigo West",
+   "candidate": "Tayne Shalevski",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.0504,
+     "won": false
+    }
+   ],
+   "last_share": 0.0504,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Brunswick",
+   "candidate": "Adam Helman",
+   "party": "ONP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ONP",
+     "share": 0.0494,
+     "won": false
+    }
+   ],
+   "last_share": 0.0494,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Essendon",
+   "candidate": "Ava Adams",
+   "party": "IND",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "IND",
+     "share": 0.0494,
+     "won": false
+    }
+   ],
+   "last_share": 0.0494,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Macedon",
+   "candidate": "Natalie Korinfsky",
+   "party": "AJP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "AJP",
+     "share": 0.049,
+     "won": false
+    }
+   ],
+   "last_share": 0.049,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Point Cook",
+   "candidate": "Taylor Laine",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.0489,
+     "won": false
+    }
+   ],
+   "last_share": 0.0489,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Ovens Valley",
+   "candidate": "Ben Gilbert",
+   "party": "GRN",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "GRN",
+     "share": 0.0484,
+     "won": false
+    }
+   ],
+   "last_share": 0.0484,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Greenvale",
+   "candidate": "Kirill Smelov",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.048,
+     "won": false
+    }
+   ],
+   "last_share": 0.048,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Prahran",
+   "candidate": "Clayton Doueihi",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.0457,
+     "won": false
+    }
+   ],
+   "last_share": 0.0457,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Monbulk",
+   "candidate": "Noah Briggs",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.0449,
+     "won": false
+    }
+   ],
+   "last_share": 0.0449,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Box Hill",
+   "candidate": "Heena Sinha Cheung",
+   "party": "IND",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "IND",
+     "share": 0.0442,
+     "won": false
+    }
+   ],
+   "last_share": 0.0442,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Ashwood",
+   "candidate": "Hitendra Joshi",
+   "party": "IND",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "IND",
+     "share": 0.044,
+     "won": false
+    }
+   ],
+   "last_share": 0.044,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Benambra",
+   "candidate": "Graham Parton",
+   "party": "GRN",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "GRN",
+     "share": 0.044,
+     "won": false
+    }
+   ],
+   "last_share": 0.044,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Shepparton",
+   "candidate": "Grace Verney",
+   "party": "GRN",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "GRN",
+     "share": 0.0437,
+     "won": false
+    }
+   ],
+   "last_share": 0.0437,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Kalkallo",
+   "candidate": "Courtney Millett",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.0432,
+     "won": false
+    }
+   ],
+   "last_share": 0.0432,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Albert Park",
+   "candidate": "Colleen Bolger",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.0422,
+     "won": false
+    }
+   ],
+   "last_share": 0.0422,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Croydon",
+   "candidate": "David Vanderwolf",
+   "party": "IND",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "IND",
+     "share": 0.0412,
+     "won": false
+    }
+   ],
+   "last_share": 0.0412,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Oakleigh",
+   "candidate": "Rowdy Bugter",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.0412,
+     "won": false
+    }
+   ],
+   "last_share": 0.0412,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Bundoora",
+   "candidate": "Sagar Sanyal",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.0406,
+     "won": false
+    }
+   ],
+   "last_share": 0.0406,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Caulfield",
+   "candidate": "Malak Ababneh",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.0406,
+     "won": false
+    }
+   ],
+   "last_share": 0.0406,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Eltham",
+   "candidate": "Maeve Riches",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.0396,
+     "won": false
+    }
+   ],
+   "last_share": 0.0396,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "St Albans",
+   "candidate": "Lu\u1eadn Walker",
+   "party": "OTH",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "OTH",
+     "share": 0.0393,
+     "won": false
+    }
+   ],
+   "last_share": 0.0393,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Tarneit",
+   "candidate": "Andrew Elsbury",
+   "party": "OTH",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "OTH",
+     "share": 0.0392,
+     "won": false
+    }
+   ],
+   "last_share": 0.0392,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Mill Park",
+   "candidate": "Jesse Lambourn",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.038,
+     "won": false
+    }
+   ],
+   "last_share": 0.038,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Sandringham",
+   "candidate": "Lauren Stevenson",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.0366,
+     "won": false
+    }
+   ],
+   "last_share": 0.0366,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Narre Warren South",
+   "candidate": "Scott Watson",
+   "party": "IND",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "IND",
+     "share": 0.0365,
+     "won": false
+    }
+   ],
+   "last_share": 0.0365,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Bayswater",
+   "candidate": "Alec Ferguson",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.0353,
+     "won": false
+    }
+   ],
+   "last_share": 0.0353,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Ringwood",
+   "candidate": "Jack Gardner",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.0352,
+     "won": false
+    }
+   ],
+   "last_share": 0.0352,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Bass",
+   "candidate": "Chris Jobe",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.0351,
+     "won": false
+    }
+   ],
+   "last_share": 0.0351,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Sydenham",
+   "candidate": "Shania Khan",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.0345,
+     "won": false
+    }
+   ],
+   "last_share": 0.0345,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Niddrie",
+   "candidate": "Brendan Laws",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.0338,
+     "won": false
+    }
+   ],
+   "last_share": 0.0338,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Hastings",
+   "candidate": "Chloe Coulson",
+   "party": "AJP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "AJP",
+     "share": 0.0323,
+     "won": false
+    }
+   ],
+   "last_share": 0.0323,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Wendouree",
+   "candidate": "Chris Meagher",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.0322,
+     "won": false
+    }
+   ],
+   "last_share": 0.0322,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Mordialloc",
+   "candidate": "Mahee Hossain",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.0316,
+     "won": false
+    }
+   ],
+   "last_share": 0.0316,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Warrandyte",
+   "candidate": "John Stanley",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.0316,
+     "won": false
+    }
+   ],
+   "last_share": 0.0316,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Melton",
+   "candidate": "Hayden Legro",
+   "party": "OTH",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "OTH",
+     "share": 0.0315,
+     "won": false
+    }
+   ],
+   "last_share": 0.0315,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Hawthorn",
+   "candidate": "Tess McEnearney",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.0313,
+     "won": false
+    }
+   ],
+   "last_share": 0.0313,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Macedon",
+   "candidate": "Catherine Wilson",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.0311,
+     "won": false
+    }
+   ],
+   "last_share": 0.0311,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Box Hill",
+   "candidate": "Saravina Afaj",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.0309,
+     "won": false
+    }
+   ],
+   "last_share": 0.0309,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Frankston",
+   "candidate": "Andrew Cheeseman",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.0303,
+     "won": false
+    }
+   ],
+   "last_share": 0.0303,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Gippsland East",
+   "candidate": "Amy Espeseth",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.0302,
+     "won": false
+    }
+   ],
+   "last_share": 0.0302,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Croydon",
+   "candidate": "Beth Grimshaw",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.0298,
+     "won": false
+    }
+   ],
+   "last_share": 0.0298,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Dandenong",
+   "candidate": "Jack McMahon",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.0298,
+     "won": false
+    }
+   ],
+   "last_share": 0.0298,
    "opponent": "member standing again"
   },
   {
    "seat": "Lara",
    "candidate": "Sarah Hathway",
    "party": "SAP",
-   "tries_in_seat": 1,
+   "tries_in_seat": 2,
    "history": [
+    {
+     "election": "vic2026",
+     "party": "OTH",
+     "share": 0.0293,
+     "won": false
+    },
     {
      "election": "vic2022",
      "party": "IND",
@@ -1211,15 +5148,21 @@
      "won": false
     }
    ],
-   "last_share": 0.0266,
+   "last_share": 0.0293,
    "opponent": "member standing again"
   },
   {
    "seat": "Werribee",
    "candidate": "Matthew Emerson",
    "party": "FFP",
-   "tries_in_seat": 1,
+   "tries_in_seat": 2,
    "history": [
+    {
+     "election": "vic2026",
+     "party": "FFP",
+     "share": 0.029,
+     "won": false
+    },
     {
      "election": "vic2022",
      "party": "FFP",
@@ -1227,18 +5170,462 @@
      "won": false
     }
    ],
-   "last_share": 0.025,
+   "last_share": 0.029,
    "opponent": "member standing again"
   },
   {
-   "seat": "Mildura",
-   "candidate": "Katie Clements",
-   "party": "GRN",
+   "seat": "Bentleigh",
+   "candidate": "Liam Kruger",
+   "party": "VSP",
    "tries_in_seat": 1,
    "history": [
     {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.0288,
+     "won": false
+    }
+   ],
+   "last_share": 0.0288,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Sydenham",
+   "candidate": "Nancy Croes",
+   "party": "FFP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "FFP",
+     "share": 0.0288,
+     "won": false
+    }
+   ],
+   "last_share": 0.0288,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Monbulk",
+   "candidate": "Alyssa Wormald",
+   "party": "AJP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "AJP",
+     "share": 0.0286,
+     "won": false
+    }
+   ],
+   "last_share": 0.0286,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Evelyn",
+   "candidate": "James Scanlon",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.0285,
+     "won": false
+    }
+   ],
+   "last_share": 0.0285,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Point Cook",
+   "candidate": "Mark Grech",
+   "party": "OTH",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "OTH",
+     "share": 0.0285,
+     "won": false
+    }
+   ],
+   "last_share": 0.0285,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Eildon",
+   "candidate": "Chloe Bond",
+   "party": "AJP",
+   "tries_in_seat": 2,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "AJP",
+     "share": 0.028,
+     "won": false
+    },
+    {
      "election": "vic2022",
-     "party": "GRN",
+     "party": "AJP",
+     "share": 0.0316,
+     "won": false
+    }
+   ],
+   "last_share": 0.028,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Kororoit",
+   "candidate": "Donna Southern",
+   "party": "OTH",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "OTH",
+     "share": 0.0274,
+     "won": false
+    }
+   ],
+   "last_share": 0.0274,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Wendouree",
+   "candidate": "Ruth Byrne",
+   "party": "FFP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "FFP",
+     "share": 0.0274,
+     "won": false
+    }
+   ],
+   "last_share": 0.0274,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Macedon",
+   "candidate": "Michael Seton",
+   "party": "IND",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "IND",
+     "share": 0.0272,
+     "won": false
+    }
+   ],
+   "last_share": 0.0272,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Bundoora",
+   "candidate": "Melissa Murphy-Webster",
+   "party": "IND",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "IND",
+     "share": 0.0271,
+     "won": false
+    }
+   ],
+   "last_share": 0.0271,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Polwarth",
+   "candidate": "Lula Tolley",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.0269,
+     "won": false
+    }
+   ],
+   "last_share": 0.0269,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Malvern",
+   "candidate": "Gavin Leonard",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.0267,
+     "won": false
+    }
+   ],
+   "last_share": 0.0267,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "South-West Coast",
+   "candidate": "Tamhas Buchan",
+   "party": "FFP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "FFP",
+     "share": 0.0261,
+     "won": false
+    }
+   ],
+   "last_share": 0.0261,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Brighton",
+   "candidate": "Jessica Smith",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.0259,
+     "won": false
+    }
+   ],
+   "last_share": 0.0259,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Cranbourne",
+   "candidate": "Shane Foreman",
+   "party": "FFP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "FFP",
+     "share": 0.0253,
+     "won": false
+    }
+   ],
+   "last_share": 0.0253,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Glen Waverley",
+   "candidate": "Nicholas Siow",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.0253,
+     "won": false
+    }
+   ],
+   "last_share": 0.0253,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Narre Warren South",
+   "candidate": "Bailey McCracken",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.0252,
+     "won": false
+    }
+   ],
+   "last_share": 0.0252,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Bendigo East",
+   "candidate": "Denali Norsen",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.0247,
+     "won": false
+    }
+   ],
+   "last_share": 0.0247,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Carrum",
+   "candidate": "Reema Ababneh",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.0247,
+     "won": false
+    }
+   ],
+   "last_share": 0.0247,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Mulgrave",
+   "candidate": "Connor Buchanan",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.0242,
+     "won": false
+    }
+   ],
+   "last_share": 0.0242,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Macedon",
+   "candidate": "Dom Bonanno",
+   "party": "IND",
+   "tries_in_seat": 2,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "IND",
+     "share": 0.0241,
+     "won": false
+    },
+    {
+     "election": "vic2022",
+     "party": "LIB",
+     "share": 0.2997,
+     "won": false
+    }
+   ],
+   "last_share": 0.0241,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Wendouree",
+   "candidate": "Melissa Collins",
+   "party": "AJP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "AJP",
+     "share": 0.024,
+     "won": false
+    }
+   ],
+   "last_share": 0.024,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Bulleen",
+   "candidate": "Dimitrios Tafidis",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.0238,
+     "won": false
+    }
+   ],
+   "last_share": 0.0238,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "South-West Coast",
+   "candidate": "Hera Sheppard",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.0238,
+     "won": false
+    }
+   ],
+   "last_share": 0.0238,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Clarinda",
+   "candidate": "Kit Message",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.0237,
+     "won": false
+    }
+   ],
+   "last_share": 0.0237,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Rowville",
+   "candidate": "Lars Hiemstra",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.0237,
+     "won": false
+    }
+   ],
+   "last_share": 0.0237,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "South Barwon",
+   "candidate": "Madilyn Gorman",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.0236,
+     "won": false
+    }
+   ],
+   "last_share": 0.0236,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Eureka",
+   "candidate": "Andy Raven",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
      "share": 0.0234,
      "won": false
     }
@@ -1247,13 +5634,191 @@
    "opponent": "member standing again"
   },
   {
-   "seat": "Tarneit",
-   "candidate": "Maurita Rahn",
+   "seat": "Geelong",
+   "candidate": "Bree Vanderpol",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.023,
+     "won": false
+    }
+   ],
+   "last_share": 0.023,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Melton",
+   "candidate": "Daire Kelly",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.0229,
+     "won": false
+    }
+   ],
+   "last_share": 0.0229,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Sydenham",
+   "candidate": "Maria Kerr",
+   "party": "IND",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "IND",
+     "share": 0.0229,
+     "won": false
+    }
+   ],
+   "last_share": 0.0229,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Ovens Valley",
+   "candidate": "Julian Fidge",
+   "party": "LDP",
+   "tries_in_seat": 4,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "LDP",
+     "share": 0.0225,
+     "won": false
+    },
+    {
+     "election": "vic2022",
+     "party": "LDP",
+     "share": 0.0742,
+     "won": false
+    },
+    {
+     "election": "vic2018",
+     "party": "OTH",
+     "share": 0.0859,
+     "won": false
+    },
+    {
+     "election": "vic2014",
+     "party": "OTH",
+     "share": 0.0936,
+     "won": false
+    }
+   ],
+   "last_share": 0.0225,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Pakenham",
+   "candidate": "Stephanie Grigg",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.0225,
+     "won": false
+    }
+   ],
+   "last_share": 0.0225,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Yan Yean",
+   "candidate": "Andrew Bell",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.0224,
+     "won": false
+    }
+   ],
+   "last_share": 0.0224,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Hastings",
+   "candidate": "Michael Denman",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.0222,
+     "won": false
+    }
+   ],
+   "last_share": 0.0222,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Morwell",
+   "candidate": "Natalie Acreman",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.0221,
+     "won": false
+    }
+   ],
+   "last_share": 0.0221,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Narre Warren North",
+   "candidate": "Lachlan McCracken",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.0219,
+     "won": false
+    }
+   ],
+   "last_share": 0.0219,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Cranbourne",
+   "candidate": "Reem Yunis",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.0217,
+     "won": false
+    }
+   ],
+   "last_share": 0.0217,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Euroa",
+   "candidate": "Karina Kelly",
    "party": "AJP",
    "tries_in_seat": 1,
    "history": [
     {
-     "election": "vic2022",
+     "election": "vic2026",
      "party": "AJP",
      "share": 0.0216,
      "won": false
@@ -1263,15 +5828,315 @@
    "opponent": "member standing again"
   },
   {
-   "seat": "Caulfield",
-   "candidate": "Michael Abelman",
-   "party": "ONP",
+   "seat": "Melton",
+   "candidate": "Marlene West",
+   "party": "FFP",
    "tries_in_seat": 1,
    "history": [
     {
+     "election": "vic2026",
+     "party": "FFP",
+     "share": 0.0214,
+     "won": false
+    }
+   ],
+   "last_share": 0.0214,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Kew",
+   "candidate": "Samantha Lincolne",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.0213,
+     "won": false
+    }
+   ],
+   "last_share": 0.0213,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Mornington",
+   "candidate": "Adrian Maher",
+   "party": "OTH",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "IND",
+     "share": 0.0212,
+     "won": false
+    }
+   ],
+   "last_share": 0.0212,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Mornington",
+   "candidate": "Adrian Maher",
+   "party": "IND",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "IND",
+     "share": 0.0212,
+     "won": false
+    }
+   ],
+   "last_share": 0.0212,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Bulleen",
+   "candidate": "Greg Rublee",
+   "party": "IND",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "IND",
+     "share": 0.0208,
+     "won": false
+    }
+   ],
+   "last_share": 0.0208,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Eureka",
+   "candidate": "Ian Harkness",
+   "party": "FFP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "FFP",
+     "share": 0.0204,
+     "won": false
+    }
+   ],
+   "last_share": 0.0204,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Frankston",
+   "candidate": "Chrysten Abraham",
+   "party": "IND",
+   "tries_in_seat": 2,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "IND",
+     "share": 0.0203,
+     "won": false
+    },
+    {
      "election": "vic2022",
      "party": "LDP",
+     "share": 0.0356,
+     "won": false
+    }
+   ],
+   "last_share": 0.0203,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Yan Yean",
+   "candidate": "Sinan Okatan",
+   "party": "AJP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "AJP",
+     "share": 0.0201,
+     "won": false
+    }
+   ],
+   "last_share": 0.0201,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Monbulk",
+   "candidate": "Craig Manners",
+   "party": "FFP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "FFP",
+     "share": 0.02,
+     "won": false
+    }
+   ],
+   "last_share": 0.02,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Clarinda",
+   "candidate": "Liam Roche",
+   "party": "LDP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "LDP",
+     "share": 0.0194,
+     "won": false
+    }
+   ],
+   "last_share": 0.0194,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Euroa",
+   "candidate": "Zoe Lyle",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.0194,
+     "won": false
+    }
+   ],
+   "last_share": 0.0194,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Frankston",
+   "candidate": "Julie Harman",
+   "party": "AJP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "AJP",
+     "share": 0.0192,
+     "won": false
+    }
+   ],
+   "last_share": 0.0192,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Carrum",
+   "candidate": "Carolyn Moore",
+   "party": "AJP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "AJP",
+     "share": 0.0191,
+     "won": false
+    }
+   ],
+   "last_share": 0.0191,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Albert Park",
+   "candidate": "Adrian King",
+   "party": "IND",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "IND",
+     "share": 0.019,
+     "won": false
+    }
+   ],
+   "last_share": 0.019,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Kororoit",
+   "candidate": "Vasundhara Kandpal",
+   "party": "AJP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "AJP",
+     "share": 0.0187,
+     "won": false
+    }
+   ],
+   "last_share": 0.0187,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Richmond",
+   "candidate": "David Meyer",
+   "party": "IND",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "IND",
+     "share": 0.0186,
+     "won": false
+    }
+   ],
+   "last_share": 0.0186,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Eildon",
+   "candidate": "Dylan Little",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.0185,
+     "won": false
+    }
+   ],
+   "last_share": 0.0185,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Bendigo East",
+   "candidate": "Liz Wright",
+   "party": "IND",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "IND",
+     "share": 0.0183,
+     "won": false
+    }
+   ],
+   "last_share": 0.0183,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Evelyn",
+   "candidate": "Jan Heald",
+   "party": "AJP",
+   "tries_in_seat": 2,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "AJP",
      "share": 0.0182,
+     "won": false
+    },
+    {
+     "election": "vic2022",
+     "party": "AJP",
+     "share": 0.0417,
      "won": false
     }
    ],
@@ -1279,30 +6144,608 @@
    "opponent": "member standing again"
   },
   {
-   "seat": "Kew",
-   "candidate": "Ann Seeley",
+   "seat": "Mill Park",
+   "candidate": "Eve Levens",
+   "party": "AJP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "AJP",
+     "share": 0.0181,
+     "won": false
+    }
+   ],
+   "last_share": 0.0181,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Box Hill",
+   "candidate": "Peter Fagg",
    "party": "FFP",
    "tries_in_seat": 1,
    "history": [
     {
-     "election": "vic2022",
+     "election": "vic2026",
      "party": "FFP",
-     "share": 0.0172,
+     "share": 0.0178,
      "won": false
     }
    ],
-   "last_share": 0.0172,
+   "last_share": 0.0178,
    "opponent": "member standing again"
   },
   {
-   "seat": "Laverton",
-   "candidate": "Rufo Paredes",
-   "party": "ONP",
+   "seat": "Mornington",
+   "candidate": "Gene Brownlie",
+   "party": "VSP",
    "tries_in_seat": 1,
    "history": [
     {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.0177,
+     "won": false
+    }
+   ],
+   "last_share": 0.0177,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Brunswick",
+   "candidate": "India Rose",
+   "party": "AJP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "AJP",
+     "share": 0.0176,
+     "won": false
+    }
+   ],
+   "last_share": 0.0176,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Ripon",
+   "candidate": "Taylah Brennan-Jones",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.0174,
+     "won": false
+    }
+   ],
+   "last_share": 0.0174,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Eureka",
+   "candidate": "Wendy Morrison",
+   "party": "AJP",
+   "tries_in_seat": 2,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "AJP",
+     "share": 0.0173,
+     "won": false
+    },
+    {
+     "election": "vic2022",
+     "party": "AJP",
+     "share": 0.0336,
+     "won": false
+    }
+   ],
+   "last_share": 0.0173,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Gippsland South",
+   "candidate": "Lachie McGennisken",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.0171,
+     "won": false
+    }
+   ],
+   "last_share": 0.0171,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Lara",
+   "candidate": "Oliver Randall",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.0171,
+     "won": false
+    }
+   ],
+   "last_share": 0.0171,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Bundoora",
+   "candidate": "Chloe Nicolosi",
+   "party": "AJP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "AJP",
+     "share": 0.0168,
+     "won": false
+    }
+   ],
+   "last_share": 0.0168,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Footscray",
+   "candidate": "Minh Quan Nguyen",
+   "party": "OTH",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "OTH",
+     "share": 0.0166,
+     "won": false
+    }
+   ],
+   "last_share": 0.0166,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Euroa",
+   "candidate": "Moussa Taouk",
+   "party": "FFP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "FFP",
+     "share": 0.0165,
+     "won": false
+    }
+   ],
+   "last_share": 0.0165,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Melbourne",
+   "candidate": "Naomi Jones",
+   "party": "AJP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "AJP",
+     "share": 0.0165,
+     "won": false
+    }
+   ],
+   "last_share": 0.0165,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Brunswick",
+   "candidate": "Mel Yuan",
+   "party": "IND",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "IND",
+     "share": 0.0158,
+     "won": false
+    }
+   ],
+   "last_share": 0.0158,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Pascoe Vale",
+   "candidate": "Jacob Andrewartha",
+   "party": "SAP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "OTH",
+     "share": 0.0157,
+     "won": false
+    }
+   ],
+   "last_share": 0.0157,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Broadmeadows",
+   "candidate": "Rachel Unicomb",
+   "party": "AJP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "AJP",
+     "share": 0.0154,
+     "won": false
+    }
+   ],
+   "last_share": 0.0154,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Bayswater",
+   "candidate": "Mathew Clarke",
+   "party": "IND",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "IND",
+     "share": 0.0149,
+     "won": false
+    }
+   ],
+   "last_share": 0.0149,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Pakenham",
+   "candidate": "Kate Hands",
+   "party": "LDP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "LDP",
+     "share": 0.0148,
+     "won": false
+    }
+   ],
+   "last_share": 0.0148,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Lowan",
+   "candidate": "Jos Downey",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.0121,
+     "won": false
+    }
+   ],
+   "last_share": 0.0121,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Bellarine",
+   "candidate": "Ronan Keogh",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.012,
+     "won": false
+    }
+   ],
+   "last_share": 0.012,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Shepparton",
+   "candidate": "Karen Hocking",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.012,
+     "won": false
+    }
+   ],
+   "last_share": 0.012,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Gippsland South",
+   "candidate": "Phillip Schuhmann",
+   "party": "IND",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "IND",
+     "share": 0.0117,
+     "won": false
+    }
+   ],
+   "last_share": 0.0117,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Nepean",
+   "candidate": "Seth Willcocks",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.0116,
+     "won": false
+    }
+   ],
+   "last_share": 0.0116,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Mulgrave",
+   "candidate": "Fotini Theodossopoulou",
+   "party": "LDP",
+   "tries_in_seat": 2,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "LDP",
+     "share": 0.0114,
+     "won": false
+    },
+    {
      "election": "vic2022",
      "party": "IND",
+     "share": 0.008,
+     "won": false
+    }
+   ],
+   "last_share": 0.0114,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Niddrie",
+   "candidate": "Salomae Haselgrove",
+   "party": "AJP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "AJP",
+     "share": 0.0114,
+     "won": false
+    }
+   ],
+   "last_share": 0.0114,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Greenvale",
+   "candidate": "Rosanna Furina",
+   "party": "AJP",
+   "tries_in_seat": 2,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "AJP",
+     "share": 0.0111,
+     "won": false
+    },
+    {
+     "election": "vic2022",
+     "party": "AJP",
+     "share": 0.0344,
+     "won": false
+    }
+   ],
+   "last_share": 0.0111,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Melbourne",
+   "candidate": "Rowan Tuckfield",
+   "party": "IND",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "IND",
+     "share": 0.011,
+     "won": false
+    }
+   ],
+   "last_share": 0.011,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Narre Warren South",
+   "candidate": "Lydia Denker",
+   "party": "LDP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "LDP",
+     "share": 0.0108,
+     "won": false
+    }
+   ],
+   "last_share": 0.0108,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Malvern",
+   "candidate": "David Segal",
+   "party": "LDP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "LDP",
+     "share": 0.0106,
+     "won": false
+    }
+   ],
+   "last_share": 0.0106,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Nepean",
+   "candidate": "Mike Brown",
+   "party": "FFP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "FFP",
+     "share": 0.0103,
+     "won": false
+    }
+   ],
+   "last_share": 0.0103,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Carrum",
+   "candidate": "Trevor Smith",
+   "party": "LDP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "LDP",
+     "share": 0.0102,
+     "won": false
+    }
+   ],
+   "last_share": 0.0102,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Mildura",
+   "candidate": "Renee Nayef",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.0101,
+     "won": false
+    }
+   ],
+   "last_share": 0.0101,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Ovens Valley",
+   "candidate": "Bronwyn Murphy",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.0099,
+     "won": false
+    }
+   ],
+   "last_share": 0.0099,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Benambra",
+   "candidate": "Alex Vangalen",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.0098,
+     "won": false
+    }
+   ],
+   "last_share": 0.0098,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Geelong",
+   "candidate": "Brenden Grull",
+   "party": "SAP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "OTH",
+     "share": 0.0098,
+     "won": false
+    }
+   ],
+   "last_share": 0.0098,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Sydenham",
+   "candidate": "Bruce Lancashire",
+   "party": "OTH",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "OTH",
+     "share": 0.0097,
+     "won": false
+    }
+   ],
+   "last_share": 0.0097,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Murray Plains",
+   "candidate": "Asyiqin Sanif",
+   "party": "VSP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "VSP",
+     "share": 0.0096,
+     "won": false
+    }
+   ],
+   "last_share": 0.0096,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Pascoe Vale",
+   "candidate": "Kathrine Ashton",
+   "party": "FFP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "FFP",
      "share": 0.0096,
      "won": false
     }
@@ -1311,89 +6754,287 @@
    "opponent": "member standing again"
   },
   {
-   "seat": "Mulgrave",
-   "candidate": "Fotini Theodossopoulou",
+   "seat": "Tarneit",
+   "candidate": "Maurita Rahn",
+   "party": "AJP",
+   "tries_in_seat": 2,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "AJP",
+     "share": 0.0095,
+     "won": false
+    },
+    {
+     "election": "vic2022",
+     "party": "AJP",
+     "share": 0.0216,
+     "won": false
+    }
+   ],
+   "last_share": 0.0095,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Warrandyte",
+   "candidate": "Caleb Schwab",
    "party": "LDP",
    "tries_in_seat": 1,
    "history": [
     {
-     "election": "vic2022",
+     "election": "vic2026",
+     "party": "LDP",
+     "share": 0.0091,
+     "won": false
+    }
+   ],
+   "last_share": 0.0091,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Pakenham",
+   "candidate": "Raymond French",
+   "party": "IND",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
      "party": "IND",
+     "share": 0.0086,
+     "won": false
+    }
+   ],
+   "last_share": 0.0086,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Dandenong",
+   "candidate": "Jordan Forte",
+   "party": "LDP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "LDP",
+     "share": 0.0085,
+     "won": false
+    }
+   ],
+   "last_share": 0.0085,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Northcote",
+   "candidate": "Jim Penman",
+   "party": "LDP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "LDP",
+     "share": 0.0085,
+     "won": false
+    }
+   ],
+   "last_share": 0.0085,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Bentleigh",
+   "candidate": "Tony Vainoras",
+   "party": "ACP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ACP",
+     "share": 0.0084,
+     "won": false
+    }
+   ],
+   "last_share": 0.0084,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Berwick",
+   "candidate": "Ethelyn King",
+   "party": "LDP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "LDP",
+     "share": 0.0081,
+     "won": false
+    }
+   ],
+   "last_share": 0.0081,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Rowville",
+   "candidate": "Scott Robson",
+   "party": "LDP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "LDP",
      "share": 0.008,
      "won": false
     }
    ],
    "last_share": 0.008,
-   "opponent": "member standing again"
-  },
-  {
-   "seat": "Albert Park",
-   "candidate": "Colleen Bolger",
-   "party": "VSP",
-   "tries_in_seat": 0,
-   "previously_stood": [
-    "Melbourne 2022"
-   ],
-   "opponent": "member standing again"
-  },
-  {
-   "seat": "Bayswater",
-   "candidate": "Julie Buxton",
-   "party": "ALP",
-   "tries_in_seat": 0,
-   "previously_stood": [
-    "Ferntree Gully 2018"
-   ],
-   "opponent": "own party holds"
-  },
-  {
-   "seat": "Broadmeadows",
-   "candidate": "Mutullah Can Yolbulan",
-   "party": "VSP",
-   "tries_in_seat": 0,
-   "previously_stood": [
-    "Greenvale 2022"
-   ],
-   "opponent": "member standing again"
-  },
-  {
-   "seat": "Broadmeadows",
-   "candidate": "Rachel Unicomb",
-   "party": "AJP",
-   "tries_in_seat": 0,
-   "previously_stood": [
-    "Preston 2022"
-   ],
-   "opponent": "member standing again"
-  },
-  {
-   "seat": "Essendon",
-   "candidate": "Oscar Yildiz",
-   "party": "IND",
-   "tries_in_seat": 0,
-   "previously_stood": [
-    "Pascoe Vale 2018"
-   ],
    "opponent": "open seat"
   },
   {
-   "seat": "Eureka",
-   "candidate": "Ian Harkness",
-   "party": "FFP",
-   "tries_in_seat": 0,
-   "previously_stood": [
-    "Wendouree 2022"
+   "seat": "Benambra",
+   "candidate": "Tim Quilty",
+   "party": "LDP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "LDP",
+     "share": 0.0078,
+     "won": false
+    }
    ],
+   "last_share": 0.0078,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "South Barwon",
+   "candidate": "Freya Hedley",
+   "party": "SAP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "OTH",
+     "share": 0.0077,
+     "won": false
+    }
+   ],
+   "last_share": 0.0077,
+   "opponent": "open seat"
+  },
+  {
+   "seat": "Brighton",
+   "candidate": "Anthony Hain",
+   "party": "LDP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "LDP",
+     "share": 0.0076,
+     "won": false
+    }
+   ],
+   "last_share": 0.0076,
    "opponent": "member standing again"
   },
   {
-   "seat": "Euroa",
-   "candidate": "Alysia Regan",
-   "party": "GRN",
-   "tries_in_seat": 0,
-   "previously_stood": [
-    "Sandringham 2022"
+   "seat": "Kew",
+   "candidate": "Ann Seeley",
+   "party": "FFP",
+   "tries_in_seat": 2,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "FFP",
+     "share": 0.0073,
+     "won": false
+    },
+    {
+     "election": "vic2022",
+     "party": "FFP",
+     "share": 0.0172,
+     "won": false
+    }
    ],
+   "last_share": 0.0073,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Caulfield",
+   "candidate": "Genevi\u00e8ve Gilbert",
+   "party": "FFP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "FFP",
+     "share": 0.0072,
+     "won": false
+    }
+   ],
+   "last_share": 0.0072,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Eltham",
+   "candidate": "Steven Marasea",
+   "party": "LDP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "LDP",
+     "share": 0.0063,
+     "won": false
+    }
+   ],
+   "last_share": 0.0063,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Polwarth",
+   "candidate": "Brenton Carbins",
+   "party": "ACP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "ACP",
+     "share": 0.0058,
+     "won": false
+    }
+   ],
+   "last_share": 0.0058,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Ripon",
+   "candidate": "Jeff Barry",
+   "party": "LDP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "LDP",
+     "share": 0.0046,
+     "won": false
+    }
+   ],
+   "last_share": 0.0046,
+   "opponent": "member standing again"
+  },
+  {
+   "seat": "Bellarine",
+   "candidate": "Dom Williams",
+   "party": "SAP",
+   "tries_in_seat": 1,
+   "history": [
+    {
+     "election": "vic2026",
+     "party": "OTH",
+     "share": 0.0041,
+     "won": false
+    }
+   ],
+   "last_share": 0.0041,
    "opponent": "member standing again"
   },
   {
@@ -1403,56 +7044,6 @@
    "tries_in_seat": 0,
    "previously_stood": [
     "Yuroke 2018"
-   ],
-   "opponent": "member standing again"
-  },
-  {
-   "seat": "Greenvale",
-   "candidate": "Declan McGinness",
-   "party": "GRN",
-   "tries_in_seat": 0,
-   "previously_stood": [
-    "Niddrie 2022"
-   ],
-   "opponent": "member standing again"
-  },
-  {
-   "seat": "Laverton",
-   "candidate": "Van Thanh Rudd",
-   "party": "VSP",
-   "tries_in_seat": 0,
-   "previously_stood": [
-    "St Albans 2022"
-   ],
-   "opponent": "member standing again"
-  },
-  {
-   "seat": "Monbulk",
-   "candidate": "Alyssa Wormald",
-   "party": "AJP",
-   "tries_in_seat": 0,
-   "previously_stood": [
-    "Bayswater 2022"
-   ],
-   "opponent": "member standing again"
-  },
-  {
-   "seat": "Narre Warren North",
-   "candidate": "Hayley Perry",
-   "party": "GRN",
-   "tries_in_seat": 0,
-   "previously_stood": [
-    "Berwick 2022"
-   ],
-   "opponent": "member standing again"
-  },
-  {
-   "seat": "Pascoe Vale",
-   "candidate": "Kathrine Ashton",
-   "party": "FFP",
-   "tries_in_seat": 0,
-   "previously_stood": [
-    "Northcote 2022"
    ],
    "opponent": "member standing again"
   },
@@ -1475,16 +7066,6 @@
     "Eltham 2018"
    ],
    "opponent": "open seat"
-  },
-  {
-   "seat": "South Barwon",
-   "candidate": "Rebecca Thistleton",
-   "party": "ALP",
-   "tries_in_seat": 0,
-   "previously_stood": [
-    "Melbourne 2022"
-   ],
-   "opponent": "own party holds"
   },
   {
    "seat": "vicr-northern-metropolitan",
@@ -3794,6 +9375,696 @@
    "member_party": "ALP",
    "former_member": false,
    "redrawn": true
+  },
+  {
+   "level": "state",
+   "from": "vic2022",
+   "to": "vic2026",
+   "seat": "Bayswater",
+   "party": "FFP",
+   "candidate": "Gary Coombes",
+   "type": "second",
+   "tries_before": 1,
+   "opp": "open",
+   "opp_category": "open",
+   "share0": 0.0328,
+   "share1": 0.0287,
+   "change": -0.0041,
+   "won": false,
+   "member_party": "ALP",
+   "former_member": false,
+   "redrawn": false
+  },
+  {
+   "level": "state",
+   "from": "vic2022",
+   "to": "vic2026",
+   "seat": "Bellarine",
+   "party": "FFP",
+   "candidate": "Guy Manuell",
+   "type": "second",
+   "tries_before": 1,
+   "opp": "member",
+   "opp_category": "sophomore_held",
+   "share0": 0.0219,
+   "share1": 0.0129,
+   "change": -0.009,
+   "won": false,
+   "member_party": "ALP",
+   "former_member": false,
+   "redrawn": false
+  },
+  {
+   "level": "state",
+   "from": "vic2022",
+   "to": "vic2026",
+   "seat": "Benambra",
+   "party": "AJP",
+   "candidate": "Mike Fuery",
+   "type": "second",
+   "tries_before": 1,
+   "opp": "open",
+   "opp_category": "open",
+   "share0": 0.0284,
+   "share1": 0.0211,
+   "change": -0.0074,
+   "won": false,
+   "member_party": "COAL",
+   "former_member": false,
+   "redrawn": false
+  },
+  {
+   "level": "state",
+   "from": "vic2022",
+   "to": "vic2026",
+   "seat": "Bendigo East",
+   "party": "GRN",
+   "candidate": "Michael Tolhurst",
+   "type": "second",
+   "tries_before": 1,
+   "opp": "open",
+   "opp_category": "open",
+   "share0": 0.0866,
+   "share1": 0.1219,
+   "change": 0.0353,
+   "won": false,
+   "member_party": "ALP",
+   "former_member": false,
+   "redrawn": false
+  },
+  {
+   "level": "state",
+   "from": "vic2022",
+   "to": "vic2026",
+   "seat": "Broadmeadows",
+   "party": "COAL",
+   "candidate": "Baris Duzova",
+   "type": "second",
+   "tries_before": 1,
+   "opp": "member",
+   "opp_category": "sophomore_held",
+   "share0": 0.2313,
+   "share1": 0.1923,
+   "change": -0.039,
+   "won": false,
+   "member_party": "ALP",
+   "former_member": false,
+   "redrawn": false,
+   "deficit": 0.1545,
+   "swing": 0.1761
+  },
+  {
+   "level": "state",
+   "from": "vic2022",
+   "to": "vic2026",
+   "seat": "Eildon",
+   "party": "AJP",
+   "candidate": "Chloe Bond",
+   "type": "second",
+   "tries_before": 1,
+   "opp": "member",
+   "opp_category": "veteran",
+   "share0": 0.0316,
+   "share1": 0.028,
+   "change": -0.0036,
+   "won": false,
+   "member_party": "COAL",
+   "former_member": false,
+   "redrawn": false
+  },
+  {
+   "level": "state",
+   "from": "vic2022",
+   "to": "vic2026",
+   "seat": "Eureka",
+   "party": "GRN",
+   "candidate": "Sam Mccoll",
+   "type": "second",
+   "tries_before": 1,
+   "opp": "member",
+   "opp_category": "unknown",
+   "share0": 0.108,
+   "share1": 0.1472,
+   "change": 0.0392,
+   "won": false,
+   "member_party": "ALP",
+   "former_member": false,
+   "redrawn": false
+  },
+  {
+   "level": "state",
+   "from": "vic2022",
+   "to": "vic2026",
+   "seat": "Eureka",
+   "party": "AJP",
+   "candidate": "Wendy Morrison",
+   "type": "second",
+   "tries_before": 1,
+   "opp": "member",
+   "opp_category": "unknown",
+   "share0": 0.0336,
+   "share1": 0.0173,
+   "change": -0.0163,
+   "won": false,
+   "member_party": "ALP",
+   "former_member": false,
+   "redrawn": false
+  },
+  {
+   "level": "state",
+   "from": "vic2022",
+   "to": "vic2026",
+   "seat": "Evelyn",
+   "party": "GRN",
+   "candidate": "Andrew Henley",
+   "type": "second",
+   "tries_before": 1,
+   "opp": "member",
+   "opp_category": "veteran",
+   "share0": 0.0928,
+   "share1": 0.1275,
+   "change": 0.0347,
+   "won": false,
+   "member_party": "COAL",
+   "former_member": false,
+   "redrawn": false
+  },
+  {
+   "level": "state",
+   "from": "vic2022",
+   "to": "vic2026",
+   "seat": "Evelyn",
+   "party": "AJP",
+   "candidate": "Jan Heald",
+   "type": "second",
+   "tries_before": 1,
+   "opp": "member",
+   "opp_category": "veteran",
+   "share0": 0.0417,
+   "share1": 0.0182,
+   "change": -0.0235,
+   "won": false,
+   "member_party": "COAL",
+   "former_member": false,
+   "redrawn": false
+  },
+  {
+   "level": "state",
+   "from": "vic2022",
+   "to": "vic2026",
+   "seat": "Footscray",
+   "party": "GRN",
+   "candidate": "Elena Pereyra",
+   "type": "second",
+   "tries_before": 1,
+   "opp": "member",
+   "opp_category": "veteran",
+   "share0": 0.2242,
+   "share1": 0.2442,
+   "change": 0.0199,
+   "won": true,
+   "member_party": "ALP",
+   "former_member": false,
+   "redrawn": false
+  },
+  {
+   "level": "state",
+   "from": "vic2022",
+   "to": "vic2026",
+   "seat": "Gippsland East",
+   "party": "SFF",
+   "candidate": "Ricky Muir",
+   "type": "second",
+   "tries_before": 1,
+   "opp": "open",
+   "opp_category": "open",
+   "share0": 0.0583,
+   "share1": 0.0258,
+   "change": -0.0325,
+   "won": false,
+   "member_party": "COAL",
+   "former_member": false,
+   "redrawn": false
+  },
+  {
+   "level": "state",
+   "from": "vic2022",
+   "to": "vic2026",
+   "seat": "Greenvale",
+   "party": "AJP",
+   "candidate": "Rosanna Furina",
+   "type": "second",
+   "tries_before": 1,
+   "opp": "member",
+   "opp_category": "unknown",
+   "share0": 0.0344,
+   "share1": 0.0111,
+   "change": -0.0232,
+   "won": false,
+   "member_party": "ALP",
+   "former_member": false,
+   "redrawn": false
+  },
+  {
+   "level": "state",
+   "from": "vic2022",
+   "to": "vic2026",
+   "seat": "Kew",
+   "party": "GRN",
+   "candidate": "Jackie Carter",
+   "type": "second",
+   "tries_before": 1,
+   "opp": "member",
+   "opp_category": "sophomore_held",
+   "share0": 0.0829,
+   "share1": 0.0797,
+   "change": -0.0032,
+   "won": false,
+   "member_party": "COAL",
+   "former_member": false,
+   "redrawn": false
+  },
+  {
+   "level": "state",
+   "from": "vic2022",
+   "to": "vic2026",
+   "seat": "Kew",
+   "party": "FFP",
+   "candidate": "Ann Seeley",
+   "type": "second",
+   "tries_before": 1,
+   "opp": "member",
+   "opp_category": "sophomore_held",
+   "share0": 0.0172,
+   "share1": 0.0073,
+   "change": -0.0099,
+   "won": false,
+   "member_party": "COAL",
+   "former_member": false,
+   "redrawn": false
+  },
+  {
+   "level": "state",
+   "from": "vic2022",
+   "to": "vic2026",
+   "seat": "Macedon",
+   "party": "GRN",
+   "candidate": "Marley Mcrae Mcleod",
+   "type": "second",
+   "tries_before": 1,
+   "opp": "open",
+   "opp_category": "open",
+   "share0": 0.1254,
+   "share1": 0.1477,
+   "change": 0.0224,
+   "won": false,
+   "member_party": "ALP",
+   "former_member": false,
+   "redrawn": false
+  },
+  {
+   "level": "state",
+   "from": "vic2022",
+   "to": "vic2026",
+   "seat": "Melton",
+   "party": "AJP",
+   "candidate": "Fiona Adin-James",
+   "type": "second",
+   "tries_before": 1,
+   "opp": "open",
+   "opp_category": "open",
+   "share0": 0.0198,
+   "share1": 0.0139,
+   "change": -0.0059,
+   "won": false,
+   "member_party": "ALP",
+   "former_member": false,
+   "redrawn": false
+  },
+  {
+   "level": "state",
+   "from": "vic2022",
+   "to": "vic2026",
+   "seat": "Mildura",
+   "party": "ALP",
+   "candidate": "Stella Zigouras",
+   "type": "second",
+   "tries_before": 1,
+   "opp": "member",
+   "opp_category": "sophomore_gain",
+   "share0": 0.0651,
+   "share1": 0.0618,
+   "change": -0.0033,
+   "won": false,
+   "member_party": "COAL",
+   "former_member": false,
+   "redrawn": false
+  },
+  {
+   "level": "state",
+   "from": "vic2022",
+   "to": "vic2026",
+   "seat": "Mildura",
+   "party": "GRN",
+   "candidate": "Katie Clements",
+   "type": "second",
+   "tries_before": 1,
+   "opp": "member",
+   "opp_category": "sophomore_gain",
+   "share0": 0.0234,
+   "share1": 0.075,
+   "change": 0.0515,
+   "won": false,
+   "member_party": "COAL",
+   "former_member": false,
+   "redrawn": false
+  },
+  {
+   "level": "state",
+   "from": "vic2022",
+   "to": "vic2026",
+   "seat": "Morwell",
+   "party": "FFP",
+   "candidate": "Brendan Clarke",
+   "type": "second",
+   "tries_before": 1,
+   "opp": "member",
+   "opp_category": "sophomore_gain",
+   "share0": 0.0173,
+   "share1": 0.0357,
+   "change": 0.0184,
+   "won": false,
+   "member_party": "COAL",
+   "former_member": false,
+   "redrawn": false
+  },
+  {
+   "level": "state",
+   "from": "vic2022",
+   "to": "vic2026",
+   "seat": "Morwell",
+   "party": "GRN",
+   "candidate": "Rochelle Hine",
+   "type": "second",
+   "tries_before": 1,
+   "opp": "member",
+   "opp_category": "sophomore_gain",
+   "share0": 0.0423,
+   "share1": 0.0932,
+   "change": 0.0509,
+   "won": false,
+   "member_party": "COAL",
+   "former_member": false,
+   "redrawn": false
+  },
+  {
+   "level": "state",
+   "from": "vic2022",
+   "to": "vic2026",
+   "seat": "Northcote",
+   "party": "VSP",
+   "candidate": "Kath Larkin",
+   "type": "second",
+   "tries_before": 1,
+   "opp": "member",
+   "opp_category": "veteran",
+   "share0": 0.0651,
+   "share1": 0.1455,
+   "change": 0.0804,
+   "won": false,
+   "member_party": "ALP",
+   "former_member": false,
+   "redrawn": false
+  },
+  {
+   "level": "state",
+   "from": "vic2022",
+   "to": "vic2026",
+   "seat": "Northcote",
+   "party": "GRN",
+   "candidate": "Campbell Gome",
+   "type": "second",
+   "tries_before": 1,
+   "opp": "member",
+   "opp_category": "veteran",
+   "share0": 0.3001,
+   "share1": 0.3694,
+   "change": 0.0693,
+   "won": true,
+   "member_party": "ALP",
+   "former_member": false,
+   "redrawn": false
+  },
+  {
+   "level": "state",
+   "from": "vic2022",
+   "to": "vic2026",
+   "seat": "Oakleigh",
+   "party": "GRN",
+   "candidate": "Hsiang-Han Hsieh",
+   "type": "second",
+   "tries_before": 1,
+   "opp": "member",
+   "opp_category": "veteran",
+   "share0": 0.1657,
+   "share1": 0.2059,
+   "change": 0.0401,
+   "won": false,
+   "member_party": "ALP",
+   "former_member": false,
+   "redrawn": false
+  },
+  {
+   "level": "state",
+   "from": "vic2022",
+   "to": "vic2026",
+   "seat": "Ovens Valley",
+   "party": "LDP",
+   "candidate": "Julian Fidge",
+   "type": "second",
+   "tries_before": 1,
+   "opp": "member",
+   "opp_category": "veteran",
+   "share0": 0.0742,
+   "share1": 0.0225,
+   "change": -0.0516,
+   "won": false,
+   "member_party": "COAL",
+   "former_member": false,
+   "redrawn": false
+  },
+  {
+   "level": "state",
+   "from": "vic2022",
+   "to": "vic2026",
+   "seat": "Pascoe Vale",
+   "party": "GRN",
+   "candidate": "Angelica Panopoulos",
+   "type": "second",
+   "tries_before": 1,
+   "opp": "member",
+   "opp_category": "sophomore_held",
+   "share0": 0.2243,
+   "share1": 0.295,
+   "change": 0.0706,
+   "won": true,
+   "member_party": "ALP",
+   "former_member": false,
+   "redrawn": false
+  },
+  {
+   "level": "state",
+   "from": "vic2022",
+   "to": "vic2026",
+   "seat": "Polwarth",
+   "party": "ALP",
+   "candidate": "Hutch Hussein",
+   "type": "second",
+   "tries_before": 1,
+   "opp": "member",
+   "opp_category": "veteran",
+   "share0": 0.2931,
+   "share1": 0.1341,
+   "change": -0.159,
+   "won": false,
+   "member_party": "COAL",
+   "former_member": false,
+   "redrawn": false,
+   "deficit": 0.0182,
+   "swing": -0.1761
+  },
+  {
+   "level": "state",
+   "from": "vic2022",
+   "to": "vic2026",
+   "seat": "Shepparton",
+   "party": "FFP",
+   "candidate": "Alison White",
+   "type": "second",
+   "tries_before": 1,
+   "opp": "open",
+   "opp_category": "open",
+   "share0": 0.0212,
+   "share1": 0.0163,
+   "change": -0.0049,
+   "won": false,
+   "member_party": "COAL",
+   "former_member": false,
+   "redrawn": false
+  },
+  {
+   "level": "state",
+   "from": "vic2022",
+   "to": "vic2026",
+   "seat": "South Barwon",
+   "party": "FFP",
+   "candidate": "Alan Barron",
+   "type": "second",
+   "tries_before": 1,
+   "opp": "open",
+   "opp_category": "open",
+   "share0": 0.0296,
+   "share1": 0.0202,
+   "change": -0.0094,
+   "won": false,
+   "member_party": "ALP",
+   "former_member": false,
+   "redrawn": false
+  },
+  {
+   "level": "state",
+   "from": "vic2022",
+   "to": "vic2026",
+   "seat": "Sunbury",
+   "party": "COAL",
+   "candidate": "Simmone Cottom",
+   "type": "second",
+   "tries_before": 1,
+   "opp": "member",
+   "opp_category": "veteran",
+   "share0": 0.3155,
+   "share1": 0.3023,
+   "change": -0.0132,
+   "won": true,
+   "member_party": "ALP",
+   "former_member": false,
+   "redrawn": false,
+   "deficit": 0.0637,
+   "swing": 0.1761
+  },
+  {
+   "level": "state",
+   "from": "vic2022",
+   "to": "vic2026",
+   "seat": "Sunbury",
+   "party": "AJP",
+   "candidate": "Rohanna Mohr",
+   "type": "second",
+   "tries_before": 1,
+   "opp": "member",
+   "opp_category": "veteran",
+   "share0": 0.0408,
+   "share1": 0.0176,
+   "change": -0.0232,
+   "won": false,
+   "member_party": "ALP",
+   "former_member": false,
+   "redrawn": false
+  },
+  {
+   "level": "state",
+   "from": "vic2022",
+   "to": "vic2026",
+   "seat": "Tarneit",
+   "party": "AJP",
+   "candidate": "Maurita Rahn",
+   "type": "second",
+   "tries_before": 1,
+   "opp": "member",
+   "opp_category": "sophomore_held",
+   "share0": 0.0216,
+   "share1": 0.0095,
+   "change": -0.0121,
+   "won": false,
+   "member_party": "ALP",
+   "former_member": false,
+   "redrawn": false
+  },
+  {
+   "level": "state",
+   "from": "vic2022",
+   "to": "vic2026",
+   "seat": "Wendouree",
+   "party": "GRN",
+   "candidate": "Ellen Burns",
+   "type": "second",
+   "tries_before": 1,
+   "opp": "member",
+   "opp_category": "veteran",
+   "share0": 0.104,
+   "share1": 0.1616,
+   "change": 0.0576,
+   "won": false,
+   "member_party": "ALP",
+   "former_member": false,
+   "redrawn": false
+  },
+  {
+   "level": "state",
+   "from": "vic2022",
+   "to": "vic2026",
+   "seat": "Werribee",
+   "party": "FFP",
+   "candidate": "Matt Emerson",
+   "type": "second",
+   "tries_before": 1,
+   "opp": "member",
+   "opp_category": "sophomore_byelection",
+   "share0": 0.025,
+   "share1": 0.029,
+   "change": 0.0041,
+   "won": false,
+   "member_party": "ALP",
+   "former_member": false,
+   "redrawn": false
+  },
+  {
+   "level": "state",
+   "from": "vic2022",
+   "to": "vic2026",
+   "seat": "Werribee",
+   "party": "VSP",
+   "candidate": "Sue Munro",
+   "type": "second",
+   "tries_before": 1,
+   "opp": "member",
+   "opp_category": "sophomore_byelection",
+   "share0": 0.036,
+   "share1": 0.0533,
+   "change": 0.0173,
+   "won": false,
+   "member_party": "ALP",
+   "former_member": false,
+   "redrawn": false
+  },
+  {
+   "level": "state",
+   "from": "vic2022",
+   "to": "vic2026",
+   "seat": "Yan Yean",
+   "party": "FFP",
+   "candidate": "James Hall",
+   "type": "second",
+   "tries_before": 1,
+   "opp": "member",
+   "opp_category": "sophomore_held",
+   "share0": 0.0326,
+   "share1": 0.0215,
+   "change": -0.0111,
+   "won": false,
+   "member_party": "ALP",
+   "former_member": false,
+   "redrawn": false
   },
   {
    "level": "federal",

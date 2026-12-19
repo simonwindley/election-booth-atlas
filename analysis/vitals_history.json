@@ -221,5 +221,173 @@
     }
    }
   }
+ },
+ {
+  "at": "2026-12-19T20:49:37",
+  "why": "2026 added: member effects, seat loss, swing deviation, returning challengers, open seats",
+  "values": {
+   "member_personal_vote": {
+    "Sophomore gain (pts) [state]": {
+     "value": 3.85,
+     "lo": 2.59,
+     "hi": 5.14,
+     "negligible": 0
+    },
+    "Sophomore gain (pts) [federal]": {
+     "value": 1.0,
+     "lo": -1.11,
+     "hi": 3.39,
+     "negligible": 0
+    },
+    "Open-seat penalty (pts) [state]": {
+     "value": -2.62,
+     "lo": -3.73,
+     "hi": -1.45,
+     "negligible": 0
+    },
+    "Open-seat penalty (pts) [federal]": {
+     "value": -3.44,
+     "lo": -5.02,
+     "hi": -1.92,
+     "negligible": 0
+    }
+   },
+   "seat_loss": {
+    "Seat spread around uniform swing (pts)": {
+     "value": 3.78,
+     "lo": null,
+     "hi": null,
+     "negligible": 0
+    },
+    "Members beat uniform swing by (pts)": {
+     "value": 1.38,
+     "lo": null,
+     "hi": null,
+     "negligible": 0
+    },
+    "Out-of-sample AUC": {
+     "value": 0.957,
+     "lo": null,
+     "hi": null,
+     "negligible": 0
+    }
+   },
+   "state_government_at_federal": {
+    "Labor state government, federal Labor swing (pts per unit) [all states, pooled]": {
+     "value": -0.19,
+     "lo": null,
+     "hi": null,
+     "negligible": 0.5
+    },
+    "Labor state government, federal Labor swing (pts per unit) [within states]": {
+     "value": -0.28,
+     "lo": null,
+     "hi": null,
+     "negligible": 0.5
+    }
+   },
+   "seat_swing_deviation": {
+    "Sophomore surge (pts) [Victoria, state]": {
+     "value": 2.283,
+     "lo": 1.685,
+     "hi": 2.812,
+     "negligible": 0
+    },
+    "Sophomore surge (pts) [Victoria, federal]": {
+     "value": 1.06,
+     "lo": 0.247,
+     "hi": 1.82,
+     "negligible": 0
+    },
+    "Regression to the mean (pts per pt of margin)": {
+     "value": -0.074,
+     "lo": -0.1,
+     "hi": -0.051,
+     "negligible": 0
+    },
+    "Regional dampening (pts per pt of state swing)": {
+     "value": -0.104,
+     "lo": -0.209,
+     "hi": -0.023,
+     "negligible": 0
+    },
+    "Open seat effect (pts)": {
+     "value": 0.677,
+     "lo": 0.075,
+     "hi": 1.265,
+     "negligible": 0
+    },
+    "Out-of-sample error (pts)": {
+     "value": 3.269,
+     "lo": null,
+     "hi": null,
+     "negligible": 0
+    }
+   },
+   "open_seat_penalty": {
+    "Open seat: party first preferences v veteran (pts) [state]": {
+     "value": -2.39,
+     "lo": -3.55,
+     "hi": -1.24,
+     "negligible": 0
+    },
+    "Open seat: two-party v veteran (pts) [state]": {
+     "value": -0.86,
+     "lo": -1.63,
+     "hi": 0.03,
+     "negligible": 0
+    },
+    "Open seat: party first preferences v veteran (pts) [federal]": {
+     "value": -3.61,
+     "lo": -5.16,
+     "hi": -2.13,
+     "negligible": 0
+    },
+    "Open seat: two-party v veteran (pts) [federal]": {
+     "value": -1.73,
+     "lo": -2.48,
+     "hi": -0.95,
+     "negligible": 0
+    },
+    "Open seat: minor-party first preferences v veteran (pts)": {
+     "value": 2.85,
+     "lo": 1.75,
+     "hi": 3.96,
+     "negligible": 0
+    }
+   },
+   "hometown_effect": {
+    "Independents: share kept at 20 km vs 1 km [all]": {
+     "value": 0.54,
+     "lo": null,
+     "hi": null,
+     "negligible": 0
+    },
+    "Independents: share kept at 20 km vs 1 km [urban]": {
+     "value": 0.66,
+     "lo": null,
+     "hi": null,
+     "negligible": 0
+    },
+    "Independents: share kept at 20 km vs 1 km [regional]": {
+     "value": 0.53,
+     "lo": null,
+     "hi": null,
+     "negligible": 0
+    },
+    "Labor: share kept at 20 km vs 1 km": {
+     "value": 0.79,
+     "lo": null,
+     "hi": null,
+     "negligible": 0
+    },
+    "Independent decay slope (median)": {
+     "value": -0.259,
+     "lo": -0.417,
+     "hi": -0.123,
+     "negligible": 0
+    }
+   }
+  }
  }
 ]

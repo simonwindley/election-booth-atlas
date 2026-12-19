@@ -7,302 +7,303 @@
   "vic2010->vic2014": 3.06,
   "vic2014->vic2018": 5.4,
   "vic2018->vic2022": -2.79,
-  "fed2004->fed2007": 5.28,
-  "fed2007->fed2010": 0.87,
-  "fed2010->fed2013": -5.46,
-  "fed2013->fed2016": 1.77,
-  "fed2016->fed2019": 0.9,
-  "fed2019->fed2022": 1.29,
-  "fed2022->fed2025": 1.64
+  "vic2022->vic2026": -17.61,
+  "fed2004->fed2007": 5.17,
+  "fed2007->fed2010": 1.01,
+  "fed2010->fed2013": -5.43,
+  "fed2013->fed2016": 1.63,
+  "fed2016->fed2019": 1.07,
+  "fed2019->fed2022": 1.25,
+  "fed2022->fed2025": 1.25
  },
  "core_all": {
-  "n": 697,
+  "n": 743,
   "coef": {
    "sophomore": [
-    2.002,
-    1.402,
-    2.563
+    1.948,
+    1.489,
+    2.42
    ],
    "open": [
-    0.629,
-    -0.02,
-    1.287
+    0.677,
+    0.075,
+    1.265
    ],
    "veteran": [
-    0.372,
-    0.064,
-    0.701
+    0.334,
+    -0.016,
+    0.68
    ],
    "margin": [
-    -0.073,
-    -0.098,
-    -0.05
+    -0.074,
+    -0.1,
+    -0.051
    ],
    "regional": [
-    -1.186,
-    -1.677,
-    -0.66
+    -1.34,
+    -1.774,
+    -0.811
    ],
    "regional_x_swing": [
-    -0.224,
-    -0.322,
-    -0.104
+    -0.104,
+    -0.209,
+    -0.023
    ]
   },
-  "intercept": 0.633,
-  "r2": 0.117,
-  "loeo_rmse": 3.24,
-  "uniform_rmse": 3.354
+  "intercept": 0.554,
+  "r2": 0.105,
+  "loeo_rmse": 3.269,
+  "uniform_rmse": 3.328
  },
  "core_state": {
-  "n": 472,
+  "n": 518,
   "coef": {
    "sophomore": [
-    2.376,
-    1.691,
-    3.033
+    2.283,
+    1.685,
+    2.812
    ],
    "open": [
-    0.423,
-    -0.408,
-    1.374
+    0.611,
+    -0.151,
+    1.494
    ],
    "veteran": [
-    0.309,
-    -0.125,
-    0.761
+    0.243,
+    -0.224,
+    0.691
    ],
    "margin": [
     -0.08,
-    -0.111,
-    -0.052
+    -0.114,
+    -0.049
    ],
    "regional": [
-    -1.291,
-    -1.917,
-    -0.647
+    -1.595,
+    -2.263,
+    -0.959
    ],
    "regional_x_swing": [
-    -0.231,
-    -0.345,
-    -0.125
+    -0.097,
+    -0.194,
+    -0.008
    ]
   },
-  "intercept": 0.637,
-  "r2": 0.143,
-  "loeo_rmse": 3.42,
-  "uniform_rmse": 3.509
+  "intercept": 0.669,
+  "r2": 0.126,
+  "loeo_rmse": 3.507,
+  "uniform_rmse": 3.529
  },
  "core_federal": {
   "n": 225,
   "coef": {
    "sophomore": [
-    1.078,
-    0.158,
-    1.911
+    1.06,
+    0.247,
+    1.82
    ],
    "open": [
-    1.107,
-    0.43,
-    1.902
+    0.873,
+    0.173,
+    1.64
    ],
    "veteran": [
-    0.352,
-    -0.24,
-    0.842
+    0.457,
+    -0.092,
+    0.945
    ],
    "margin": [
-    -0.049,
-    -0.085,
-    -0.001
+    -0.058,
+    -0.094,
+    -0.014
    ],
    "regional": [
-    -0.962,
-    -1.739,
-    -0.012
+    -0.658,
+    -1.316,
+    0.302
    ],
    "regional_x_swing": [
-    -0.185,
-    -0.328,
-    -0.033
+    -0.205,
+    -0.35,
+    -0.053
    ]
   },
-  "intercept": 0.587,
-  "r2": 0.069,
-  "loeo_rmse": 3.018,
-  "uniform_rmse": 3.005
+  "intercept": 0.261,
+  "r2": 0.065,
+  "loeo_rmse": 2.847,
+  "uniform_rmse": 2.811
  },
  "with_momentum": {
   "n": 298,
   "coef": {
    "sophomore": [
-    2.353,
-    1.578,
-    3.043
+    2.349,
+    1.598,
+    3.011
    ],
    "open": [
-    0.514,
-    -0.315,
-    1.428
+    0.409,
+    -0.469,
+    1.323
    ],
    "veteran": [
-    0.925,
-    0.466,
-    1.425
+    0.972,
+    0.525,
+    1.455
    ],
    "margin": [
-    -0.106,
-    -0.148,
-    -0.061
+    -0.109,
+    -0.152,
+    -0.064
    ],
    "regional": [
-    0.054,
-    -0.629,
-    0.764
-   ],
-   "regional_x_swing": [
-    -0.079,
-    -0.265,
-    0.077
-   ],
-   "momentum": [
-    -0.08,
-    -0.199,
-    0.018
-   ]
-  },
-  "intercept": 0.212,
-  "r2": 0.172,
-  "loeo_rmse": 3.023,
-  "uniform_rmse": 3.132
- },
- "with_demography": {
-  "n": 565,
-  "coef": {
-   "sophomore": [
-    2.335,
-    1.764,
-    2.92
-   ],
-   "open": [
-    0.733,
-    0.065,
-    1.494
-   ],
-   "veteran": [
-    0.197,
-    -0.292,
-    0.608
-   ],
-   "margin": [
-    -0.074,
-    -0.113,
-    -0.039
-   ],
-   "regional": [
-    -0.391,
-    -1.183,
-    0.463
+    0.074,
+    -0.592,
+    0.778
    ],
    "regional_x_swing": [
     -0.092,
-    -0.23,
-    0.037
+    -0.279,
+    0.058
    ],
-   "z_bachelor_or_higher": [
-    0.02,
-    -0.358,
-    0.421
-   ],
-   "z_rented": [
-    0.137,
-    -0.157,
-    0.489
-   ],
-   "z_age_65_plus": [
-    -0.243,
-    -0.516,
-    0.046
-   ],
-   "z_born_overseas": [
-    0.45,
-    0.01,
-    0.895
-   ],
-   "z_unemployment_rate": [
-    -0.343,
-    -0.904,
-    0.142
-   ],
-   "el_bachelor_or_higher": [
-    0.001,
-    -0.07,
-    0.082
-   ],
-   "el_rented": [
-    -0.012,
-    -0.079,
-    0.039
-   ],
-   "el_age_65_plus": [
-    -0.03,
-    -0.081,
-    0.027
-   ],
-   "el_born_overseas": [
-    0.092,
-    0.01,
-    0.166
-   ],
-   "el_unemployment_rate": [
-    -0.014,
-    -0.106,
-    0.081
+   "momentum": [
+    -0.086,
+    -0.202,
+    0.013
    ]
   },
-  "intercept": 0.437,
-  "r2": 0.156,
-  "loeo_rmse": 3.553,
-  "uniform_rmse": 3.527
+  "intercept": 0.091,
+  "r2": 0.176,
+  "loeo_rmse": 3.0,
+  "uniform_rmse": 3.108
  },
- "demography_only_rows_baseline": {
-  "n": 565,
+ "with_demography": {
+  "n": 611,
   "coef": {
    "sophomore": [
-    2.283,
-    1.704,
-    2.883
+    2.278,
+    1.682,
+    2.946
    ],
    "open": [
-    0.591,
-    -0.045,
-    1.286
+    0.76,
+    -0.035,
+    1.566
    ],
    "veteran": [
-    0.179,
-    -0.259,
-    0.583
+    0.143,
+    -0.265,
+    0.661
    ],
    "margin": [
-    -0.076,
-    -0.103,
-    -0.048
+    -0.086,
+    -0.121,
+    -0.049
    ],
    "regional": [
-    -1.354,
-    -1.892,
-    -0.777
+    -0.698,
+    -1.443,
+    0.111
    ],
    "regional_x_swing": [
-    -0.223,
-    -0.337,
-    -0.119
+    -0.026,
+    -0.137,
+    0.077
+   ],
+   "z_bachelor_or_higher": [
+    0.008,
+    -0.352,
+    0.342
+   ],
+   "z_rented": [
+    0.166,
+    -0.138,
+    0.468
+   ],
+   "z_age_65_plus": [
+    -0.231,
+    -0.476,
+    0.039
+   ],
+   "z_born_overseas": [
+    0.455,
+    0.103,
+    0.906
+   ],
+   "z_unemployment_rate": [
+    -0.11,
+    -0.636,
+    0.315
+   ],
+   "el_bachelor_or_higher": [
+    -0.016,
+    -0.059,
+    0.025
+   ],
+   "el_rented": [
+    -0.014,
+    -0.05,
+    0.021
+   ],
+   "el_age_65_plus": [
+    -0.044,
+    -0.086,
+    -0.011
+   ],
+   "el_born_overseas": [
+    0.06,
+    0.008,
+    0.12
+   ],
+   "el_unemployment_rate": [
+    -0.062,
+    -0.126,
+    -0.002
    ]
   },
-  "intercept": 0.719,
-  "r2": 0.135,
-  "loeo_rmse": 3.401,
-  "uniform_rmse": 3.527
+  "intercept": 0.5,
+  "r2": 0.145,
+  "loeo_rmse": 3.553,
+  "uniform_rmse": 3.497
+ },
+ "demography_only_rows_baseline": {
+  "n": 611,
+  "coef": {
+   "sophomore": [
+    2.182,
+    1.598,
+    2.876
+   ],
+   "open": [
+    0.686,
+    -0.07,
+    1.465
+   ],
+   "veteran": [
+    0.123,
+    -0.243,
+    0.59
+   ],
+   "margin": [
+    -0.075,
+    -0.103,
+    -0.05
+   ],
+   "regional": [
+    -1.584,
+    -2.117,
+    -1.043
+   ],
+   "regional_x_swing": [
+    -0.095,
+    -0.191,
+    -0.011
+   ]
+  },
+  "intercept": 0.684,
+  "r2": 0.121,
+  "loeo_rmse": 3.432,
+  "uniform_rmse": 3.497
  },
  "largest_deviations": [
   {
@@ -328,12 +329,22 @@
   {
    "seat": "Bendigo",
    "election": "fed2025",
-   "dev_pts": -11.3
+   "dev_pts": -10.9
   },
   {
    "seat": "Mill Park",
    "election": "vic2022",
    "dev_pts": -10.7
+  },
+  {
+   "seat": "Kalkallo",
+   "election": "vic2026",
+   "dev_pts": -10.3
+  },
+  {
+   "seat": "Bendigo East",
+   "election": "vic2026",
+   "dev_pts": -10.0
   },
   {
    "seat": "St Albans",
@@ -369,26 +380,6 @@
    "seat": "Yan Yean",
    "election": "vic2022",
    "dev_pts": -8.9
-  },
-  {
-   "seat": "Bruce",
-   "election": "fed2025",
-   "dev_pts": 8.9
-  },
-  {
-   "seat": "Gippsland East",
-   "election": "vic2014",
-   "dev_pts": 8.8
   }
- ],
- "findings": [
-  "Most of a seat's deviation from the statewide swing is unpredictable: seats scatter about 3.4 points either side of uniform swing, and the best model cuts that to about 3.2 out of sample. Uniform swing with a handful of adjustments is about as good as it gets.",
-  "The sophomore surge is the clearest effect: a first-term member standing again runs about 2.0 points better than the statewide swing (2.4 at state elections, 1.1 federally).",
-  "Regression to the mean: for every point of margin a seat starts with, it gives back about 0.07 points (a 10-point seat swings back about 0.7 points against the tide).",
-  "Regional seats swing less: they move about 78% of the statewide swing (0.22 points less per point of statewide swing), and over 1999-2025 they drifted about 1.2 points towards the Coalition relative to Melbourne. Much of that regional effect is demographic (it shrinks when census measures are added).",
-  "Open seats: a retiring member costs their party about 0.6 points on average at state elections (not significant on its own), more federally (about 1.1).",
-  "No momentum: a seat that over-swung last time is no more likely to keep going (if anything it swings back slightly).",
-  "Census measures add nothing out of sample once the member and regional effects are in. The one that holds in-sample is the overseas-born share: such seats drift slightly to Labor and amplify the statewide swing (about 9% more swing per standard deviation)."
- ],
- "headline": "Seats scatter ~3.4 pts around uniform swing; sophomores run +2.0 pts ahead, margins regress ~0.07 per point, regional seats move ~78% of the state swing."
+ ]
 }

@@ -1,7 +1,7 @@
 {
  "method": "Every sitting member who stands again for the same seat at the next general election of the same level (the rows of\nmember_history.csv with category veteran, sophomore_* or unknown tenure). The outcome is losing: the member's party does\nnot win the seat. Two things decide most losses and are fitted first, as the base model:",
- "n": 579,
- "losses": 60,
+ "n": 643,
+ "losses": 100,
  "not_modelled": [
   {
    "level": "state",
@@ -371,6 +371,26 @@
    "lost_to": "major"
   },
   {
+   "level": "state",
+   "from": "vic2022",
+   "to": "vic2026",
+   "seat": "Melbourne",
+   "member": "Ellen Sandell",
+   "party": "GRN",
+   "category": "veteran",
+   "lost": 0
+  },
+  {
+   "level": "state",
+   "from": "vic2022",
+   "to": "vic2026",
+   "seat": "Richmond",
+   "member": "Gabrielle De Vietri",
+   "party": "GRN",
+   "category": "sophomore_gain",
+   "lost": 0
+  },
+  {
    "level": "federal",
    "from": "fed2010",
    "to": "fed2013",
@@ -480,92 +500,93 @@
   "vic2014": 3.06,
   "vic2018": 5.4,
   "vic2022": -2.79,
-  "fed2007": 5.28,
-  "fed2010": 0.87,
-  "fed2013": -5.46,
-  "fed2016": 1.77,
-  "fed2019": 0.9,
-  "fed2022": 1.29,
-  "fed2025": 1.64
+  "vic2026": -17.61,
+  "fed2007": 5.17,
+  "fed2010": 1.01,
+  "fed2013": -5.43,
+  "fed2016": 1.63,
+  "fed2019": 1.07,
+  "fed2022": 1.25,
+  "fed2025": 1.25
  },
  "base": {
-  "intercept": -0.56,
-  "per_pt_margin": -0.524,
-  "per_pt_swing": -0.566,
-  "swing_worth_margin": 1.08,
-  "seat_sd_pts": 3.25,
-  "members_beat_uniform_by_pts": 1.07,
-  "loeo_logloss": 94.45,
-  "loeo_auc": 0.943
+  "intercept": -0.621,
+  "per_pt_margin": -0.45,
+  "per_pt_swing": -0.505,
+  "swing_worth_margin": 1.12,
+  "seat_sd_pts": 3.78,
+  "members_beat_uniform_by_pts": 1.38,
+  "loeo_logloss": 116.74,
+  "loeo_auc": 0.957
  },
  "notional_check": {
   "rows_with_notional_margin": 252,
-  "mean_abs_change_pts": 1.1,
-  "loeo_auc_old_margins": 0.941,
-  "loeo_auc_notional": 0.943,
-  "loeo_logloss_old_margins": 97.53,
-  "loeo_logloss_notional": 94.45,
-  "redistribution_odds_ratio_old": 1.61
+  "mean_abs_change_pts": 1.0,
+  "loeo_auc_old_margins": 0.955,
+  "loeo_auc_notional": 0.957,
+  "loeo_logloss_old_margins": 120.41,
+  "loeo_logloss_notional": 116.74,
+  "redistribution_odds_ratio_old": 1.45
  },
  "by_margin": [
   {
    "band": "0-2",
    "swing": "against",
-   "n": 23,
-   "lost": 19
+   "n": 24,
+   "lost": 20
   },
   {
    "band": "0-2",
    "swing": "towards",
-   "n": 29,
-   "lost": 0
+   "n": 35,
+   "lost": 1
   },
   {
    "band": "2-4",
    "swing": "against",
    "n": 24,
-   "lost": 15
+   "lost": 17
   },
   {
    "band": "2-4",
    "swing": "towards",
-   "n": 36,
-   "lost": 0
-  },
-  {
-   "band": "4-6",
-   "swing": "against",
-   "n": 38,
-   "lost": 12
-  },
-  {
-   "band": "4-6",
-   "swing": "towards",
-   "n": 33,
+   "n": 42,
    "lost": 2
   },
   {
+   "band": "4-6",
+   "swing": "against",
+   "n": 40,
+   "lost": 13
+  },
+  {
+   "band": "4-6",
+   "swing": "towards",
+   "n": 39,
+   "lost": 3
+  },
+  {
    "band": "6-10",
    "swing": "against",
-   "n": 67,
-   "lost": 6
+   "n": 83,
+   "lost": 22
   },
   {
    "band": "6-10",
    "swing": "towards",
-   "n": 60,
+   "n": 63,
    "lost": 2
   },
   {
    "band": "10+",
    "swing": "against",
-   "n": 143,
-   "lost": 1
+   "n": 163,
+   "lost": 17
   },
   {
    "band": "10+",
    "swing": "towards",
-   "n": 111,
+   "n": 114,
    "lost": 0
   }
  ],
@@ -575,292 +596,298 @@
    "label": "Terms already served",
    "continuous": true,
    "per": "1 SD = 1.2",
-   "n": 579,
-   "losses": 60,
-   "coef": 0.2,
-   "odds_ratio": 1.22,
-   "lo": 0.86,
-   "hi": 1.73,
-   "lr": 0.74,
-   "loeo_gain": -0.31,
-   "auc_base": 0.943,
-   "auc_with": 0.942
+   "n": 643,
+   "losses": 100,
+   "coef": 0.091,
+   "odds_ratio": 1.09,
+   "lo": 0.77,
+   "hi": 1.43,
+   "lr": 0.2,
+   "loeo_gain": -0.56,
+   "auc_base": 0.957,
+   "auc_with": 0.957
   },
   {
    "key": "sophomore_gain",
    "label": "Won the seat from another party last time",
    "continuous": false,
    "per": "yes v no",
-   "n": 579,
-   "losses": 60,
-   "coef": -1.032,
-   "odds_ratio": 0.36,
-   "lo": 0.13,
-   "hi": 0.76,
-   "lr": 4.35,
-   "loeo_gain": 0.51,
-   "auc_base": 0.943,
-   "auc_with": 0.942
+   "n": 643,
+   "losses": 100,
+   "coef": -0.995,
+   "odds_ratio": 0.37,
+   "lo": 0.14,
+   "hi": 0.79,
+   "lr": 4.5,
+   "loeo_gain": 0.78,
+   "auc_base": 0.957,
+   "auc_with": 0.958
   },
   {
    "key": "government",
    "label": "Member's party governs at that level",
    "continuous": false,
    "per": "yes v no",
-   "n": 579,
-   "losses": 60,
-   "coef": -0.421,
-   "odds_ratio": 0.66,
-   "lo": 0.33,
-   "hi": 1.27,
-   "lr": 1.1,
-   "loeo_gain": -0.09,
-   "auc_base": 0.943,
-   "auc_with": 0.942
+   "n": 643,
+   "losses": 100,
+   "coef": 0.018,
+   "odds_ratio": 1.02,
+   "lo": 0.55,
+   "hi": 1.88,
+   "lr": 0.0,
+   "loeo_gain": -2.29,
+   "auc_base": 0.957,
+   "auc_with": 0.955
   },
   {
    "key": "fp",
    "label": "First-preference share last time",
    "continuous": true,
-   "per": "1 SD = 8.1 pts",
-   "n": 579,
-   "losses": 60,
-   "coef": 0.265,
-   "odds_ratio": 1.3,
-   "lo": 0.76,
-   "hi": 2.39,
-   "lr": 0.53,
-   "loeo_gain": -0.36,
-   "auc_base": 0.943,
-   "auc_with": 0.942
+   "per": "1 SD = 8.0 pts",
+   "n": 643,
+   "losses": 100,
+   "coef": 0.093,
+   "odds_ratio": 1.1,
+   "lo": 0.68,
+   "hi": 1.78,
+   "lr": 0.1,
+   "loeo_gain": -0.92,
+   "auc_base": 0.957,
+   "auc_with": 0.956
   },
   {
    "key": "pref_reliance",
    "label": "Reliance on preferences last time",
    "continuous": true,
-   "per": "1 SD = 5.6 pts",
-   "n": 579,
-   "losses": 60,
-   "coef": -0.222,
-   "odds_ratio": 0.8,
-   "lo": 0.49,
-   "hi": 1.17,
-   "lr": 0.77,
-   "loeo_gain": -0.31,
-   "auc_base": 0.943,
-   "auc_with": 0.942
+   "per": "1 SD = 5.5 pts",
+   "n": 643,
+   "losses": 100,
+   "coef": -0.06,
+   "odds_ratio": 0.94,
+   "lo": 0.68,
+   "hi": 1.35,
+   "lr": 0.09,
+   "loeo_gain": -1.01,
+   "auc_base": 0.957,
+   "auc_with": 0.956
   },
   {
    "key": "minor",
    "label": "Minor-party and independent vote last time",
    "continuous": true,
-   "per": "1 SD = 7.8 pts",
-   "n": 579,
-   "losses": 60,
-   "coef": 0.245,
-   "odds_ratio": 1.28,
-   "lo": 0.97,
-   "hi": 2.0,
-   "lr": 1.55,
-   "loeo_gain": -0.57,
-   "auc_base": 0.943,
-   "auc_with": 0.944
+   "per": "1 SD = 8.4 pts",
+   "n": 643,
+   "losses": 100,
+   "coef": 0.223,
+   "odds_ratio": 1.25,
+   "lo": 0.93,
+   "hi": 1.69,
+   "lr": 2.11,
+   "loeo_gain": 0.08,
+   "auc_base": 0.957,
+   "auc_with": 0.959
   },
   {
    "key": "minor_trend",
    "label": "Change in that vote last time",
    "continuous": true,
-   "per": "1 SD = 6.3 pts",
-   "n": 473,
-   "losses": 45,
-   "coef": 0.021,
-   "odds_ratio": 1.02,
-   "lo": 0.66,
-   "hi": 1.47,
-   "lr": 0.01,
-   "loeo_gain": -1.22,
-   "auc_base": 0.932,
-   "auc_with": 0.931
+   "per": "1 SD = 6.5 pts",
+   "n": 529,
+   "losses": 79,
+   "coef": -0.107,
+   "odds_ratio": 0.9,
+   "lo": 0.58,
+   "hi": 1.3,
+   "lr": 0.26,
+   "loeo_gain": -0.91,
+   "auc_base": 0.951,
+   "auc_with": 0.95
   },
   {
    "key": "greens",
    "label": "Greens vote last time",
    "continuous": true,
-   "per": "1 SD = 5.5 pts",
-   "n": 579,
-   "losses": 60,
-   "coef": 0.246,
-   "odds_ratio": 1.28,
-   "lo": 0.89,
-   "hi": 1.87,
-   "lr": 1.74,
-   "loeo_gain": -1.21,
-   "auc_base": 0.943,
-   "auc_with": 0.941
+   "per": "1 SD = 5.6 pts",
+   "n": 643,
+   "losses": 100,
+   "coef": 0.266,
+   "odds_ratio": 1.31,
+   "lo": 0.87,
+   "hi": 1.93,
+   "lr": 2.72,
+   "loeo_gain": -0.14,
+   "auc_base": 0.957,
+   "auc_with": 0.958
   },
   {
    "key": "momentum",
    "label": "Seat swung against the state last time",
    "continuous": true,
-   "per": "1 SD = 4.8 pts",
-   "n": 456,
-   "losses": 45,
-   "coef": 0.341,
-   "odds_ratio": 1.41,
-   "lo": 0.95,
-   "hi": 2.25,
-   "lr": 2.09,
-   "loeo_gain": -0.25,
-   "auc_base": 0.932,
-   "auc_with": 0.931
+   "per": "1 SD = 5.0 pts",
+   "n": 511,
+   "losses": 79,
+   "coef": 0.365,
+   "odds_ratio": 1.44,
+   "lo": 0.92,
+   "hi": 2.12,
+   "lr": 3.54,
+   "loeo_gain": 1.22,
+   "auc_base": 0.951,
+   "auc_with": 0.954
   },
   {
    "key": "non_classic",
    "label": "Last final two not Labor v Coalition",
    "continuous": false,
    "per": "yes v no",
-   "n": 579,
-   "losses": 60,
-   "coef": 0.889,
-   "odds_ratio": 2.43,
-   "lo": 0.19,
-   "hi": 13.82,
-   "lr": 1.15,
-   "loeo_gain": -1.17,
-   "auc_base": 0.943,
-   "auc_with": 0.944
+   "n": 643,
+   "losses": 100,
+   "coef": 0.933,
+   "odds_ratio": 2.54,
+   "lo": 0.43,
+   "hi": 8.22,
+   "lr": 2.48,
+   "loeo_gain": 0.58,
+   "auc_base": 0.957,
+   "auc_with": 0.96
   },
   {
    "key": "regional",
    "label": "Regional seat (more than 60 km out)",
    "continuous": false,
    "per": "yes v no",
-   "n": 579,
-   "losses": 60,
-   "coef": -0.269,
-   "odds_ratio": 0.76,
-   "lo": 0.28,
-   "hi": 1.71,
-   "lr": 0.36,
-   "loeo_gain": -0.98,
-   "auc_base": 0.943,
-   "auc_with": 0.942
+   "n": 643,
+   "losses": 100,
+   "coef": -0.241,
+   "odds_ratio": 0.79,
+   "lo": 0.33,
+   "hi": 1.49,
+   "lr": 0.35,
+   "loeo_gain": -0.74,
+   "auc_base": 0.957,
+   "auc_with": 0.956
   },
   {
    "key": "distance",
    "label": "Distance from Melbourne (log)",
    "continuous": true,
-   "per": "1 SD = x3.0 distance",
-   "n": 579,
-   "losses": 60,
-   "coef": -0.21,
-   "odds_ratio": 0.81,
-   "lo": 0.49,
-   "hi": 1.37,
-   "lr": 0.89,
-   "loeo_gain": -1.89,
-   "auc_base": 0.943,
-   "auc_with": 0.941
+   "per": "1 SD = x2.9 distance",
+   "n": 643,
+   "losses": 100,
+   "coef": -0.236,
+   "odds_ratio": 0.79,
+   "lo": 0.53,
+   "hi": 1.19,
+   "lr": 1.48,
+   "loeo_gain": -1.03,
+   "auc_base": 0.957,
+   "auc_with": 0.957
   },
   {
    "key": "redistribution",
    "label": "New boundaries this election",
    "continuous": false,
    "per": "yes v no",
-   "n": 579,
-   "losses": 60,
-   "coef": 0.447,
-   "odds_ratio": 1.56,
-   "lo": 0.73,
-   "hi": 3.65,
-   "lr": 1.09,
-   "loeo_gain": -0.57,
-   "auc_base": 0.943,
-   "auc_with": 0.942
+   "n": 643,
+   "losses": 100,
+   "coef": 0.253,
+   "odds_ratio": 1.29,
+   "lo": 0.65,
+   "hi": 2.57,
+   "lr": 0.44,
+   "loeo_gain": -0.97,
+   "auc_base": 0.957,
+   "auc_with": 0.955
   },
   {
    "key": "enrolment_growth",
    "label": "Enrolment growth",
    "continuous": true,
    "per": "1 SD = 7.3 pts",
-   "n": 369,
-   "losses": 45,
-   "coef": -0.151,
-   "odds_ratio": 0.86,
-   "lo": 0.52,
-   "hi": 1.22,
-   "lr": 0.42,
-   "loeo_gain": -0.37,
-   "auc_base": 0.954,
-   "auc_with": 0.954
+   "n": 433,
+   "losses": 85,
+   "coef": -0.024,
+   "odds_ratio": 0.98,
+   "lo": 0.73,
+   "hi": 1.27,
+   "lr": 0.01,
+   "loeo_gain": -0.5,
+   "auc_base": 0.964,
+   "auc_with": 0.963
   },
   {
    "key": "candidates",
    "label": "Candidates on the ballot",
    "continuous": true,
-   "per": "1 SD = 2.0",
-   "n": 579,
-   "losses": 60,
-   "coef": 0.132,
-   "odds_ratio": 1.14,
-   "lo": 0.82,
-   "hi": 1.51,
-   "lr": 0.51,
-   "loeo_gain": -2.22,
-   "auc_base": 0.943,
-   "auc_with": 0.941
+   "per": "1 SD = 2.1",
+   "n": 643,
+   "losses": 100,
+   "coef": 0.227,
+   "odds_ratio": 1.26,
+   "lo": 0.93,
+   "hi": 1.74,
+   "lr": 2.0,
+   "loeo_gain": -1.43,
+   "auc_base": 0.957,
+   "auc_with": 0.957
   },
   {
    "key": "leader",
    "label": "Leader of a major party",
    "continuous": false,
    "per": "yes v no",
-   "n": 579,
-   "losses": 60,
-   "coef": -3.412,
-   "odds_ratio": 0.03,
-   "lo": 0.02,
-   "hi": 0.18,
-   "lr": 0.2,
-   "loeo_gain": 0.06,
-   "auc_base": 0.943,
-   "auc_with": 0.943
+   "n": 643,
+   "losses": 100,
+   "coef": -3.74,
+   "odds_ratio": 0.02,
+   "lo": 0.01,
+   "hi": 0.08,
+   "lr": 0.3,
+   "loeo_gain": 0.12,
+   "auc_base": 0.957,
+   "auc_with": 0.957
   },
   {
    "key": "federal",
    "label": "Federal seat",
    "continuous": false,
    "per": "yes v no",
-   "n": 579,
-   "losses": 60,
-   "coef": 0.141,
-   "odds_ratio": 1.15,
-   "lo": 0.64,
-   "hi": 2.23,
-   "lr": 0.11,
-   "loeo_gain": -1.4,
-   "auc_base": 0.943,
-   "auc_with": 0.941
+   "n": 643,
+   "losses": 100,
+   "coef": 0.037,
+   "odds_ratio": 1.04,
+   "lo": 0.56,
+   "hi": 1.94,
+   "lr": 0.01,
+   "loeo_gain": -1.27,
+   "auc_base": 0.957,
+   "auc_with": 0.956
   }
  ],
  "final": {
-  "n": 579,
-  "losses": 60,
+  "n": 643,
+  "losses": 100,
   "predictors": [
    "margin",
-   "swing"
+   "swing",
+   "momentum"
   ],
   "path": [
    {
     "added": null,
-    "loeo_logloss": 94.45
+    "loeo_logloss": 116.74
+   },
+   {
+    "added": "momentum",
+    "loeo_logloss": 115.58
    }
   ],
-  "loeo_auc": 0.943,
-  "loeo_auc_base_same_rows": 0.943,
+  "loeo_auc": 0.96,
+  "loeo_auc_base_same_rows": 0.957,
   "odds_ratios": {
-   "margin": 0.02,
-   "swing": 0.09
+   "margin": 0.03,
+   "swing": 0.03,
+   "momentum": 1.49
   }
  },
  "upsets_lost": [
@@ -872,14 +899,14 @@
    "category": "veteran",
    "lost": 1,
    "lost_to": "IND/other",
-   "margin": 0.0962,
-   "swing": 0.0546,
+   "margin": 0.0994,
+   "swing": 0.0543,
    "tenure": 2,
    "government": 0,
    "minor": 0.2017,
    "redistribution": 0,
-   "momentum": -0.0169,
-   "p_lose": 0.0001
+   "momentum": -0.0176,
+   "p_lose": 0.0002
   },
   {
    "to": "vic2018",
@@ -896,24 +923,7 @@
    "minor": 0.4226,
    "redistribution": 0,
    "momentum": -0.019,
-   "p_lose": 0.006
-  },
-  {
-   "to": "fed2022",
-   "seat": "Goldstein",
-   "member": "Tim WILSON",
-   "party": "COAL",
-   "category": "veteran",
-   "lost": 1,
-   "lost_to": "IND/other",
-   "margin": 0.0784,
-   "swing": -0.0129,
-   "tenure": 2,
-   "government": 1,
-   "minor": 0.1902,
-   "redistribution": 1,
-   "momentum": 0.0356,
-   "p_lose": 0.0138
+   "p_lose": 0.0101
   },
   {
    "to": "vic2014",
@@ -930,7 +940,24 @@
    "minor": 0.3636,
    "redistribution": 1,
    "momentum": -0.1029,
-   "p_lose": 0.0265
+   "p_lose": 0.0122
+  },
+  {
+   "to": "fed2022",
+   "seat": "Goldstein",
+   "member": "Tim WILSON",
+   "party": "COAL",
+   "category": "veteran",
+   "lost": 1,
+   "lost_to": "IND/other",
+   "margin": 0.0779,
+   "swing": -0.0125,
+   "tenure": 2,
+   "government": 1,
+   "minor": 0.1902,
+   "redistribution": 1,
+   "momentum": 0.0381,
+   "p_lose": 0.0288
   },
   {
    "to": "fed2022",
@@ -940,14 +967,14 @@
    "category": "veteran",
    "lost": 1,
    "lost_to": "IND/other",
-   "margin": 0.0482,
+   "margin": 0.057,
    "swing": 0.0,
    "tenure": 4,
    "government": 1,
    "minor": 0.3376,
    "redistribution": 1,
-   "momentum": 0.0688,
-   "p_lose": 0.0328
+   "momentum": 0.0657,
+   "p_lose": 0.0468
   },
   {
    "to": "vic2002",
@@ -963,25 +990,8 @@
    "government": 0,
    "minor": 0.1099,
    "redistribution": 1,
-   "momentum": -0.0071,
-   "p_lose": 0.0737
-  },
-  {
-   "to": "vic2018",
-   "seat": "Hawthorn",
-   "member": "John Pesutto",
-   "party": "COAL",
-   "category": "sophomore_held",
-   "lost": 1,
-   "lost_to": "major",
-   "margin": 0.0859,
-   "swing": -0.054,
-   "tenure": 1,
-   "government": 0,
-   "minor": 0.2133,
-   "redistribution": 0,
-   "momentum": 0.0509,
-   "p_lose": 0.0996
+   "momentum": -0.0045,
+   "p_lose": 0.1065
   },
   {
    "to": "vic2006",
@@ -998,7 +1008,41 @@
    "minor": 0.1176,
    "redistribution": 0,
    "momentum": 0.0328,
-   "p_lose": 0.1028
+   "p_lose": 0.1523
+  },
+  {
+   "to": "vic2026",
+   "seat": "Pascoe Vale",
+   "member": "Anthony Cianflone",
+   "party": "ALP",
+   "category": "sophomore_held",
+   "lost": 1,
+   "lost_to": "GRN",
+   "margin": 0.0236,
+   "swing": 0.0,
+   "tenure": 1,
+   "government": 1,
+   "minor": 0.4023,
+   "redistribution": 0,
+   "momentum": 0.0332,
+   "p_lose": 0.1721
+  },
+  {
+   "to": "vic2018",
+   "seat": "Hawthorn",
+   "member": "John Pesutto",
+   "party": "COAL",
+   "category": "sophomore_held",
+   "lost": 1,
+   "lost_to": "major",
+   "margin": 0.0859,
+   "swing": -0.054,
+   "tenure": 1,
+   "government": 0,
+   "minor": 0.2133,
+   "redistribution": 0,
+   "momentum": 0.0509,
+   "p_lose": 0.1783
   },
   {
    "to": "fed2022",
@@ -1008,48 +1052,14 @@
    "category": "sophomore_held",
    "lost": 1,
    "lost_to": "major",
-   "margin": 0.0319,
-   "swing": -0.0129,
+   "margin": 0.0342,
+   "swing": -0.0125,
    "tenure": 1,
    "government": 1,
    "minor": 0.2676,
    "redistribution": 1,
-   "momentum": 0.0256,
-   "p_lose": 0.1565
-  },
-  {
-   "to": "vic2006",
-   "seat": "Morwell",
-   "member": "Brendan Jenkins",
-   "party": "ALP",
-   "category": "sophomore_held",
-   "lost": 1,
-   "lost_to": "major",
-   "margin": 0.0496,
-   "swing": -0.0339,
-   "tenure": 1,
-   "government": 1,
-   "minor": 0.2511,
-   "redistribution": 0,
-   "momentum": 0.1153,
-   "p_lose": 0.2314
-  },
-  {
-   "to": "vic2014",
-   "seat": "Prahran",
-   "member": "Clem Newton-Brown",
-   "party": "COAL",
-   "category": "sophomore_gain",
-   "lost": 1,
-   "lost_to": "GRN",
-   "margin": 0.0441,
-   "swing": -0.0306,
-   "tenure": 1,
-   "government": 1,
-   "minor": 0.2426,
-   "redistribution": 1,
-   "momentum": -0.0193,
-   "p_lose": 0.2345
+   "momentum": 0.0304,
+   "p_lose": 0.1844
   },
   {
    "to": "vic2022",
@@ -1066,10 +1076,59 @@
    "minor": 0.2292,
    "redistribution": 1,
    "momentum": -0.0449,
-   "p_lose": 0.3225
+   "p_lose": 0.2005
+  },
+  {
+   "to": "vic2014",
+   "seat": "Prahran",
+   "member": "Clem Newton-Brown",
+   "party": "COAL",
+   "category": "sophomore_gain",
+   "lost": 1,
+   "lost_to": "GRN",
+   "margin": 0.0441,
+   "swing": -0.0306,
+   "tenure": 1,
+   "government": 1,
+   "minor": 0.2426,
+   "redistribution": 1,
+   "momentum": -0.0193,
+   "p_lose": 0.2065
   }
  ],
  "upsets_held": [
+  {
+   "to": "vic2026",
+   "seat": "Prahran",
+   "member": "Westaway",
+   "party": "COAL",
+   "category": "sophomore_byelection",
+   "lost": 0,
+   "margin": -0.1232,
+   "swing": 0.0,
+   "tenure": 1,
+   "government": 0,
+   "minor": 0.4236,
+   "redistribution": 0,
+   "momentum": 0.0787,
+   "p_lose": 0.9984
+  },
+  {
+   "to": "vic2026",
+   "seat": "St Albans",
+   "member": "Natalie Suleyman",
+   "party": "ALP",
+   "category": "veteran",
+   "lost": 0,
+   "margin": 0.0943,
+   "swing": -0.1761,
+   "tenure": 3,
+   "government": 1,
+   "minor": 0.3236,
+   "redistribution": 0,
+   "momentum": 0.0931,
+   "p_lose": 0.9956
+  },
   {
    "to": "vic2018",
    "seat": "Ripon",
@@ -1084,7 +1143,7 @@
    "minor": 0.1383,
    "redistribution": 0,
    "momentum": -0.0679,
-   "p_lose": 0.8924
+   "p_lose": 0.7822
   },
   {
    "to": "vic2022",
@@ -1100,23 +1159,7 @@
    "minor": 0.1293,
    "redistribution": 1,
    "momentum": 0.0043,
-   "p_lose": 0.8163
-  },
-  {
-   "to": "vic2022",
-   "seat": "Bass",
-   "member": "Jordan Crugnale",
-   "party": "ALP",
-   "category": "sophomore_gain",
-   "lost": 0,
-   "margin": 0.0045,
-   "swing": -0.0279,
-   "tenure": 1,
-   "government": 1,
-   "minor": 0.1879,
-   "redistribution": 1,
-   "momentum": -0.0113,
-   "p_lose": 0.7082
+   "p_lose": 0.7692
   },
   {
    "to": "vic2010",
@@ -1132,55 +1175,7 @@
    "minor": 0.0944,
    "redistribution": 0,
    "momentum": -0.0031,
-   "p_lose": 0.6883
-  },
-  {
-   "to": "vic2018",
-   "seat": "Eildon",
-   "member": "Cindy Mcleish",
-   "party": "COAL",
-   "category": "unknown_tenure",
-   "lost": 0,
-   "margin": 0.0375,
-   "swing": -0.054,
-   "tenure": 1,
-   "government": 0,
-   "minor": 0.2245,
-   "redistribution": 0,
-   "momentum": -0.0071,
-   "p_lose": 0.6346
-  },
-  {
-   "to": "vic2006",
-   "seat": "Bass",
-   "member": "Ken Smith",
-   "party": "COAL",
-   "category": "unknown_tenure",
-   "lost": 0,
-   "margin": -0.0178,
-   "swing": 0.0,
-   "tenure": 1,
-   "government": 0,
-   "minor": 0.3153,
-   "redistribution": 0,
-   "momentum": -0.0071,
-   "p_lose": 0.6101
-  },
-  {
-   "to": "vic2006",
-   "seat": "Gembrook",
-   "member": "Tammy Lobato",
-   "party": "ALP",
-   "category": "unknown_tenure",
-   "lost": 0,
-   "margin": 0.0192,
-   "swing": -0.0339,
-   "tenure": 1,
-   "government": 1,
-   "minor": 0.1454,
-   "redistribution": 0,
-   "momentum": -0.0071,
-   "p_lose": 0.5938
+   "p_lose": 0.6419
   },
   {
    "to": "vic2010",
@@ -1196,131 +1191,163 @@
    "minor": 0.122,
    "redistribution": 0,
    "momentum": 0.0422,
-   "p_lose": 0.5751
-  },
-  {
-   "to": "vic2006",
-   "seat": "Mount Waverley",
-   "member": "Maxine Morand",
-   "party": "ALP",
-   "category": "unknown_tenure",
-   "lost": 0,
-   "margin": 0.0226,
-   "swing": -0.0339,
-   "tenure": 1,
-   "government": 1,
-   "minor": 0.11,
-   "redistribution": 0,
-   "momentum": -0.0071,
-   "p_lose": 0.5498
+   "p_lose": 0.6314
   },
   {
    "to": "vic2022",
-   "seat": "Box Hill",
-   "member": "Paul Hamer",
+   "seat": "Bass",
+   "member": "Jordan Crugnale",
    "party": "ALP",
    "category": "sophomore_gain",
    "lost": 0,
-   "margin": 0.0212,
+   "margin": 0.0045,
    "swing": -0.0279,
    "tenure": 1,
    "government": 1,
-   "minor": 0.147,
+   "minor": 0.1879,
    "redistribution": 1,
-   "momentum": -0.0223,
-   "p_lose": 0.5
-  },
-  {
-   "to": "fed2025",
-   "seat": "Aston",
-   "member": "Doyle",
-   "party": "ALP",
-   "category": "sophomore_byelection",
-   "lost": 0,
-   "margin": -0.0274,
-   "swing": 0.0164,
-   "tenure": 1,
-   "government": 1,
-   "minor": 0.244,
-   "redistribution": 1,
-   "momentum": -0.0629,
-   "p_lose": 0.4968
+   "momentum": -0.0113,
+   "p_lose": 0.628
   },
   {
    "to": "vic2018",
-   "seat": "Forest Hill",
-   "member": "Neil Angus",
+   "seat": "Eildon",
+   "member": "Cindy Mcleish",
+   "party": "COAL",
+   "category": "unknown_tenure",
+   "lost": 0,
+   "margin": 0.0375,
+   "swing": -0.054,
+   "tenure": 1,
+   "government": 0,
+   "minor": 0.2245,
+   "redistribution": 0,
+   "momentum": -0.0045,
+   "p_lose": 0.5986
+  },
+  {
+   "to": "vic2006",
+   "seat": "Gembrook",
+   "member": "Tammy Lobato",
+   "party": "ALP",
+   "category": "unknown_tenure",
+   "lost": 0,
+   "margin": 0.0192,
+   "swing": -0.0339,
+   "tenure": 1,
+   "government": 1,
+   "minor": 0.1454,
+   "redistribution": 0,
+   "momentum": -0.0045,
+   "p_lose": 0.5519
+  },
+  {
+   "to": "vic2006",
+   "seat": "Bass",
+   "member": "Ken Smith",
+   "party": "COAL",
+   "category": "unknown_tenure",
+   "lost": 0,
+   "margin": -0.0178,
+   "swing": 0.0,
+   "tenure": 1,
+   "government": 0,
+   "minor": 0.3153,
+   "redistribution": 0,
+   "momentum": -0.0045,
+   "p_lose": 0.5408
+  },
+  {
+   "to": "vic2026",
+   "seat": "Laverton",
+   "member": "Sarah Connolly",
+   "party": "ALP",
+   "category": "unknown_tenure",
+   "lost": 0,
+   "margin": 0.1801,
+   "swing": -0.1761,
+   "tenure": 1,
+   "government": 1,
+   "minor": 0.3198,
+   "redistribution": 0,
+   "momentum": -0.0045,
+   "p_lose": 0.5389
+  },
+  {
+   "to": "vic2018",
+   "seat": "Caulfield",
+   "member": "David Southwick",
    "party": "COAL",
    "category": "veteran",
    "lost": 0,
-   "margin": 0.0482,
+   "margin": 0.0488,
    "swing": -0.054,
    "tenure": 2,
    "government": 0,
-   "minor": 0.1509,
+   "minor": 0.1857,
    "redistribution": 0,
-   "momentum": -0.0471,
-   "p_lose": 0.4857
+   "momentum": 0.0359,
+   "p_lose": 0.5339
   }
  ],
  "lost_to": {
   "all": {
-   "n": 60,
-   "major": 54,
-   "GRN": 2,
-   "IND/other": 4
+   "n": 100,
+   "major": 86,
+   "GRN": 8,
+   "IND/other": 6
   },
   "expected (p >= 0.5)": {
-   "n": 38,
-   "major": 38,
-   "GRN": 0,
-   "IND/other": 0
+   "n": 72,
+   "major": 68,
+   "GRN": 2,
+   "IND/other": 2
   },
   "surprise (p < 0.2)": {
-   "n": 9,
+   "n": 10,
    "major": 4,
-   "GRN": 1,
+   "GRN": 2,
    "IND/other": 4
   }
  },
  "calibration": [
   {
    "band": "0-5%",
-   "n": 418,
-   "predicted": 3.2,
+   "n": 415,
+   "predicted": 3.5,
    "lost": 5
   },
   {
    "band": "5-15%",
-   "n": 51,
-   "predicted": 4.3,
-   "lost": 3
+   "n": 69,
+   "predicted": 5.9,
+   "lost": 1
   },
   {
    "band": "15-35%",
-   "n": 40,
-   "predicted": 8.9,
-   "lost": 4
+   "n": 46,
+   "predicted": 10.5,
+   "lost": 8
   },
   {
    "band": "35-65%",
-   "n": 40,
-   "predicted": 19.6,
-   "lost": 22
+   "n": 50,
+   "predicted": 24.1,
+   "lost": 27
   },
   {
    "band": "65-100%",
-   "n": 30,
-   "predicted": 24.4,
-   "lost": 26
+   "n": 63,
+   "predicted": 56.4,
+   "lost": 59
   }
  ],
  "outlook_2026": {
-  "polls_tpp_alp": 45.5,
-  "polls_n": 6,
-  "polls_to": "2026-10-29",
+  "polls_tpp_alp": 43.0,
+  "polls_n": 12,
+  "polls_to": "2026-11-26",
   "scenarios": {
-   "polls": -9.5,
+   "polls": -12.0,
    "-3": -3.0,
    "-6": -6.0,
    "-9": -9.0
@@ -1336,10 +1363,10 @@
     "margin_pts": 10.9,
     "last_contest": "vic2022",
     "vs": "COAL",
-    "p_polls": 0.293,
-    "p_-3": 0.01,
-    "p_-6": 0.054,
-    "p_-9": 0.238
+    "p_polls": 0.624,
+    "p_-3": 0.016,
+    "p_-6": 0.07,
+    "p_-9": 0.264
    },
    {
     "seat": "Ashwood",
@@ -1350,10 +1377,10 @@
     "margin_pts": 6.5,
     "last_contest": "vic2022",
     "vs": "COAL",
-    "p_polls": 0.807,
-    "p_-3": 0.096,
-    "p_-6": 0.366,
-    "p_-9": 0.759
+    "p_polls": 0.927,
+    "p_-3": 0.109,
+    "p_-6": 0.367,
+    "p_-9": 0.733
    },
    {
     "seat": "Bellarine",
@@ -1364,10 +1391,10 @@
     "margin_pts": 6.9,
     "last_contest": "vic2022",
     "vs": "COAL",
-    "p_polls": 0.765,
-    "p_-3": 0.076,
-    "p_-6": 0.31,
-    "p_-9": 0.71
+    "p_polls": 0.924,
+    "p_-3": 0.105,
+    "p_-6": 0.357,
+    "p_-9": 0.724
    },
    {
     "seat": "Bentleigh",
@@ -1378,10 +1405,10 @@
     "margin_pts": 8.0,
     "last_contest": "vic2022",
     "vs": "COAL",
-    "p_polls": 0.656,
-    "p_-3": 0.046,
-    "p_-6": 0.209,
-    "p_-9": 0.59
+    "p_polls": 0.879,
+    "p_-3": 0.066,
+    "p_-6": 0.25,
+    "p_-9": 0.611
    },
    {
     "seat": "Berwick",
@@ -1393,9 +1420,9 @@
     "last_contest": "vic2022",
     "vs": "ALP",
     "p_polls": 0.0,
-    "p_-3": 0.009,
-    "p_-6": 0.002,
-    "p_-9": 0.0
+    "p_-3": 0.012,
+    "p_-6": 0.003,
+    "p_-9": 0.001
    },
    {
     "seat": "Box Hill",
@@ -1406,10 +1433,10 @@
     "margin_pts": 6.8,
     "last_contest": "vic2022",
     "vs": "COAL",
-    "p_polls": 0.779,
-    "p_-3": 0.082,
-    "p_-6": 0.327,
-    "p_-9": 0.726
+    "p_polls": 0.859,
+    "p_-3": 0.056,
+    "p_-6": 0.218,
+    "p_-9": 0.568
    },
    {
     "seat": "Brighton",
@@ -1421,9 +1448,9 @@
     "last_contest": "vic2022",
     "vs": "ALP",
     "p_polls": 0.0,
-    "p_-3": 0.011,
-    "p_-6": 0.002,
-    "p_-9": 0.0
+    "p_-3": 0.015,
+    "p_-6": 0.003,
+    "p_-9": 0.001
    },
    {
     "seat": "Broadmeadows",
@@ -1434,10 +1461,10 @@
     "margin_pts": 15.5,
     "last_contest": "vic2022",
     "vs": "COAL",
-    "p_polls": 0.036,
-    "p_-3": 0.001,
-    "p_-6": 0.005,
-    "p_-9": 0.028
+    "p_polls": 0.362,
+    "p_-3": 0.005,
+    "p_-6": 0.025,
+    "p_-9": 0.109
    },
    {
     "seat": "Bulleen",
@@ -1449,8 +1476,8 @@
     "last_contest": "vic2022",
     "vs": "ALP",
     "p_polls": 0.0,
-    "p_-3": 0.005,
-    "p_-6": 0.001,
+    "p_-3": 0.009,
+    "p_-6": 0.002,
     "p_-9": 0.0
    },
    {
@@ -1462,10 +1489,10 @@
     "margin_pts": 12.7,
     "last_contest": "vic2022",
     "vs": "COAL",
-    "p_polls": 0.135,
-    "p_-3": 0.004,
-    "p_-6": 0.021,
-    "p_-9": 0.105
+    "p_polls": 0.464,
+    "p_-3": 0.008,
+    "p_-6": 0.038,
+    "p_-9": 0.157
    },
    {
     "seat": "Carrum",
@@ -1476,10 +1503,10 @@
     "margin_pts": 9.9,
     "last_contest": "vic2022",
     "vs": "COAL",
-    "p_polls": 0.404,
-    "p_-3": 0.017,
-    "p_-6": 0.086,
-    "p_-9": 0.338
+    "p_polls": 0.715,
+    "p_-3": 0.024,
+    "p_-6": 0.103,
+    "p_-9": 0.352
    },
    {
     "seat": "Caulfield",
@@ -1490,10 +1517,10 @@
     "margin_pts": 2.1,
     "last_contest": "vic2022",
     "vs": "ALP",
-    "p_polls": 0.001,
-    "p_-3": 0.034,
-    "p_-6": 0.006,
-    "p_-9": 0.001
+    "p_polls": 0.0,
+    "p_-3": 0.044,
+    "p_-6": 0.01,
+    "p_-9": 0.002
    },
    {
     "seat": "Clarinda",
@@ -1504,10 +1531,10 @@
     "margin_pts": 10.4,
     "last_contest": "vic2022",
     "vs": "COAL",
-    "p_polls": 0.351,
-    "p_-3": 0.014,
-    "p_-6": 0.069,
-    "p_-9": 0.289
+    "p_polls": 0.756,
+    "p_-3": 0.029,
+    "p_-6": 0.124,
+    "p_-9": 0.401
    },
    {
     "seat": "Cranbourne",
@@ -1518,10 +1545,10 @@
     "margin_pts": 9.0,
     "last_contest": "vic2022",
     "vs": "COAL",
-    "p_polls": 0.525,
-    "p_-3": 0.027,
-    "p_-6": 0.133,
-    "p_-9": 0.455
+    "p_polls": 0.794,
+    "p_-3": 0.036,
+    "p_-6": 0.149,
+    "p_-9": 0.454
    },
    {
     "seat": "Dandenong",
@@ -1532,10 +1559,10 @@
     "margin_pts": 19.1,
     "last_contest": "vic2022",
     "vs": "COAL",
-    "p_polls": 0.006,
+    "p_polls": 0.045,
     "p_-3": 0.0,
-    "p_-6": 0.001,
-    "p_-9": 0.004
+    "p_-6": 0.002,
+    "p_-9": 0.01
    },
    {
     "seat": "Eildon",
@@ -1547,8 +1574,8 @@
     "last_contest": "vic2022",
     "vs": "ALP",
     "p_polls": 0.0,
-    "p_-3": 0.003,
-    "p_-6": 0.0,
+    "p_-3": 0.004,
+    "p_-6": 0.001,
     "p_-9": 0.0
    },
    {
@@ -1560,10 +1587,10 @@
     "margin_pts": 8.7,
     "last_contest": "vic2022",
     "vs": "COAL",
-    "p_polls": 0.566,
-    "p_-3": 0.032,
-    "p_-6": 0.153,
-    "p_-9": 0.496
+    "p_polls": 0.77,
+    "p_-3": 0.031,
+    "p_-6": 0.133,
+    "p_-9": 0.42
    },
    {
     "seat": "Eureka",
@@ -1574,10 +1601,10 @@
     "margin_pts": 6.9,
     "last_contest": "vic2022",
     "vs": "COAL",
-    "p_polls": 0.764,
-    "p_-3": 0.076,
-    "p_-6": 0.31,
-    "p_-9": 0.71
+    "p_polls": 0.91,
+    "p_-3": 0.089,
+    "p_-6": 0.317,
+    "p_-9": 0.687
    },
    {
     "seat": "Euroa",
@@ -1589,7 +1616,7 @@
     "last_contest": "vic2022",
     "vs": "ALP",
     "p_polls": 0.0,
-    "p_-3": 0.001,
+    "p_-3": 0.002,
     "p_-6": 0.0,
     "p_-9": 0.0
    },
@@ -1603,8 +1630,8 @@
     "last_contest": "vic2022",
     "vs": "ALP",
     "p_polls": 0.0,
-    "p_-3": 0.007,
-    "p_-6": 0.001,
+    "p_-3": 0.01,
+    "p_-6": 0.002,
     "p_-9": 0.0
    },
    {
@@ -1616,10 +1643,10 @@
     "margin_pts": 4.3,
     "last_contest": "vic2022",
     "vs": "GRN",
-    "p_polls": 0.057,
-    "p_-3": 0.057,
-    "p_-6": 0.057,
-    "p_-9": 0.057
+    "p_polls": 0.286,
+    "p_-3": 0.286,
+    "p_-6": 0.286,
+    "p_-9": 0.286
    },
    {
     "seat": "Frankston",
@@ -1630,10 +1657,10 @@
     "margin_pts": 8.7,
     "last_contest": "vic2022",
     "vs": "COAL",
-    "p_polls": 0.57,
-    "p_-3": 0.032,
-    "p_-6": 0.155,
-    "p_-9": 0.499
+    "p_polls": 0.807,
+    "p_-3": 0.039,
+    "p_-6": 0.161,
+    "p_-9": 0.475
    },
    {
     "seat": "Geelong",
@@ -1644,10 +1671,10 @@
     "margin_pts": 13.8,
     "last_contest": "vic2022",
     "vs": "COAL",
-    "p_polls": 0.082,
+    "p_polls": 0.164,
     "p_-3": 0.002,
-    "p_-6": 0.012,
-    "p_-9": 0.063
+    "p_-6": 0.009,
+    "p_-9": 0.041
    },
    {
     "seat": "Gippsland South",
@@ -1672,10 +1699,10 @@
     "margin_pts": 3.3,
     "last_contest": "vic2022",
     "vs": "COAL",
-    "p_polls": 0.956,
-    "p_-3": 0.356,
-    "p_-6": 0.751,
-    "p_-9": 0.943
+    "p_polls": 0.982,
+    "p_-3": 0.343,
+    "p_-6": 0.711,
+    "p_-9": 0.921
    },
    {
     "seat": "Greenvale",
@@ -1686,10 +1713,10 @@
     "margin_pts": 6.9,
     "last_contest": "vic2022",
     "vs": "COAL",
-    "p_polls": 0.767,
-    "p_-3": 0.077,
-    "p_-6": 0.312,
-    "p_-9": 0.712
+    "p_polls": 0.911,
+    "p_-3": 0.09,
+    "p_-6": 0.319,
+    "p_-9": 0.689
    },
    {
     "seat": "Hastings",
@@ -1700,10 +1727,10 @@
     "margin_pts": 1.2,
     "last_contest": "vic2022",
     "vs": "COAL",
-    "p_polls": 0.985,
-    "p_-3": 0.624,
-    "p_-6": 0.901,
-    "p_-9": 0.98
+    "p_polls": 0.99,
+    "p_-3": 0.484,
+    "p_-6": 0.816,
+    "p_-9": 0.954
    },
    {
     "seat": "Hawthorn",
@@ -1714,10 +1741,10 @@
     "margin_pts": 1.5,
     "last_contest": "vic2022",
     "vs": "IND",
-    "p_polls": 0.21,
-    "p_-3": 0.21,
-    "p_-6": 0.21,
-    "p_-9": 0.21
+    "p_polls": 0.225,
+    "p_-3": 0.225,
+    "p_-6": 0.225,
+    "p_-9": 0.225
    },
    {
     "seat": "Ivanhoe",
@@ -1728,10 +1755,10 @@
     "margin_pts": 12.8,
     "last_contest": "vic2022",
     "vs": "COAL",
-    "p_polls": 0.134,
-    "p_-3": 0.004,
-    "p_-6": 0.021,
-    "p_-9": 0.105
+    "p_polls": 0.363,
+    "p_-3": 0.005,
+    "p_-6": 0.025,
+    "p_-9": 0.11
    },
    {
     "seat": "Kalkallo",
@@ -1742,10 +1769,10 @@
     "margin_pts": 16.4,
     "last_contest": "vic2022",
     "vs": "COAL",
-    "p_polls": 0.022,
+    "p_polls": 0.116,
     "p_-3": 0.001,
-    "p_-6": 0.003,
-    "p_-9": 0.017
+    "p_-6": 0.006,
+    "p_-9": 0.028
    },
    {
     "seat": "Kew",
@@ -1756,10 +1783,10 @@
     "margin_pts": 3.7,
     "last_contest": "vic2022",
     "vs": "IND",
-    "p_polls": 0.075,
-    "p_-3": 0.075,
-    "p_-6": 0.075,
-    "p_-9": 0.075
+    "p_polls": 0.114,
+    "p_-3": 0.114,
+    "p_-6": 0.114,
+    "p_-9": 0.114
    },
    {
     "seat": "Kororoit",
@@ -1770,10 +1797,10 @@
     "margin_pts": 14.2,
     "last_contest": "vic2022",
     "vs": "COAL",
-    "p_polls": 0.066,
-    "p_-3": 0.002,
-    "p_-6": 0.01,
-    "p_-9": 0.051
+    "p_polls": 0.427,
+    "p_-3": 0.007,
+    "p_-6": 0.033,
+    "p_-9": 0.139
    },
    {
     "seat": "Lara",
@@ -1784,10 +1811,10 @@
     "margin_pts": 16.2,
     "last_contest": "vic2022",
     "vs": "COAL",
-    "p_polls": 0.025,
-    "p_-3": 0.001,
-    "p_-6": 0.004,
-    "p_-9": 0.019
+    "p_polls": 0.136,
+    "p_-3": 0.002,
+    "p_-6": 0.007,
+    "p_-9": 0.033
    },
    {
     "seat": "Laverton",
@@ -1798,10 +1825,10 @@
     "margin_pts": 18.0,
     "last_contest": "vic2022",
     "vs": "COAL",
-    "p_polls": 0.01,
-    "p_-3": 0.0,
-    "p_-6": 0.001,
-    "p_-9": 0.007
+    "p_polls": 0.06,
+    "p_-3": 0.001,
+    "p_-6": 0.003,
+    "p_-9": 0.014
    },
    {
     "seat": "Lowan",
@@ -1833,10 +1860,10 @@
     "margin_pts": 1.3,
     "last_contest": "vic2022",
     "vs": "IND",
-    "p_polls": 0.221,
-    "p_-3": 0.221,
-    "p_-6": 0.221,
-    "p_-9": 0.221
+    "p_polls": 0.236,
+    "p_-3": 0.236,
+    "p_-6": 0.236,
+    "p_-9": 0.236
    },
    {
     "seat": "Monbulk",
@@ -1847,10 +1874,10 @@
     "margin_pts": 7.6,
     "last_contest": "vic2022",
     "vs": "COAL",
-    "p_polls": 0.702,
-    "p_-3": 0.056,
-    "p_-6": 0.245,
-    "p_-9": 0.639
+    "p_polls": 0.873,
+    "p_-3": 0.062,
+    "p_-6": 0.239,
+    "p_-9": 0.598
    },
    {
     "seat": "Mordialloc",
@@ -1861,10 +1888,10 @@
     "margin_pts": 8.0,
     "last_contest": "vic2022",
     "vs": "COAL",
-    "p_polls": 0.654,
-    "p_-3": 0.046,
-    "p_-6": 0.207,
-    "p_-9": 0.588
+    "p_polls": 0.887,
+    "p_-3": 0.07,
+    "p_-6": 0.263,
+    "p_-9": 0.628
    },
    {
     "seat": "Mornington",
@@ -1875,10 +1902,10 @@
     "margin_pts": 0.7,
     "last_contest": "vic2022",
     "vs": "IND",
-    "p_polls": 0.286,
-    "p_-3": 0.286,
-    "p_-6": 0.286,
-    "p_-9": 0.286
+    "p_polls": 0.404,
+    "p_-3": 0.404,
+    "p_-6": 0.404,
+    "p_-9": 0.404
    },
    {
     "seat": "Morwell",
@@ -1890,9 +1917,9 @@
     "last_contest": "vic2022",
     "vs": "ALP",
     "p_polls": 0.0,
-    "p_-3": 0.009,
-    "p_-6": 0.002,
-    "p_-9": 0.0
+    "p_-3": 0.012,
+    "p_-6": 0.003,
+    "p_-9": 0.001
    },
    {
     "seat": "Mulgrave",
@@ -1903,10 +1930,10 @@
     "margin_pts": 6.3,
     "last_contest": "vicby-mulgrave-2023",
     "vs": "IND",
-    "p_polls": 0.021,
-    "p_-3": 0.021,
-    "p_-6": 0.021,
-    "p_-9": 0.021
+    "p_polls": 0.027,
+    "p_-3": 0.027,
+    "p_-6": 0.027,
+    "p_-9": 0.027
    },
    {
     "seat": "Narracan",
@@ -1931,10 +1958,10 @@
     "margin_pts": 9.2,
     "last_contest": "vic2022",
     "vs": "COAL",
-    "p_polls": 0.504,
-    "p_-3": 0.025,
-    "p_-6": 0.123,
-    "p_-9": 0.433
+    "p_polls": 0.761,
+    "p_-3": 0.03,
+    "p_-6": 0.127,
+    "p_-9": 0.408
    },
    {
     "seat": "Nepean",
@@ -1945,10 +1972,10 @@
     "margin_pts": 13.6,
     "last_contest": "vicby-nepean-2026",
     "vs": "IND",
-    "p_polls": 0.0,
-    "p_-3": 0.0,
-    "p_-6": 0.0,
-    "p_-9": 0.0
+    "p_polls": 0.001,
+    "p_-3": 0.001,
+    "p_-6": 0.001,
+    "p_-9": 0.001
    },
    {
     "seat": "Niddrie",
@@ -1959,10 +1986,10 @@
     "margin_pts": 7.1,
     "last_contest": "vic2022",
     "vs": "COAL",
-    "p_polls": 0.749,
-    "p_-3": 0.07,
-    "p_-6": 0.292,
-    "p_-9": 0.693
+    "p_polls": 0.924,
+    "p_-3": 0.106,
+    "p_-6": 0.358,
+    "p_-9": 0.725
    },
    {
     "seat": "Northcote",
@@ -1973,10 +2000,10 @@
     "margin_pts": 0.2,
     "last_contest": "vic2022",
     "vs": "GRN",
-    "p_polls": 0.337,
-    "p_-3": 0.337,
-    "p_-6": 0.337,
-    "p_-9": 0.337
+    "p_polls": 0.296,
+    "p_-3": 0.296,
+    "p_-6": 0.296,
+    "p_-9": 0.296
    },
    {
     "seat": "Oakleigh",
@@ -1987,10 +2014,10 @@
     "margin_pts": 13.5,
     "last_contest": "vic2022",
     "vs": "COAL",
-    "p_polls": 0.097,
-    "p_-3": 0.003,
-    "p_-6": 0.015,
-    "p_-9": 0.075
+    "p_polls": 0.339,
+    "p_-3": 0.005,
+    "p_-6": 0.023,
+    "p_-9": 0.1
    },
    {
     "seat": "Ovens Valley",
@@ -2015,10 +2042,10 @@
     "margin_pts": 2.4,
     "last_contest": "vic2022",
     "vs": "GRN",
-    "p_polls": 0.142,
-    "p_-3": 0.142,
-    "p_-6": 0.142,
-    "p_-9": 0.142
+    "p_polls": 0.187,
+    "p_-3": 0.187,
+    "p_-6": 0.187,
+    "p_-9": 0.187
    },
    {
     "seat": "Point Cook",
@@ -2029,10 +2056,10 @@
     "margin_pts": 8.4,
     "last_contest": "vic2022",
     "vs": "COAL",
-    "p_polls": 0.606,
-    "p_-3": 0.038,
-    "p_-6": 0.176,
-    "p_-9": 0.537
+    "p_polls": 0.841,
+    "p_-3": 0.049,
+    "p_-6": 0.195,
+    "p_-9": 0.534
    },
    {
     "seat": "Polwarth",
@@ -2044,9 +2071,9 @@
     "last_contest": "vic2022",
     "vs": "ALP",
     "p_polls": 0.001,
-    "p_-3": 0.039,
-    "p_-6": 0.007,
-    "p_-9": 0.001
+    "p_-3": 0.074,
+    "p_-6": 0.017,
+    "p_-9": 0.004
    },
    {
     "seat": "Prahran",
@@ -2057,10 +2084,10 @@
     "margin_pts": 1.6,
     "last_contest": "vicby-prahran-2025",
     "vs": "GRN",
-    "p_polls": 0.202,
-    "p_-3": 0.202,
-    "p_-6": 0.202,
-    "p_-9": 0.202
+    "p_polls": 0.197,
+    "p_-3": 0.197,
+    "p_-6": 0.197,
+    "p_-9": 0.197
    },
    {
     "seat": "Preston",
@@ -2071,10 +2098,10 @@
     "margin_pts": 2.2,
     "last_contest": "vic2022",
     "vs": "GRN",
-    "p_polls": 0.156,
-    "p_-3": 0.156,
-    "p_-6": 0.156,
-    "p_-9": 0.156
+    "p_polls": 0.408,
+    "p_-3": 0.408,
+    "p_-6": 0.408,
+    "p_-9": 0.408
    },
    {
     "seat": "Richmond",
@@ -2092,10 +2119,10 @@
     "margin_pts": 3.0,
     "last_contest": "vic2022",
     "vs": "COAL",
-    "p_polls": 0.963,
-    "p_-3": 0.398,
-    "p_-6": 0.783,
-    "p_-9": 0.952
+    "p_polls": 0.976,
+    "p_-3": 0.282,
+    "p_-6": 0.65,
+    "p_-9": 0.898
    },
    {
     "seat": "Sandringham",
@@ -2107,8 +2134,8 @@
     "last_contest": "vic2022",
     "vs": "ALP",
     "p_polls": 0.0,
-    "p_-3": 0.007,
-    "p_-6": 0.001,
+    "p_-3": 0.009,
+    "p_-6": 0.002,
     "p_-9": 0.0
    },
    {
@@ -2134,10 +2161,10 @@
     "margin_pts": 9.4,
     "last_contest": "vic2022",
     "vs": "COAL",
-    "p_polls": 0.469,
-    "p_-3": 0.022,
-    "p_-6": 0.109,
-    "p_-9": 0.4
+    "p_polls": 0.878,
+    "p_-3": 0.065,
+    "p_-6": 0.247,
+    "p_-9": 0.608
    },
    {
     "seat": "Sunbury",
@@ -2148,10 +2175,10 @@
     "margin_pts": 6.4,
     "last_contest": "vic2022",
     "vs": "COAL",
-    "p_polls": 0.814,
-    "p_-3": 0.1,
-    "p_-6": 0.377,
-    "p_-9": 0.767
+    "p_polls": 0.954,
+    "p_-3": 0.168,
+    "p_-6": 0.488,
+    "p_-9": 0.818
    },
    {
     "seat": "Tarneit",
@@ -2162,10 +2189,10 @@
     "margin_pts": 12.6,
     "last_contest": "vic2022",
     "vs": "COAL",
-    "p_polls": 0.145,
-    "p_-3": 0.004,
-    "p_-6": 0.023,
-    "p_-9": 0.113
+    "p_polls": 0.497,
+    "p_-3": 0.009,
+    "p_-6": 0.043,
+    "p_-9": 0.176
    },
    {
     "seat": "Thomastown",
@@ -2176,10 +2203,10 @@
     "margin_pts": 16.0,
     "last_contest": "vic2022",
     "vs": "COAL",
-    "p_polls": 0.028,
-    "p_-3": 0.001,
-    "p_-6": 0.004,
-    "p_-9": 0.021
+    "p_polls": 0.248,
+    "p_-3": 0.003,
+    "p_-6": 0.015,
+    "p_-9": 0.066
    },
    {
     "seat": "Warrandyte",
@@ -2204,10 +2231,10 @@
     "margin_pts": 13.5,
     "last_contest": "vic2022",
     "vs": "COAL",
-    "p_polls": 0.097,
+    "p_polls": 0.246,
     "p_-3": 0.003,
     "p_-6": 0.015,
-    "p_-9": 0.075
+    "p_-9": 0.066
    },
    {
     "seat": "Werribee",
@@ -2218,10 +2245,10 @@
     "margin_pts": 0.8,
     "last_contest": "vicby-werribee-2025",
     "vs": "COAL",
-    "p_polls": 0.988,
-    "p_-3": 0.677,
-    "p_-6": 0.92,
-    "p_-9": 0.984
+    "p_polls": 0.994,
+    "p_-3": 0.626,
+    "p_-6": 0.888,
+    "p_-9": 0.974
    },
    {
     "seat": "Williamstown",
@@ -2232,10 +2259,10 @@
     "margin_pts": 12.6,
     "last_contest": "vic2022",
     "vs": "COAL",
-    "p_polls": 0.143,
-    "p_-3": 0.004,
-    "p_-6": 0.023,
-    "p_-9": 0.112
+    "p_polls": 0.574,
+    "p_-3": 0.013,
+    "p_-6": 0.058,
+    "p_-9": 0.225
    },
    {
     "seat": "Yan Yean",
@@ -2246,12 +2273,12 @@
     "margin_pts": 4.5,
     "last_contest": "vic2022",
     "vs": "COAL",
-    "p_polls": 0.923,
-    "p_-3": 0.233,
-    "p_-6": 0.623,
-    "p_-9": 0.9
+    "p_polls": 0.986,
+    "p_-3": 0.414,
+    "p_-6": 0.769,
+    "p_-9": 0.94
    }
   ]
  },
- "generated": "2026-11-08"
+ "generated": "2026-12-19"
 }
