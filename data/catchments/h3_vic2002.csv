@@ -6126,6 +6126,7 @@ vic2002,vic-brunswick-brunswick-south,87be63540ffffff,1.0
 vic2002,vic-brunswick-melville,87be63543ffffff,1.0
 vic2002,vic-brunswick-coburg-east,87be63542ffffff,1.0
 vic2002,vic-brunswick-moreland,87be63542ffffff,1.0
+vic2002,vic-brunswick-mitchell-street,87be63542ffffff,1.0
 vic2002,vic-brunswick-merri,87be63546ffffff,1.0
 vic2002,vic-brunswick-brunswick-east,87be63546ffffff,1.0
 vic2002,vic-bulleen-bulleen,87be6350dffffff,1.0
@@ -25608,11 +25609,11 @@ vic2002,vic-narracan-newborough-east,87be628adffffff,0.111111
 vic2002,vic-narracan-newborough-east,87be6281cffffff,0.111111
 vic2002,vic-narracan-newborough-east,87be628acffffff,0.111111
 vic2002,vic-narre-warren-north-endeavour-hills,87be63c13ffffff,1.0
-vic2002,vic-narre-warren-north-endeavour-hills-east,87be63c10ffffff,0.5
-vic2002,vic-narre-warren-north-endeavour-hills-east,87be63c12ffffff,0.5
+vic2002,vic-narre-warren-north-endeavour-hills-east,87be63c10ffffff,1.0
 vic2002,vic-narre-warren-north-timbarra,87be63d8dffffff,1.0
-vic2002,vic-narre-warren-north-hallam-east,87be63c10ffffff,1.0
+vic2002,vic-narre-warren-north-hallam-east,87be63c14ffffff,1.0
 vic2002,vic-narre-warren-north-hallam,87be63c10ffffff,1.0
+vic2002,vic-narre-warren-north-mitchell,87be63c12ffffff,1.0
 vic2002,vic-narre-warren-north-narre-warren-north,87be63d8bffffff,1.0
 vic2002,vic-narre-warren-north-maramba,87be63c16ffffff,1.0
 vic2002,vic-narre-warren-north-oatlands,87be63d89ffffff,1.0

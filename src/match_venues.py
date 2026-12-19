@@ -100,6 +100,12 @@ def main(vec_path, out, *aec_paths):
                 rows.append({'booth_id': b.booth_id, 'contest_id': cid, 'booth_name': b.booth_name, 'venue_id': None,
                              'method': 'unmatched', 'score': None, 'dist_km': None})
     m = pd.DataFrame(rows)
+    ov_path = os.path.join(out, 'vec_venue_overrides.csv')   # hand-checked fixes for name clashes (e.g. Mitchell, 19 Dec 2026)
+    if os.path.exists(ov_path):
+        ov = pd.read_csv(ov_path).set_index('booth_id').venue_id
+        hit = m.booth_id.isin(ov.index)
+        m.loc[hit, 'venue_id'] = m.loc[hit, 'booth_id'].map(ov); m.loc[hit, 'method'] = 'manual'; m.loc[hit, 'score'] = 1.0; m.loc[hit, 'dist_km'] = None
+        print(f'overrides applied: {int(hit.sum())}')
     os.makedirs(out, exist_ok=True)
     venues.to_csv(f'{out}/venues.csv', index=False)
     m.to_csv(f'{out}/vec_booth_venue.csv', index=False)

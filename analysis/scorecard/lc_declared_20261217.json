@@ -1,0 +1,11 @@
+{"source":"VEC region summary pages, read 17 Dec 2026","regions":{
+"Eastern Victoria":["LIB Heath","ONP Esler","NAT Bath","ONP Davison","GRN Morgan"],
+"North-Eastern Metropolitan":["LIB Welch","ALP Batchelor","LIB Diamante","GRN Puglielli","ONP Adams"],
+"Northern Metropolitan":["LIB Mulholland","GRN Gray-Barberio","ALP Watt","ONP Nicholson","GRN Drummond"],
+"Northern Victoria":["LIB Brooks","ONP Tyrrell","NAT Broad","ONP Thomas","GRN Sinclair"],
+"South-Eastern Metropolitan":["LIB Pease","ALP Tarlamis","ONP Harkin","LIB Hermans","GRN Kirwan"],
+"Southern Metropolitan":["LIB Davis","GRN Copsey","LIB Crozier","ALP Berger","LIB Boffa"],
+"Western Metropolitan":["LIB Campbell","ALP Blandthorn","ONP Lopez","LIB Luu","GRN Henderson"],
+"Western Victoria":["LIB McArthur","ONP Burson","ALP Maxfield","GRN Mansfield","LIB Watt"]},
+"totals":{"Coalition":16,"One Nation":9,"Greens":9,"Labor":6},
+"atlas_last_projection":{"generated":"2026-12-16T04:56Z","totals":{"Coalition":16,"One Nation":9,"Labor":8,"Greens":7},"misses":{"Eastern Victoria":"5th seat ALP 64% / GRN 36% -> GRN","Northern Victoria":"5th seat ALP 100% -> GRN"}}}

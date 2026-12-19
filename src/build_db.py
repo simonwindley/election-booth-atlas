@@ -78,7 +78,7 @@ def main(db_path, data_dir):
            COALESCE(b.lat, v2.lat, v3.lat, g.lat) AS lat, COALESCE(b.lon, v2.lon, v3.lon, g.lon) AS lon,
            CASE WHEN b.lat IS NOT NULL THEN 'aec'
                 WHEN v3.lat IS NOT NULL THEN 'aec_id_match'
-                WHEN m.method IN ('exact_unique','exact_cluster','exact_nearest') THEN 'aec_name_match'
+                WHEN m.method IN ('exact_unique','exact_cluster','exact_nearest','manual') THEN 'aec_name_match'
                 WHEN m.method = 'fuzzy' THEN 'aec_fuzzy_review'
                 WHEN g.lat IS NOT NULL THEN 'geocoded_approx' ELSE NULL END AS geo_source
     FROM booths b

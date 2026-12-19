@@ -206,3 +206,111 @@
   NOT adopted: does not beat the current calibration at every smoothing setting; gain -0.271 below the 0.01 margin; ALP->ONP moves by a factor of 3.19 (limit 2.0)
   out-of-sample error 0.717 -> 0.989 (smoothing 10)
 
+- Fri 11 Dec 8:21 pm Melbourne (feed to Fri 11 Dec 8:19 pm; 27 two-candidate counts, 55 distributions)
+  NOT adopted: does not beat the current calibration at every smoothing setting; gain -0.282 below the 0.01 margin; AJP->ONP moves by a factor of 2.72 (limit 2.0)
+  out-of-sample error 0.713 -> 0.995 (smoothing 160)
+
+- Fri 11 Dec 9:02 pm Melbourne (feed to Fri 11 Dec 9:01 pm; 26 two-candidate counts, 56 distributions)
+  NOT adopted: does not beat the current calibration at every smoothing setting; gain -0.301 below the 0.01 margin; AJP->ONP moves by a factor of 2.72 (limit 2.0)
+  out-of-sample error 0.714 -> 1.015 (smoothing 160)
+
+- Fri 11 Dec 9:23 pm Melbourne (feed to Fri 11 Dec 9:17 pm; 23 two-candidate counts, 59 distributions)
+  NOT adopted: does not beat the current calibration at every smoothing setting; gain -0.270 below the 0.01 margin; AJP->ONP moves by a factor of 2.72 (limit 2.0)
+  out-of-sample error 0.715 -> 0.985 (smoothing 160)
+
+- Fri 11 Dec 10:44 pm Melbourne (feed to Fri 11 Dec 10:40 pm; 21 two-candidate counts, 61 distributions)
+  NOT adopted: does not beat the current calibration at every smoothing setting; gain -0.254 below the 0.01 margin; GRN->ONP moves by a factor of 5.20 (limit 2.0)
+  out-of-sample error 0.733 -> 0.986 (smoothing 40)
+
+- Fri 11 Dec 11:54 pm Melbourne (feed to Fri 11 Dec 11:53 pm; 20 two-candidate counts, 62 distributions)
+  NOT adopted: does not beat the current calibration at every smoothing setting; gain -0.221 below the 0.01 margin; AJP->ONP moves by a factor of 2.72 (limit 2.0)
+  out-of-sample error 0.747 -> 0.969 (smoothing 160)
+
+- Sat 12 Dec 9:05 am Melbourne (feed to Sat 12 Dec 9:04 am; 20 two-candidate counts, 62 distributions)
+  NOT adopted: does not beat the current calibration at every smoothing setting; gain -0.221 below the 0.01 margin; AJP->ONP moves by a factor of 2.72 (limit 2.0)
+  out-of-sample error 0.747 -> 0.969 (smoothing 160)
+
+- Sat 12 Dec 11:06 am Melbourne (feed to Sat 12 Dec 11:01 am; 19 two-candidate counts, 63 distributions)
+  NOT adopted: does not beat the current calibration at every smoothing setting; gain -0.208 below the 0.01 margin; AJP->ONP moves by a factor of 2.72 (limit 2.0)
+  out-of-sample error 0.765 -> 0.973 (smoothing 160)
+
+- Sat 12 Dec 11:17 am Melbourne (feed to Sat 12 Dec 11:15 am; 18 two-candidate counts, 64 distributions)
+  NOT adopted: does not beat the current calibration at every smoothing setting; gain -0.268 below the 0.01 margin; AJP->ONP moves by a factor of 2.72 (limit 2.0)
+  out-of-sample error 0.745 -> 1.013 (smoothing 160)
+
+- Sat 12 Dec 1:18 pm Melbourne (feed to Sat 12 Dec 1:13 pm; 17 two-candidate counts, 66 distributions)
+  NOT adopted: does not beat the current calibration at every smoothing setting; gain -0.251 below the 0.01 margin; GRN->ONP moves by a factor of 5.11 (limit 2.0)
+  out-of-sample error 0.786 -> 1.038 (smoothing 40)
+
+- Sat 12 Dec 2:19 pm Melbourne (feed to Sat 12 Dec 2:15 pm; 16 two-candidate counts, 67 distributions)
+  NOT adopted: does not beat the current calibration at every smoothing setting; gain -0.340 below the 0.01 margin; GRN->ONP moves by a factor of 5.82 (limit 2.0); language term moves 0.25 (limit 0.15)
+  out-of-sample error 0.787 -> 1.127 (smoothing 10)
+
+- Sat 12 Dec 2:29 pm Melbourne (feed to Sat 12 Dec 2:19 pm; 16 two-candidate counts, 68 distributions)
+  NOT adopted: does not beat the current calibration at every smoothing setting; gain -0.260 below the 0.01 margin; AJP->ONP moves by a factor of 2.72 (limit 2.0)
+  out-of-sample error 0.808 -> 1.068 (smoothing 160)
+
+- Sat 12 Dec 3:30 pm Melbourne (feed to Sat 12 Dec 3:21 pm; 15 two-candidate counts, 69 distributions)
+  NOT adopted: does not beat the current calibration at every smoothing setting; gain -0.245 below the 0.01 margin; AJP->ONP moves by a factor of 2.72 (limit 2.0)
+  out-of-sample error 0.835 -> 1.080 (smoothing 160)
+
+- Sat 12 Dec 4:21 pm Melbourne (feed to Sat 12 Dec 4:15 pm; 14 two-candidate counts, 70 distributions)
+  NOT adopted: does not beat the current calibration at every smoothing setting; gain -0.299 below the 0.01 margin; GRN->ONP moves by a factor of 5.11 (limit 2.0); language term moves 0.38 (limit 0.15)
+  out-of-sample error 0.825 -> 1.124 (smoothing 40)
+
+- Sat 12 Dec 6:12 pm Melbourne (feed to Sat 12 Dec 6:10 pm; 13 two-candidate counts, 71 distributions)
+  NOT adopted: does not beat the current calibration at every smoothing setting; gain -0.285 below the 0.01 margin; AJP->ONP moves by a factor of 2.72 (limit 2.0); language term moves 0.16 (limit 0.15)
+  out-of-sample error 0.826 -> 1.111 (smoothing 160)
+
+- Sat 12 Dec 7:13 pm Melbourne (feed to Sat 12 Dec 7:11 pm; 12 two-candidate counts, 72 distributions)
+  NOT adopted: does not beat the current calibration at every smoothing setting; gain -0.216 below the 0.01 margin; AJP->ONP moves by a factor of 2.72 (limit 2.0); language term moves 0.16 (limit 0.15)
+  out-of-sample error 0.830 -> 1.046 (smoothing 160)
+
+- Sat 12 Dec 7:24 pm Melbourne (feed to Sat 12 Dec 7:16 pm; 11 two-candidate counts, 73 distributions)
+  NOT adopted: does not beat the current calibration at every smoothing setting; gain -0.219 below the 0.01 margin; GRN->ONP moves by a factor of 5.11 (limit 2.0); language term moves 0.38 (limit 0.15)
+  out-of-sample error 0.829 -> 1.048 (smoothing 40)
+
+- Sat 12 Dec 8:15 pm Melbourne (feed to Sat 12 Dec 8:12 pm; 11 two-candidate counts, 74 distributions)
+  NOT adopted: does not beat the current calibration at every smoothing setting; gain -0.199 below the 0.01 margin; AJP->ONP moves by a factor of 2.72 (limit 2.0); language term moves 0.16 (limit 0.15)
+  out-of-sample error 0.837 -> 1.035 (smoothing 160)
+
+- Sat 12 Dec 9:55 pm Melbourne (feed to Sat 12 Dec 9:52 pm; 11 two-candidate counts, 75 distributions)
+  NOT adopted: does not beat the current calibration at every smoothing setting; gain -0.214 below the 0.01 margin; GRN->ONP moves by a factor of 5.82 (limit 2.0); language term moves 0.50 (limit 0.15)
+  out-of-sample error 0.831 -> 1.045 (smoothing 10)
+
+- Sun 13 Dec 1:26 am Melbourne (feed to Sun 13 Dec 1:22 am; 10 two-candidate counts, 76 distributions)
+  NOT adopted: does not beat the current calibration at every smoothing setting; gain -0.210 below the 0.01 margin; GRN->ONP moves by a factor of 5.82 (limit 2.0); language term moves 0.50 (limit 0.15)
+  out-of-sample error 0.834 -> 1.043 (smoothing 10)
+
+- Sun 13 Dec 2:17 pm Melbourne (feed to Sun 13 Dec 2:09 pm; 9 two-candidate counts, 77 distributions)
+  NOT adopted: does not beat the current calibration at every smoothing setting; gain -0.248 below the 0.01 margin; GRN->ONP moves by a factor of 5.82 (limit 2.0); language term moves 0.50 (limit 0.15)
+  out-of-sample error 0.834 -> 1.083 (smoothing 10)
+
+- Sun 13 Dec 4:08 pm Melbourne (feed to Sun 13 Dec 4:07 pm; 9 two-candidate counts, 78 distributions)
+  NOT adopted: does not beat the current calibration at every smoothing setting; gain -0.142 below the 0.01 margin; GRN->ONP moves by a factor of 5.82 (limit 2.0); language term moves 0.50 (limit 0.15)
+  out-of-sample error 0.827 -> 0.969 (smoothing 10)
+
+- Mon 14 Dec 4:50 pm Melbourne (feed to Mon 14 Dec 4:46 pm; 9 two-candidate counts, 79 distributions)
+  NOT adopted: does not beat the current calibration at every smoothing setting; gain -0.223 below the 0.01 margin; GRN->ONP moves by a factor of 5.82 (limit 2.0); language term moves 1.47 (limit 0.15)
+  out-of-sample error 0.855 -> 1.078 (smoothing 10)
+
+- Mon 14 Dec 5:01 pm Melbourne (feed to Mon 14 Dec 4:59 pm; 6 two-candidate counts, 82 distributions)
+  NOT adopted: does not beat the current calibration at every smoothing setting; gain -0.127 below the 0.01 margin; GRN->ONP moves by a factor of 5.82 (limit 2.0); language term moves 1.44 (limit 0.15)
+  out-of-sample error 0.855 -> 0.981 (smoothing 10)
+
+- Mon 14 Dec 5:12 pm Melbourne (feed to Mon 14 Dec 5:09 pm; 3 two-candidate counts, 85 distributions)
+  NOT adopted: does not beat the current calibration at every smoothing setting; gain -0.204 below the 0.01 margin; AJP->ONP moves by a factor of 2.72 (limit 2.0); language term moves 0.81 (limit 0.15)
+  out-of-sample error 0.838 -> 1.042 (smoothing 160)
+
+- Mon 14 Dec 10:28 pm Melbourne (feed to Mon 14 Dec 10:20 pm; 3 two-candidate counts, 85 distributions)
+  NOT adopted: does not beat the current calibration at every smoothing setting; gain -0.196 below the 0.01 margin; AJP->ONP moves by a factor of 2.72 (limit 2.0); language term moves 0.81 (limit 0.15)
+  out-of-sample error 0.809 -> 1.005 (smoothing 160)
+
+- Tue 15 Dec 9:21 pm Melbourne (feed to Tue 15 Dec 8:25 pm; 1 two-candidate counts, 87 distributions)
+  NOT adopted: does not beat the current calibration at every smoothing setting; gain -0.213 below the 0.01 margin; AJP->ONP moves by a factor of 2.72 (limit 2.0); language term moves 0.81 (limit 0.15)
+  out-of-sample error 0.818 -> 1.030 (smoothing 160)
+
+- Tue 15 Dec 9:44 pm Melbourne (feed to Tue 15 Dec 9:38 pm; 0 two-candidate counts, 88 distributions)
+  NOT adopted: does not beat the current calibration at every smoothing setting; gain -0.186 below the 0.01 margin; NAT->GRN moves by a factor of 2.80 (limit 2.0); language term moves 0.75 (limit 0.15)
+  out-of-sample error 0.809 -> 0.995 (smoothing 160)
+

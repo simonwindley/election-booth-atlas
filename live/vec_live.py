@@ -789,6 +789,27 @@ def lc_candidate_group(rid, name, party_name, template):
     return (t['letter'], t['name']) if t else ('', name)
 
 
+def lc_keep_split(rid, groups, template):
+    """ATL/BTL for a declared region's groups (the declared page doesn't split them): from the template, else the newest
+    snapshot that has them, where the group's total is unchanged"""
+    def find(src):
+        return {(g.get('letter') or g['name']): g for g in (src or {}).get('groups', []) if g.get('atl') is not None}
+    pool = find(template)
+    if not pool and LC_OUT_DIR:
+        for snap in sorted(glob.glob(os.path.join(LC_OUT_DIR, 'snapshots', 'lc_*.json.gz')), reverse=True):
+            try:
+                pool = find(json.load(gzip.open(snap, 'rt')).get('regions', {}).get(rid))
+            except Exception:
+                continue
+            if pool:
+                break
+    for g in groups:
+        t = pool.get(g.get('letter') or g['name'])
+        if t and t.get('votes') == g.get('votes'):
+            g['atl'], g['btl'] = t['atl'], t['btl']
+    return groups
+
+
 def lc_groups_from_candidates(rid, cands, template, formal):
     """group rows in parse_group_table's shape, from the declared page's candidates"""
     rows, order = {}, []
@@ -828,6 +849,7 @@ def scrape_region(f, rslug, path, election_id, log=print, prev_r=None):
         if not groups:
             template = lc_template(rid, prev_r)
             groups = lc_groups_from_candidates(rid, parse_candidate_fp_table(p.tables), template, summary.get('formal'))
+            groups = lc_keep_split(rid, groups, template)
     gids, out_g = {}, []
     for pos, g in enumerate(groups, start=1):
         gid = f'{rid}-{g["letter"].lower()}' if g['letter'] else f'{rid}-u-{slug(g["name"])}'
