@@ -1266,7 +1266,7 @@ GROUP BY c.contest_name, p.party ORDER BY votes DESC</textarea>
 const DATA = (window.__DATA_BASE || 'data/');
 const BASEMAP = window.__BASEMAP || null;   // a MapLibre style URL when tiles are reachable, else a plain background
 const PARTIES = ['ALP', 'COAL', 'GRN', 'ONP', 'VSP', 'IND', 'OTH'];
-const PARTY_NAME = { ALP: 'Labor', COAL: 'Coalition', LIB: 'Liberal', NAT: 'National', GRN: 'Greens', ONP: 'One Nation', VSP: 'Socialists', IND: 'Independent', OTH: 'Other' };
+const PARTY_NAME = { REA: 'Reason', RUA: 'Rise Up Australia', FRP: 'Freedom Party', SAL: 'Socialist Alliance', SAP: 'Sustainable Australia', CYA: 'Country Alliance', ALP: 'Labor', COAL: 'Coalition', LIB: 'Liberal', NAT: 'National', GRN: 'Greens', ONP: 'One Nation', VSP: 'Socialists', IND: 'Independent', OTH: 'Other' };
 const PARTY_SHORT = { ALP: 'ALP', COAL: 'Coal.', GRN: 'GRN', ONP: 'ONP', VSP: 'VSP', IND: 'IND', OTH: 'OTH' };
 const PREV = { vic2002: 'vic1999', vic2006: 'vic2002', vic2010: 'vic2006', fed2007: 'fed2004', fed2010: 'fed2007', vic2014: 'vic2010', vic2018: 'vic2014', vic2022: 'vic2018', vic2026: 'vic2022', fed2013: 'fed2010', fed2016: 'fed2013', fed2019: 'fed2016', fed2022: 'fed2019', fed2025: 'fed2022', vic2023n: 'vic2022', 'vicby-warrandyte-2023': 'vic2022', 'vicby-mulgrave-2023': 'vic2022', 'vicby-prahran-2025': 'vic2022', 'vicby-werribee-2025': 'vic2022', 'vicby-nepean-2026': 'vic2022' };
 const BOUND_FOR = new Proxy({ vic1999: 'vic_la_1991', vic2002: 'vic_la_2001', vic2006: 'vic_la_2001', fed2004: 'fed_2003', fed2007: 'fed_2003', vic2010: 'vic_la_2001', vic2014: 'vic_la_2013', vic2018: 'vic_la_2013', vic2022: 'vic_la_2022', vic2023n: 'vic_la_2022', fed2010: 'fed_2003', fed2013: 'fed_2010', fed2016: 'fed_2010', fed2019: 'fed_2018', fed2022: 'fed_2021', fed2025: 'fed_2024' }, { get: (o, k) => o[k] || (String(k).startsWith('vicby') ? 'vic_la_2022' : 'vic_la_2022') });
@@ -3950,9 +3950,10 @@ async function renderPrefs() {
   // flows table
   const [A, B] = pfUI.choice.split('|'); const cols = ['vic2014', 'vic2018', 'vic2022', 'fed2022', 'fed2025', 'blend'];
   const Wof = (k) => k === 'blend' ? P.blend_2026.weights : (P.per_election[k] || {}).weights;
-  const voters = ['GRN', 'LIB', 'NAT', 'ONP', 'VSP', 'AJP', 'FFP', 'LDP', 'DLP', 'FRP', 'RUA', 'SFF', 'UAP', 'LCP', 'IND', 'OTH'].filter(v => v !== A && v !== B);
+  const voters = ['GRN', 'LIB', 'NAT', 'ONP', 'VSP', 'AJP', 'FFP', 'LDP', 'DLP', 'FRP', 'REA', 'RUA', 'SFF', 'UAP', 'LCP', 'IND', 'OTH'].filter(v => v !== A && v !== B);
   const t = h('table', { class: 'data' }, h('thead', {}, h('tr', {}, h('th', {}, `Voters of`), ...cols.map(k => h('th', { class: 'num' }, k === 'blend' ? '2026 model' : (idx.electionById.get(k) ? shortName(idx.electionById.get(k)) : k))))),
-    h('tbody', {}, ...voters.map(v => { const cells = cols.map(k => { const W = Wof(k); if (!W || !W[v] || (W[v][A] == null && W[v][B] == null)) return h('td', { class: 'num', style: 'color:var(--fg-3)' }, '–'); const sh = prefShare(W, v, new Set([A, B])); return h('td', { class: 'num', title: `${pct(sh[A])} to ${PARTY_NAME[A] || A}, ${pct(sh[B])} to ${PARTY_NAME[B] || B}` }, (100 * sh[A]).toFixed(0) + '–' + (100 * sh[B]).toFixed(0)); });
+    h('tbody', {}, ...voters.map(v => { const cells = cols.map(k => { const W = Wof(k); if (k === 'blend' && (v === 'RUA' || v === 'REA')) return h('td', { class: 'num', style: 'color:var(--fg-3)', title: 'The 2026 model was fitted before Reason and Rise Up Australia had separate codes (one code then covered both)' }, '–');
+      if (!W || !W[v] || (W[v][A] == null && W[v][B] == null)) return h('td', { class: 'num', style: 'color:var(--fg-3)' }, '–'); const sh = prefShare(W, v, new Set([A, B])); return h('td', { class: 'num', title: `${pct(sh[A])} to ${PARTY_NAME[A] || A}, ${pct(sh[B])} to ${PARTY_NAME[B] || B}` }, (100 * sh[A]).toFixed(0) + '–' + (100 * sh[B]).toFixed(0)); });
       return h('tr', {}, h('td', {}, h('span', { class: 'chip' }, h('i', { style: `background:${partyColor(grpParty(v))}` }), PARTY_NAME[v] || v)), ...cells); })));
   el('pf-flows').innerHTML = ''; el('pf-flows').append(t);
   el('pf-flows-note').textContent = `How each party's voters split when only ${PARTY_NAME[A] || A} and ${PARTY_NAME[B] || B} are left (${PARTY_NAME[A] || A} first), from the fitted weights for each election; a dash means that party's voters were never excluded with both of those still standing, or did not run. Federal flows are Victorian divisions only. The 2026 model blends the 2022 state count (weight 2) with the 2025 federal count (1), the recent by-elections (1) and earlier elections at lower weight.`;
@@ -4598,8 +4599,9 @@ function lcAt(eid, bids) {
 }
 // ---- one specific minor party (the "Others" drop-down, 1 Dec 2026)
 const SUB_NAME = { LCP: 'Legalise Cannabis', FFP: 'Family First', AJP: 'Animal Justice', SAP: 'Sustainable Australia', DLP: 'Labour DLP', LDP: 'Libertarians', SFF: 'Shooters, Fishers & Farmers',
-  DEM: 'Australian Democrats', ACP: 'Citizens Party', DHJ: "Derryn Hinch's Justice", UAP: 'United Australia', FUS: 'Fusion', RSN: 'Reason', HAP: 'Health Australia', TMP: 'Transport Matters', NDP: 'New Democrats',
-  CYA: 'Companions and Pets', FRP: 'Freedom Party', LCV: 'Legalise Cannabis', SAL: 'Socialist Alliance', AFP: 'Federation Party' };
+  DEM: 'Australian Democrats', ACP: 'Citizens Party', DHJ: "Derryn Hinch's Justice", UAP: 'United Australia', FUS: 'Fusion', REA: 'Reason (Sex Party before 2017)', RUA: 'Rise Up Australia', HAP: 'Health Australia', TMP: 'Transport Matters', NDP: 'New Democrats',
+  CYA: 'Country Alliance', CPP: 'Companions and Pets', FRP: 'Freedom Party', LCV: 'Legalise Cannabis', SAL: 'Socialist Alliance', AFP: 'Federation Party',
+  VSP: 'Victorian Socialists', CDP: 'Christian Democrats', AUC: 'Australian Christians', AVP: 'Angry Victorians', KAP: "Katter's Australian", TNL: 'TNL', ONP_SPLIT: "Fraser Anning's Conservative National" };
 const subOn = () => state.party === 'OTH' && !!state.sub;
 const subName = (c) => SUB_NAME[c] || c;
 function subShareBooth(eid, bid, code) { const rows = idx.sharesByBooth.get(eid + '|' + bid) || []; let v = 0, t = 0; for (const r of rows) { t += r.votes; if (r.party === code) v += r.votes; } return t ? v / t : null; }

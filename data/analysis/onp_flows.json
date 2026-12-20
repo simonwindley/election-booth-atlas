@@ -219,8 +219,8 @@
     "votes": 27093
    },
    "OTH": {
-    "ratio": 0.836,
-    "votes": 12484
+    "ratio": 1.083,
+    "votes": 33346
    },
    "ONP>LIB/ALP": {
     "ratio": 1.853,
@@ -787,8 +787,8 @@
     "votes": 104282
    },
    "OTH": {
-    "ratio": 0.851,
-    "votes": 38175
+    "ratio": 0.861,
+    "votes": 31793
    },
    "ONP>LIB/ALP": {
     "ratio": 7.59,
@@ -884,11 +884,11 @@
  },
  "pooled": {
   "OTH": {
-   "ratio": 1.542,
+   "ratio": 1.553,
    "elections": 36,
-   "votes": 840463,
-   "spread_x": 2.19,
-   "share_vs_ref": 0.607
+   "votes": 854943,
+   "spread_x": 2.18,
+   "share_vs_ref": 0.608
   },
   "ONP>LIB/ALP": {
    "ratio": 2.401,
@@ -1007,11 +1007,11 @@
    "share_vs_ref": 0.467
   },
   "OTH": {
-   "ratio": 1.111,
+   "ratio": 1.164,
    "elections": 5,
-   "votes": 74518,
-   "spread_x": 2.61,
-   "share_vs_ref": 0.526
+   "votes": 88998,
+   "spread_x": 2.58,
+   "share_vs_ref": 0.538
   },
   "ONP>LIB/ALP": {
    "ratio": 3.368,
@@ -1079,7 +1079,7 @@
   },
   "OTH voters: ONP vs ALP": {
    "before": 58.3,
-   "after": 60.7
+   "after": 60.8
   },
   "ONP voters: LIB vs ALP": {
    "before": 75.4,
@@ -1219,11 +1219,11 @@
   "onp_2cp_error_pts": 2.25,
   "pooled_ratios_used": {
    "OTH": {
-    "ratio": 1.567,
+    "ratio": 1.578,
     "elections": 35,
-    "votes": 822199,
-    "spread_x": 2.21,
-    "share_vs_ref": 0.61
+    "votes": 836679,
+    "spread_x": 2.2,
+    "share_vs_ref": 0.612
    },
    "ONP>LIB/ALP": {
     "ratio": 2.391,

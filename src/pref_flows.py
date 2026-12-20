@@ -25,7 +25,7 @@ import os, json, gzip, math
 from collections import defaultdict
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-KEEP = {'ALP', 'LIB', 'NAT', 'GRN', 'ONP', 'VSP', 'AJP', 'FFP', 'LDP', 'DLP', 'FRP', 'RUA', 'SFF', 'UAP', 'LCP', 'DHJ', 'IND', 'SAP', 'SAL', 'TMP', 'CYA', 'NDP'}
+KEEP = {'ALP', 'LIB', 'NAT', 'GRN', 'ONP', 'VSP', 'AJP', 'FFP', 'LDP', 'DLP', 'FRP', 'REA', 'RUA', 'SFF', 'UAP', 'LCP', 'DHJ', 'IND', 'SAP', 'SAL', 'TMP', 'CYA', 'NDP'}
 GRP = {'LIB': 'COAL', 'NAT': 'COAL'}
 ELECTIONS = ['vic2026', 'vic1999', 'vic2002', 'vic2006', 'fed2004', 'fed2007', 'vic2010', 'vic2014', 'vic2018', 'vic2022', 'vic2023n', 'fed2010', 'fed2013', 'fed2016', 'fed2019', 'fed2022', 'fed2025', 'vicby-mulgrave-2023', 'vicby-prahran-2025', 'vicby-werribee-2025', 'vicby-nepean-2026']
 BLEND_2026 = {'vic2022': 2.0, 'vic2023n': 1.0, 'vicby-mulgrave-2023': 1.0, 'vicby-prahran-2025': 1.0, 'vicby-werribee-2025': 1.0, 'vicby-nepean-2026': 1.0, 'fed2025': 1.0, 'fed2022': 0.5, 'vic2018': 0.5, 'fed2019': 0.25, 'vic2014': 0.25}
@@ -205,6 +205,11 @@ def main():
     # the 2026 blend
     blend = [(e, c, f, t, r, BLEND_2026[e]) for e, c, f, t, r in obs if e in BLEND_2026]
     W26 = fit_luce(blend)
+    # once 2026 is in, the 2026 blend is the one published and used on election night: kept as it was, not refitted
+    prev_path = os.path.join(ROOT, 'site/data/pref_flows.json')
+    prev26 = (json.load(open(prev_path)).get('blend_2026') if os.path.exists(prev_path) else None) if 'vic2026' in ELECTIONS else None
+    if prev26:
+        W26 = prev26['weights']
     # also a self-test: the blend run on 2022 (in-sample, so optimistic)
     val22 = validate(W26, rows, party, 'vic2022'); e22 = [abs(v['err']) for v in val22]
     print(f"blend on 2022 (in sample): pair right {sum(v['pair_right'] for v in val22)}/{len(val22)}, mean |error| {sum(e22) / len(e22):.2f} pts")
@@ -227,7 +232,7 @@ def main():
     blend_n = [(e, c, f, t, r, BLEND_NEXT[e]) for e, c, f, t, r in obs if e in BLEND_NEXT]
     WN = fit_luce(blend_n)
     out = {'model': 'Luce choice model per voter-party, fitted by maximum likelihood on every exclusion in the distributions of preferences',
-           'blend_2026': {'weights': W26, 'elections': BLEND_2026, 'n_exclusions': len(blend), 'pairs': pairs(blend)},
+           'blend_2026': prev26 or {'weights': W26, 'elections': BLEND_2026, 'n_exclusions': len(blend), 'pairs': pairs(blend)},
            'blend_next': {'weights': WN, 'elections': BLEND_NEXT, 'n_exclusions': len(blend_n), 'pairs': pairs(blend_n)},
            'per_election': per_election, 'validation': val_summary, 'validation_2026': val26_summary, 'grouping': GRP, 'parties': sorted(KEEP | {'OTH'})}
     os.makedirs(os.path.join(ROOT, 'raw/pref'), exist_ok=True)
