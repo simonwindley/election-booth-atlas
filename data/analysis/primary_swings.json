@@ -1,12 +1,12 @@
 {
- "method": "1. Uniform or proportional? For Labor, the Coalition, the Greens and everyone else, at every pair of consecutive\n   elections (state 2002-2022, federal 2007-2025; notional first preferences where boundaries changed), a seat's\n   change is compared with two rules: uniform (every seat moves by the statewide change) and proportional (every seat\n   moves by the same ratio, so more where the party was stronger). lambda = 0 is uniform, 1 is proportional, fitted\n   per party group; each rule is scored by how well it predicts seats from the true statewide result, one election\n   held out at a time.\n2. Where do minor-party surges land? The same test for One Nation, using its Senate vote at every booth (2019, 2022,\n   2025 federal), where it stood everywhere; and One Nation's 2022 Legislative Council vote by district, its only\n   statewide state result, as the map of where it starts.\n3. From primaries to seats. 2026 seat primaries are projected from 2022 by the rule each party follows, to the\n   latest polls; then a preference count is run in each seat (lowest excluded first, votes passed on by the Atlas's\n   preference-flow model) to find the final two and the winner. Backtested first: 2018->2022 state and 2022->2025\n   federal, given the true statewide primaries, against a uniform two-party swing given the true two-party swing.\n   Both are run with and without the member effects (sophomore surge, open-seat penalty), and an independent's vote\n   is carried forward only if the same independent stands again (known once nominations close).",
+ "method": "1. Uniform or proportional? For Labor, the Coalition, the Greens and everyone else, at every pair of consecutive\n   elections (state 2002-2026, federal 2007-2025; notional first preferences where boundaries changed), a seat's\n   change is compared with two rules: uniform (every seat moves by the statewide change) and proportional (every seat\n   moves by the same ratio, so more where the party was stronger). lambda = 0 is uniform, 1 is proportional, fitted\n   per party group; each rule is scored by how well it predicts seats from the true statewide result, one election\n   held out at a time.\n2. Where do minor-party surges land? The same test for One Nation, using its Senate vote at every booth (2019, 2022,\n   2025 federal), where it stood everywhere; and One Nation's 2022 Legislative Council vote by district, its only\n   statewide state result, as the map of where it starts.\n3. From primaries to seats. 2026 seat primaries are projected from 2022 by the rule each party follows, to the\n   latest polls; then a preference count is run in each seat (lowest excluded first, votes passed on by the Atlas's\n   preference-flow model) to find the final two and the winner. Backtested first: 2018->2022 state and 2022->2025\n   federal, given the true statewide primaries, against a uniform two-party swing given the true two-party swing.\n   Both are run with and without the member effects (sophomore surge, open-seat penalty), and an independent's vote\n   is carried forward only if the same independent stands again (known once nominations close).",
  "rules": {
   "ALP": {
-   "n": 790,
-   "lambda": 0.61,
-   "rmse_uniform": 4.42,
-   "rmse_proportional": 4.38,
-   "rmse_lambda_out_of_sample": 4.38,
+   "n": 877,
+   "lambda": 0.79,
+   "rmse_uniform": 4.56,
+   "rmse_proportional": 4.27,
+   "rmse_lambda_out_of_sample": 4.28,
    "lambda_by_election": {
     "fed2007": 0.09,
     "fed2010": -1.12,
@@ -20,15 +20,16 @@
     "vic2010": 0.87,
     "vic2014": -0.92,
     "vic2018": -0.52,
-    "vic2022": 1.53
+    "vic2022": 1.53,
+    "vic2026": 0.89
    }
   },
   "COAL": {
-   "n": 789,
-   "lambda": -0.15,
-   "rmse_uniform": 4.66,
-   "rmse_proportional": 4.88,
-   "rmse_lambda_out_of_sample": 4.71,
+   "n": 877,
+   "lambda": -0.22,
+   "rmse_uniform": 5.06,
+   "rmse_proportional": 5.26,
+   "rmse_lambda_out_of_sample": 5.09,
    "lambda_by_election": {
     "fed2007": -0.44,
     "fed2010": -1.48,
@@ -42,15 +43,16 @@
     "vic2010": -1.25,
     "vic2014": 0.87,
     "vic2018": 0.3,
-    "vic2022": 16.74
+    "vic2022": 16.74,
+    "vic2026": -14.44
    }
   },
   "GRN": {
-   "n": 734,
-   "lambda": -0.03,
-   "rmse_uniform": 2.48,
-   "rmse_proportional": 5.22,
-   "rmse_lambda_out_of_sample": 2.87,
+   "n": 822,
+   "lambda": -0.04,
+   "rmse_uniform": 2.49,
+   "rmse_proportional": 5.1,
+   "rmse_lambda_out_of_sample": 2.49,
    "lambda_by_election": {
     "fed2007": 1.09,
     "fed2010": 0.7,
@@ -64,15 +66,16 @@
     "vic2010": 0.48,
     "vic2014": 7.5,
     "vic2018": 0.08,
-    "vic2022": -0.67
+    "vic2022": -0.67,
+    "vic2026": -0.36
    }
   },
   "OTHERS": {
-   "n": 790,
-   "lambda": -0.47,
-   "rmse_uniform": 6.32,
-   "rmse_proportional": 7.78,
-   "rmse_lambda_out_of_sample": 6.22,
+   "n": 878,
+   "lambda": -0.43,
+   "rmse_uniform": 6.54,
+   "rmse_proportional": 8.32,
+   "rmse_lambda_out_of_sample": 6.38,
    "lambda_by_election": {
     "fed2007": -1.56,
     "fed2010": 4.38,
@@ -86,15 +89,16 @@
     "vic2010": -6.8,
     "vic2014": -2.7,
     "vic2018": -0.48,
-    "vic2022": -1.05
+    "vic2022": -1.05,
+    "vic2026": -0.36
    }
   },
   "MINOR": {
-   "n": 790,
-   "lambda": -0.32,
-   "rmse_uniform": 3.99,
-   "rmse_proportional": 5.19,
-   "rmse_lambda_out_of_sample": 3.99,
+   "n": 878,
+   "lambda": -0.23,
+   "rmse_uniform": 4.06,
+   "rmse_proportional": 5.07,
+   "rmse_lambda_out_of_sample": 4.09,
    "lambda_by_election": {
     "fed2007": -0.3,
     "fed2010": 3.28,
@@ -108,7 +112,8 @@
     "vic2010": -10.55,
     "vic2014": -7.88,
     "vic2018": -3.2,
-    "vic2022": -0.61
+    "vic2022": -0.61,
+    "vic2026": 1.7
    }
   }
  },
@@ -138,6 +143,7 @@
    "two_party": 73,
    "primaries_member": 78,
    "two_party_member": 72,
+   "actual_primaries": 82,
    "seats": 88,
    "misses": [
     {
@@ -197,6 +203,7 @@
    "two_party": 73,
    "primaries_member": 71,
    "two_party_member": 74,
+   "actual_primaries": 83,
    "seats": 87,
    "misses": [
     {
@@ -281,11 +288,183 @@
     }
    ]
   },
+  "vic2022->vic2026": {
+   "primaries": 53,
+   "two_party": 68,
+   "primaries_member": 56,
+   "two_party_member": 68,
+   "actual_primaries": 73,
+   "actual_primaries_election_night_flows": 82,
+   "seats": 88,
+   "misses": [
+    {
+     "seat": "Albert Park",
+     "projected": "GRN",
+     "actual": "COAL"
+    },
+    {
+     "seat": "Bendigo East",
+     "projected": "ALP",
+     "actual": "COAL"
+    },
+    {
+     "seat": "Bendigo West",
+     "projected": "ALP",
+     "actual": "COAL"
+    },
+    {
+     "seat": "Broadmeadows",
+     "projected": "ALP",
+     "actual": "GRN"
+    },
+    {
+     "seat": "Bundoora",
+     "projected": "ALP",
+     "actual": "COAL"
+    },
+    {
+     "seat": "Carrum",
+     "projected": "ALP",
+     "actual": "COAL"
+    },
+    {
+     "seat": "Clarinda",
+     "projected": "ALP",
+     "actual": "COAL"
+    },
+    {
+     "seat": "Cranbourne",
+     "projected": "ALP",
+     "actual": "COAL"
+    },
+    {
+     "seat": "Essendon",
+     "projected": "ALP",
+     "actual": "COAL"
+    },
+    {
+     "seat": "Eureka",
+     "projected": "COAL",
+     "actual": "ONP"
+    },
+    {
+     "seat": "Frankston",
+     "projected": "ALP",
+     "actual": "COAL"
+    },
+    {
+     "seat": "Geelong",
+     "projected": "ALP",
+     "actual": "COAL"
+    },
+    {
+     "seat": "Greenvale",
+     "projected": "ALP",
+     "actual": "COAL"
+    },
+    {
+     "seat": "Ivanhoe",
+     "projected": "GRN",
+     "actual": "COAL"
+    },
+    {
+     "seat": "Kalkallo",
+     "projected": "ALP",
+     "actual": "COAL"
+    },
+    {
+     "seat": "Kororoit",
+     "projected": "ALP",
+     "actual": "COAL"
+    },
+    {
+     "seat": "Lara",
+     "projected": "ALP",
+     "actual": "ONP"
+    },
+    {
+     "seat": "Melton",
+     "projected": "ALP",
+     "actual": "COAL"
+    },
+    {
+     "seat": "Mill Park",
+     "projected": "ALP",
+     "actual": "COAL"
+    },
+    {
+     "seat": "Monbulk",
+     "projected": "ALP",
+     "actual": "COAL"
+    },
+    {
+     "seat": "Mulgrave",
+     "projected": "ALP",
+     "actual": "COAL"
+    },
+    {
+     "seat": "Narre Warren North",
+     "projected": "ALP",
+     "actual": "COAL"
+    },
+    {
+     "seat": "Narre Warren South",
+     "projected": "ALP",
+     "actual": "COAL"
+    },
+    {
+     "seat": "Oakleigh",
+     "projected": "ALP",
+     "actual": "COAL"
+    },
+    {
+     "seat": "Point Cook",
+     "projected": "ALP",
+     "actual": "COAL"
+    },
+    {
+     "seat": "Prahran",
+     "projected": "GRN",
+     "actual": "COAL"
+    },
+    {
+     "seat": "Preston",
+     "projected": "ALP",
+     "actual": "GRN"
+    },
+    {
+     "seat": "Tarneit",
+     "projected": "ALP",
+     "actual": "COAL"
+    },
+    {
+     "seat": "Thomastown",
+     "projected": "ALP",
+     "actual": "COAL"
+    },
+    {
+     "seat": "Wendouree",
+     "projected": "ALP",
+     "actual": "COAL"
+    },
+    {
+     "seat": "Werribee",
+     "projected": "ALP",
+     "actual": "COAL"
+    },
+    {
+     "seat": "Williamstown",
+     "projected": "ALP",
+     "actual": "GRN"
+    }
+   ]
+  },
   "fed2019->fed2022": {
    "primaries": 36,
    "two_party": 34,
    "primaries_member": 36,
    "two_party_member": 33,
+   "actual_primaries": 39,
    "seats": 39,
    "misses": [
     {
@@ -310,6 +489,7 @@
    "two_party": 34,
    "primaries_member": 35,
    "two_party_member": 35,
+   "actual_primaries": 34,
    "seats": 38,
    "misses": [
     {
@@ -330,11 +510,12 @@
    ]
   },
   "total": {
-   "primaries": 220,
-   "two_party": 214,
-   "primaries_member": 220,
-   "two_party_member": 214,
-   "seats": 252
+   "primaries": 273,
+   "two_party": 282,
+   "primaries_member": 276,
+   "two_party_member": 282,
+   "actual_primaries": 311,
+   "seats": 340
   }
  },
  "outlook_2026": {
@@ -2864,5 +3045,6 @@
    "Independents keep their 2022 vote scaled by the statewide change; new independents are not known until nominations"
   ]
  },
- "generated": "2026-11-29"
+ "outlook_2026_generated": "2026-11-29",
+ "generated": "2026-12-19"
 }

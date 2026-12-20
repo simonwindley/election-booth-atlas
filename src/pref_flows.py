@@ -27,7 +27,7 @@ from collections import defaultdict
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 KEEP = {'ALP', 'LIB', 'NAT', 'GRN', 'ONP', 'VSP', 'AJP', 'FFP', 'LDP', 'DLP', 'FRP', 'RUA', 'SFF', 'UAP', 'LCP', 'DHJ', 'IND', 'SAP', 'SAL', 'TMP', 'CYA', 'NDP'}
 GRP = {'LIB': 'COAL', 'NAT': 'COAL'}
-ELECTIONS = ['vic1999', 'vic2002', 'vic2006', 'fed2004', 'fed2007', 'vic2010', 'vic2014', 'vic2018', 'vic2022', 'vic2023n', 'fed2010', 'fed2013', 'fed2016', 'fed2019', 'fed2022', 'fed2025', 'vicby-mulgrave-2023', 'vicby-prahran-2025', 'vicby-werribee-2025', 'vicby-nepean-2026']
+ELECTIONS = ['vic2026', 'vic1999', 'vic2002', 'vic2006', 'fed2004', 'fed2007', 'vic2010', 'vic2014', 'vic2018', 'vic2022', 'vic2023n', 'fed2010', 'fed2013', 'fed2016', 'fed2019', 'fed2022', 'fed2025', 'vicby-mulgrave-2023', 'vicby-prahran-2025', 'vicby-werribee-2025', 'vicby-nepean-2026']
 BLEND_2026 = {'vic2022': 2.0, 'vic2023n': 1.0, 'vicby-mulgrave-2023': 1.0, 'vicby-prahran-2025': 1.0, 'vicby-werribee-2025': 1.0, 'vicby-nepean-2026': 1.0, 'fed2025': 1.0, 'fed2022': 0.5, 'vic2018': 0.5, 'fed2019': 0.25, 'vic2014': 0.25}
 
 
@@ -35,6 +35,15 @@ def load():
     d = json.load(gzip.open(os.path.join(ROOT, 'site/data/dop.json.gz'))); rows = [dict(zip(d['cols'], r)) for r in d['rows']]
     c = json.load(gzip.open(os.path.join(ROOT, 'site/data/candidates.json.gz'))); cc = [dict(zip(c['cols'], r)) for r in c['rows']]
     party = {(r['election_id'], r['candidate_id']): (r['party'] if r['party'] in KEEP else 'OTH') for r in cc}
+    # 2026: from data/vic2026_results (the site gets 2026 from the live feed, so its files don't carry it)
+    import csv
+    p26 = os.path.join(ROOT, 'data/vic2026_results')
+    if os.path.isdir(p26) and not any(r['election_id'] == 'vic2026' for r in rows):
+        for r in csv.DictReader(open(os.path.join(p26, 'dop.csv'))):
+            rows.append({'election_id': r['election_id'], 'contest_id': r['contest_id'], 'count_no': int(r['count_no']), 'candidate_id': r['candidate_id'],
+                         'transfer': int(float(r['transfer'] or 0)), 'progressive_total': int(float(r['progressive_total'] or 0)), 'excluded': int(float(r['excluded'] or 0))})
+        for r in csv.DictReader(open(os.path.join(p26, 'candidates.csv'))):
+            party[(r['election_id'], r['candidate_id'])] = r['party'] if r['party'] in KEEP else 'OTH'
     return rows, party
 
 
@@ -151,6 +160,10 @@ def validate(W, rows, party, eid):
         r = dict(zip(t['cols'], r))
         if r['election_id'] == eid:
             tcp[r['contest_id']][r['candidate_id']] = r['votes']
+    if eid == 'vic2026' and not tcp:   # 2026's final pairs: from the distributions (data/vic2026_results/final_pair.csv)
+        import csv
+        for r in csv.DictReader(open(os.path.join(ROOT, 'data/vic2026_results/final_pair.csv'))):
+            tcp[r['contest_id']][r['candidate_id']] = int(r['votes'])
     out = []
     for cid, rs in by.items():
         fps = {r['candidate_id']: (party[(eid, r['candidate_id'])], r['progressive_total']) for r in rs if r['count_no'] == 0}
@@ -195,16 +208,35 @@ def main():
     # also a self-test: the blend run on 2022 (in-sample, so optimistic)
     val22 = validate(W26, rows, party, 'vic2022'); e22 = [abs(v['err']) for v in val22]
     print(f"blend on 2022 (in sample): pair right {sum(v['pair_right'] for v in val22)}/{len(val22)}, mean |error| {sum(e22) / len(e22):.2f} pts")
+    # the real test: the 2026 blend, exactly as fitted before the election, run on 2026's first preferences (out of sample)
+    val26 = validate(W26, rows, party, 'vic2026'); e26 = [abs(v['err']) for v in val26]
+    val26_summary = None
+    if val26:
+        val26_summary = {'fitted_on': 'the 2026 blend (as used on election night)', 'tested_on': 'vic2026', 'contests': len(val26), 'results': val26,
+                         'final_pair_right': sum(v['pair_right'] for v in val26), 'winner_right': sum(v['winner_right'] for v in val26),
+                         'mean_abs_error_2cp_pts': round(sum(e26) / len(e26), 2), 'median_abs_error_2cp_pts': round(sorted(e26)[len(e26) // 2], 2),
+                         'worst': sorted(val26, key=lambda v: -abs(v['err']))[:8],
+                         'note': 'First preferences and flows only: no how-to-vote cards and no live recalibration, so a test of the flow model itself, not of the published projections'}
+        print(f"2026 blend on 2026 (out of sample): {len(val26)} contests, final pair right {val26_summary['final_pair_right']}, winner right {val26_summary['winner_right']}, "
+              f"mean |error| {val26_summary['mean_abs_error_2cp_pts']} pts, median {val26_summary['median_abs_error_2cp_pts']}")
+        for v in val26_summary['worst'][:6]:
+            print('   ', v)
+    # the blend for the next election: 2026 at the top weight
+    BLEND_NEXT = {'vic2026': 2.0, 'vic2022': 1.0, 'vicby-nepean-2026': 1.0, 'vicby-prahran-2025': 1.0, 'vicby-werribee-2025': 1.0, 'fed2025': 1.0,
+                  'vicby-mulgrave-2023': 0.5, 'vicby-warrandyte-2023': 0.5, 'vic2023n': 0.5, 'fed2022': 0.5, 'vic2018': 0.25, 'fed2019': 0.25}
+    blend_n = [(e, c, f, t, r, BLEND_NEXT[e]) for e, c, f, t, r in obs if e in BLEND_NEXT]
+    WN = fit_luce(blend_n)
     out = {'model': 'Luce choice model per voter-party, fitted by maximum likelihood on every exclusion in the distributions of preferences',
            'blend_2026': {'weights': W26, 'elections': BLEND_2026, 'n_exclusions': len(blend), 'pairs': pairs(blend)},
-           'per_election': per_election, 'validation': val_summary, 'grouping': GRP, 'parties': sorted(KEEP | {'OTH'})}
+           'blend_next': {'weights': WN, 'elections': BLEND_NEXT, 'n_exclusions': len(blend_n), 'pairs': pairs(blend_n)},
+           'per_election': per_election, 'validation': val_summary, 'validation_2026': val26_summary, 'grouping': GRP, 'parties': sorted(KEEP | {'OTH'})}
     os.makedirs(os.path.join(ROOT, 'raw/pref'), exist_ok=True)
     json.dump([{'election': e, 'contest': c, 'from': f, 'to': t, 'remaining': sorted(r)} for e, c, f, t, r in obs], open(os.path.join(ROOT, 'raw/pref/flow_observations.json'), 'w'), separators=(',', ':'))
     json.dump(out, open(os.path.join(ROOT, 'site/data/pref_flows.json'), 'w'), separators=(',', ':'))
     print(len(obs), 'exclusions ->', os.path.join(ROOT, 'site/data/pref_flows.json'))
     # a few headline flows, grouped
     for fp in ('GRN', 'LIB', 'ONP', 'VSP', 'IND', 'AJP', 'FFP'):
-        for eid in ('vic2018', 'vic2022', 'fed2025'):
+        for eid in ('vic2018', 'vic2022', 'fed2025', 'vic2026'):
             W = per_election.get(eid, {}).get('weights', {}).get(fp)
             if W:
                 sh = share(per_election[eid]['weights'], fp, {'ALP', 'LIB'}) if fp != 'LIB' else share(per_election[eid]['weights'], fp, {'ALP', 'GRN'})

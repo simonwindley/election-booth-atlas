@@ -1,6 +1,178 @@
 {
 "position": {
 "by_party": {
+"fed2004": {
+"ACP": {
+"first": {
+"n": 4,
+"dev_pts": 0.61
+},
+"middle": {
+"n": 26,
+"dev_pts": -0.11
+},
+"last": {
+"n": 7,
+"dev_pts": 0.05
+}
+},
+"GRN": {
+"middle": {
+"n": 24,
+"dev_pts": -0.11
+},
+"last": {
+"n": 8,
+"dev_pts": -0.09
+},
+"first": {
+"n": 5,
+"dev_pts": 0.65
+}
+},
+"FFP": {
+"middle": {
+"n": 31,
+"dev_pts": -0.01
+},
+"last": {
+"n": 3,
+"dev_pts": -0.5
+},
+"first": {
+"n": 3,
+"dev_pts": 0.59
+}
+},
+"LIB": {
+"middle": {
+"n": 22,
+"dev_pts": -0.37
+},
+"first": {
+"n": 8,
+"dev_pts": -4.48
+},
+"last": {
+"n": 5,
+"dev_pts": 8.8
+}
+},
+"ALP": {
+"middle": {
+"n": 25,
+"dev_pts": 1.31
+},
+"first": {
+"n": 8,
+"dev_pts": 0.36
+},
+"last": {
+"n": 4,
+"dev_pts": -8.87
+}
+},
+"DEM": {
+"last": {
+"n": 3,
+"dev_pts": -0.07
+},
+"middle": {
+"n": 24,
+"dev_pts": -0.04
+},
+"first": {
+"n": 2,
+"dev_pts": 0.61
+}
+}
+},
+"fed2007": {
+"DEM": {
+"first": {
+"n": 7,
+"dev_pts": 0.4
+},
+"middle": {
+"n": 21,
+"dev_pts": -0.14
+},
+"last": {
+"n": 5,
+"dev_pts": 0.03
+}
+},
+"ACP": {
+"middle": {
+"n": 14,
+"dev_pts": -0.03
+},
+"last": {
+"n": 5,
+"dev_pts": -0.17
+},
+"first": {
+"n": 3,
+"dev_pts": 0.43
+}
+},
+"LIB": {
+"middle": {
+"n": 27,
+"dev_pts": -0.43
+},
+"first": {
+"n": 7,
+"dev_pts": 3.62
+},
+"last": {
+"n": 1,
+"dev_pts": -13.79
+}
+},
+"ALP": {
+"middle": {
+"n": 27,
+"dev_pts": 2.0
+},
+"first": {
+"n": 5,
+"dev_pts": -9.41
+},
+"last": {
+"n": 5,
+"dev_pts": -1.38
+}
+},
+"FFP": {
+"middle": {
+"n": 29,
+"dev_pts": -0.26
+},
+"last": {
+"n": 4,
+"dev_pts": 0.42
+},
+"first": {
+"n": 4,
+"dev_pts": 1.5
+}
+},
+"GRN": {
+"last": {
+"n": 9,
+"dev_pts": -1.08
+},
+"first": {
+"n": 4,
+"dev_pts": -0.8
+},
+"middle": {
+"n": 24,
+"dev_pts": 0.54
+}
+}
+},
 "fed2010": {
 "FFP": {
 "first": {
@@ -410,16 +582,16 @@
 },
 "CYA": {
 "middle": {
-"n": 24,
-"dev_pts": -0.09
+"n": 20,
+"dev_pts": -0.1
 },
 "last": {
 "n": 1,
-"dev_pts": 0.89
+"dev_pts": 0.83
 },
 "first": {
 "n": 2,
-"dev_pts": 0.65
+"dev_pts": 0.59
 }
 },
 "AJP": {
@@ -480,6 +652,20 @@
 "dev_pts": 1.0
 }
 },
+"LDP": {
+"middle": {
+"n": 12,
+"dev_pts": -0.12
+},
+"last": {
+"n": 3,
+"dev_pts": 0.54
+},
+"first": {
+"n": 1,
+"dev_pts": -0.16
+}
+},
 "GRN": {
 "middle": {
 "n": 31,
@@ -511,15 +697,217 @@
 "CYA": {
 "last": {
 "n": 2,
-"dev_pts": -0.2
+"dev_pts": -0.38
 },
 "middle": {
-"n": 12,
-"dev_pts": -0.36
+"n": 9,
+"dev_pts": -0.33
 },
 "first": {
+"n": 6,
+"dev_pts": 0.63
+}
+}
+},
+"vic1999": {
+"ALP": {
+"first": {
+"n": 24,
+"dev_pts": 1.63
+},
+"last": {
+"n": 29,
+"dev_pts": 6.83
+},
+"middle": {
+"n": 35,
+"dev_pts": -6.78
+}
+},
+"LIB": {
+"last": {
+"n": 23,
+"dev_pts": 2.32
+},
+"first": {
+"n": 26,
+"dev_pts": 1.16
+},
+"middle": {
+"n": 32,
+"dev_pts": -2.61
+}
+},
+"GRN": {
+"first": {
 "n": 7,
-"dev_pts": 0.68
+"dev_pts": 0.23
+},
+"middle": {
+"n": 11,
+"dev_pts": -0.0
+},
+"last": {
+"n": 4,
+"dev_pts": -0.39
+}
+}
+},
+"vic2002": {
+"GRN": {
+"middle": {
+"n": 38,
+"dev_pts": -0.18
+},
+"first": {
+"n": 24,
+"dev_pts": 0.45
+},
+"last": {
+"n": 22,
+"dev_pts": -0.18
+}
+},
+"LIB": {
+"middle": {
+"n": 42,
+"dev_pts": 0.15
+},
+"first": {
+"n": 20,
+"dev_pts": -0.96
+},
+"last": {
+"n": 26,
+"dev_pts": 0.49
+}
+},
+"ALP": {
+"last": {
+"n": 19,
+"dev_pts": 0.77
+},
+"middle": {
+"n": 47,
+"dev_pts": 0.11
+},
+"first": {
+"n": 22,
+"dev_pts": -0.91
+}
+},
+"ACP": {
+"middle": {
+"n": 10,
+"dev_pts": -0.42
+},
+"last": {
+"n": 4,
+"dev_pts": -0.33
+},
+"first": {
+"n": 4,
+"dev_pts": 1.38
+}
+},
+"NAT": {
+"first": {
+"n": 7,
+"dev_pts": -1.92
+},
+"last": {
+"n": 4,
+"dev_pts": 3.0
+},
+"middle": {
+"n": 6,
+"dev_pts": 0.24
+}
+}
+},
+"vic2006": {
+"ACP": {
+"first": {
+"n": 2,
+"dev_pts": 0.16
+},
+"middle": {
+"n": 10,
+"dev_pts": 0.1
+},
+"last": {
+"n": 3,
+"dev_pts": -0.43
+}
+},
+"ALP": {
+"middle": {
+"n": 57,
+"dev_pts": -1.21
+},
+"first": {
+"n": 16,
+"dev_pts": 4.37
+},
+"last": {
+"n": 15,
+"dev_pts": -0.08
+}
+},
+"GRN": {
+"middle": {
+"n": 43,
+"dev_pts": 0.45
+},
+"last": {
+"n": 18,
+"dev_pts": -2.06
+},
+"first": {
+"n": 27,
+"dev_pts": 0.66
+}
+},
+"LIB": {
+"middle": {
+"n": 54,
+"dev_pts": -3.41
+},
+"first": {
+"n": 16,
+"dev_pts": 5.31
+},
+"last": {
+"n": 18,
+"dev_pts": 5.52
+}
+},
+"FFP": {
+"middle": {
+"n": 60,
+"dev_pts": -0.45
+},
+"last": {
+"n": 13,
+"dev_pts": -0.0
+},
+"first": {
+"n": 15,
+"dev_pts": 1.81
+}
+},
+"NAT": {
+"last": {
+"n": 4,
+"dev_pts": 3.34
+},
+"middle": {
+"n": 13,
+"dev_pts": -0.13
+},
+"first": {
+"n": 3,
+"dev_pts": -3.9
 }
 }
 },
@@ -592,6 +980,20 @@
 "last": {
 "n": 2,
 "dev_pts": -0.33
+}
+},
+"CYA": {
+"middle": {
+"n": 22,
+"dev_pts": 0.26
+},
+"last": {
+"n": 5,
+"dev_pts": -0.9
+},
+"first": {
+"n": 2,
+"dev_pts": -0.61
 }
 },
 "DLP": {
@@ -894,9 +1296,151 @@
 "dev_pts": 0.8
 }
 }
+},
+"vic2026": {
+"GRN": {
+"middle": {
+"n": 69,
+"dev_pts": -0.48
+},
+"last": {
+"n": 12,
+"dev_pts": 1.25
+},
+"first": {
+"n": 7,
+"dev_pts": 2.6
+}
+},
+"LIB": {
+"middle": {
+"n": 61,
+"dev_pts": 0.01
+},
+"first": {
+"n": 7,
+"dev_pts": 2.24
+},
+"last": {
+"n": 9,
+"dev_pts": -1.83
+}
+},
+"ALP": {
+"middle": {
+"n": 72,
+"dev_pts": 0.13
+},
+"last": {
+"n": 5,
+"dev_pts": 0.7
+},
+"first": {
+"n": 11,
+"dev_pts": -1.17
+}
+},
+"ONP": {
+"middle": {
+"n": 68,
+"dev_pts": 0.62
+},
+"last": {
+"n": 14,
+"dev_pts": -0.4
+},
+"first": {
+"n": 6,
+"dev_pts": -6.05
+}
+},
+"VSP": {
+"last": {
+"n": 19,
+"dev_pts": 0.1
+},
+"middle": {
+"n": 55,
+"dev_pts": -0.32
+},
+"first": {
+"n": 14,
+"dev_pts": 1.13
+}
+},
+"FFP": {
+"first": {
+"n": 8,
+"dev_pts": 0.69
+},
+"middle": {
+"n": 57,
+"dev_pts": -0.1
+},
+"last": {
+"n": 6,
+"dev_pts": -0.0
+}
+},
+"AJP": {
+"first": {
+"n": 3,
+"dev_pts": 0.62
+},
+"middle": {
+"n": 33,
+"dev_pts": -0.06
+},
+"last": {
+"n": 4,
+"dev_pts": 0.01
+}
+},
+"LDP": {
+"last": {
+"n": 3,
+"dev_pts": -0.27
+},
+"middle": {
+"n": 18,
+"dev_pts": -0.01
+},
+"first": {
+"n": 2,
+"dev_pts": 0.54
+}
+}
 }
 },
 "pooled_minor": {
+"fed2004": {
+"first": {
+"n": 9,
+"dev_pts": 0.6
+},
+"middle": {
+"n": 81,
+"dev_pts": -0.05
+},
+"last": {
+"n": 13,
+"dev_pts": -0.1
+}
+},
+"fed2007": {
+"first": {
+"n": 14,
+"dev_pts": 0.72
+},
+"middle": {
+"n": 64,
+"dev_pts": -0.17
+},
+"last": {
+"n": 14,
+"dev_pts": 0.07
+}
+},
 "fed2010": {
 "first": {
 "n": 12,
@@ -956,11 +1500,11 @@
 "fed2022": {
 "first": {
 "n": 15,
-"dev_pts": 1.12
+"dev_pts": 1.11
 },
 "middle": {
-"n": 125,
-"dev_pts": -0.14
+"n": 121,
+"dev_pts": -0.15
 },
 "last": {
 "n": 13,
@@ -969,30 +1513,59 @@
 },
 "fed2025": {
 "middle": {
-"n": 58,
-"dev_pts": -0.25
+"n": 67,
+"dev_pts": -0.22
 },
 "last": {
-"n": 12,
-"dev_pts": 0.09
+"n": 15,
+"dev_pts": 0.16
 },
 "first": {
 "n": 16,
-"dev_pts": 0.84
+"dev_pts": 0.77
+}
+},
+"vic1999": {},
+"vic2002": {
+"middle": {
+"n": 10,
+"dev_pts": -0.42
+},
+"last": {
+"n": 4,
+"dev_pts": -0.33
+},
+"first": {
+"n": 4,
+"dev_pts": 1.38
+}
+},
+"vic2006": {
+"first": {
+"n": 17,
+"dev_pts": 1.62
+},
+"middle": {
+"n": 70,
+"dev_pts": -0.37
+},
+"last": {
+"n": 16,
+"dev_pts": -0.08
 }
 },
 "vic2010": {
 "last": {
-"n": 22,
-"dev_pts": -0.0
+"n": 27,
+"dev_pts": -0.17
 },
 "middle": {
-"n": 71,
-"dev_pts": -0.36
+"n": 93,
+"dev_pts": -0.21
 },
 "first": {
-"n": 29,
-"dev_pts": 0.88
+"n": 31,
+"dev_pts": 0.79
 }
 },
 "vic2014": {
@@ -1035,6 +1608,20 @@
 "first": {
 "n": 31,
 "dev_pts": 1.25
+}
+},
+"vic2026": {
+"last": {
+"n": 32,
+"dev_pts": 0.04
+},
+"middle": {
+"n": 163,
+"dev_pts": -0.16
+},
+"first": {
+"n": 27,
+"dev_pts": 0.9
 }
 }
 }
@@ -1923,439 +2510,940 @@
 }
 }
 },
+"vic2026": {
+"below": 0.0299,
+"above": 0.0135,
+"top": 0.0229,
+"card": 0.0128,
+"rows": 2736,
+"exclusions": 889,
+"by_party": {
+"AJP": {
+"adjacency": 0.1016,
+"n": 69
+},
+"ALP": {
+"adjacency": 0.0602,
+"n": 81
+},
+"DLP": {
+"adjacency": 0.1479,
+"n": 23
+},
+"FFP": {
+"adjacency": 0.1175,
+"n": 123
+},
+"GRN": {
+"adjacency": 0.0683,
+"n": 75
+},
+"IND": {
+"adjacency": 0.1072,
+"n": 146
+},
+"LDP": {
+"adjacency": 0.1051,
+"n": 41
+},
+"ONP": {
+"adjacency": 0.0547,
+"n": 96
+},
+"OTH": {
+"adjacency": 0.1129,
+"n": 86
+},
+"VSP": {
+"adjacency": 0.0818,
+"n": 134
+}
+},
+"by_ballot_size": {
+"6-7": {
+"adjacency": 0.0648,
+"n": 215
+},
+"8-9": {
+"adjacency": 0.0712,
+"n": 417
+},
+"10+": {
+"adjacency": 0.0815,
+"n": 254
+}
+},
+"by_seat": {
+"vic-albert-park": {
+"adjacency": 0.0964,
+"n": 6,
+"votes": 3623
+},
+"vic-ashwood": {
+"adjacency": 0.0539,
+"n": 8,
+"votes": 13447
+},
+"vic-bass": {
+"adjacency": -0.0327,
+"n": 5,
+"votes": 17813
+},
+"vic-bayswater": {
+"adjacency": 0.0945,
+"n": 9,
+"votes": 19891
+},
+"vic-bellarine": {
+"adjacency": 0.0225,
+"n": 11,
+"votes": 13619
+},
+"vic-benambra": {
+"adjacency": 0.0248,
+"n": 9,
+"votes": 7184
+},
+"vic-bendigo-east": {
+"adjacency": 0.1782,
+"n": 10,
+"votes": 18904
+},
+"vic-bendigo-west": {
+"adjacency": 0.0929,
+"n": 8,
+"votes": 14621
+},
+"vic-bentleigh": {
+"adjacency": 0.0724,
+"n": 7,
+"votes": 15760
+},
+"vic-berwick": {
+"adjacency": 0.0499,
+"n": 12,
+"votes": 23720
+},
+"vic-box-hill": {
+"adjacency": 0.0979,
+"n": 9,
+"votes": 7271
+},
+"vic-brighton": {
+"adjacency": 0.0509,
+"n": 10,
+"votes": 12122
+},
+"vic-broadmeadows": {
+"adjacency": 0.0901,
+"n": 12,
+"votes": 7475
+},
+"vic-brunswick": {
+"adjacency": 0.0377,
+"n": 10,
+"votes": 12962
+},
+"vic-bulleen": {
+"adjacency": 0.1376,
+"n": 9,
+"votes": 3526
+},
+"vic-bundoora": {
+"adjacency": 0.0726,
+"n": 9,
+"votes": 21406
+},
+"vic-carrum": {
+"adjacency": 0.0754,
+"n": 11,
+"votes": 25543
+},
+"vic-caulfield": {
+"adjacency": 0.0905,
+"n": 9,
+"votes": 9427
+},
+"vic-clarinda": {
+"adjacency": 0.0974,
+"n": 8,
+"votes": 19078
+},
+"vic-cranbourne": {
+"adjacency": 0.1113,
+"n": 8,
+"votes": 12467
+},
+"vic-croydon": {
+"adjacency": 0.0573,
+"n": 11,
+"votes": 25161
+},
+"vic-dandenong": {
+"adjacency": 0.1209,
+"n": 11,
+"votes": 11775
+},
+"vic-eildon": {
+"adjacency": -0.0035,
+"n": 8,
+"votes": 4709
+},
+"vic-eltham": {
+"adjacency": 0.0042,
+"n": 9,
+"votes": 21311
+},
+"vic-essendon": {
+"adjacency": 0.0285,
+"n": 9,
+"votes": 19448
+},
+"vic-eureka": {
+"adjacency": 0.1008,
+"n": 11,
+"votes": 14579
+},
+"vic-euroa": {
+"adjacency": 0.0452,
+"n": 9,
+"votes": 14737
+},
+"vic-evelyn": {
+"adjacency": 0.1247,
+"n": 7,
+"votes": 21536
+},
+"vic-footscray": {
+"adjacency": 0.0415,
+"n": 24,
+"votes": 21345
+},
+"vic-frankston": {
+"adjacency": 0.049,
+"n": 15,
+"votes": 25462
+},
+"vic-geelong": {
+"adjacency": 0.0269,
+"n": 9,
+"votes": 2300
+},
+"vic-gippsland-east": {
+"adjacency": 0.172,
+"n": 6,
+"votes": 14529
+},
+"vic-gippsland-south": {
+"adjacency": 0.0717,
+"n": 9,
+"votes": 16892
+},
+"vic-glen-waverley": {
+"adjacency": 0.0281,
+"n": 10,
+"votes": 15218
+},
+"vic-greenvale": {
+"adjacency": 0.1635,
+"n": 13,
+"votes": 30388
+},
+"vic-hastings": {
+"adjacency": 0.1427,
+"n": 7,
+"votes": 24070
+},
+"vic-hawthorn": {
+"adjacency": 0.0316,
+"n": 8,
+"votes": 16908
+},
+"vic-ivanhoe": {
+"adjacency": 0.1096,
+"n": 8,
+"votes": 21746
+},
+"vic-kalkallo": {
+"adjacency": 0.0287,
+"n": 9,
+"votes": 4257
+},
+"vic-kew": {
+"adjacency": 0.0502,
+"n": 12,
+"votes": 12796
+},
+"vic-kororoit": {
+"adjacency": 0.178,
+"n": 9,
+"votes": 17378
+},
+"vic-lara": {
+"adjacency": 0.1286,
+"n": 9,
+"votes": 12853
+},
+"vic-laverton": {
+"adjacency": 0.084,
+"n": 12,
+"votes": 23966
+},
+"vic-lowan": {
+"adjacency": 0.1147,
+"n": 10,
+"votes": 7626
+},
+"vic-macedon": {
+"adjacency": 0.1159,
+"n": 11,
+"votes": 16294
+},
+"vic-malvern": {
+"adjacency": 0.0657,
+"n": 8,
+"votes": 12489
+},
+"vic-melbourne": {
+"adjacency": 0.0509,
+"n": 11,
+"votes": 11431
+},
+"vic-melton": {
+"adjacency": 0.0736,
+"n": 16,
+"votes": 30602
+},
+"vic-mildura": {
+"adjacency": 0.0356,
+"n": 8,
+"votes": 4649
+},
+"vic-mill-park": {
+"adjacency": 0.0659,
+"n": 10,
+"votes": 9686
+},
+"vic-monbulk": {
+"adjacency": 0.0339,
+"n": 9,
+"votes": 22552
+},
+"vic-mordialloc": {
+"adjacency": 0.0685,
+"n": 11,
+"votes": 20104
+},
+"vic-mornington": {
+"adjacency": 0.0709,
+"n": 6,
+"votes": 13994
+},
+"vic-morwell": {
+"adjacency": 0.1108,
+"n": 8,
+"votes": 20318
+},
+"vic-mulgrave": {
+"adjacency": 0.026,
+"n": 9,
+"votes": 14522
+},
+"vic-murray-plains": {
+"adjacency": 0.0657,
+"n": 8,
+"votes": 5375
+},
+"vic-narracan": {
+"adjacency": 0.0484,
+"n": 6,
+"votes": 12855
+},
+"vic-narre-warren-north": {
+"adjacency": 0.057,
+"n": 10,
+"votes": 15432
+},
+"vic-narre-warren-south": {
+"adjacency": 0.144,
+"n": 9,
+"votes": 27520
+},
+"vic-nepean": {
+"adjacency": 0.0537,
+"n": 13,
+"votes": 19945
+},
+"vic-niddrie": {
+"adjacency": 0.1021,
+"n": 14,
+"votes": 3981
+},
+"vic-northcote": {
+"adjacency": 0.0776,
+"n": 13,
+"votes": 23680
+},
+"vic-oakleigh": {
+"adjacency": 0.1307,
+"n": 5,
+"votes": 13325
+},
+"vic-ovens-valley": {
+"adjacency": 0.0723,
+"n": 11,
+"votes": 4369
+},
+"vic-pakenham": {
+"adjacency": 0.1177,
+"n": 12,
+"votes": 26030
+},
+"vic-pascoe-vale": {
+"adjacency": 0.1074,
+"n": 14,
+"votes": 25527
+},
+"vic-point-cook": {
+"adjacency": 0.041,
+"n": 12,
+"votes": 13535
+},
+"vic-polwarth": {
+"adjacency": 0.0981,
+"n": 7,
+"votes": 8576
+},
+"vic-prahran": {
+"adjacency": 0.0729,
+"n": 20,
+"votes": 13918
+},
+"vic-preston": {
+"adjacency": 0.0603,
+"n": 15,
+"votes": 19171
+},
+"vic-richmond": {
+"adjacency": 0.0581,
+"n": 12,
+"votes": 17293
+},
+"vic-ringwood": {
+"adjacency": 0.1015,
+"n": 11,
+"votes": 15674
+},
+"vic-ripon": {
+"adjacency": 0.0753,
+"n": 17,
+"votes": 23824
+},
+"vic-rowville": {
+"adjacency": 0.0425,
+"n": 7,
+"votes": 8345
+},
+"vic-shepparton": {
+"adjacency": 0.0541,
+"n": 12,
+"votes": 15196
+},
+"vic-south-barwon": {
+"adjacency": 0.1179,
+"n": 10,
+"votes": 29830
+},
+"vic-south-west-coast": {
+"adjacency": 0.0609,
+"n": 6,
+"votes": 18876
+},
+"vic-st-albans": {
+"adjacency": 0.0362,
+"n": 10,
+"votes": 15040
+},
+"vic-sunbury": {
+"adjacency": 0.1308,
+"n": 14,
+"votes": 5286
+},
+"vic-sydenham": {
+"adjacency": 0.0918,
+"n": 15,
+"votes": 25460
+},
+"vic-tarneit": {
+"adjacency": 0.0782,
+"n": 18,
+"votes": 29939
+},
+"vic-thomastown": {
+"adjacency": 0.1004,
+"n": 6,
+"votes": 18422
+},
+"vic-warrandyte": {
+"adjacency": 0.0257,
+"n": 6,
+"votes": 9013
+},
+"vic-wendouree": {
+"adjacency": 0.0231,
+"n": 9,
+"votes": 16642
+},
+"vic-werribee": {
+"adjacency": 0.0732,
+"n": 10,
+"votes": 31887
+},
+"vic-williamstown": {
+"adjacency": 0.0453,
+"n": 13,
+"votes": 31559
+},
+"vic-yan-yean": {
+"adjacency": 0.0186,
+"n": 9,
+"votes": 18338
+}
+}
+},
 "fed2016": {
 "below": 0.0436,
-"above": 0.03,
+"above": 0.0303,
 "top": 0.0183,
 "card": null,
 "rows": 831,
 "exclusions": 285,
 "by_party": {
 "AJP": {
-"adjacency": 0.1127,
+"adjacency": 0.1129,
 "n": 40
 },
 "FFP": {
-"adjacency": 0.0875,
+"adjacency": 0.0876,
 "n": 26
 },
 "GRN": {
-"adjacency": 0.0777,
+"adjacency": 0.0778,
 "n": 43
 },
 "IND": {
-"adjacency": 0.115,
+"adjacency": 0.1151,
 "n": 47
 },
 "OTH": {
-"adjacency": 0.0993,
-"n": 47
+"adjacency": 0.1005,
+"n": 51
 },
 "RUA": {
-"adjacency": 0.1154,
+"adjacency": 0.1156,
 "n": 28
 }
 },
 "by_ballot_size": {
 "2-5": {
-"adjacency": 0.077,
+"adjacency": 0.0786,
 "n": 37
 },
 "6-7": {
-"adjacency": 0.1006,
+"adjacency": 0.1007,
 "n": 69
 },
 "8-9": {
-"adjacency": 0.0819,
+"adjacency": 0.0814,
 "n": 68
 },
 "10+": {
-"adjacency": 0.0914,
+"adjacency": 0.0915,
 "n": 111
 }
 },
 "by_seat": {
 "fed-197": {
-"adjacency": 0.127,
+"adjacency": 0.1271,
 "n": 9,
 "votes": 20724
 },
 "fed-198": {
-"adjacency": 0.0802,
+"adjacency": 0.0784,
 "n": 10,
 "votes": 28384
 },
 "fed-199": {
-"adjacency": 0.0828,
+"adjacency": 0.0829,
 "n": 14,
 "votes": 27738
 },
 "fed-200": {
-"adjacency": 0.0995,
+"adjacency": 0.0997,
 "n": 9,
 "votes": 25601
 },
 "fed-201": {
-"adjacency": 0.1323,
+"adjacency": 0.1316,
 "n": 7,
 "votes": 15855
 },
 "fed-204": {
-"adjacency": 0.0974,
+"adjacency": 0.0975,
 "n": 6,
 "votes": 23993
 },
 "fed-205": {
-"adjacency": 0.0721,
+"adjacency": 0.0722,
 "n": 4,
 "votes": 20552
 },
 "fed-207": {
-"adjacency": 0.0875,
+"adjacency": 0.0879,
 "n": 14,
 "votes": 30380
 },
 "fed-208": {
-"adjacency": 0.0891,
+"adjacency": 0.089,
 "n": 9,
 "votes": 8987
 },
 "fed-209": {
-"adjacency": 0.0754,
+"adjacency": 0.0764,
 "n": 6,
 "votes": 15327
 },
 "fed-210": {
-"adjacency": 0.1286,
+"adjacency": 0.1287,
 "n": 12,
 "votes": 24666
 },
 "fed-211": {
-"adjacency": 0.1252,
+"adjacency": 0.1254,
 "n": 5,
 "votes": 23029
 },
 "fed-213": {
-"adjacency": 0.076,
+"adjacency": 0.0744,
 "n": 14,
 "votes": 23086
 },
 "fed-214": {
-"adjacency": 0.1136,
+"adjacency": 0.1132,
 "n": 7,
 "votes": 24243
 },
 "fed-215": {
-"adjacency": 0.1409,
+"adjacency": 0.14,
 "n": 7,
 "votes": 4534
 },
 "fed-216": {
-"adjacency": 0.0937,
+"adjacency": 0.0938,
 "n": 5,
 "votes": 20521
 },
 "fed-217": {
-"adjacency": 0.105,
+"adjacency": 0.1052,
 "n": 5,
 "votes": 2813
 },
 "fed-218": {
-"adjacency": 0.1274,
+"adjacency": 0.1271,
 "n": 12,
 "votes": 17834
 },
 "fed-220": {
-"adjacency": 0.0473,
+"adjacency": 0.0475,
 "n": 4,
 "votes": 2774
 },
 "fed-222": {
-"adjacency": 0.0655,
+"adjacency": 0.0676,
 "n": 4,
 "votes": 9670
 },
 "fed-223": {
-"adjacency": 0.0789,
+"adjacency": 0.079,
 "n": 14,
 "votes": 31095
 },
 "fed-224": {
-"adjacency": 0.0042,
+"adjacency": 0.0183,
 "n": 5,
 "votes": 6856
 },
 "fed-225": {
-"adjacency": 0.0625,
+"adjacency": 0.0616,
 "n": 6,
 "votes": 13171
 },
 "fed-226": {
-"adjacency": 0.0694,
+"adjacency": 0.0684,
 "n": 13,
 "votes": 27915
 },
 "fed-227": {
-"adjacency": 0.0734,
+"adjacency": 0.0738,
 "n": 11,
 "votes": 33454
 },
 "fed-228": {
-"adjacency": 0.0939,
+"adjacency": 0.0956,
 "n": 5,
 "votes": 30984
 },
 "fed-229": {
-"adjacency": 0.0626,
+"adjacency": 0.0624,
 "n": 9,
 "votes": 21060
 },
 "fed-230": {
-"adjacency": 0.1516,
+"adjacency": 0.1519,
 "n": 9,
 "votes": 6370
 },
 "fed-231": {
-"adjacency": 0.106,
+"adjacency": 0.1073,
 "n": 16,
 "votes": 21127
 },
 "fed-232": {
-"adjacency": 0.1114,
+"adjacency": 0.1125,
 "n": 4,
 "votes": 4394
 },
 "fed-233": {
-"adjacency": 0.1073,
+"adjacency": 0.1075,
 "n": 5,
 "votes": 12386
 },
 "fed-234": {
-"adjacency": 0.0967,
+"adjacency": 0.0973,
 "n": 15,
 "votes": 34554
 }
 }
 },
 "fed2019": {
-"below": 0.0434,
-"above": 0.0386,
-"top": 0.0144,
+"below": 0.0452,
+"above": 0.0393,
+"top": 0.0157,
 "card": null,
 "rows": 773,
 "exclusions": 269,
 "by_party": {
 "AJP": {
-"adjacency": 0.1301,
+"adjacency": 0.1322,
 "n": 28
 },
 "GRN": {
-"adjacency": 0.0667,
+"adjacency": 0.0688,
 "n": 45
 },
 "IND": {
-"adjacency": 0.1048,
+"adjacency": 0.1069,
 "n": 46
 },
 "OTH": {
-"adjacency": 0.1531,
-"n": 17
+"adjacency": 0.2097,
+"n": 20
 },
 "RUA": {
-"adjacency": 0.1654,
+"adjacency": 0.1675,
 "n": 23
 },
 "UAP": {
-"adjacency": 0.0887,
+"adjacency": 0.0909,
 "n": 58
 }
 },
 "by_ballot_size": {
 "2-5": {
-"adjacency": 0.0661,
+"adjacency": 0.0694,
 "n": 31
 },
 "6-7": {
-"adjacency": 0.1051,
+"adjacency": 0.1077,
 "n": 101
 },
 "8-9": {
-"adjacency": 0.0973,
+"adjacency": 0.1029,
 "n": 108
 },
 "10+": {
-"adjacency": 0.0863,
+"adjacency": 0.0884,
 "n": 29
 }
 },
 "by_seat": {
 "fed-197": {
-"adjacency": 0.039,
+"adjacency": 0.0411,
 "n": 4,
 "votes": 10154
 },
 "fed-198": {
-"adjacency": 0.1736,
+"adjacency": 0.1758,
 "n": 7,
 "votes": 31296
 },
 "fed-200": {
-"adjacency": 0.1469,
+"adjacency": 0.149,
 "n": 6,
 "votes": 19985
 },
 "fed-203": {
-"adjacency": 0.1288,
+"adjacency": 0.1649,
 "n": 10,
 "votes": 25416
 },
 "fed-204": {
-"adjacency": 0.1624,
+"adjacency": 0.1638,
 "n": 12,
 "votes": 21917
 },
 "fed-205": {
-"adjacency": 0.0644,
+"adjacency": 0.0666,
 "n": 11,
 "votes": 25994
 },
 "fed-207": {
-"adjacency": 0.1012,
+"adjacency": 0.1034,
 "n": 10,
 "votes": 27873
 },
 "fed-209": {
-"adjacency": 0.1118,
+"adjacency": 0.1139,
 "n": 9,
 "votes": 23615
 },
 "fed-210": {
-"adjacency": 0.0874,
+"adjacency": 0.0913,
 "n": 9,
 "votes": 25967
 },
 "fed-211": {
-"adjacency": 0.1745,
+"adjacency": 0.1766,
 "n": 10,
 "votes": 16510
 },
 "fed-213": {
-"adjacency": 0.0742,
+"adjacency": 0.0816,
 "n": 8,
 "votes": 21749
 },
 "fed-214": {
-"adjacency": 0.0588,
+"adjacency": 0.0609,
 "n": 6,
 "votes": 20029
 },
 "fed-215": {
-"adjacency": 0.0175,
+"adjacency": 0.0196,
 "n": 6,
 "votes": 28278
 },
 "fed-216": {
-"adjacency": 0.0436,
+"adjacency": 0.0457,
 "n": 4,
 "votes": 14048
 },
 "fed-217": {
-"adjacency": 0.1172,
+"adjacency": 0.1193,
 "n": 5,
 "votes": 5366
 },
 "fed-218": {
-"adjacency": 0.093,
+"adjacency": 0.0951,
 "n": 8,
 "votes": 23139
 },
 "fed-219": {
-"adjacency": 0.1494,
+"adjacency": 0.1516,
 "n": 6,
 "votes": 18552
 },
 "fed-220": {
-"adjacency": 0.0425,
+"adjacency": 0.0446,
 "n": 4,
 "votes": 5564
 },
 "fed-221": {
-"adjacency": 0.0399,
+"adjacency": 0.042,
 "n": 9,
 "votes": 32495
 },
 "fed-222": {
-"adjacency": 0.0684,
+"adjacency": 0.0832,
 "n": 5,
 "votes": 10118
 },
 "fed-223": {
-"adjacency": 0.1142,
+"adjacency": 0.1163,
 "n": 8,
 "votes": 20271
 },
 "fed-224": {
-"adjacency": 0.055,
+"adjacency": 0.0575,
 "n": 17,
 "votes": 52749
 },
 "fed-226": {
-"adjacency": 0.1005,
+"adjacency": 0.1026,
 "n": 9,
 "votes": 22051
 },
 "fed-228": {
-"adjacency": 0.1754,
+"adjacency": 0.1775,
 "n": 7,
 "votes": 9077
 },
 "fed-229": {
-"adjacency": 0.051,
+"adjacency": 0.0531,
 "n": 6,
 "votes": 8505
 },
 "fed-232": {
-"adjacency": 0.0776,
+"adjacency": 0.0797,
 "n": 7,
 "votes": 18653
 },
 "fed-233": {
-"adjacency": 0.0346,
+"adjacency": 0.0367,
 "n": 5,
 "votes": 29268
 },
 "fed-234": {
-"adjacency": 0.0659,
+"adjacency": 0.0681,
 "n": 5,
 "votes": 33236
 },
 "fed-309": {
-"adjacency": -0.0338,
+"adjacency": -0.0317,
 "n": 4,
 "votes": 28702
 },
 "fed-320": {
-"adjacency": 0.1672,
+"adjacency": 0.1693,
 "n": 9,
 "votes": 16038
 },
 "fed-321": {
-"adjacency": 0.0721,
+"adjacency": 0.0675,
 "n": 5,
 "votes": 12714
 },
 "fed-322": {
-"adjacency": 0.0341,
+"adjacency": 0.0362,
 "n": 12,
 "votes": 34943
 },
 "fed-323": {
-"adjacency": 0.1831,
+"adjacency": 0.1852,
 "n": 6,
 "votes": 27806
 },
 "fed-324": {
-"adjacency": 0.091,
+"adjacency": 0.0931,
 "n": 10,
 "votes": 19588
 }
@@ -2363,82 +3451,86 @@
 },
 "fed2022": {
 "below": 0.0413,
-"above": 0.0309,
-"top": 0.0206,
+"above": 0.031,
+"top": 0.0207,
 "card": null,
 "rows": 1227,
 "exclusions": 425,
 "by_party": {
 "AJP": {
-"adjacency": 0.1215,
+"adjacency": 0.1216,
 "n": 28
 },
 "CYA": {
-"adjacency": 0.1489,
-"n": 51
+"adjacency": 0.1516,
+"n": 43
 },
 "GRN": {
-"adjacency": 0.0819,
+"adjacency": 0.082,
 "n": 54
 },
 "IND": {
-"adjacency": 0.08,
+"adjacency": 0.0801,
 "n": 36
 },
 "LDP": {
-"adjacency": 0.0775,
+"adjacency": 0.0776,
 "n": 61
 },
 "ONP": {
-"adjacency": 0.0863,
+"adjacency": 0.0864,
 "n": 69
 },
+"OTH": {
+"adjacency": 0.1722,
+"n": 22
+},
 "UAP": {
-"adjacency": 0.0916,
+"adjacency": 0.0918,
 "n": 60
 },
 "VSP": {
-"adjacency": 0.1401,
+"adjacency": 0.1403,
 "n": 17
 }
 },
 "by_ballot_size": {
 "6-7": {
-"adjacency": 0.0992,
+"adjacency": 0.0993,
 "n": 79
 },
 "8-9": {
-"adjacency": 0.0857,
+"adjacency": 0.0858,
 "n": 220
 },
 "10+": {
-"adjacency": 0.0723,
+"adjacency": 0.0726,
 "n": 126
 }
 },
 "by_seat": {
 "fed-197": {
-"adjacency": 0.0819,
+"adjacency": 0.0823,
 "n": 9,
 "votes": 31158
 },
 "fed-198": {
-"adjacency": 0.0687,
+"adjacency": 0.0691,
 "n": 11,
 "votes": 36494
 },
 "fed-200": {
-"adjacency": 0.0617,
+"adjacency": 0.0619,
 "n": 6,
 "votes": 7479
 },
 "fed-201": {
-"adjacency": 0.1401,
+"adjacency": 0.1402,
 "n": 5,
 "votes": 25553
 },
 "fed-203": {
-"adjacency": 0.1541,
+"adjacency": 0.1545,
 "n": 6,
 "votes": 17431
 },
@@ -2448,47 +3540,47 @@
 "votes": 48718
 },
 "fed-205": {
-"adjacency": 0.0647,
+"adjacency": 0.0655,
 "n": 20,
 "votes": 32546
 },
 "fed-208": {
-"adjacency": 0.0503,
+"adjacency": 0.0504,
 "n": 13,
 "votes": 45519
 },
 "fed-209": {
-"adjacency": 0.0896,
+"adjacency": 0.0895,
 "n": 14,
 "votes": 25392
 },
 "fed-210": {
-"adjacency": 0.0868,
+"adjacency": 0.0869,
 "n": 12,
 "votes": 28181
 },
 "fed-211": {
-"adjacency": 0.161,
+"adjacency": 0.1611,
 "n": 13,
 "votes": 34224
 },
 "fed-212": {
-"adjacency": 0.0918,
+"adjacency": 0.0921,
 "n": 11,
 "votes": 36380
 },
 "fed-213": {
-"adjacency": 0.0951,
+"adjacency": 0.0952,
 "n": 7,
 "votes": 33130
 },
 "fed-214": {
-"adjacency": 0.1337,
+"adjacency": 0.132,
 "n": 12,
 "votes": 17070
 },
 "fed-215": {
-"adjacency": 0.1307,
+"adjacency": 0.1308,
 "n": 10,
 "votes": 9965
 },
@@ -2498,17 +3590,17 @@
 "votes": 35394
 },
 "fed-217": {
-"adjacency": 0.0687,
+"adjacency": 0.0688,
 "n": 7,
 "votes": 36389
 },
 "fed-218": {
-"adjacency": 0.0648,
+"adjacency": 0.0649,
 "n": 15,
 "votes": 38703
 },
 "fed-219": {
-"adjacency": 0.1119,
+"adjacency": 0.1121,
 "n": 7,
 "votes": 11260
 },
@@ -2518,12 +3610,12 @@
 "votes": 39474
 },
 "fed-221": {
-"adjacency": 0.0961,
+"adjacency": 0.0963,
 "n": 15,
 "votes": 5374
 },
 "fed-222": {
-"adjacency": 0.1439,
+"adjacency": 0.1438,
 "n": 12,
 "votes": 38208
 },
@@ -2533,22 +3625,22 @@
 "votes": 34140
 },
 "fed-224": {
-"adjacency": 0.0621,
+"adjacency": 0.0619,
 "n": 10,
 "votes": 30146
 },
 "fed-225": {
-"adjacency": 0.1084,
+"adjacency": 0.1088,
 "n": 11,
 "votes": 15222
 },
 "fed-226": {
-"adjacency": 0.1156,
+"adjacency": 0.1157,
 "n": 9,
 "votes": 39054
 },
 "fed-228": {
-"adjacency": 0.0614,
+"adjacency": 0.0615,
 "n": 11,
 "votes": 9038
 },
@@ -2558,42 +3650,42 @@
 "votes": 8013
 },
 "fed-232": {
-"adjacency": 0.1116,
+"adjacency": 0.1117,
 "n": 8,
 "votes": 37797
 },
 "fed-233": {
-"adjacency": 0.1049,
+"adjacency": 0.1051,
 "n": 10,
 "votes": 21906
 },
 "fed-234": {
-"adjacency": 0.0449,
+"adjacency": 0.0459,
 "n": 13,
 "votes": 39675
 },
 "fed-309": {
-"adjacency": 0.1585,
+"adjacency": 0.1554,
 "n": 11,
 "votes": 44408
 },
 "fed-320": {
-"adjacency": 0.0899,
+"adjacency": 0.0908,
 "n": 10,
 "votes": 37823
 },
 "fed-321": {
-"adjacency": 0.1246,
+"adjacency": 0.1247,
 "n": 7,
 "votes": 5519
 },
 "fed-322": {
-"adjacency": 0.1641,
+"adjacency": 0.1642,
 "n": 9,
 "votes": 7991
 },
 "fed-323": {
-"adjacency": 0.0484,
+"adjacency": 0.0485,
 "n": 10,
 "votes": 46690
 },
@@ -2603,255 +3695,259 @@
 "votes": 58408
 },
 "fed-326": {
-"adjacency": 0.0876,
+"adjacency": 0.0889,
 "n": 16,
 "votes": 38817
 },
 "fed-328": {
-"adjacency": 0.0973,
+"adjacency": 0.0974,
 "n": 10,
 "votes": 29300
 }
 }
 },
 "fed2025": {
-"below": 0.0415,
-"above": 0.0259,
-"top": 0.0237,
+"below": 0.0404,
+"above": 0.0251,
+"top": 0.0236,
 "card": null,
 "rows": 889,
 "exclusions": 315,
 "by_party": {
 "CYA": {
-"adjacency": 0.147,
-"n": 32
+"adjacency": 0.124,
+"n": 25
 },
 "FFP": {
-"adjacency": 0.1172,
+"adjacency": 0.1151,
 "n": 45
 },
 "GRN": {
-"adjacency": 0.0876,
+"adjacency": 0.0867,
 "n": 44
 },
 "IND": {
-"adjacency": 0.0713,
-"n": 42
+"adjacency": 0.0704,
+"n": 44
 },
 "LCP": {
-"adjacency": 0.1186,
+"adjacency": 0.1177,
 "n": 22
 },
+"LDP": {
+"adjacency": 0.1,
+"n": 28
+},
 "ONP": {
-"adjacency": 0.072,
+"adjacency": 0.0711,
 "n": 60
 },
 "OTH": {
-"adjacency": 0.1317,
-"n": 40
+"adjacency": 0.1877,
+"n": 17
 }
 },
 "by_ballot_size": {
 "2-5": {
-"adjacency": 0.0766,
+"adjacency": 0.0757,
 "n": 16
 },
 "6-7": {
-"adjacency": 0.0779,
+"adjacency": 0.0762,
 "n": 127
 },
 "8-9": {
-"adjacency": 0.0957,
+"adjacency": 0.0929,
 "n": 138
 },
 "10+": {
-"adjacency": 0.0906,
+"adjacency": 0.0911,
 "n": 34
 }
 },
 "by_seat": {
 "fed-197": {
-"adjacency": 0.1666,
+"adjacency": 0.1623,
 "n": 11,
 "votes": 11687
 },
 "fed-198": {
-"adjacency": 0.0623,
+"adjacency": 0.0622,
 "n": 9,
 "votes": 33498
 },
 "fed-200": {
-"adjacency": 0.0963,
+"adjacency": 0.0953,
 "n": 13,
 "votes": 37859
 },
 "fed-201": {
-"adjacency": 0.0692,
+"adjacency": 0.0673,
 "n": 9,
 "votes": 41773
 },
 "fed-203": {
-"adjacency": 0.0864,
+"adjacency": 0.0884,
 "n": 21,
 "votes": 51887
 },
 "fed-204": {
-"adjacency": 0.1329,
+"adjacency": 0.1292,
 "n": 9,
 "votes": 57053
 },
 "fed-205": {
-"adjacency": 0.0666,
+"adjacency": 0.0651,
 "n": 8,
 "votes": 26295
 },
 "fed-208": {
-"adjacency": 0.1654,
+"adjacency": 0.1655,
 "n": 6,
 "votes": 44695
 },
 "fed-209": {
-"adjacency": 0.0303,
+"adjacency": 0.0306,
 "n": 9,
 "votes": 19099
 },
 "fed-210": {
-"adjacency": 0.0693,
+"adjacency": 0.0661,
 "n": 11,
 "votes": 36725
 },
 "fed-211": {
-"adjacency": 0.0798,
+"adjacency": 0.0862,
 "n": 7,
 "votes": 11671
 },
 "fed-212": {
-"adjacency": 0.0542,
+"adjacency": 0.0533,
 "n": 4,
 "votes": 7856
 },
 "fed-213": {
-"adjacency": 0.0349,
+"adjacency": 0.0341,
 "n": 5,
 "votes": 26409
 },
 "fed-214": {
-"adjacency": -0.0094,
+"adjacency": -0.0056,
 "n": 8,
 "votes": 35806
 },
 "fed-216": {
-"adjacency": 0.1197,
+"adjacency": 0.1188,
 "n": 6,
 "votes": 39872
 },
 "fed-217": {
-"adjacency": 0.135,
+"adjacency": 0.1227,
 "n": 6,
 "votes": 33333
 },
 "fed-218": {
-"adjacency": 0.041,
+"adjacency": 0.0412,
 "n": 10,
 "votes": 14911
 },
 "fed-219": {
-"adjacency": 0.0585,
+"adjacency": 0.0576,
 "n": 5,
 "votes": 20996
 },
 "fed-220": {
-"adjacency": 0.0435,
+"adjacency": 0.0428,
 "n": 8,
 "votes": 38624
 },
 "fed-221": {
-"adjacency": 0.1424,
+"adjacency": 0.1368,
 "n": 8,
 "votes": 14232
 },
 "fed-222": {
-"adjacency": 0.0596,
+"adjacency": 0.0593,
 "n": 7,
 "votes": 33761
 },
 "fed-223": {
-"adjacency": 0.1491,
+"adjacency": 0.1582,
 "n": 5,
 "votes": 9009
 },
 "fed-224": {
-"adjacency": 0.158,
+"adjacency": 0.1521,
 "n": 9,
 "votes": 18834
 },
 "fed-226": {
-"adjacency": 0.0992,
+"adjacency": 0.0949,
 "n": 11,
 "votes": 46032
 },
 "fed-228": {
-"adjacency": -0.0267,
+"adjacency": -0.019,
 "n": 8,
 "votes": 11525
 },
 "fed-229": {
-"adjacency": 0.0427,
+"adjacency": 0.0445,
 "n": 9,
 "votes": 32537
 },
 "fed-232": {
-"adjacency": 0.2006,
+"adjacency": 0.1829,
 "n": 8,
 "votes": 51749
 },
 "fed-233": {
-"adjacency": 0.1121,
+"adjacency": 0.1105,
 "n": 12,
 "votes": 19556
 },
 "fed-234": {
-"adjacency": 0.0561,
+"adjacency": 0.0502,
 "n": 10,
 "votes": 34273
 },
 "fed-309": {
-"adjacency": 0.1301,
+"adjacency": 0.1322,
 "n": 8,
 "votes": 23534
 },
 "fed-320": {
-"adjacency": 0.1194,
+"adjacency": 0.1185,
 "n": 4,
 "votes": 6181
 },
 "fed-321": {
-"adjacency": 0.0791,
+"adjacency": 0.0782,
 "n": 7,
 "votes": 42512
 },
 "fed-322": {
-"adjacency": 0.0389,
+"adjacency": 0.0368,
 "n": 7,
 "votes": 31902
 },
 "fed-323": {
-"adjacency": 0.1699,
+"adjacency": 0.171,
 "n": 10,
 "votes": 33203
 },
 "fed-324": {
-"adjacency": 0.0669,
+"adjacency": 0.0543,
 "n": 9,
 "votes": 30076
 },
 "fed-326": {
-"adjacency": 0.0329,
+"adjacency": 0.0322,
 "n": 6,
 "votes": 31102
 },
 "fed-328": {
-"adjacency": 0.0706,
+"adjacency": 0.0777,
 "n": 10,
 "votes": 40681
 }
@@ -2859,560 +3955,645 @@
 }
 },
 "seats": {
-"n_seats": 68,
+"n_seats": 85,
 "correlations": {
 "english_not_well": {
-"r": 0.303,
-"n": 68
+"r": 0.23,
+"n": 85
 },
 "other_language_home": {
-"r": 0.321,
-"n": 68
+"r": 0.217,
+"n": 85
 },
 "born_overseas": {
-"r": 0.219,
-"n": 68
+"r": 0.14,
+"n": 85
 },
 "bachelor_or_higher": {
-"r": -0.117,
-"n": 68
+"r": -0.187,
+"n": 85
 },
 "year12": {
-"r": -0.032,
-"n": 68
+"r": -0.109,
+"n": 85
 },
 "age_median": {
-"r": -0.092,
-"n": 68
+"r": -0.162,
+"n": 85
 },
 "age_65_plus": {
-"r": -0.115,
-"n": 68
+"r": -0.132,
+"n": 85
 },
 "adults_18_34": {
-"r": -0.027,
-"n": 68
+"r": 0.032,
+"n": 85
 },
 "income_household_median": {
-"r": 0.033,
-"n": 68
+"r": -0.075,
+"n": 85
 },
 "income_household_under_1000": {
-"r": -0.044,
-"n": 68
+"r": 0.039,
+"n": 85
 },
 "occupation_labourers": {
-"r": 0.059,
-"n": 68
+"r": 0.144,
+"n": 85
 },
 "occupation_professionals": {
-"r": -0.133,
-"n": 68
+"r": -0.185,
+"n": 85
 },
 "religion_no_religion_so_described": {
-"r": -0.42,
-"n": 68
+"r": -0.318,
+"n": 85
 },
 "flat_apartment": {
-"r": -0.259,
-"n": 68
+"r": -0.246,
+"n": 85
 }
 },
 "highest": [
 {
-"contest": "vic-kew",
-"name": "Kew",
-"d": 0.3098,
-"n": 9
+"contest": "vic-kororoit",
+"name": "Kororoit",
+"d": 0.1921,
+"n": 21
 },
 {
 "contest": "vic-greenvale",
 "name": "Greenvale",
-"d": 0.236,
-"n": 8
-},
-{
-"contest": "vic-ringwood",
-"name": "Ringwood",
-"d": 0.2331,
-"n": 12
-},
-{
-"contest": "vic-point-cook",
-"name": "Point Cook",
-"d": 0.2267,
-"n": 23
-},
-{
-"contest": "vic-broadmeadows",
-"name": "Broadmeadows",
-"d": 0.2149,
-"n": 11
-},
-{
-"contest": "vic-kororoit",
-"name": "Kororoit",
-"d": 0.2027,
-"n": 12
+"d": 0.1911,
+"n": 21
 },
 {
 "contest": "vic-sunbury",
 "name": "Sunbury",
-"d": 0.2021,
-"n": 19
+"d": 0.1719,
+"n": 33
 },
 {
-"contest": "vic-nepean",
-"name": "Nepean",
-"d": 0.1987,
-"n": 14
+"contest": "vic-ringwood",
+"name": "Ringwood",
+"d": 0.1702,
+"n": 23
 },
 {
-"contest": "vic-clarinda",
-"name": "Clarinda",
-"d": 0.1917,
-"n": 8
+"contest": "vic-point-cook",
+"name": "Point Cook",
+"d": 0.163,
+"n": 35
 },
 {
-"contest": "vic-preston",
-"name": "Preston",
-"d": 0.1836,
-"n": 14
+"contest": "vic-kew",
+"name": "Kew",
+"d": 0.1615,
+"n": 21
+},
+{
+"contest": "vic-pascoe-vale",
+"name": "Pascoe Vale",
+"d": 0.1504,
+"n": 37
+},
+{
+"contest": "vic-broadmeadows",
+"name": "Broadmeadows",
+"d": 0.1498,
+"n": 23
 },
 {
 "contest": "vic-melton",
 "name": "Melton",
-"d": 0.1802,
-"n": 38
+"d": 0.1486,
+"n": 54
 },
 {
-"contest": "vic-williamstown",
-"name": "Williamstown",
-"d": 0.1777,
-"n": 9
+"contest": "vic-clarinda",
+"name": "Clarinda",
+"d": 0.1446,
+"n": 16
+},
+{
+"contest": "vic-south-west-coast",
+"name": "South-West Coast",
+"d": 0.1399,
+"n": 31
+},
+{
+"contest": "vic-lara",
+"name": "Lara",
+"d": 0.1382,
+"n": 13
 }
 ],
 "lowest": [
 {
-"contest": "vic-oakleigh",
-"name": "Oakleigh",
-"d": 0.0127,
-"n": 12
-},
-{
-"contest": "vic-polwarth",
-"name": "Polwarth",
-"d": 0.0209,
+"contest": "vic-kalkallo",
+"name": "Kalkallo",
+"d": 0.0287,
 "n": 9
 },
 {
 "contest": "vic-mornington",
 "name": "Mornington",
-"d": 0.0224,
-"n": 11
+"d": 0.0395,
+"n": 17
 },
 {
 "contest": "vic-footscray",
 "name": "Footscray",
-"d": 0.0471,
-"n": 13
+"d": 0.0435,
+"n": 37
 },
 {
-"contest": "vic-bendigo-east",
-"name": "Bendigo East",
-"d": 0.0505,
-"n": 11
+"contest": "vic-oakleigh",
+"name": "Oakleigh",
+"d": 0.0474,
+"n": 17
 },
 {
-"contest": "vic-macedon",
-"name": "Macedon",
-"d": 0.0518,
-"n": 10
+"contest": "vic-polwarth",
+"name": "Polwarth",
+"d": 0.0547,
+"n": 16
 },
 {
 "contest": "vic-monbulk",
 "name": "Monbulk",
-"d": 0.067,
-"n": 24
+"d": 0.0579,
+"n": 33
 },
 {
 "contest": "vic-brunswick",
 "name": "Brunswick",
-"d": 0.0699,
-"n": 31
+"d": 0.0621,
+"n": 41
 },
 {
-"contest": "vic-prahran",
-"name": "Prahran",
-"d": 0.0763,
-"n": 16
+"contest": "vic-murray-plains",
+"name": "Murray Plains",
+"d": 0.0657,
+"n": 8
 },
 {
-"contest": "vic-albert-park",
-"name": "Albert Park",
-"d": 0.0772,
-"n": 26
+"contest": "vic-malvern",
+"name": "Malvern",
+"d": 0.0657,
+"n": 8
 },
 {
-"contest": "vic-ivanhoe",
-"name": "Ivanhoe",
-"d": 0.082,
-"n": 20
+"contest": "vic-mill-park",
+"name": "Mill Park",
+"d": 0.0659,
+"n": 10
 },
 {
-"contest": "vic-narre-warren-south",
-"name": "Narre Warren South",
-"d": 0.084,
-"n": 13
+"contest": "vic-rowville",
+"name": "Rowville",
+"d": 0.0669,
+"n": 15
+},
+{
+"contest": "vic-hawthorn",
+"name": "Hawthorn",
+"d": 0.0708,
+"n": 24
 }
 ],
 "seats": {
 "vic-albert-park": {
-"d": 0.0772,
-"n": 26,
+"d": 0.0808,
+"n": 32,
 "name": "Albert Park"
 },
 "vic-ashwood": {
-"d": 0.1143,
-"n": 9,
+"d": 0.0859,
+"n": 17,
 "name": "Ashwood"
 },
 "vic-bass": {
-"d": 0.0977,
-"n": 31,
+"d": 0.0796,
+"n": 36,
 "name": "Bass"
 },
 "vic-bayswater": {
-"d": 0.1193,
-"n": 16,
+"d": 0.1104,
+"n": 25,
 "name": "Bayswater"
 },
 "vic-bellarine": {
-"d": 0.109,
-"n": 22,
+"d": 0.0802,
+"n": 33,
 "name": "Bellarine"
 },
 "vic-benambra": {
-"d": 0.1505,
-"n": 13,
+"d": 0.0991,
+"n": 22,
 "name": "Benambra"
 },
 "vic-bendigo-east": {
-"d": 0.0505,
-"n": 11,
+"d": 0.1113,
+"n": 21,
 "name": "Bendigo East"
 },
 "vic-bendigo-west": {
-"d": 0.0974,
-"n": 14,
+"d": 0.0958,
+"n": 22,
 "name": "Bendigo West"
 },
 "vic-bentleigh": {
-"d": 0.1399,
-"n": 18,
+"d": 0.121,
+"n": 25,
 "name": "Bentleigh"
 },
+"vic-berwick": {
+"d": 0.0737,
+"n": 18,
+"name": "Berwick"
+},
 "vic-box-hill": {
-"d": 0.0919,
-"n": 12,
+"d": 0.0945,
+"n": 21,
 "name": "Box Hill"
 },
 "vic-brighton": {
-"d": 0.1075,
-"n": 14,
+"d": 0.0839,
+"n": 24,
 "name": "Brighton"
 },
 "vic-broadmeadows": {
-"d": 0.2149,
-"n": 11,
+"d": 0.1498,
+"n": 23,
 "name": "Broadmeadows"
 },
 "vic-brunswick": {
-"d": 0.0699,
-"n": 31,
+"d": 0.0621,
+"n": 41,
 "name": "Brunswick"
 },
 "vic-bulleen": {
-"d": 0.1334,
-"n": 9,
+"d": 0.1355,
+"n": 18,
 "name": "Bulleen"
 },
+"vic-bundoora": {
+"d": 0.1012,
+"n": 15,
+"name": "Bundoora"
+},
+"vic-carrum": {
+"d": 0.0754,
+"n": 11,
+"name": "Carrum"
+},
 "vic-caulfield": {
-"d": 0.0916,
-"n": 12,
+"d": 0.0911,
+"n": 21,
 "name": "Caulfield"
 },
 "vic-clarinda": {
-"d": 0.1917,
-"n": 8,
+"d": 0.1446,
+"n": 16,
 "name": "Clarinda"
 },
 "vic-cranbourne": {
-"d": 0.1284,
-"n": 18,
+"d": 0.1231,
+"n": 26,
 "name": "Cranbourne"
 },
+"vic-croydon": {
+"d": 0.0979,
+"n": 16,
+"name": "Croydon"
+},
+"vic-dandenong": {
+"d": 0.1209,
+"n": 11,
+"name": "Dandenong"
+},
 "vic-eildon": {
-"d": 0.1186,
-"n": 17,
+"d": 0.0795,
+"n": 25,
 "name": "Eildon"
 },
 "vic-eltham": {
-"d": 0.1705,
-"n": 13,
+"d": 0.1025,
+"n": 22,
 "name": "Eltham"
 },
 "vic-essendon": {
-"d": 0.0971,
-"n": 19,
+"d": 0.075,
+"n": 28,
 "name": "Essendon"
 },
 "vic-eureka": {
-"d": 0.1157,
-"n": 16,
+"d": 0.1096,
+"n": 27,
 "name": "Eureka"
 },
 "vic-euroa": {
-"d": 0.0959,
-"n": 14,
+"d": 0.076,
+"n": 23,
 "name": "Euroa"
 },
+"vic-evelyn": {
+"d": 0.1371,
+"n": 14,
+"name": "Evelyn"
+},
 "vic-footscray": {
-"d": 0.0471,
-"n": 13,
+"d": 0.0435,
+"n": 37,
 "name": "Footscray"
 },
 "vic-frankston": {
-"d": 0.1446,
-"n": 41,
+"d": 0.119,
+"n": 56,
 "name": "Frankston"
 },
 "vic-geelong": {
-"d": 0.1387,
-"n": 29,
+"d": 0.1122,
+"n": 38,
 "name": "Geelong"
 },
+"vic-gippsland-south": {
+"d": 0.0717,
+"n": 9,
+"name": "Gippsland South"
+},
 "vic-glen-waverley": {
-"d": 0.1319,
-"n": 8,
+"d": 0.0742,
+"n": 18,
 "name": "Glen Waverley"
 },
 "vic-greenvale": {
-"d": 0.236,
-"n": 8,
+"d": 0.1911,
+"n": 21,
 "name": "Greenvale"
 },
 "vic-hastings": {
-"d": 0.1098,
-"n": 9,
+"d": 0.1242,
+"n": 16,
 "name": "Hastings"
 },
 "vic-hawthorn": {
-"d": 0.0904,
-"n": 16,
+"d": 0.0708,
+"n": 24,
 "name": "Hawthorn"
 },
 "vic-ivanhoe": {
-"d": 0.082,
-"n": 20,
+"d": 0.0899,
+"n": 28,
 "name": "Ivanhoe"
 },
-"vic-kew": {
-"d": 0.3098,
+"vic-kalkallo": {
+"d": 0.0287,
 "n": 9,
+"name": "Kalkallo"
+},
+"vic-kew": {
+"d": 0.1615,
+"n": 21,
 "name": "Kew"
 },
 "vic-kororoit": {
-"d": 0.2027,
-"n": 12,
+"d": 0.1921,
+"n": 21,
 "name": "Kororoit"
 },
-"vic-laverton": {
-"d": 0.1547,
+"vic-lara": {
+"d": 0.1382,
 "n": 13,
+"name": "Lara"
+},
+"vic-laverton": {
+"d": 0.1208,
+"n": 25,
 "name": "Laverton"
 },
-"vic-macedon": {
-"d": 0.0518,
+"vic-lowan": {
+"d": 0.1147,
 "n": 10,
+"name": "Lowan"
+},
+"vic-macedon": {
+"d": 0.0854,
+"n": 21,
 "name": "Macedon"
 },
+"vic-malvern": {
+"d": 0.0657,
+"n": 8,
+"name": "Malvern"
+},
 "vic-melbourne": {
-"d": 0.0943,
-"n": 30,
+"d": 0.0827,
+"n": 41,
 "name": "Melbourne"
 },
 "vic-melton": {
-"d": 0.1802,
-"n": 38,
+"d": 0.1486,
+"n": 54,
 "name": "Melton"
 },
 "vic-mildura": {
-"d": 0.1235,
-"n": 31,
+"d": 0.1054,
+"n": 39,
 "name": "Mildura"
 },
+"vic-mill-park": {
+"d": 0.0659,
+"n": 10,
+"name": "Mill Park"
+},
 "vic-monbulk": {
-"d": 0.067,
-"n": 24,
+"d": 0.0579,
+"n": 33,
 "name": "Monbulk"
 },
 "vic-mordialloc": {
-"d": 0.1072,
-"n": 26,
+"d": 0.0957,
+"n": 37,
 "name": "Mordialloc"
 },
 "vic-mornington": {
-"d": 0.0224,
-"n": 11,
+"d": 0.0395,
+"n": 17,
 "name": "Mornington"
 },
 "vic-morwell": {
-"d": 0.0932,
-"n": 39,
+"d": 0.0962,
+"n": 47,
 "name": "Morwell"
 },
+"vic-mulgrave": {
+"d": 0.1013,
+"n": 14,
+"name": "Mulgrave"
+},
+"vic-murray-plains": {
+"d": 0.0657,
+"n": 8,
+"name": "Murray Plains"
+},
 "vic-narre-warren-north": {
-"d": 0.1198,
-"n": 22,
+"d": 0.1002,
+"n": 32,
 "name": "Narre Warren North"
 },
 "vic-narre-warren-south": {
-"d": 0.084,
-"n": 13,
+"d": 0.1085,
+"n": 22,
 "name": "Narre Warren South"
 },
 "vic-nepean": {
-"d": 0.1987,
-"n": 14,
+"d": 0.1289,
+"n": 27,
 "name": "Nepean"
 },
 "vic-niddrie": {
-"d": 0.1548,
-"n": 22,
+"d": 0.1343,
+"n": 36,
 "name": "Niddrie"
 },
 "vic-northcote": {
-"d": 0.1046,
-"n": 32,
+"d": 0.0968,
+"n": 45,
 "name": "Northcote"
 },
 "vic-oakleigh": {
-"d": 0.0127,
-"n": 12,
+"d": 0.0474,
+"n": 17,
 "name": "Oakleigh"
 },
+"vic-ovens-valley": {
+"d": 0.0865,
+"n": 15,
+"name": "Ovens Valley"
+},
+"vic-pakenham": {
+"d": 0.1177,
+"n": 12,
+"name": "Pakenham"
+},
 "vic-pascoe-vale": {
-"d": 0.1766,
-"n": 23,
+"d": 0.1504,
+"n": 37,
 "name": "Pascoe Vale"
 },
 "vic-point-cook": {
-"d": 0.2267,
-"n": 23,
+"d": 0.163,
+"n": 35,
 "name": "Point Cook"
 },
 "vic-polwarth": {
-"d": 0.0209,
-"n": 9,
+"d": 0.0547,
+"n": 16,
 "name": "Polwarth"
 },
 "vic-prahran": {
-"d": 0.0763,
-"n": 16,
+"d": 0.0744,
+"n": 36,
 "name": "Prahran"
 },
 "vic-preston": {
-"d": 0.1836,
-"n": 14,
+"d": 0.1198,
+"n": 29,
 "name": "Preston"
 },
 "vic-richmond": {
-"d": 0.1162,
-"n": 29,
+"d": 0.0992,
+"n": 41,
 "name": "Richmond"
 },
 "vic-ringwood": {
-"d": 0.2331,
-"n": 12,
+"d": 0.1702,
+"n": 23,
 "name": "Ringwood"
 },
 "vic-ripon": {
-"d": 0.0981,
-"n": 34,
+"d": 0.0905,
+"n": 51,
 "name": "Ripon"
 },
 "vic-rowville": {
-"d": 0.0883,
-"n": 8,
+"d": 0.0669,
+"n": 15,
 "name": "Rowville"
+},
+"vic-shepparton": {
+"d": 0.0786,
+"n": 39,
+"name": "Shepparton"
+},
+"vic-south-barwon": {
+"d": 0.1275,
+"n": 41,
+"name": "South Barwon"
+},
+"vic-south-west-coast": {
+"d": 0.1399,
+"n": 31,
+"name": "South-West Coast"
+},
+"vic-st-albans": {
+"d": 0.0718,
+"n": 22,
+"name": "St Albans"
+},
+"vic-sunbury": {
+"d": 0.1719,
+"n": 33,
+"name": "Sunbury"
+},
+"vic-sydenham": {
+"d": 0.1162,
+"n": 23,
+"name": "Sydenham"
+},
+"vic-tarneit": {
+"d": 0.1067,
+"n": 35,
+"name": "Tarneit"
+},
+"vic-warrandyte": {
+"d": 0.0817,
+"n": 12,
+"name": "Warrandyte"
+},
+"vic-wendouree": {
+"d": 0.0958,
+"n": 29,
+"name": "Wendouree"
+},
+"vic-werribee": {
+"d": 0.1344,
+"n": 40,
+"name": "Werribee"
+},
+"vic-williamstown": {
+"d": 0.0995,
+"n": 22,
+"name": "Williamstown"
+},
+"vic-yan-yean": {
+"d": 0.0724,
+"n": 25,
+"name": "Yan Yean"
 },
 "vic-sandringham": {
 "d": 0.0936,
 "n": 17,
 "name": "Sandringham"
-},
-"vic-shepparton": {
-"d": 0.0895,
-"n": 27,
-"name": "Shepparton"
-},
-"vic-south-barwon": {
-"d": 0.1305,
-"n": 31,
-"name": "South Barwon"
-},
-"vic-south-west-coast": {
-"d": 0.1588,
-"n": 25,
-"name": "South-West Coast"
-},
-"vic-st-albans": {
-"d": 0.1014,
-"n": 12,
-"name": "St Albans"
-},
-"vic-sunbury": {
-"d": 0.2021,
-"n": 19,
-"name": "Sunbury"
-},
-"vic-sydenham": {
-"d": 0.162,
-"n": 8,
-"name": "Sydenham"
-},
-"vic-tarneit": {
-"d": 0.1369,
-"n": 17,
-"name": "Tarneit"
-},
-"vic-wendouree": {
-"d": 0.1285,
-"n": 20,
-"name": "Wendouree"
-},
-"vic-werribee": {
-"d": 0.1548,
-"n": 30,
-"name": "Werribee"
-},
-"vic-williamstown": {
-"d": 0.1777,
-"n": 9,
-"name": "Williamstown"
-},
-"vic-yan-yean": {
-"d": 0.1026,
-"n": 16,
-"name": "Yan Yean"
 }
 }
 },
 "model": {
-"below": 0.0441,
-"above": 0.037,
-"top": 0.025
+"below": 0.0405,
+"above": 0.0309,
+"top": 0.0246
 },
 "note": "below/above/top: the share of an excluded candidate's pile that goes to the next candidate below (above) on the ballot, or the top of the ballot, beyond what the fitted flows (party affinity) and the registered card explain. Seat values are the adjacency share (below plus above), pooling the state elections."
 }

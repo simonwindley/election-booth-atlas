@@ -17,15 +17,15 @@ vic2014,vicr-eastern-metropolitan,vicr-eastern-metropolitan-D-moore-joel,D,LIBER
 vic2014,vicr-eastern-metropolitan,vicr-eastern-metropolitan-E-atl,E,FAMILY FIRST,FFP,ATL,1
 vic2014,vicr-eastern-metropolitan,vicr-eastern-metropolitan-E-myszka-martin,E,FAMILY FIRST,FFP,"MYSZKA, Martin",0
 vic2014,vicr-eastern-metropolitan,vicr-eastern-metropolitan-E-conlon-andrew,E,FAMILY FIRST,FFP,"CONLON, Andrew",0
-vic2014,vicr-eastern-metropolitan,vicr-eastern-metropolitan-F-atl,F,SEX PARTY,FRP,ATL,1
-vic2014,vicr-eastern-metropolitan,vicr-eastern-metropolitan-F-barber-stephen,F,SEX PARTY,FRP,"BARBER, Stephen",0
-vic2014,vicr-eastern-metropolitan,vicr-eastern-metropolitan-F-barber-nelson,F,SEX PARTY,FRP,"BARBER, Nelson",0
+vic2014,vicr-eastern-metropolitan,vicr-eastern-metropolitan-F-atl,F,SEX PARTY,REA,ATL,1
+vic2014,vicr-eastern-metropolitan,vicr-eastern-metropolitan-F-barber-stephen,F,SEX PARTY,REA,"BARBER, Stephen",0
+vic2014,vicr-eastern-metropolitan,vicr-eastern-metropolitan-F-barber-nelson,F,SEX PARTY,REA,"BARBER, Nelson",0
 vic2014,vicr-eastern-metropolitan,vicr-eastern-metropolitan-G-atl,G,DEMOCRATIC LABOUR PARTY (DLP),DLP,ATL,1
 vic2014,vicr-eastern-metropolitan,vicr-eastern-metropolitan-G-shea-pat,G,DEMOCRATIC LABOUR PARTY (DLP),DLP,"SHEA, Pat",0
 vic2014,vicr-eastern-metropolitan,vicr-eastern-metropolitan-G-jakubik-paul,G,DEMOCRATIC LABOUR PARTY (DLP),DLP,"JAKUBIK, Paul",0
-vic2014,vicr-eastern-metropolitan,vicr-eastern-metropolitan-H-atl,H,RISE UP AUSTRALIA PARTY,OTH,ATL,1
-vic2014,vicr-eastern-metropolitan,vicr-eastern-metropolitan-H-fitzsimons-barry,H,RISE UP AUSTRALIA PARTY,OTH,"FITZSIMONS, Barry",0
-vic2014,vicr-eastern-metropolitan,vicr-eastern-metropolitan-H-barbieri-paul,H,RISE UP AUSTRALIA PARTY,OTH,"BARBIERI, Paul",0
+vic2014,vicr-eastern-metropolitan,vicr-eastern-metropolitan-H-atl,H,RISE UP AUSTRALIA PARTY,RUA,ATL,1
+vic2014,vicr-eastern-metropolitan,vicr-eastern-metropolitan-H-fitzsimons-barry,H,RISE UP AUSTRALIA PARTY,RUA,"FITZSIMONS, Barry",0
+vic2014,vicr-eastern-metropolitan,vicr-eastern-metropolitan-H-barbieri-paul,H,RISE UP AUSTRALIA PARTY,RUA,"BARBIERI, Paul",0
 vic2014,vicr-eastern-metropolitan,vicr-eastern-metropolitan-I-atl,I,AUSTRALIAN COUNTRY ALLIANCE,CYA,ATL,1
 vic2014,vicr-eastern-metropolitan,vicr-eastern-metropolitan-I-barclay-michael,I,AUSTRALIAN COUNTRY ALLIANCE,CYA,"BARCLAY, Michael",0
 vic2014,vicr-eastern-metropolitan,vicr-eastern-metropolitan-I-kloprogge-trevor,I,AUSTRALIAN COUNTRY ALLIANCE,CYA,"KLOPROGGE, Trevor",0
@@ -61,9 +61,9 @@ vic2014,vicr-eastern-victoria,vicr-eastern-victoria-A-miller-bruce,A,VOLUNTARY E
 vic2014,vicr-eastern-victoria,vicr-eastern-victoria-B-atl,B,LIBERAL DEMOCRATS,LDP,ATL,1
 vic2014,vicr-eastern-victoria,vicr-eastern-victoria-B-mcdonald-jim,B,LIBERAL DEMOCRATS,LDP,"McDONALD, Jim",0
 vic2014,vicr-eastern-victoria,vicr-eastern-victoria-B-buckley-ben,B,LIBERAL DEMOCRATS,LDP,"BUCKLEY, Ben",0
-vic2014,vicr-eastern-victoria,vicr-eastern-victoria-C-atl,C,SEX PARTY,FRP,ATL,1
-vic2014,vicr-eastern-victoria,vicr-eastern-victoria-C-hopkins-ange,C,SEX PARTY,FRP,"HOPKINS, Ange",0
-vic2014,vicr-eastern-victoria,vicr-eastern-victoria-C-hill-ken,C,SEX PARTY,FRP,"HILL, Ken",0
+vic2014,vicr-eastern-victoria,vicr-eastern-victoria-C-atl,C,SEX PARTY,REA,ATL,1
+vic2014,vicr-eastern-victoria,vicr-eastern-victoria-C-hopkins-ange,C,SEX PARTY,REA,"HOPKINS, Ange",0
+vic2014,vicr-eastern-victoria,vicr-eastern-victoria-C-hill-ken,C,SEX PARTY,REA,"HILL, Ken",0
 vic2014,vicr-eastern-victoria,vicr-eastern-victoria-D-atl,D,AUSTRALIAN GREENS,GRN,ATL,1
 vic2014,vicr-eastern-victoria,vicr-eastern-victoria-D-millsom-andrea,D,AUSTRALIAN GREENS,GRN,"MILLSOM, Andrea",0
 vic2014,vicr-eastern-victoria,vicr-eastern-victoria-D-delacretaz-louis,D,AUSTRALIAN GREENS,GRN,"DELACRETAZ, Louis",0
@@ -77,9 +77,9 @@ vic2014,vicr-eastern-victoria,vicr-eastern-victoria-F-atl,F,PALMER UNITED PARTY,
 vic2014,vicr-eastern-victoria,vicr-eastern-victoria-F-taylor-sarah,F,PALMER UNITED PARTY,OTH,"TAYLOR, Sarah",0
 vic2014,vicr-eastern-victoria,vicr-eastern-victoria-F-unkles-james,F,PALMER UNITED PARTY,OTH,"UNKLES, James",0
 vic2014,vicr-eastern-victoria,vicr-eastern-victoria-F-gaylor-daniel,F,PALMER UNITED PARTY,OTH,"GAYLOR, Daniel",0
-vic2014,vicr-eastern-victoria,vicr-eastern-victoria-G-atl,G,RISE UP AUSTRALIA PARTY,OTH,ATL,1
-vic2014,vicr-eastern-victoria,vicr-eastern-victoria-G-gentle-yvonne,G,RISE UP AUSTRALIA PARTY,OTH,"GENTLE, Yvonne",0
-vic2014,vicr-eastern-victoria,vicr-eastern-victoria-G-gentle-jim,G,RISE UP AUSTRALIA PARTY,OTH,"GENTLE, Jim",0
+vic2014,vicr-eastern-victoria,vicr-eastern-victoria-G-atl,G,RISE UP AUSTRALIA PARTY,RUA,ATL,1
+vic2014,vicr-eastern-victoria,vicr-eastern-victoria-G-gentle-yvonne,G,RISE UP AUSTRALIA PARTY,RUA,"GENTLE, Yvonne",0
+vic2014,vicr-eastern-victoria,vicr-eastern-victoria-G-gentle-jim,G,RISE UP AUSTRALIA PARTY,RUA,"GENTLE, Jim",0
 vic2014,vicr-eastern-victoria,vicr-eastern-victoria-H-atl,H,LIBERAL/THE NATIONALS,LIB,ATL,1
 vic2014,vicr-eastern-victoria,vicr-eastern-victoria-H-o-donohue-edward,H,LIBERAL/THE NATIONALS,LIB,"O'DONOHUE, Edward",0
 vic2014,vicr-eastern-victoria,vicr-eastern-victoria-H-o-brien-danny,H,LIBERAL/THE NATIONALS,LIB,"O'BRIEN, Danny",0
@@ -135,9 +135,9 @@ vic2014,vicr-northern-metropolitan,vicr-northern-metropolitan-D-cicuto-geoff,D,A
 vic2014,vicr-northern-metropolitan,vicr-northern-metropolitan-E-atl,E,AUSTRALIAN CHRISTIANS,AUC,ATL,1
 vic2014,vicr-northern-metropolitan,vicr-northern-metropolitan-E-bengtsson-maria,E,AUSTRALIAN CHRISTIANS,AUC,"BENGTSSON, Maria",0
 vic2014,vicr-northern-metropolitan,vicr-northern-metropolitan-E-carter-john,E,AUSTRALIAN CHRISTIANS,AUC,"CARTER, John",0
-vic2014,vicr-northern-metropolitan,vicr-northern-metropolitan-F-atl,F,RISE UP AUSTRALIA PARTY,OTH,ATL,1
-vic2014,vicr-northern-metropolitan,vicr-northern-metropolitan-F-mastrantuono-michael,F,RISE UP AUSTRALIA PARTY,OTH,"MASTRANTUONO, Michael",0
-vic2014,vicr-northern-metropolitan,vicr-northern-metropolitan-F-hay-simon-paul,F,RISE UP AUSTRALIA PARTY,OTH,"HAY, Simon Paul",0
+vic2014,vicr-northern-metropolitan,vicr-northern-metropolitan-F-atl,F,RISE UP AUSTRALIA PARTY,RUA,ATL,1
+vic2014,vicr-northern-metropolitan,vicr-northern-metropolitan-F-mastrantuono-michael,F,RISE UP AUSTRALIA PARTY,RUA,"MASTRANTUONO, Michael",0
+vic2014,vicr-northern-metropolitan,vicr-northern-metropolitan-F-hay-simon-paul,F,RISE UP AUSTRALIA PARTY,RUA,"HAY, Simon Paul",0
 vic2014,vicr-northern-metropolitan,vicr-northern-metropolitan-G-atl,G,ANIMAL JUSTICE PARTY,AJP,ATL,1
 vic2014,vicr-northern-metropolitan,vicr-northern-metropolitan-G-poon-bruce,G,ANIMAL JUSTICE PARTY,AJP,"POON, Bruce",0
 vic2014,vicr-northern-metropolitan,vicr-northern-metropolitan-G-mclaverty-maria,G,ANIMAL JUSTICE PARTY,AJP,"McLAVERTY, Maria",0
@@ -179,9 +179,9 @@ vic2014,vicr-northern-metropolitan,vicr-northern-metropolitan-Q-phillips-emma,Q,
 vic2014,vicr-northern-metropolitan,vicr-northern-metropolitan-R-atl,R,VOLUNTARY EUTHANASIA PARTY (VICTORIA),OTH,ATL,1
 vic2014,vicr-northern-metropolitan,vicr-northern-metropolitan-R-franklin-bertha,R,VOLUNTARY EUTHANASIA PARTY (VICTORIA),OTH,"FRANKLIN, Bertha",0
 vic2014,vicr-northern-metropolitan,vicr-northern-metropolitan-R-franklin-jay,R,VOLUNTARY EUTHANASIA PARTY (VICTORIA),OTH,"FRANKLIN, Jay",0
-vic2014,vicr-northern-metropolitan,vicr-northern-metropolitan-S-atl,S,SEX PARTY,FRP,ATL,1
-vic2014,vicr-northern-metropolitan,vicr-northern-metropolitan-S-patten-fiona,S,SEX PARTY,FRP,"PATTEN, Fiona",0
-vic2014,vicr-northern-metropolitan,vicr-northern-metropolitan-S-murray-jo-l,S,SEX PARTY,FRP,"MURRAY, Joël",0
+vic2014,vicr-northern-metropolitan,vicr-northern-metropolitan-S-atl,S,SEX PARTY,REA,ATL,1
+vic2014,vicr-northern-metropolitan,vicr-northern-metropolitan-S-patten-fiona,S,SEX PARTY,REA,"PATTEN, Fiona",0
+vic2014,vicr-northern-metropolitan,vicr-northern-metropolitan-S-murray-jo-l,S,SEX PARTY,REA,"MURRAY, Joël",0
 vic2014,vicr-northern-metropolitan,vicr-northern-metropolitan-T-atl,T,AUSTRALIAN LABOR PARTY,ALP,ATL,1
 vic2014,vicr-northern-metropolitan,vicr-northern-metropolitan-T-mikakos-jenny,T,AUSTRALIAN LABOR PARTY,ALP,"MIKAKOS, Jenny",0
 vic2014,vicr-northern-metropolitan,vicr-northern-metropolitan-T-elasmar-nazih,T,AUSTRALIAN LABOR PARTY,ALP,"ELASMAR, Nazih",0
@@ -195,9 +195,9 @@ vic2014,vicr-northern-victoria,vicr-northern-victoria-A-kos-stefan,A,DEMOCRATIC 
 vic2014,vicr-northern-victoria,vicr-northern-victoria-B-atl,B,PALMER UNITED PARTY,OTH,ATL,1
 vic2014,vicr-northern-victoria,vicr-northern-victoria-B-paas-hans,B,PALMER UNITED PARTY,OTH,"PAAS, Hans",0
 vic2014,vicr-northern-victoria,vicr-northern-victoria-B-lysaght-owen,B,PALMER UNITED PARTY,OTH,"LYSAGHT, Owen",0
-vic2014,vicr-northern-victoria,vicr-northern-victoria-C-atl,C,SEX PARTY,FRP,ATL,1
-vic2014,vicr-northern-victoria,vicr-northern-victoria-C-crutchfield-charlie,C,SEX PARTY,FRP,"CRUTCHFIELD, Charlie",0
-vic2014,vicr-northern-victoria,vicr-northern-victoria-C-mulcahy-amy,C,SEX PARTY,FRP,"MULCAHY, Amy",0
+vic2014,vicr-northern-victoria,vicr-northern-victoria-C-atl,C,SEX PARTY,REA,ATL,1
+vic2014,vicr-northern-victoria,vicr-northern-victoria-C-crutchfield-charlie,C,SEX PARTY,REA,"CRUTCHFIELD, Charlie",0
+vic2014,vicr-northern-victoria,vicr-northern-victoria-C-mulcahy-amy,C,SEX PARTY,REA,"MULCAHY, Amy",0
 vic2014,vicr-northern-victoria,vicr-northern-victoria-D-atl,D,SHOOTERS AND FISHERS PARTY VICTORIA,SFF,ATL,1
 vic2014,vicr-northern-victoria,vicr-northern-victoria-D-young-daniel,D,SHOOTERS AND FISHERS PARTY VICTORIA,SFF,"YOUNG, Daniel",0
 vic2014,vicr-northern-victoria,vicr-northern-victoria-D-donnellon-anthony,D,SHOOTERS AND FISHERS PARTY VICTORIA,SFF,"DONNELLON, Anthony",0
@@ -231,18 +231,18 @@ vic2014,vicr-northern-victoria,vicr-northern-victoria-K-cornish-john,K,PEOPLE PO
 vic2014,vicr-northern-victoria,vicr-northern-victoria-L-atl,L,LIBERAL DEMOCRATS,LDP,ATL,1
 vic2014,vicr-northern-victoria,vicr-northern-victoria-L-wilms-tim,L,LIBERAL DEMOCRATS,LDP,"WILMS, Tim",0
 vic2014,vicr-northern-victoria,vicr-northern-victoria-L-gream-stephen,L,LIBERAL DEMOCRATS,LDP,"GREAM, Stephen",0
-vic2014,vicr-northern-victoria,vicr-northern-victoria-M-atl,M,RISE UP AUSTRALIA PARTY,OTH,ATL,1
-vic2014,vicr-northern-victoria,vicr-northern-victoria-M-middleton-tim,M,RISE UP AUSTRALIA PARTY,OTH,"MIDDLETON, Tim",0
-vic2014,vicr-northern-victoria,vicr-northern-victoria-M-parker-petra,M,RISE UP AUSTRALIA PARTY,OTH,"PARKER, Petra",0
+vic2014,vicr-northern-victoria,vicr-northern-victoria-M-atl,M,RISE UP AUSTRALIA PARTY,RUA,ATL,1
+vic2014,vicr-northern-victoria,vicr-northern-victoria-M-middleton-tim,M,RISE UP AUSTRALIA PARTY,RUA,"MIDDLETON, Tim",0
+vic2014,vicr-northern-victoria,vicr-northern-victoria-M-parker-petra,M,RISE UP AUSTRALIA PARTY,RUA,"PARKER, Petra",0
 vic2014,vicr-northern-victoria,vicr-northern-victoria-N-atl,N,AUSTRALIAN LABOR PARTY,ALP,ATL,1
 vic2014,vicr-northern-victoria,vicr-northern-victoria-N-herbert-steven,N,AUSTRALIAN LABOR PARTY,ALP,"HERBERT, Steven",0
 vic2014,vicr-northern-victoria,vicr-northern-victoria-N-symes-jaclyn,N,AUSTRALIAN LABOR PARTY,ALP,"SYMES, Jaclyn",0
 vic2014,vicr-northern-victoria,vicr-northern-victoria-N-byron-jamie-mark,N,AUSTRALIAN LABOR PARTY,ALP,"BYRON, Jamie Mark",0
 vic2014,vicr-northern-victoria,vicr-northern-victoria-N-senior-lydia,N,AUSTRALIAN LABOR PARTY,ALP,"SENIOR, Lydia",0
 vic2014,vicr-northern-victoria,vicr-northern-victoria-N-sutherland-kate,N,AUSTRALIAN LABOR PARTY,ALP,"SUTHERLAND, Kate",0
-vic2014,vicr-south-eastern-metropolitan,vicr-south-eastern-metropolitan-A-atl,A,SEX PARTY,FRP,ATL,1
-vic2014,vicr-south-eastern-metropolitan,vicr-south-eastern-metropolitan-A-leahy-martin,A,SEX PARTY,FRP,"LEAHY, Martin",0
-vic2014,vicr-south-eastern-metropolitan,vicr-south-eastern-metropolitan-A-chevallier-alex,A,SEX PARTY,FRP,"CHEVALLIER, Alex",0
+vic2014,vicr-south-eastern-metropolitan,vicr-south-eastern-metropolitan-A-atl,A,SEX PARTY,REA,ATL,1
+vic2014,vicr-south-eastern-metropolitan,vicr-south-eastern-metropolitan-A-leahy-martin,A,SEX PARTY,REA,"LEAHY, Martin",0
+vic2014,vicr-south-eastern-metropolitan,vicr-south-eastern-metropolitan-A-chevallier-alex,A,SEX PARTY,REA,"CHEVALLIER, Alex",0
 vic2014,vicr-south-eastern-metropolitan,vicr-south-eastern-metropolitan-B-atl,B,AUSTRALIAN CHRISTIANS,AUC,ATL,1
 vic2014,vicr-south-eastern-metropolitan,vicr-south-eastern-metropolitan-B-greiss-sami,B,AUSTRALIAN CHRISTIANS,AUC,"GREISS, Sami",0
 vic2014,vicr-south-eastern-metropolitan,vicr-south-eastern-metropolitan-B-dawoud-manal,B,AUSTRALIAN CHRISTIANS,AUC,"DAWOUD, Manal",0
@@ -261,9 +261,9 @@ vic2014,vicr-south-eastern-metropolitan,vicr-south-eastern-metropolitan-E-jack-t
 vic2014,vicr-south-eastern-metropolitan,vicr-south-eastern-metropolitan-F-atl,F,DEMOCRATIC LABOUR PARTY (DLP),DLP,ATL,1
 vic2014,vicr-south-eastern-metropolitan,vicr-south-eastern-metropolitan-F-palma-michael,F,DEMOCRATIC LABOUR PARTY (DLP),DLP,"PALMA, Michael",0
 vic2014,vicr-south-eastern-metropolitan,vicr-south-eastern-metropolitan-F-de-summa-lucia,F,DEMOCRATIC LABOUR PARTY (DLP),DLP,"De SUMMA, Lucia",0
-vic2014,vicr-south-eastern-metropolitan,vicr-south-eastern-metropolitan-G-atl,G,RISE UP AUSTRALIA PARTY,OTH,ATL,1
-vic2014,vicr-south-eastern-metropolitan,vicr-south-eastern-metropolitan-G-nalliah-daniel,G,RISE UP AUSTRALIA PARTY,OTH,"NALLIAH, Daniel",0
-vic2014,vicr-south-eastern-metropolitan,vicr-south-eastern-metropolitan-G-crestani-rosalie,G,RISE UP AUSTRALIA PARTY,OTH,"CRESTANI, Rosalie",0
+vic2014,vicr-south-eastern-metropolitan,vicr-south-eastern-metropolitan-G-atl,G,RISE UP AUSTRALIA PARTY,RUA,ATL,1
+vic2014,vicr-south-eastern-metropolitan,vicr-south-eastern-metropolitan-G-nalliah-daniel,G,RISE UP AUSTRALIA PARTY,RUA,"NALLIAH, Daniel",0
+vic2014,vicr-south-eastern-metropolitan,vicr-south-eastern-metropolitan-G-crestani-rosalie,G,RISE UP AUSTRALIA PARTY,RUA,"CRESTANI, Rosalie",0
 vic2014,vicr-south-eastern-metropolitan,vicr-south-eastern-metropolitan-H-atl,H,PEOPLE POWER VICTORIA/NO SMART METERS,OTH,ATL,1
 vic2014,vicr-south-eastern-metropolitan,vicr-south-eastern-metropolitan-H-walters-basil,H,PEOPLE POWER VICTORIA/NO SMART METERS,OTH,"WALTERS, Basil",0
 vic2014,vicr-south-eastern-metropolitan,vicr-south-eastern-metropolitan-H-sirianni-maria,H,PEOPLE POWER VICTORIA/NO SMART METERS,OTH,"SIRIANNI, Maria",0
@@ -305,9 +305,9 @@ vic2014,vicr-southern-metropolitan,vicr-southern-metropolitan-B-prendergast-bren
 vic2014,vicr-southern-metropolitan,vicr-southern-metropolitan-C-atl,C,LIBERAL DEMOCRATS,LDP,ATL,1
 vic2014,vicr-southern-metropolitan,vicr-southern-metropolitan-C-bonsor-craig,C,LIBERAL DEMOCRATS,LDP,"BONSOR, Craig",0
 vic2014,vicr-southern-metropolitan,vicr-southern-metropolitan-C-hamilton-michelle,C,LIBERAL DEMOCRATS,LDP,"HAMILTON, Michelle",0
-vic2014,vicr-southern-metropolitan,vicr-southern-metropolitan-D-atl,D,RISE UP AUSTRALIA PARTY,OTH,ATL,1
-vic2014,vicr-southern-metropolitan,vicr-southern-metropolitan-D-vassiliou-peter,D,RISE UP AUSTRALIA PARTY,OTH,"VASSILIOU, Peter",0
-vic2014,vicr-southern-metropolitan,vicr-southern-metropolitan-D-powell-glenda,D,RISE UP AUSTRALIA PARTY,OTH,"POWELL, Glenda",0
+vic2014,vicr-southern-metropolitan,vicr-southern-metropolitan-D-atl,D,RISE UP AUSTRALIA PARTY,RUA,ATL,1
+vic2014,vicr-southern-metropolitan,vicr-southern-metropolitan-D-vassiliou-peter,D,RISE UP AUSTRALIA PARTY,RUA,"VASSILIOU, Peter",0
+vic2014,vicr-southern-metropolitan,vicr-southern-metropolitan-D-powell-glenda,D,RISE UP AUSTRALIA PARTY,RUA,"POWELL, Glenda",0
 vic2014,vicr-southern-metropolitan,vicr-southern-metropolitan-E-atl,E,AUSTRALIAN CYCLISTS PARTY,OTH,ATL,1
 vic2014,vicr-southern-metropolitan,vicr-southern-metropolitan-E-bowen-richard,E,AUSTRALIAN CYCLISTS PARTY,OTH,"BOWEN, Richard",0
 vic2014,vicr-southern-metropolitan,vicr-southern-metropolitan-E-siddle-kathryn,E,AUSTRALIAN CYCLISTS PARTY,OTH,"SIDDLE, Kathryn",0
@@ -327,9 +327,9 @@ vic2014,vicr-southern-metropolitan,vicr-southern-metropolitan-H-jones-linda,H,PE
 vic2014,vicr-southern-metropolitan,vicr-southern-metropolitan-I-atl,I,ANIMAL JUSTICE PARTY,AJP,ATL,1
 vic2014,vicr-southern-metropolitan,vicr-southern-metropolitan-I-walshe-nyree,I,ANIMAL JUSTICE PARTY,AJP,"WALSHE, Nyree",0
 vic2014,vicr-southern-metropolitan,vicr-southern-metropolitan-I-mcrostie-fiona,I,ANIMAL JUSTICE PARTY,AJP,"McROSTIE, Fiona",0
-vic2014,vicr-southern-metropolitan,vicr-southern-metropolitan-J-atl,J,SEX PARTY,FRP,ATL,1
-vic2014,vicr-southern-metropolitan,vicr-southern-metropolitan-J-collins-francesca,J,SEX PARTY,FRP,"COLLINS, Francesca",0
-vic2014,vicr-southern-metropolitan,vicr-southern-metropolitan-J-austin-darren,J,SEX PARTY,FRP,"AUSTIN, Darren",0
+vic2014,vicr-southern-metropolitan,vicr-southern-metropolitan-J-atl,J,SEX PARTY,REA,ATL,1
+vic2014,vicr-southern-metropolitan,vicr-southern-metropolitan-J-collins-francesca,J,SEX PARTY,REA,"COLLINS, Francesca",0
+vic2014,vicr-southern-metropolitan,vicr-southern-metropolitan-J-austin-darren,J,SEX PARTY,REA,"AUSTIN, Darren",0
 vic2014,vicr-southern-metropolitan,vicr-southern-metropolitan-K-atl,K,VOLUNTARY EUTHANASIA PARTY (VICTORIA),OTH,ATL,1
 vic2014,vicr-southern-metropolitan,vicr-southern-metropolitan-K-mccasker-penny,K,VOLUNTARY EUTHANASIA PARTY (VICTORIA),OTH,"McCASKER, Penny",0
 vic2014,vicr-southern-metropolitan,vicr-southern-metropolitan-K-stewart-fiona,K,VOLUNTARY EUTHANASIA PARTY (VICTORIA),OTH,"STEWART, Fiona",0
@@ -396,9 +396,9 @@ vic2014,vicr-western-metropolitan,vicr-western-metropolitan-H-psaila-kirsten,H,A
 vic2014,vicr-western-metropolitan,vicr-western-metropolitan-I-atl,I,AUSTRALIAN CYCLISTS PARTY,OTH,ATL,1
 vic2014,vicr-western-metropolitan,vicr-western-metropolitan-I-reinthaler-frank,I,AUSTRALIAN CYCLISTS PARTY,OTH,"REINTHALER, Frank",0
 vic2014,vicr-western-metropolitan,vicr-western-metropolitan-I-o-keefe-nick,I,AUSTRALIAN CYCLISTS PARTY,OTH,"O'KEEFE, Nick",0
-vic2014,vicr-western-metropolitan,vicr-western-metropolitan-J-atl,J,SEX PARTY,FRP,ATL,1
-vic2014,vicr-western-metropolitan,vicr-western-metropolitan-J-nash-vicki,J,SEX PARTY,FRP,"NASH, Vicki",0
-vic2014,vicr-western-metropolitan,vicr-western-metropolitan-J-trajstman-adrian,J,SEX PARTY,FRP,"TRAJSTMAN, Adrian",0
+vic2014,vicr-western-metropolitan,vicr-western-metropolitan-J-atl,J,SEX PARTY,REA,ATL,1
+vic2014,vicr-western-metropolitan,vicr-western-metropolitan-J-nash-vicki,J,SEX PARTY,REA,"NASH, Vicki",0
+vic2014,vicr-western-metropolitan,vicr-western-metropolitan-J-trajstman-adrian,J,SEX PARTY,REA,"TRAJSTMAN, Adrian",0
 vic2014,vicr-western-metropolitan,vicr-western-metropolitan-K-atl,K,ANIMAL JUSTICE PARTY,AJP,ATL,1
 vic2014,vicr-western-metropolitan,vicr-western-metropolitan-K-taylor-roy,K,ANIMAL JUSTICE PARTY,AJP,"TAYLOR, Roy",0
 vic2014,vicr-western-metropolitan,vicr-western-metropolitan-K-leith-douglas,K,ANIMAL JUSTICE PARTY,AJP,"LEITH, Douglas",0
@@ -417,9 +417,9 @@ vic2014,vicr-western-metropolitan,vicr-western-metropolitan-N-carstein-trevor,N,
 vic2014,vicr-western-metropolitan,vicr-western-metropolitan-O-atl,O,DEMOCRATIC LABOUR PARTY (DLP),DLP,ATL,1
 vic2014,vicr-western-metropolitan,vicr-western-metropolitan-O-carling-jenkins-rachel,O,DEMOCRATIC LABOUR PARTY (DLP),DLP,"CARLING-JENKINS, Rachel",0
 vic2014,vicr-western-metropolitan,vicr-western-metropolitan-O-freeman-michael,O,DEMOCRATIC LABOUR PARTY (DLP),DLP,"FREEMAN, Michael",0
-vic2014,vicr-western-metropolitan,vicr-western-metropolitan-P-atl,P,RISE UP AUSTRALIA PARTY,OTH,ATL,1
-vic2014,vicr-western-metropolitan,vicr-western-metropolitan-P-truscott-jeff,P,RISE UP AUSTRALIA PARTY,OTH,"TRUSCOTT, Jeff",0
-vic2014,vicr-western-metropolitan,vicr-western-metropolitan-P-rozario-charles,P,RISE UP AUSTRALIA PARTY,OTH,"ROZARIO, Charles",0
+vic2014,vicr-western-metropolitan,vicr-western-metropolitan-P-atl,P,RISE UP AUSTRALIA PARTY,RUA,ATL,1
+vic2014,vicr-western-metropolitan,vicr-western-metropolitan-P-truscott-jeff,P,RISE UP AUSTRALIA PARTY,RUA,"TRUSCOTT, Jeff",0
+vic2014,vicr-western-metropolitan,vicr-western-metropolitan-P-rozario-charles,P,RISE UP AUSTRALIA PARTY,RUA,"ROZARIO, Charles",0
 vic2014,vicr-western-victoria,vicr-western-victoria-A-atl,A,PALMER UNITED PARTY,OTH,ATL,1
 vic2014,vicr-western-victoria,vicr-western-victoria-A-thoolen-catriona,A,PALMER UNITED PARTY,OTH,"THOOLEN, Catriona",0
 vic2014,vicr-western-victoria,vicr-western-victoria-A-murphy-gerard,A,PALMER UNITED PARTY,OTH,"MURPHY, Gerard",0
@@ -436,12 +436,12 @@ vic2014,vicr-western-victoria,vicr-western-victoria-D-curran-johanne,D,VOICE FOR
 vic2014,vicr-western-victoria,vicr-western-victoria-E-atl,E,AUSTRALIAN COUNTRY ALLIANCE,CYA,ATL,1
 vic2014,vicr-western-victoria,vicr-western-victoria-E-kerr-garry,E,AUSTRALIAN COUNTRY ALLIANCE,CYA,"KERR, Garry",0
 vic2014,vicr-western-victoria,vicr-western-victoria-E-heath-ronald,E,AUSTRALIAN COUNTRY ALLIANCE,CYA,"HEATH, Ronald",0
-vic2014,vicr-western-victoria,vicr-western-victoria-F-atl,F,RISE UP AUSTRALIA PARTY,OTH,ATL,1
-vic2014,vicr-western-victoria,vicr-western-victoria-F-keane-michael-john,F,RISE UP AUSTRALIA PARTY,OTH,"KEANE, Michael John",0
-vic2014,vicr-western-victoria,vicr-western-victoria-F-johnston-merle,F,RISE UP AUSTRALIA PARTY,OTH,"JOHNSTON, Merle",0
-vic2014,vicr-western-victoria,vicr-western-victoria-G-atl,G,SEX PARTY,FRP,ATL,1
-vic2014,vicr-western-victoria,vicr-western-victoria-G-millard-jayden,G,SEX PARTY,FRP,"MILLARD, Jayden",0
-vic2014,vicr-western-victoria,vicr-western-victoria-G-leitch-douglas,G,SEX PARTY,FRP,"LEITCH, Douglas",0
+vic2014,vicr-western-victoria,vicr-western-victoria-F-atl,F,RISE UP AUSTRALIA PARTY,RUA,ATL,1
+vic2014,vicr-western-victoria,vicr-western-victoria-F-keane-michael-john,F,RISE UP AUSTRALIA PARTY,RUA,"KEANE, Michael John",0
+vic2014,vicr-western-victoria,vicr-western-victoria-F-johnston-merle,F,RISE UP AUSTRALIA PARTY,RUA,"JOHNSTON, Merle",0
+vic2014,vicr-western-victoria,vicr-western-victoria-G-atl,G,SEX PARTY,REA,ATL,1
+vic2014,vicr-western-victoria,vicr-western-victoria-G-millard-jayden,G,SEX PARTY,REA,"MILLARD, Jayden",0
+vic2014,vicr-western-victoria,vicr-western-victoria-G-leitch-douglas,G,SEX PARTY,REA,"LEITCH, Douglas",0
 vic2014,vicr-western-victoria,vicr-western-victoria-H-atl,H,AUSTRALIAN CHRISTIANS,AUC,ATL,1
 vic2014,vicr-western-victoria,vicr-western-victoria-H-foster-anne,H,AUSTRALIAN CHRISTIANS,AUC,"FOSTER, Anne",0
 vic2014,vicr-western-victoria,vicr-western-victoria-H-van-veelen-leo,H,AUSTRALIAN CHRISTIANS,AUC,"van VEELEN, Leo",0

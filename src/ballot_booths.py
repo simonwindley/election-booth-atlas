@@ -11,7 +11,7 @@ candidate) can be modelled as
 where z[b,k] is the booth's census indicator k expressed as a deviation from its electorate mean (so the party
 gradients g are how each party's local vote varies with the census profile, and the delta terms are how the
 position-1 bonus varies with it). Weighted by booth size. Elections pooled over the venues the 2022 catchment census
-covers (state 2018 and 2022, federal 2022 and 2025 at the same venues).
+covers (state 2018, 2022 and 2026, federal 2022 and 2025 at the same venues).
 
 Outputs the gradients, a booth-level susceptibility score (the predicted position-1 bonus relative to the state), the
 bonus by quartile of each indicator, and the correlations.
@@ -26,7 +26,7 @@ sys.path.insert(0, ROOT)
 from src.pref_flows import KEEP  # noqa: E402
 from src.ballot_effects import solve, corr  # noqa: E402
 
-ELECTIONS = ['vic2018', 'vic2022', 'fed2022', 'fed2025']
+ELECTIONS = ['vic2018', 'vic2022', 'vic2026', 'fed2022', 'fed2025']
 INDS = ['other_language_home', 'english_not_well', 'born_overseas', 'bachelor_or_higher', 'year12', 'age_median', 'age_65_plus', 'adults_18_34',
         'income_household_median', 'religion_no_religion_so_described', 'flat_apartment', 'occupation_professionals', 'occupation_labourers', 'population']
 MODEL_INDS = ['other_language_home', 'bachelor_or_higher', 'age_median', 'religion_no_religion_so_described', 'income_household_median']

@@ -41,7 +41,7 @@ fed2010,fed-207,21516,BROWN,Sally-Anne,Independent,IND,IND,4,0
 fed2010,fed-207,21316,WOJCZUK,Ann,Family First,FFP,FFP,5,0
 fed2010,fed-207,21302,TIMMINS,Nathan,Liberal Democrats (LDP),LDP,LDP,6,0
 fed2010,fed-208,21161,BROWN,Gavin,Australian Greens,GRN,GRN,1,0
-fed2010,fed-208,21164,BULL,Sue,Socialist Alliance,SAL,SAP,2,0
+fed2010,fed-208,21164,BULL,Sue,Socialist Alliance,SAL,SAL,2,0
 fed2010,fed-208,21061,MARLES,Richard Donald,Australian Labor Party,ALP,ALP,3,1
 fed2010,fed-208,21066,AMBERLEY,Scott,Family First,FFP,FFP,4,0
 fed2010,fed-208,21048,GIBSON,Don,Liberal,LP,LIB,5,0
@@ -63,7 +63,7 @@ fed2010,fed-211,21224,BROWN,Robert,Australian Greens,GRN,GRN,4,0
 fed2010,fed-212,21236,ROXON,Nicola,Australian Labor Party,ALP,ALP,1,1
 fed2010,fed-212,21300,SOLIN,Rodney,Australian Greens,GRN,GRN,2,0
 fed2010,fed-212,21221,BAPTIST,Tania,Socialist Equality Party,SEP,OTH,3,0
-fed2010,fed-212,21292,COURTICE,Ben,Socialist Alliance,SAL,SAP,4,0
+fed2010,fed-212,21292,COURTICE,Ben,Socialist Alliance,SAL,SAL,4,0
 fed2010,fed-212,21287,MUMBY,Liz,Family First,FFP,FFP,5,0
 fed2010,fed-212,21198,McCONNELL,David,Liberal,LP,LIB,6,0
 fed2010,fed-213,21136,JEFFERIS,Heath,Family First,FFP,FFP,1,0
@@ -114,7 +114,7 @@ fed2010,fed-221,21071,HURD,Steve,Australian Labor Party,ALP,ALP,1,0
 fed2010,fed-221,21166,BENSON,Des,Australian Greens,GRN,GRN,2,0
 fed2010,fed-221,21057,FRYDENBERG,Josh,Liberal,LP,LIB,3,1
 fed2010,fed-221,21086,LAIDLER,John,Family First,FFP,FFP,4,0
-fed2010,fed-223,20914,LEAHY,Martin,Australian Sex Party,ASXP,FRP,1,0
+fed2010,fed-223,20914,LEAHY,Martin,Australian Sex Party,ASXP,REA,1,0
 fed2010,fed-223,21197,WOOD,Jason,Liberal,LP,LIB,2,0
 fed2010,fed-223,21213,BARROW,David,Family First,FFP,FFP,3,0
 fed2010,fed-223,21205,SMYTH,Laura,Australian Labor Party,ALP,ALP,4,1
@@ -151,7 +151,7 @@ fed2010,fed-227,21320,BROADBENT,Russell,Liberal,LP,LIB,4,1
 fed2010,fed-227,21345,McKELVIE,Malcolm,Australian Greens,GRN,GRN,5,0
 fed2010,fed-228,21654,PEARSON,Georgia,Family First,FFP,FFP,1,0
 fed2010,fed-228,21657,BANDT,Adam,Australian Greens,GRN,GRN,2,1
-fed2010,fed-228,20847,MURRAY,Joel,Australian Sex Party,ASXP,FRP,3,0
+fed2010,fed-228,20847,MURRAY,Joel,Australian Sex Party,ASXP,REA,3,0
 fed2010,fed-228,21631,COLLYER,David,Australian Democrats,DEM,DEM,4,0
 fed2010,fed-228,21636,GREEN,Penelope,Secular Party of Australia,SPA,OTH,5,0
 fed2010,fed-228,21650,BOWTELL,Cath,Australian Labor Party,ALP,ALP,6,0
@@ -159,7 +159,7 @@ fed2010,fed-228,21633,OLSEN,Simon,Liberal,LP,LIB,7,0
 fed2010,fed-230,21579,EKENDAHL,Kevin,Liberal,LP,LIB,1,0
 fed2010,fed-230,21573,PLOWRIGHT,Sue,Australian Greens,GRN,GRN,2,0
 fed2010,fed-230,21599,DANBY,Michael David,Australian Labor Party,ALP,ALP,3,1
-fed2010,fed-230,20849,VEGA,Christian,Australian Sex Party,ASXP,FRP,4,0
+fed2010,fed-230,20849,VEGA,Christian,Australian Sex Party,ASXP,REA,4,0
 fed2010,fed-230,21585,STORER,Gregory,Secular Party of Australia,SPA,OTH,5,0
 fed2010,fed-230,21615,EMMERSON,Daniel,Family First,FFP,FFP,6,0
 fed2010,fed-229,21123,SMITHIES,Ken,Family First,FFP,FFP,1,0
@@ -190,6 +190,6 @@ fed2010,fed-234,21060,TOMISICH,Claude,Liberal,LP,LIB,1,0
 fed2010,fed-234,21073,THOMSON,Kelvin,Australian Labor Party,ALP,ALP,2,1
 fed2010,fed-234,21142,MUMBY,Daniel,Family First,FFP,FFP,3,0
 fed2010,fed-234,20762,ISHERWOOD,Craig,Citizens Electoral Council,CEC,ACP,4,0
-fed2010,fed-234,21220,HAWKINS,Trent,Socialist Alliance,SAL,SAP,5,0
+fed2010,fed-234,21220,HAWKINS,Trent,Socialist Alliance,SAL,SAL,5,0
 fed2010,fed-234,21144,ROBERTON,Paul Richard,Australian Democrats,DEM,DEM,6,0
 fed2010,fed-234,21184,RILEY,Mark,Australian Greens,GRN,GRN,7,0

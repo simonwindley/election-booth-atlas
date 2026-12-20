@@ -1,7 +1,7 @@
 election_id,contest_id,candidate_id,surname,given_name,party_name,party_ab_src,party,ballot_position,elected
 vic2018,vic-albert-park,vic-albert-park-1,Ramsay,Tamasin,ANIMAL JUSTICE PARTY,,AJP,1,0
 vic2018,vic-albert-park,vic-albert-park-2,Bond,Andrew,LIBERAL,,LIB,2,0
-vic2018,vic-albert-park,vic-albert-park-3,Bartle,Jarryd,FIONA PATTEN'S REASON PARTY,,RUA,3,0
+vic2018,vic-albert-park,vic-albert-park-3,Bartle,Jarryd,FIONA PATTEN'S REASON PARTY,,REA,3,0
 vic2018,vic-albert-park,vic-albert-park-4,Armstrong,Steven,SUSTAINABLE AUSTRALIA,,SAP,4,0
 vic2018,vic-albert-park,vic-albert-park-5,Toscano,Joseph,,,IND,5,0
 vic2018,vic-albert-park,vic-albert-park-6,Simic,Ogy,AUSTRALIAN GREENS,,GRN,6,0
@@ -48,7 +48,7 @@ vic2018,vic-bentleigh,vic-bentleigh-1,Lobo,Oscar,,,IND,1,0
 vic2018,vic-bentleigh,vic-bentleigh-2,Judah,Asher,LIBERAL,,LIB,2,0
 vic2018,vic-bentleigh,vic-bentleigh-3,Staikos,Nick,AUSTRALIAN LABOR PARTY,,ALP,3,1
 vic2018,vic-bentleigh,vic-bentleigh-4,Dekiere,Sarah,AUSTRALIAN GREENS,,GRN,4,0
-vic2018,vic-bentleigh,vic-bentleigh-5,Stott,Dave,FIONA PATTEN'S REASON PARTY,,RUA,5,0
+vic2018,vic-bentleigh,vic-bentleigh-5,Stott,Dave,FIONA PATTEN'S REASON PARTY,,REA,5,0
 vic2018,vic-bentleigh,vic-bentleigh-6,Verzijl,Hans,SUSTAINABLE AUSTRALIA,,SAP,6,0
 vic2018,vic-bentleigh,vic-bentleigh-7,Chellappah,Naren,ANIMAL JUSTICE PARTY,,AJP,7,0
 vic2018,vic-bentleigh,vic-bentleigh-8,Fraser,Fi,LABOUR DLP,,DLP,8,0
@@ -68,7 +68,7 @@ vic2018,vic-broadmeadows,vic-broadmeadows-2,Small,Jerome,VICTORIAN SOCIALISTS,,V
 vic2018,vic-broadmeadows,vic-broadmeadows-3,Tate,Sheriden,AUSTRALIAN GREENS,,GRN,3,0
 vic2018,vic-broadmeadows,vic-broadmeadows-4,Dow,Jenny,LIBERAL,,LIB,4,0
 vic2018,vic-brunswick,vic-brunswick-1,Georgiou,George,,,IND,1,0
-vic2018,vic-brunswick,vic-brunswick-2,Deveny,Catherine,FIONA PATTEN'S REASON PARTY,,RUA,2,0
+vic2018,vic-brunswick,vic-brunswick-2,Deveny,Catherine,FIONA PATTEN'S REASON PARTY,,REA,2,0
 vic2018,vic-brunswick,vic-brunswick-3,Collins,Noel,LIBERAL DEMOCRATS,,LDP,3,0
 vic2018,vic-brunswick,vic-brunswick-4,O'Connor,Cindy,AUSTRALIAN LABOR PARTY,,ALP,4,0
 vic2018,vic-brunswick,vic-brunswick-5,Sourasis,Kerry,,,IND,5,0
@@ -82,7 +82,7 @@ vic2018,vic-bulleen,vic-bulleen-3,Mackenzie,Fiona,AUSTRALIAN LABOR PARTY,,ALP,3,
 vic2018,vic-bundoora,vic-bundoora-1,Stanyon,Clement,AUSTRALIAN GREENS,,GRN,1,0
 vic2018,vic-bundoora,vic-bundoora-2,Mulholland,Jenny,LIBERAL,,LIB,2,0
 vic2018,vic-bundoora,vic-bundoora-3,Brooks,Colin,AUSTRALIAN LABOR PARTY,,ALP,3,1
-vic2018,vic-bundoora,vic-bundoora-4,Baker,Bryce,FIONA PATTEN'S REASON PARTY,,RUA,4,0
+vic2018,vic-bundoora,vic-bundoora-4,Baker,Bryce,FIONA PATTEN'S REASON PARTY,,REA,4,0
 vic2018,vic-bundoora,vic-bundoora-5,Andrewartha,Jacob,VICTORIAN SOCIALISTS,,VSP,5,0
 vic2018,vic-bundoora,vic-bundoora-6,Whitfield,Rodney,ANIMAL JUSTICE PARTY,,AJP,6,0
 vic2018,vic-buninyong,vic-buninyong-1,Settle,Michaela,AUSTRALIAN LABOR PARTY,,ALP,1,1
@@ -251,7 +251,7 @@ vic2018,vic-melbourne,vic-melbourne-4,Rookes,Benjamin,LIBERAL DEMOCRATS,,LDP,4,0
 vic2018,vic-melbourne,vic-melbourne-5,Fuhrmann,Kim,AUSSIE BATTLER PARTY,,OTH,5,0
 vic2018,vic-melbourne,vic-melbourne-6,Kanis,Jennifer,AUSTRALIAN LABOR PARTY,,ALP,6,0
 vic2018,vic-melbourne,vic-melbourne-7,Pope,Lawrence,ANIMAL JUSTICE PARTY,,AJP,7,0
-vic2018,vic-melbourne,vic-melbourne-8,Close,Leo,FIONA PATTEN'S REASON PARTY,,RUA,8,0
+vic2018,vic-melbourne,vic-melbourne-8,Close,Leo,FIONA PATTEN'S REASON PARTY,,REA,8,0
 vic2018,vic-melton,vic-melton-1,Turner,Bob,,,IND,1,0
 vic2018,vic-melton,vic-melton-2,Farrow,Ryan,LIBERAL,,LIB,2,0
 vic2018,vic-melton,vic-melton-3,Stirling,Grant,,,IND,3,0
@@ -345,7 +345,7 @@ vic2018,vic-northcote,vic-northcote-3,Macisaac,John,LIBERAL,,LIB,3,0
 vic2018,vic-northcote,vic-northcote-4,Fink,Samuel,LIBERAL DEMOCRATS,,LDP,4,0
 vic2018,vic-northcote,vic-northcote-5,Theophanous,Kat,AUSTRALIAN LABOR PARTY,,ALP,5,1
 vic2018,vic-northcote,vic-northcote-6,Bramante,David,ANIMAL JUSTICE PARTY,,AJP,6,0
-vic2018,vic-northcote,vic-northcote-7,Smarrelli,Franca,FIONA PATTEN'S REASON PARTY,,RUA,7,0
+vic2018,vic-northcote,vic-northcote-7,Smarrelli,Franca,FIONA PATTEN'S REASON PARTY,,REA,7,0
 vic2018,vic-oakleigh,vic-oakleigh-1,Edmonds,Andrew,LIBERAL,,LIB,1,0
 vic2018,vic-oakleigh,vic-oakleigh-2,Morgan,Peter,AUSTRALIAN GREENS,,GRN,2,0
 vic2018,vic-oakleigh,vic-oakleigh-3,Kioupelis,Parashos,,,IND,3,0
@@ -353,7 +353,7 @@ vic2018,vic-oakleigh,vic-oakleigh-4,Dimopoulos,Steve,AUSTRALIAN LABOR PARTY,,ALP
 vic2018,vic-oakleigh,vic-oakleigh-5,Hoult,Brandon,SUSTAINABLE AUSTRALIA,,SAP,5,0
 vic2018,vic-oakleigh,vic-oakleigh-6,Parker,Suzanne,ANIMAL JUSTICE PARTY,,AJP,6,0
 vic2018,vic-ovens-valley,vic-ovens-valley-1,Dyer,Ray,,,IND,1,0
-vic2018,vic-ovens-valley,vic-ovens-valley-2,Fidge,Julian,AUSTRALIAN COUNTRY PARTY,,OTH,2,0
+vic2018,vic-ovens-valley,vic-ovens-valley-2,Fidge,Julian,AUSTRALIAN COUNTRY PARTY,,CYA,2,0
 vic2018,vic-ovens-valley,vic-ovens-valley-3,Mccurdy,Tim,THE NATIONALS,,NAT,3,1
 vic2018,vic-ovens-valley,vic-ovens-valley-4,Berry,Vicki,AUSTRALIAN GREENS,,GRN,4,0
 vic2018,vic-ovens-valley,vic-ovens-valley-5,Atkins,Tammy,,,IND,5,0
@@ -376,7 +376,7 @@ vic2018,vic-prahran,vic-prahran-2,Allen,Katie,LIBERAL,,LIB,2,0
 vic2018,vic-prahran,vic-prahran-3,Pharaoh,Neil,AUSTRALIAN LABOR PARTY,,ALP,3,0
 vic2018,vic-prahran,vic-prahran-4,Hibbins,Sam,AUSTRALIAN GREENS,,GRN,4,1
 vic2018,vic-prahran,vic-prahran-5,Bilic,Dennis,SUSTAINABLE AUSTRALIA,,SAP,5,0
-vic2018,vic-prahran,vic-prahran-6,Tomlin,Tom,FIONA PATTEN'S REASON PARTY,,RUA,6,0
+vic2018,vic-prahran,vic-prahran-6,Tomlin,Tom,FIONA PATTEN'S REASON PARTY,,REA,6,0
 vic2018,vic-prahran,vic-prahran-7,Long,Jennifer,ANIMAL JUSTICE PARTY,,AJP,7,0
 vic2018,vic-prahran,vic-prahran-8,Patterson,Wendy,AUSSIE BATTLER PARTY,,OTH,8,0
 vic2018,vic-prahran,vic-prahran-9,Menadue,Alan,,,IND,9,0
@@ -386,14 +386,14 @@ vic2018,vic-preston,vic-preston-3,Scott,Robin,AUSTRALIAN LABOR PARTY,,ALP,3,1
 vic2018,vic-preston,vic-preston-4,Price,Stephanie,VICTORIAN SOCIALISTS,,VSP,4,0
 vic2018,vic-preston,vic-preston-5,Newton,Susanne,AUSTRALIAN GREENS,,GRN,5,0
 vic2018,vic-preston,vic-preston-6,Richings,Nadine,ANIMAL JUSTICE PARTY,,AJP,6,0
-vic2018,vic-preston,vic-preston-7,Glover,Margee,FIONA PATTEN'S REASON PARTY,,RUA,7,0
+vic2018,vic-preston,vic-preston-7,Glover,Margee,FIONA PATTEN'S REASON PARTY,,REA,7,0
 vic2018,vic-richmond,vic-richmond-1,Landes,Herschel,,,IND,1,0
 vic2018,vic-richmond,vic-richmond-2,Manning,Emma,,,IND,2,0
 vic2018,vic-richmond,vic-richmond-3,Maltzahn,Kathleen,AUSTRALIAN GREENS,,GRN,3,0
 vic2018,vic-richmond,vic-richmond-4,Whitehead,Adrian,,,IND,4,0
 vic2018,vic-richmond,vic-richmond-5,Kealy,Craig,ANIMAL JUSTICE PARTY,,AJP,5,0
 vic2018,vic-richmond,vic-richmond-6,Tran,Kevin Quoc,,,IND,6,0
-vic2018,vic-richmond,vic-richmond-7,Ryan,Judy,FIONA PATTEN'S REASON PARTY,,RUA,7,0
+vic2018,vic-richmond,vic-richmond-7,Ryan,Judy,FIONA PATTEN'S REASON PARTY,,REA,7,0
 vic2018,vic-richmond,vic-richmond-8,Wynne,Richard,AUSTRALIAN LABOR PARTY,,ALP,8,1
 vic2018,vic-ringwood,vic-ringwood-1,Halse,Dustin,AUSTRALIAN LABOR PARTY,,ALP,1,1
 vic2018,vic-ringwood,vic-ringwood-2,Humphreys,Robert,AUSTRALIAN GREENS,,GRN,2,0
@@ -426,7 +426,7 @@ vic2018,vic-shepparton,vic-shepparton-4,Heath,Bill,AUSTRALIAN LABOR PARTY,,ALP,4
 vic2018,vic-shepparton,vic-shepparton-5,Freeman,Nickee,AUSTRALIAN GREENS,,GRN,5,0
 vic2018,vic-shepparton,vic-shepparton-6,Hammer,Cheryl,LIBERAL,,LIB,6,0
 vic2018,vic-south-west-coast,vic-south-west-coast-1,Neoh,Michael,,,IND,1,0
-vic2018,vic-south-west-coast,vic-south-west-coast-2,Doukas,Jim,AUSTRALIAN COUNTRY PARTY,,OTH,2,0
+vic2018,vic-south-west-coast,vic-south-west-coast-2,Doukas,Jim,AUSTRALIAN COUNTRY PARTY,,CYA,2,0
 vic2018,vic-south-west-coast,vic-south-west-coast-3,Campbell,Thomas,AUSTRALIAN GREENS,,GRN,3,0
 vic2018,vic-south-west-coast,vic-south-west-coast-4,Riggs,Terry,VICTORIAN SOCIALISTS,,VSP,4,0
 vic2018,vic-south-west-coast,vic-south-west-coast-5,Gaston,Kylie,AUSTRALIAN LABOR PARTY,,ALP,5,0
@@ -463,7 +463,7 @@ vic2018,vic-tarneit,vic-tarneit-7,Connolly,Sarah,AUSTRALIAN LABOR PARTY,,ALP,7,1
 vic2018,vic-thomastown,vic-thomastown-1,Desiato,Alahna,,,IND,1,0
 vic2018,vic-thomastown,vic-thomastown-2,Nagorka-Tsindos,Tess,ANIMAL JUSTICE PARTY,,AJP,2,0
 vic2018,vic-thomastown,vic-thomastown-3,Halfpenny,Bronwyn,AUSTRALIAN LABOR PARTY,,ALP,3,1
-vic2018,vic-thomastown,vic-thomastown-4,Thirkettle-Watts,David,FIONA PATTEN'S REASON PARTY,,RUA,4,0
+vic2018,vic-thomastown,vic-thomastown-4,Thirkettle-Watts,David,FIONA PATTEN'S REASON PARTY,,REA,4,0
 vic2018,vic-thomastown,vic-thomastown-5,Saba,Ibrahim,,,IND,5,0
 vic2018,vic-thomastown,vic-thomastown-6,Singh,Gurdawar,LIBERAL,,LIB,6,0
 vic2018,vic-thomastown,vic-thomastown-7,Larkin,Kath,VICTORIAN SOCIALISTS,,VSP,7,0

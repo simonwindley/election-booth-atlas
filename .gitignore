@@ -77,3 +77,7 @@ tools/calib/runs/
 data/elections_*.sqlite
 data/elections_*.sqlite-journal
 data/senate/dop/*.zip
+
+# national database and its per-election CSVs (rebuild: python3 -m src.load_national, ~4 s)
+data/national.sqlite
+data/national/fed*/

@@ -1,8 +1,8 @@
 """Two levels of government: how federal members, federal governments and election timing show up in Victorian state
-votes (and the reverse), 2004-2025.
+votes (and the reverse), 2004-2026.
 
 1. Split tickets at the same polling place. Each state election is paired with the federal election nearest in time
-   (2006-2007, 2010-2010, 2014-2013, 2018-2019, 2022-2022). At venues used for both, the gap between a party's state and
+   (2006-2007, 2010-2010, 2014-2013, 2018-2019, 2022-2022, 2026-2025). At venues used for both, the gap between a party's state and
    federal first-preference shares is modelled on who the local member is at each level: +1 if the sitting member standing
    again is from that party, -1 if from its main rival, 0 for an open seat or other member. A personal vote predicts a
    positive state-member effect and a negative federal-member effect (the federal member pulls the federal vote their way).
@@ -28,13 +28,13 @@ import numpy as np
 from .member_effects import GROUP, BYELECTIONS, norm
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-PAIRS = [('vic2006', 'fed2007', 'fed2004'), ('vic2010', 'fed2010', 'fed2010'), ('vic2014', 'fed2013', 'fed2013'), ('vic2018', 'fed2019', 'fed2016'), ('vic2022', 'fed2022', 'fed2022')]
+PAIRS = [('vic2006', 'fed2007', 'fed2004'), ('vic2010', 'fed2010', 'fed2010'), ('vic2014', 'fed2013', 'fed2013'), ('vic2018', 'fed2019', 'fed2016'), ('vic2022', 'fed2022', 'fed2022'), ('vic2026', 'fed2025', 'fed2025')]
 #        state       federal vote compared   federal member in office at the state election (last federal election before it)
-STATE = ['vic1999', 'vic2002', 'vic2006', 'vic2010', 'vic2014', 'vic2018', 'vic2022']
-FED_BEFORE = {'vic2002': None, 'vic2006': 'fed2004', 'vic2010': 'fed2010', 'vic2014': 'fed2013', 'vic2018': 'fed2016', 'vic2022': 'fed2022'}
-FED_GOV = {'vic1999': 'COAL', 'vic2002': 'COAL', 'vic2006': 'COAL', 'vic2010': 'ALP', 'vic2014': 'COAL', 'vic2018': 'COAL', 'vic2022': 'ALP'}   # party in federal government on state polling day
-STATE_GOV_BEFORE = {'vic2002': 'ALP', 'vic2006': 'ALP', 'vic2010': 'ALP', 'vic2014': 'COAL', 'vic2018': 'ALP', 'vic2022': 'ALP'}            # party in state government going in
-LAST_FED_DATE = {'vic1999': '1998-10-03', 'vic2002': '2001-11-10', 'vic2006': '2004-10-09', 'vic2010': '2010-08-21', 'vic2014': '2013-09-07', 'vic2018': '2016-07-02', 'vic2022': '2022-05-21'}
+STATE = ['vic1999', 'vic2002', 'vic2006', 'vic2010', 'vic2014', 'vic2018', 'vic2022', 'vic2026']
+FED_BEFORE = {'vic2002': None, 'vic2006': 'fed2004', 'vic2010': 'fed2010', 'vic2014': 'fed2013', 'vic2018': 'fed2016', 'vic2022': 'fed2022', 'vic2026': 'fed2025'}
+FED_GOV = {'vic1999': 'COAL', 'vic2002': 'COAL', 'vic2006': 'COAL', 'vic2010': 'ALP', 'vic2014': 'COAL', 'vic2018': 'COAL', 'vic2022': 'ALP', 'vic2026': 'ALP'}   # party in federal government on state polling day
+STATE_GOV_BEFORE = {'vic2002': 'ALP', 'vic2006': 'ALP', 'vic2010': 'ALP', 'vic2014': 'COAL', 'vic2018': 'ALP', 'vic2022': 'ALP', 'vic2026': 'ALP'}            # party in state government going in
+LAST_FED_DATE = {'vic1999': '1998-10-03', 'vic2002': '2001-11-10', 'vic2006': '2004-10-09', 'vic2010': '2010-08-21', 'vic2014': '2013-09-07', 'vic2018': '2016-07-02', 'vic2022': '2022-05-21', 'vic2026': '2025-05-03'}
 
 
 def venue_shares(c):

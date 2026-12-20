@@ -11,7 +11,7 @@ Local measures (each as its change over the term, the last 12 months and the las
   and where the ABS regional series reach (terms ending 2022 on): median employee income, median house
   price, population, dwelling approvals per head.
 
-Reliability: discover on 2014/2018 state and 2016/2019 federal, confirm on 2022 state, 2022 and 2025 federal;
+Reliability: discover on 2014/2018 state and 2016/2019 federal, confirm on 2022 and 2026 state, 2022 and 2025 federal;
 placebos run through the identical regression: (a) each measure taken from the wrong term (the venue's
 previous term), (b) random walks with each SA2's own quarterly volatility (200 draws). Standard errors
 clustered by electorate. Effects are points of first preference per one standard deviation of the measure.
@@ -26,10 +26,10 @@ warnings.filterwarnings('ignore')
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RAW = os.path.join(ROOT, 'raw', 'econ')
-GOV = {'vic2014': ('vic2010', ['LIB', 'NAT']), 'vic2018': ('vic2014', ['ALP']), 'vic2022': ('vic2018', ['ALP']),
+GOV = {'vic2014': ('vic2010', ['LIB', 'NAT']), 'vic2018': ('vic2014', ['ALP']), 'vic2022': ('vic2018', ['ALP']), 'vic2026': ('vic2022', ['ALP']),
        'fed2016': ('fed2013', ['LIB', 'NAT', 'LNP']), 'fed2019': ('fed2016', ['LIB', 'NAT', 'LNP']), 'fed2022': ('fed2019', ['LIB', 'NAT', 'LNP']), 'fed2025': ('fed2022', ['ALP'])}
 DISCOVER = ['vic2014', 'vic2018', 'fed2016', 'fed2019']
-CONFIRM = ['vic2022', 'fed2022', 'fed2025']
+CONFIRM = ['vic2022', 'vic2026', 'fed2022', 'fed2025']
 
 
 def venue_panel(con):

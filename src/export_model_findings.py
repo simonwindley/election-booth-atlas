@@ -37,7 +37,7 @@ def main():
                         'surprises': [{k: r[k] for k in ('to', 'seat', 'member', 'party', 'margin', 'swing', 'p_lose', 'lost_to')} for r in sl['upsets_lost'][:8]]},
            'swings': {'rules': {g: {k: ps['rules'][g][k] for k in ('n', 'lambda', 'rmse_uniform', 'rmse_proportional', 'rmse_lambda_out_of_sample')} for g in ('ALP', 'COAL', 'GRN', 'MINOR')},
                       'onp': ps['onp_senate']['fed2022->fed2025'],
-                      'backtest': {k: {x: v[x] for x in ('seats', 'primaries', 'two_party')} for k, v in ps['backtest'].items()}},
+                      'backtest': {k: {x: v[x] for x in ('seats', 'primaries', 'two_party', 'actual_primaries', 'actual_primaries_election_night_flows') if x in v} for k, v in ps['backtest'].items()}},
            'boundaries': {'check': {e: {k: be['check'][e][k] for k in ('seats', 'mean_diff', 'mean_abs_diff', 'within_1pt', 'rows')} for e in ('vic2022', 'fed2025')} | {'source': be['check']['source']},
                           'redistributions': [{k: r[k] for k in ('for', 'seats', 'abolished', 'created', 'median_from_namesake', 'mean_abs_shift_pts', 'notional_flips', 'flips_won_by_notional_party')} for r in be['redistributions']],
                           'flips': be['flips'], 'flips_summary': be['flips_summary'],

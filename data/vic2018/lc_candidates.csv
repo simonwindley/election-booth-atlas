@@ -5,9 +5,9 @@ vic2018,vicr-eastern-metropolitan,vicr-eastern-metropolitan-A-fernandes-marcos,A
 vic2018,vicr-eastern-metropolitan,vicr-eastern-metropolitan-B-atl,B,AUSTRALIAN LIBERTY ALLIANCE,OTH,ATL,1
 vic2018,vicr-eastern-metropolitan,vicr-eastern-metropolitan-B-bivieca-aquino-indhira,B,AUSTRALIAN LIBERTY ALLIANCE,OTH,"BIVIECA AQUINO, Indhira",0
 vic2018,vicr-eastern-metropolitan,vicr-eastern-metropolitan-B-wilding-royston,B,AUSTRALIAN LIBERTY ALLIANCE,OTH,"WILDING, Royston",0
-vic2018,vicr-eastern-metropolitan,vicr-eastern-metropolitan-C-atl,C,AUSTRALIAN COUNTRY PARTY,OTH,ATL,1
-vic2018,vicr-eastern-metropolitan,vicr-eastern-metropolitan-C-erikozu-mel,C,AUSTRALIAN COUNTRY PARTY,OTH,"ERIKOZU, Mel",0
-vic2018,vicr-eastern-metropolitan,vicr-eastern-metropolitan-C-proud-russel,C,AUSTRALIAN COUNTRY PARTY,OTH,"PROUD, Russel",0
+vic2018,vicr-eastern-metropolitan,vicr-eastern-metropolitan-C-atl,C,AUSTRALIAN COUNTRY PARTY,CYA,ATL,1
+vic2018,vicr-eastern-metropolitan,vicr-eastern-metropolitan-C-erikozu-mel,C,AUSTRALIAN COUNTRY PARTY,CYA,"ERIKOZU, Mel",0
+vic2018,vicr-eastern-metropolitan,vicr-eastern-metropolitan-C-proud-russel,C,AUSTRALIAN COUNTRY PARTY,CYA,"PROUD, Russel",0
 vic2018,vicr-eastern-metropolitan,vicr-eastern-metropolitan-D-atl,D,VICTORIAN SOCIALISTS,VSP,ATL,1
 vic2018,vicr-eastern-metropolitan,vicr-eastern-metropolitan-D-rundle-norrian,D,VICTORIAN SOCIALISTS,VSP,"RUNDLE, Norrian",0
 vic2018,vicr-eastern-metropolitan,vicr-eastern-metropolitan-D-ward-liam,D,VICTORIAN SOCIALISTS,VSP,"WARD, Liam",0
@@ -50,9 +50,9 @@ vic2018,vicr-eastern-metropolitan,vicr-eastern-metropolitan-N-sterry-clyde,N,AUS
 vic2018,vicr-eastern-metropolitan,vicr-eastern-metropolitan-O-atl,O,HUDSON 4 NV,OTH,ATL,1
 vic2018,vicr-eastern-metropolitan,vicr-eastern-metropolitan-O-van-luenen-shelley,O,HUDSON 4 NV,OTH,"Van LUENEN, Shelley",0
 vic2018,vicr-eastern-metropolitan,vicr-eastern-metropolitan-O-bailey-deidre,O,HUDSON 4 NV,OTH,"BAILEY, Deidre",0
-vic2018,vicr-eastern-metropolitan,vicr-eastern-metropolitan-P-atl,P,FIONA PATTEN'S REASON PARTY,RUA,ATL,1
-vic2018,vicr-eastern-metropolitan,vicr-eastern-metropolitan-P-leitch-douglas,P,FIONA PATTEN'S REASON PARTY,RUA,"LEITCH, Douglas",0
-vic2018,vicr-eastern-metropolitan,vicr-eastern-metropolitan-P-lynch-glenn,P,FIONA PATTEN'S REASON PARTY,RUA,"LYNCH, Glenn",0
+vic2018,vicr-eastern-metropolitan,vicr-eastern-metropolitan-P-atl,P,FIONA PATTEN'S REASON PARTY,REA,ATL,1
+vic2018,vicr-eastern-metropolitan,vicr-eastern-metropolitan-P-leitch-douglas,P,FIONA PATTEN'S REASON PARTY,REA,"LEITCH, Douglas",0
+vic2018,vicr-eastern-metropolitan,vicr-eastern-metropolitan-P-lynch-glenn,P,FIONA PATTEN'S REASON PARTY,REA,"LYNCH, Glenn",0
 vic2018,vicr-eastern-metropolitan,vicr-eastern-metropolitan-Q-atl,Q,AUSTRALIAN GREENS,GRN,ATL,1
 vic2018,vicr-eastern-metropolitan,vicr-eastern-metropolitan-Q-dunn-samantha,Q,AUSTRALIAN GREENS,GRN,"DUNN, Samantha",0
 vic2018,vicr-eastern-metropolitan,vicr-eastern-metropolitan-Q-harris-helen,Q,AUSTRALIAN GREENS,GRN,"HARRIS, Helen",0
@@ -104,9 +104,9 @@ vic2018,vicr-eastern-victoria,vicr-eastern-victoria-K-hudson-kristy,K,HUDSON 4 N
 vic2018,vicr-eastern-victoria,vicr-eastern-victoria-L-atl,L,SUSTAINABLE AUSTRALIA,SAP,ATL,1
 vic2018,vicr-eastern-victoria,vicr-eastern-victoria-L-smith-reade,L,SUSTAINABLE AUSTRALIA,SAP,"SMITH, Reade",0
 vic2018,vicr-eastern-victoria,vicr-eastern-victoria-L-hannaford-donna,L,SUSTAINABLE AUSTRALIA,SAP,"HANNAFORD, Donna",0
-vic2018,vicr-eastern-victoria,vicr-eastern-victoria-M-atl,M,AUSTRALIAN COUNTRY PARTY,OTH,ATL,1
-vic2018,vicr-eastern-victoria,vicr-eastern-victoria-M-danieli-rob,M,AUSTRALIAN COUNTRY PARTY,OTH,"DANIELI, Rob",0
-vic2018,vicr-eastern-victoria,vicr-eastern-victoria-M-geitenbeek-tony,M,AUSTRALIAN COUNTRY PARTY,OTH,"GEITENBEEK, Tony",0
+vic2018,vicr-eastern-victoria,vicr-eastern-victoria-M-atl,M,AUSTRALIAN COUNTRY PARTY,CYA,ATL,1
+vic2018,vicr-eastern-victoria,vicr-eastern-victoria-M-danieli-rob,M,AUSTRALIAN COUNTRY PARTY,CYA,"DANIELI, Rob",0
+vic2018,vicr-eastern-victoria,vicr-eastern-victoria-M-geitenbeek-tony,M,AUSTRALIAN COUNTRY PARTY,CYA,"GEITENBEEK, Tony",0
 vic2018,vicr-eastern-victoria,vicr-eastern-victoria-N-atl,N,VICTORIAN SOCIALISTS,VSP,ATL,1
 vic2018,vicr-eastern-victoria,vicr-eastern-victoria-N-cruse-lainie,N,VICTORIAN SOCIALISTS,VSP,"CRUSE, Lainie",0
 vic2018,vicr-eastern-victoria,vicr-eastern-victoria-N-forden-russell,N,VICTORIAN SOCIALISTS,VSP,"FORDEN, Russell",0
@@ -122,9 +122,9 @@ vic2018,vicr-eastern-victoria,vicr-eastern-victoria-P-howe-darren,P,LIBERAL/THE 
 vic2018,vicr-eastern-victoria,vicr-eastern-victoria-Q-atl,Q,LABOUR DLP,DLP,ATL,1
 vic2018,vicr-eastern-victoria,vicr-eastern-victoria-Q-o-hea-padraig,Q,LABOUR DLP,DLP,"O'HEA, Padraig",0
 vic2018,vicr-eastern-victoria,vicr-eastern-victoria-Q-norman-larry,Q,LABOUR DLP,DLP,"NORMAN, Larry",0
-vic2018,vicr-eastern-victoria,vicr-eastern-victoria-R-atl,R,FIONA PATTEN'S REASON PARTY,RUA,ATL,1
-vic2018,vicr-eastern-victoria,vicr-eastern-victoria-R-close-carmel,R,FIONA PATTEN'S REASON PARTY,RUA,"CLOSE, Carmel",0
-vic2018,vicr-eastern-victoria,vicr-eastern-victoria-R-bell-gregory,R,FIONA PATTEN'S REASON PARTY,RUA,"BELL, Gregory",0
+vic2018,vicr-eastern-victoria,vicr-eastern-victoria-R-atl,R,FIONA PATTEN'S REASON PARTY,REA,ATL,1
+vic2018,vicr-eastern-victoria,vicr-eastern-victoria-R-close-carmel,R,FIONA PATTEN'S REASON PARTY,REA,"CLOSE, Carmel",0
+vic2018,vicr-eastern-victoria,vicr-eastern-victoria-R-bell-gregory,R,FIONA PATTEN'S REASON PARTY,REA,"BELL, Gregory",0
 vic2018,vicr-eastern-victoria,vicr-eastern-victoria-UG-fozard-michael-stewart,UG,,IND,"FOZARD, Michael Stewart",0
 vic2018,vicr-northern-metropolitan,vicr-northern-metropolitan-A-atl,A,VOTE 1 LOCAL JOBS,OTH,ATL,1
 vic2018,vicr-northern-metropolitan,vicr-northern-metropolitan-A-purcell-nathan,A,VOTE 1 LOCAL JOBS,OTH,"PURCELL, Nathan",0
@@ -135,15 +135,15 @@ vic2018,vicr-northern-metropolitan,vicr-northern-metropolitan-B-graham-david,B,A
 vic2018,vicr-northern-metropolitan,vicr-northern-metropolitan-C-atl,C,SUSTAINABLE AUSTRALIA,SAP,ATL,1
 vic2018,vicr-northern-metropolitan,vicr-northern-metropolitan-C-mcdonald-mark,C,SUSTAINABLE AUSTRALIA,SAP,"McDONALD, Mark",0
 vic2018,vicr-northern-metropolitan,vicr-northern-metropolitan-C-clow-william,C,SUSTAINABLE AUSTRALIA,SAP,"CLOW, William",0
-vic2018,vicr-northern-metropolitan,vicr-northern-metropolitan-D-atl,D,AUSTRALIAN COUNTRY PARTY,OTH,ATL,1
-vic2018,vicr-northern-metropolitan,vicr-northern-metropolitan-D-stoddart-cameron,D,AUSTRALIAN COUNTRY PARTY,OTH,"STODDART, Cameron",0
-vic2018,vicr-northern-metropolitan,vicr-northern-metropolitan-D-greco-domenic,D,AUSTRALIAN COUNTRY PARTY,OTH,"GRECO, Domenic",0
-vic2018,vicr-northern-metropolitan,vicr-northern-metropolitan-E-atl,E,FIONA PATTEN'S REASON PARTY,RUA,ATL,1
-vic2018,vicr-northern-metropolitan,vicr-northern-metropolitan-E-patten-fiona,E,FIONA PATTEN'S REASON PARTY,RUA,"PATTEN, Fiona",0
-vic2018,vicr-northern-metropolitan,vicr-northern-metropolitan-E-melton-helena,E,FIONA PATTEN'S REASON PARTY,RUA,"MELTON, Helena",0
-vic2018,vicr-northern-metropolitan,vicr-northern-metropolitan-E-hopkins-ange,E,FIONA PATTEN'S REASON PARTY,RUA,"HOPKINS, Ange",0
-vic2018,vicr-northern-metropolitan,vicr-northern-metropolitan-E-payne-rachel,E,FIONA PATTEN'S REASON PARTY,RUA,"PAYNE, Rachel",0
-vic2018,vicr-northern-metropolitan,vicr-northern-metropolitan-E-musico-dominique,E,FIONA PATTEN'S REASON PARTY,RUA,"MUSICO, Dominique",0
+vic2018,vicr-northern-metropolitan,vicr-northern-metropolitan-D-atl,D,AUSTRALIAN COUNTRY PARTY,CYA,ATL,1
+vic2018,vicr-northern-metropolitan,vicr-northern-metropolitan-D-stoddart-cameron,D,AUSTRALIAN COUNTRY PARTY,CYA,"STODDART, Cameron",0
+vic2018,vicr-northern-metropolitan,vicr-northern-metropolitan-D-greco-domenic,D,AUSTRALIAN COUNTRY PARTY,CYA,"GRECO, Domenic",0
+vic2018,vicr-northern-metropolitan,vicr-northern-metropolitan-E-atl,E,FIONA PATTEN'S REASON PARTY,REA,ATL,1
+vic2018,vicr-northern-metropolitan,vicr-northern-metropolitan-E-patten-fiona,E,FIONA PATTEN'S REASON PARTY,REA,"PATTEN, Fiona",0
+vic2018,vicr-northern-metropolitan,vicr-northern-metropolitan-E-melton-helena,E,FIONA PATTEN'S REASON PARTY,REA,"MELTON, Helena",0
+vic2018,vicr-northern-metropolitan,vicr-northern-metropolitan-E-hopkins-ange,E,FIONA PATTEN'S REASON PARTY,REA,"HOPKINS, Ange",0
+vic2018,vicr-northern-metropolitan,vicr-northern-metropolitan-E-payne-rachel,E,FIONA PATTEN'S REASON PARTY,REA,"PAYNE, Rachel",0
+vic2018,vicr-northern-metropolitan,vicr-northern-metropolitan-E-musico-dominique,E,FIONA PATTEN'S REASON PARTY,REA,"MUSICO, Dominique",0
 vic2018,vicr-northern-metropolitan,vicr-northern-metropolitan-F-atl,F,VOLUNTARY EUTHANASIA PARTY (VICTORIA),OTH,ATL,1
 vic2018,vicr-northern-metropolitan,vicr-northern-metropolitan-F-mccarthy-sandra-m,F,VOLUNTARY EUTHANASIA PARTY (VICTORIA),OTH,"McCARTHY, Sandra M.",0
 vic2018,vicr-northern-metropolitan,vicr-northern-metropolitan-F-nott-stefan,F,VOLUNTARY EUTHANASIA PARTY (VICTORIA),OTH,"NOTT, Stefan",0
@@ -233,18 +233,18 @@ vic2018,vicr-northern-victoria,vicr-northern-victoria-I-matthews-glenn-david,I,A
 vic2018,vicr-northern-victoria,vicr-northern-victoria-J-atl,J,LIBERAL DEMOCRATS,LDP,ATL,1
 vic2018,vicr-northern-victoria,vicr-northern-victoria-J-quilty-tim,J,LIBERAL DEMOCRATS,LDP,"QUILTY, Tim",0
 vic2018,vicr-northern-victoria,vicr-northern-victoria-J-king-iain,J,LIBERAL DEMOCRATS,LDP,"KING, Iain",0
-vic2018,vicr-northern-victoria,vicr-northern-victoria-K-atl,K,AUSTRALIAN COUNTRY PARTY,OTH,ATL,1
-vic2018,vicr-northern-victoria,vicr-northern-victoria-K-larkin-phil,K,AUSTRALIAN COUNTRY PARTY,OTH,"LARKIN, Phil",0
-vic2018,vicr-northern-victoria,vicr-northern-victoria-K-couston-david,K,AUSTRALIAN COUNTRY PARTY,OTH,"COUSTON, David",0
+vic2018,vicr-northern-victoria,vicr-northern-victoria-K-atl,K,AUSTRALIAN COUNTRY PARTY,CYA,ATL,1
+vic2018,vicr-northern-victoria,vicr-northern-victoria-K-larkin-phil,K,AUSTRALIAN COUNTRY PARTY,CYA,"LARKIN, Phil",0
+vic2018,vicr-northern-victoria,vicr-northern-victoria-K-couston-david,K,AUSTRALIAN COUNTRY PARTY,CYA,"COUSTON, David",0
 vic2018,vicr-northern-victoria,vicr-northern-victoria-L-atl,L,HUDSON 4 NV,OTH,ATL,1
 vic2018,vicr-northern-victoria,vicr-northern-victoria-L-hudson-josh,L,HUDSON 4 NV,OTH,"HUDSON, Josh",0
 vic2018,vicr-northern-victoria,vicr-northern-victoria-L-o-sullivan-shane,L,HUDSON 4 NV,OTH,"O'SULLIVAN, Shane",0
 vic2018,vicr-northern-victoria,vicr-northern-victoria-M-atl,M,VICTORIAN SOCIALISTS,VSP,ATL,1
 vic2018,vicr-northern-victoria,vicr-northern-victoria-M-macdonald-moira,M,VICTORIAN SOCIALISTS,VSP,"MACDONALD, Moira",0
 vic2018,vicr-northern-victoria,vicr-northern-victoria-M-mckenna-michael,M,VICTORIAN SOCIALISTS,VSP,"McKENNA, Michael",0
-vic2018,vicr-northern-victoria,vicr-northern-victoria-N-atl,N,FIONA PATTEN'S REASON PARTY,RUA,ATL,1
-vic2018,vicr-northern-victoria,vicr-northern-victoria-N-leahy-martin,N,FIONA PATTEN'S REASON PARTY,RUA,"LEAHY, Martin",0
-vic2018,vicr-northern-victoria,vicr-northern-victoria-N-chapman-callum,N,FIONA PATTEN'S REASON PARTY,RUA,"CHAPMAN, Callum",0
+vic2018,vicr-northern-victoria,vicr-northern-victoria-N-atl,N,FIONA PATTEN'S REASON PARTY,REA,ATL,1
+vic2018,vicr-northern-victoria,vicr-northern-victoria-N-leahy-martin,N,FIONA PATTEN'S REASON PARTY,REA,"LEAHY, Martin",0
+vic2018,vicr-northern-victoria,vicr-northern-victoria-N-chapman-callum,N,FIONA PATTEN'S REASON PARTY,REA,"CHAPMAN, Callum",0
 vic2018,vicr-northern-victoria,vicr-northern-victoria-O-atl,O,LIBERAL/THE NATIONALS,LIB,ATL,1
 vic2018,vicr-northern-victoria,vicr-northern-victoria-O-lovell-wendy,O,LIBERAL/THE NATIONALS,LIB,"LOVELL, Wendy",0
 vic2018,vicr-northern-victoria,vicr-northern-victoria-O-o-sullivan-luke,O,LIBERAL/THE NATIONALS,LIB,"O'SULLIVAN, Luke",0
@@ -290,9 +290,9 @@ vic2018,vicr-south-eastern-metropolitan,vicr-south-eastern-metropolitan-F-ford-m
 vic2018,vicr-south-eastern-metropolitan,vicr-south-eastern-metropolitan-G-atl,G,VOLUNTARY EUTHANASIA PARTY (VICTORIA),OTH,ATL,1
 vic2018,vicr-south-eastern-metropolitan,vicr-south-eastern-metropolitan-G-hall-kassandra-j,G,VOLUNTARY EUTHANASIA PARTY (VICTORIA),OTH,"HALL, Kassandra J.",0
 vic2018,vicr-south-eastern-metropolitan,vicr-south-eastern-metropolitan-G-hill-mardi,G,VOLUNTARY EUTHANASIA PARTY (VICTORIA),OTH,"HILL, Mardi",0
-vic2018,vicr-south-eastern-metropolitan,vicr-south-eastern-metropolitan-H-atl,H,FIONA PATTEN'S REASON PARTY,RUA,ATL,1
-vic2018,vicr-south-eastern-metropolitan,vicr-south-eastern-metropolitan-H-chipp-laura,H,FIONA PATTEN'S REASON PARTY,RUA,"CHIPP, Laura",0
-vic2018,vicr-south-eastern-metropolitan,vicr-south-eastern-metropolitan-H-kagan-brett-j,H,FIONA PATTEN'S REASON PARTY,RUA,"KAGAN, Brett J.",0
+vic2018,vicr-south-eastern-metropolitan,vicr-south-eastern-metropolitan-H-atl,H,FIONA PATTEN'S REASON PARTY,REA,ATL,1
+vic2018,vicr-south-eastern-metropolitan,vicr-south-eastern-metropolitan-H-chipp-laura,H,FIONA PATTEN'S REASON PARTY,REA,"CHIPP, Laura",0
+vic2018,vicr-south-eastern-metropolitan,vicr-south-eastern-metropolitan-H-kagan-brett-j,H,FIONA PATTEN'S REASON PARTY,REA,"KAGAN, Brett J.",0
 vic2018,vicr-south-eastern-metropolitan,vicr-south-eastern-metropolitan-I-atl,I,AUSTRALIAN GREENS,GRN,ATL,1
 vic2018,vicr-south-eastern-metropolitan,vicr-south-eastern-metropolitan-I-springle-nina,I,AUSTRALIAN GREENS,GRN,"SPRINGLE, Nina",0
 vic2018,vicr-south-eastern-metropolitan,vicr-south-eastern-metropolitan-I-kirwan-matthew,I,AUSTRALIAN GREENS,GRN,"KIRWAN, Matthew",0
@@ -302,9 +302,9 @@ vic2018,vicr-south-eastern-metropolitan,vicr-south-eastern-metropolitan-I-minifi
 vic2018,vicr-south-eastern-metropolitan,vicr-south-eastern-metropolitan-J-atl,J,HUDSON 4 NV,OTH,ATL,1
 vic2018,vicr-south-eastern-metropolitan,vicr-south-eastern-metropolitan-J-sinclair-janette,J,HUDSON 4 NV,OTH,"SINCLAIR, Janette",0
 vic2018,vicr-south-eastern-metropolitan,vicr-south-eastern-metropolitan-J-madill-holly,J,HUDSON 4 NV,OTH,"MADILL, Holly",0
-vic2018,vicr-south-eastern-metropolitan,vicr-south-eastern-metropolitan-K-atl,K,AUSTRALIAN COUNTRY PARTY,OTH,ATL,1
-vic2018,vicr-south-eastern-metropolitan,vicr-south-eastern-metropolitan-K-hepner-andrew,K,AUSTRALIAN COUNTRY PARTY,OTH,"HEPNER, Andrew",0
-vic2018,vicr-south-eastern-metropolitan,vicr-south-eastern-metropolitan-K-danieli-marilyn,K,AUSTRALIAN COUNTRY PARTY,OTH,"DANIELI, Marilyn",0
+vic2018,vicr-south-eastern-metropolitan,vicr-south-eastern-metropolitan-K-atl,K,AUSTRALIAN COUNTRY PARTY,CYA,ATL,1
+vic2018,vicr-south-eastern-metropolitan,vicr-south-eastern-metropolitan-K-hepner-andrew,K,AUSTRALIAN COUNTRY PARTY,CYA,"HEPNER, Andrew",0
+vic2018,vicr-south-eastern-metropolitan,vicr-south-eastern-metropolitan-K-danieli-marilyn,K,AUSTRALIAN COUNTRY PARTY,CYA,"DANIELI, Marilyn",0
 vic2018,vicr-south-eastern-metropolitan,vicr-south-eastern-metropolitan-L-atl,L,VICTORIAN SOCIALISTS,VSP,ATL,1
 vic2018,vicr-south-eastern-metropolitan,vicr-south-eastern-metropolitan-L-mylvaganam-aran,L,VICTORIAN SOCIALISTS,VSP,"MYLVAGANAM, Aran",0
 vic2018,vicr-south-eastern-metropolitan,vicr-south-eastern-metropolitan-L-reid-ben,L,VICTORIAN SOCIALISTS,VSP,"REID, Ben",0
@@ -377,9 +377,9 @@ vic2018,vicr-southern-metropolitan,vicr-southern-metropolitan-K-de-summa-lucia,K
 vic2018,vicr-southern-metropolitan,vicr-southern-metropolitan-L-atl,L,SUSTAINABLE AUSTRALIA,SAP,ATL,1
 vic2018,vicr-southern-metropolitan,vicr-southern-metropolitan-L-hayes-clifford,L,SUSTAINABLE AUSTRALIA,SAP,"HAYES, Clifford",0
 vic2018,vicr-southern-metropolitan,vicr-southern-metropolitan-L-houghton-cathryn,L,SUSTAINABLE AUSTRALIA,SAP,"HOUGHTON, Cathryn",0
-vic2018,vicr-southern-metropolitan,vicr-southern-metropolitan-M-atl,M,FIONA PATTEN'S REASON PARTY,RUA,ATL,1
-vic2018,vicr-southern-metropolitan,vicr-southern-metropolitan-M-mellon-robertson-jill,M,FIONA PATTEN'S REASON PARTY,RUA,"MELLON-ROBERTSON, Jill",0
-vic2018,vicr-southern-metropolitan,vicr-southern-metropolitan-M-munday-edmund,M,FIONA PATTEN'S REASON PARTY,RUA,"MUNDAY, Edmund",0
+vic2018,vicr-southern-metropolitan,vicr-southern-metropolitan-M-atl,M,FIONA PATTEN'S REASON PARTY,REA,ATL,1
+vic2018,vicr-southern-metropolitan,vicr-southern-metropolitan-M-mellon-robertson-jill,M,FIONA PATTEN'S REASON PARTY,REA,"MELLON-ROBERTSON, Jill",0
+vic2018,vicr-southern-metropolitan,vicr-southern-metropolitan-M-munday-edmund,M,FIONA PATTEN'S REASON PARTY,REA,"MUNDAY, Edmund",0
 vic2018,vicr-southern-metropolitan,vicr-southern-metropolitan-N-atl,N,DERRYN HINCH'S JUSTICE PARTY,DHJ,ATL,1
 vic2018,vicr-southern-metropolitan,vicr-southern-metropolitan-N-nicholls-nikki,N,DERRYN HINCH'S JUSTICE PARTY,DHJ,"NICHOLLS, Nikki",0
 vic2018,vicr-southern-metropolitan,vicr-southern-metropolitan-N-doidge-julie,N,DERRYN HINCH'S JUSTICE PARTY,DHJ,"DOIDGE, Julie",0
@@ -392,9 +392,9 @@ vic2018,vicr-southern-metropolitan,vicr-southern-metropolitan-P-o-sullivan-kirst
 vic2018,vicr-southern-metropolitan,vicr-southern-metropolitan-Q-atl,Q,TRANSPORT MATTERS,TMP,ATL,1
 vic2018,vicr-southern-metropolitan,vicr-southern-metropolitan-Q-guest-kim,Q,TRANSPORT MATTERS,TMP,"GUEST, Kim",0
 vic2018,vicr-southern-metropolitan,vicr-southern-metropolitan-Q-muhammad-saeed,Q,TRANSPORT MATTERS,TMP,"MUHAMMAD, Saeed",0
-vic2018,vicr-southern-metropolitan,vicr-southern-metropolitan-R-atl,R,AUSTRALIAN COUNTRY PARTY,OTH,ATL,1
-vic2018,vicr-southern-metropolitan,vicr-southern-metropolitan-R-clow-nicola,R,AUSTRALIAN COUNTRY PARTY,OTH,"CLOW, Nicola",0
-vic2018,vicr-southern-metropolitan,vicr-southern-metropolitan-R-armstrong-michele-mary,R,AUSTRALIAN COUNTRY PARTY,OTH,"ARMSTRONG, Michele Mary",0
+vic2018,vicr-southern-metropolitan,vicr-southern-metropolitan-R-atl,R,AUSTRALIAN COUNTRY PARTY,CYA,ATL,1
+vic2018,vicr-southern-metropolitan,vicr-southern-metropolitan-R-clow-nicola,R,AUSTRALIAN COUNTRY PARTY,CYA,"CLOW, Nicola",0
+vic2018,vicr-southern-metropolitan,vicr-southern-metropolitan-R-armstrong-michele-mary,R,AUSTRALIAN COUNTRY PARTY,CYA,"ARMSTRONG, Michele Mary",0
 vic2018,vicr-western-metropolitan,vicr-western-metropolitan-A-atl,A,DERRYN HINCH'S JUSTICE PARTY,DHJ,ATL,1
 vic2018,vicr-western-metropolitan,vicr-western-metropolitan-A-cumming-catherine-rebecca,A,DERRYN HINCH'S JUSTICE PARTY,DHJ,"CUMMING, Catherine Rebecca",0
 vic2018,vicr-western-metropolitan,vicr-western-metropolitan-A-cumming-daniel-henry,A,DERRYN HINCH'S JUSTICE PARTY,DHJ,"CUMMING, Daniel Henry",0
@@ -419,16 +419,16 @@ vic2018,vicr-western-metropolitan,vicr-western-metropolitan-G-gourisetty-dinesh,
 vic2018,vicr-western-metropolitan,vicr-western-metropolitan-G-deeming-moira,G,LIBERAL,LIB,"DEEMING, Moira",0
 vic2018,vicr-western-metropolitan,vicr-western-metropolitan-G-wood-david,G,LIBERAL,LIB,"WOOD, David",0
 vic2018,vicr-western-metropolitan,vicr-western-metropolitan-G-di-noia-nathan,G,LIBERAL,LIB,"Di NOIA, Nathan",0
-vic2018,vicr-western-metropolitan,vicr-western-metropolitan-H-atl,H,AUSTRALIAN COUNTRY PARTY,OTH,ATL,1
-vic2018,vicr-western-metropolitan,vicr-western-metropolitan-H-caruso-benito,H,AUSTRALIAN COUNTRY PARTY,OTH,"CARUSO, Benito",0
-vic2018,vicr-western-metropolitan,vicr-western-metropolitan-H-leen-tony,H,AUSTRALIAN COUNTRY PARTY,OTH,"LEEN, Tony",0
+vic2018,vicr-western-metropolitan,vicr-western-metropolitan-H-atl,H,AUSTRALIAN COUNTRY PARTY,CYA,ATL,1
+vic2018,vicr-western-metropolitan,vicr-western-metropolitan-H-caruso-benito,H,AUSTRALIAN COUNTRY PARTY,CYA,"CARUSO, Benito",0
+vic2018,vicr-western-metropolitan,vicr-western-metropolitan-H-leen-tony,H,AUSTRALIAN COUNTRY PARTY,CYA,"LEEN, Tony",0
 vic2018,vicr-western-metropolitan,vicr-western-metropolitan-I-atl,I,LIBERAL DEMOCRATS,LDP,ATL,1
 vic2018,vicr-western-metropolitan,vicr-western-metropolitan-I-karlovsky-adam,I,LIBERAL DEMOCRATS,LDP,"KARLOVSKY, Adam",0
 vic2018,vicr-western-metropolitan,vicr-western-metropolitan-I-thompson-mark,I,LIBERAL DEMOCRATS,LDP,"THOMPSON, Mark",0
 vic2018,vicr-western-metropolitan,vicr-western-metropolitan-I-reeves-christopher,I,LIBERAL DEMOCRATS,LDP,"REEVES, Christopher",0
-vic2018,vicr-western-metropolitan,vicr-western-metropolitan-J-atl,J,FIONA PATTEN'S REASON PARTY,RUA,ATL,1
-vic2018,vicr-western-metropolitan,vicr-western-metropolitan-J-botha-chris,J,FIONA PATTEN'S REASON PARTY,RUA,"BOTHA, Chris",0
-vic2018,vicr-western-metropolitan,vicr-western-metropolitan-J-twidale-jamie,J,FIONA PATTEN'S REASON PARTY,RUA,"TWIDALE, Jamie",0
+vic2018,vicr-western-metropolitan,vicr-western-metropolitan-J-atl,J,FIONA PATTEN'S REASON PARTY,REA,ATL,1
+vic2018,vicr-western-metropolitan,vicr-western-metropolitan-J-botha-chris,J,FIONA PATTEN'S REASON PARTY,REA,"BOTHA, Chris",0
+vic2018,vicr-western-metropolitan,vicr-western-metropolitan-J-twidale-jamie,J,FIONA PATTEN'S REASON PARTY,REA,"TWIDALE, Jamie",0
 vic2018,vicr-western-metropolitan,vicr-western-metropolitan-K-atl,K,SUSTAINABLE AUSTRALIA,SAP,ATL,1
 vic2018,vicr-western-metropolitan,vicr-western-metropolitan-K-doensen-allan,K,SUSTAINABLE AUSTRALIA,SAP,"DOENSEN, Allan",0
 vic2018,vicr-western-metropolitan,vicr-western-metropolitan-K-belcher-richard,K,SUSTAINABLE AUSTRALIA,SAP,"BELCHER, Richard",0
@@ -470,9 +470,9 @@ vic2018,vicr-western-victoria,vicr-western-victoria-B-morris-joshua,B,LIBERAL/TH
 vic2018,vicr-western-victoria,vicr-western-victoria-B-armstrong-jo,B,LIBERAL/THE NATIONALS,LIB,"ARMSTRONG, Jo",0
 vic2018,vicr-western-victoria,vicr-western-victoria-B-lowe-jennifer,B,LIBERAL/THE NATIONALS,LIB,"LOWE, Jennifer",0
 vic2018,vicr-western-victoria,vicr-western-victoria-B-black-andrew,B,LIBERAL/THE NATIONALS,LIB,"BLACK, Andrew",0
-vic2018,vicr-western-victoria,vicr-western-victoria-C-atl,C,FIONA PATTEN'S REASON PARTY,RUA,ATL,1
-vic2018,vicr-western-victoria,vicr-western-victoria-C-bell-michael,C,FIONA PATTEN'S REASON PARTY,RUA,"BELL, Michael",0
-vic2018,vicr-western-victoria,vicr-western-victoria-C-hastie-liam-james,C,FIONA PATTEN'S REASON PARTY,RUA,"HASTIE, Liam James",0
+vic2018,vicr-western-victoria,vicr-western-victoria-C-atl,C,FIONA PATTEN'S REASON PARTY,REA,ATL,1
+vic2018,vicr-western-victoria,vicr-western-victoria-C-bell-michael,C,FIONA PATTEN'S REASON PARTY,REA,"BELL, Michael",0
+vic2018,vicr-western-victoria,vicr-western-victoria-C-hastie-liam-james,C,FIONA PATTEN'S REASON PARTY,REA,"HASTIE, Liam James",0
 vic2018,vicr-western-victoria,vicr-western-victoria-D-atl,D,"SHOOTERS, FISHERS & FARMERS VIC",SFF,ATL,1
 vic2018,vicr-western-victoria,vicr-western-victoria-D-collins-geoff,D,"SHOOTERS, FISHERS & FARMERS VIC",SFF,"COLLINS, Geoff",0
 vic2018,vicr-western-victoria,vicr-western-victoria-D-standen-graeme,D,"SHOOTERS, FISHERS & FARMERS VIC",SFF,"STANDEN, Graeme",0
@@ -521,7 +521,7 @@ vic2018,vicr-western-victoria,vicr-western-victoria-P-lynch-christopher,P,SUSTAI
 vic2018,vicr-western-victoria,vicr-western-victoria-Q-atl,Q,HUDSON 4 NV,OTH,ATL,1
 vic2018,vicr-western-victoria,vicr-western-victoria-Q-hudson-sally,Q,HUDSON 4 NV,OTH,"HUDSON, Sally",0
 vic2018,vicr-western-victoria,vicr-western-victoria-Q-wright-mark,Q,HUDSON 4 NV,OTH,"WRIGHT, Mark",0
-vic2018,vicr-western-victoria,vicr-western-victoria-R-atl,R,AUSTRALIAN COUNTRY PARTY,OTH,ATL,1
-vic2018,vicr-western-victoria,vicr-western-victoria-R-di-biase-costa,R,AUSTRALIAN COUNTRY PARTY,OTH,"DI BIASE, Costa",0
-vic2018,vicr-western-victoria,vicr-western-victoria-R-buchholz-john,R,AUSTRALIAN COUNTRY PARTY,OTH,"BUCHHOLZ, John",0
+vic2018,vicr-western-victoria,vicr-western-victoria-R-atl,R,AUSTRALIAN COUNTRY PARTY,CYA,ATL,1
+vic2018,vicr-western-victoria,vicr-western-victoria-R-di-biase-costa,R,AUSTRALIAN COUNTRY PARTY,CYA,"DI BIASE, Costa",0
+vic2018,vicr-western-victoria,vicr-western-victoria-R-buchholz-john,R,AUSTRALIAN COUNTRY PARTY,CYA,"BUCHHOLZ, John",0
 vic2018,vicr-western-victoria,vicr-western-victoria-UG-pongracic-karl-jozef,UG,,IND,"PONGRACIC, Karl Jozef",0

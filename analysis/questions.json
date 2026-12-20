@@ -75,7 +75,7 @@
     "data/analysis/econ_followup.json",
     "site/data/econ_followup.json"
    ],
-   "headline": "Seats yes, booths no. Compared strictly within elections, the Coalition does worse than its statewide swing where unemployment rose in the last 12 months in seats that already had high unemployment (about -1.0 pt per point of rise at ~8.5% unemployment, +0.6 at ~4.7%); t -3.6, holds on discover and confirm, survives dropping any election, shuffle p 0.001, wrong-term t +0.2; six of seven elections the same sign (not fed2016). The earlier booth-level version does not survive the within-election test (0 of 5): it was mixing year-wide unemployment falls with that year's group swing. Exposure tests: nothing large (only seven elections of national variation).",
+   "headline": "2026 was the pre-registered test (19 Dec) and the pattern failed it: Coalition x unemployment rise x high-unemployment seats, 2026 alone -0.22 (t -0.4) v -1.36 in 2022; prediction no better than census (seat error 7.75 v 7.74). Confirm split t -2.7 -> -1.4, so 0 of 24 hold; pooled over eight elections still t -2.9, but the wrong-term placebo is t +2.3. Kept as seats.retired; implied_2026 kept as published.",
    "model_decision": "Not added. Held-out seat error 4.61 -> 4.57 (1%); implied 2026 adjustments sd 0.37 pts, max 1.6 pts. Candidate for a pre-registered test against the 2026 result.",
    "triggers": [
     "results_2026",
@@ -343,7 +343,8 @@
    "triggers": [
     "results_2026",
     "federal_next"
-   ]
+   ],
+   "headline_2026": "2026 added (19 Dec): state member +1.5 (Labor, within federal division), federal member -2.6 (within state district); federal seat change +0.3 (ns); Labor, governing federally, swung -19.1 at the 2026 state election (mean across state elections -7.0)."
   },
   {
    "id": "federal_member_spillover",
@@ -363,7 +364,8 @@
    "triggers": [
     "results_2026",
     "federal_next"
-   ]
+   ],
+   "headline_2026": "2026 added (19 Dec): state member +1.5 (Labor, within federal division), federal member -2.6 (within state district); federal seat change +0.3 (ns); Labor, governing federally, swung -19.1 at the 2026 state election (mean across state elections -7.0)."
   },
   {
    "id": "federal_government_headwind",
@@ -382,7 +384,8 @@
    "headline": "It lost ground at 5 of 6 state elections (mean -4.9 pts), with no timing pattern. Six cases, tangled with state incumbency.",
    "triggers": [
     "results_2026"
-   ]
+   ],
+   "headline_2026": "2026 added (19 Dec): state member +1.5 (Labor, within federal division), federal member -2.6 (within state district); federal seat change +0.3 (ns); Labor, governing federally, swung -19.1 at the 2026 state election (mean across state elections -7.0)."
   },
   {
    "id": "state_government_at_federal",
@@ -490,7 +493,7 @@
     "member_outlook_2026"
    ],
    "question": "What do primary-vote swings tell us seat by seat? Uniform or proportional swings for Labor, Coalition, Greens and others; where minor-party surges land; seats projected from primaries through preference flows instead of a two-party swing.",
-   "headline": "Greens and Coalition primaries swing uniformly, Labor in between (lambda 0.6), One Nation closer to proportional (0.64, Senate 2022-25). Primaries + preferences called 220 of 252 past seats against 214 for a uniform two-party swing. On today's polls: Coalition 44 (35-54), Labor 31 (19-41), One Nation 6, Greens 6; One Nation in the final two in about 30 seats.",
+   "headline": "2026 added (19 Dec). Backtest given perfect statewide polls, 2022->2026: primaries 53/88 v uniform two-party 68/88 (up to 2025: 220 v 214). Given each seat's true 2026 primaries the count calls 73 (82 with the election-night flows): the miss was seat-level placement (One Nation 4 candidates in 2022 -> 88; 0.3% -> 20.5%), not preferences. The 2026 outlook is kept as published (outlook_2026_generated).",
    "triggers": [
     "polls_2026",
     "nominations_2026",
@@ -668,7 +671,7 @@
     "boundary_effects"
    ],
    "question": "How does demographic change in a seat or booth catchment move the vote, and for which groups? Separate composition (who moved in or out, aged, died) from conversion (the same kinds of people voting differently).",
-   "headline": "Election to election, population change barely moves the vote: held out on 2018-22, the change in a booth area's population mix explains ~1% of its swing beyond the statewide one. Over 16 years it matters more: 2006-22, composition explains 30% of the seat-to-seat spread in the Greens' gains (inner-north gentrification: Brunswick +19 pts degree-holders, +30 no religion), 13% for Labor, 3% for the Coalition. The bigger story is realignment (the same kinds of places voting differently): Labor's lead in multilingual areas has nearly halved (+0.58 to +0.31 pts per pt, state 2006-22), Labor has gained in degree-educated areas (0 to +0.15), the Coalition's edge in trade-qualified areas has halved federally (+1.1 to +0.6). Melton: population change alone should have helped Labor (+4.9) yet it fell 20 pts. No momentum: a group's swing at one election does not predict its swing at the next. Swings partly reverse (seat slope about -0.25 at state elections), but the personal-vote effects already capture it: adding reversal does not improve the backtest.",
+   "headline": "2026 added to the gradients (19 Dec; composition needs the 2026 Census). With One Nation in all 88 seats the Coalition's old lean moved to it: per 10 pts more trade-qualified residents Coalition +8.3 (2022) -> -1.0 (2026), One Nation +16.2; degree Coalition -3.6 -> +0.9, One Nation -8.0; 55+ Coalition +7.4 -> +3.5. Labor's multilingual lead 5.8 (2006) -> 2.7.",
    "triggers": [
     "census_2026",
     "results_2026"
@@ -765,7 +768,7 @@
    "outputs": [
     "site/data/pref_flows.json"
    ],
-   "headline": "Luce choice model from every distribution of preferences, 2010-2025.",
+   "headline": "Luce choice model from every distribution of preferences, 2010-2026. The 2026 blend, as fitted before the election, picked 81/88 final pairs and 82/88 winners on 2026 (mean 2CP error 3.2 pts); it under-rated Labor and Greens voters putting One Nation last (82% and 79% to the Liberal over One Nation v 60% and 64% assumed). blend_next puts 2026 at the top weight.",
    "triggers": [
     "results_2026",
     "federal_next"
@@ -780,17 +783,20 @@
    ],
    "question": "How closely do voters follow their party's how-to-vote card?",
    "run": [
-    "python3 -m src.htv_follow vic2022"
+    "python3 -m src.htv_follow vic2022",
+    "python3 -m src.htv_follow vic2026",
+    "HTV_CARDS=raw/htv/cards_vic2026_all.json python3 -m src.build_htv vic2026"
    ],
    "outputs": [
-    "site/data/htv_vic2022.json"
+    "site/data/htv_vic2022.json",
+    "site/data/htv_vic2026.json",
+    "raw/htv/follow_vic2026.json"
    ],
-   "headline": "Measured for 2022; re-run for 2026 needs both the cards and the preference distributions.",
+   "headline": "Measured for 2022 and 2026 (same method). 2026: Labor and Greens voters followed their cards far more (follow 0.63 and 0.67; Greens 0.36 in 2022). The site still applies the 2022 rates.",
    "triggers": [
     "htv_2026",
     "results_2026"
    ],
-   "next": "For 2026, change the run command to vic2026 once the preference distributions are published.",
    "findings_aes": "AES 1996-2025 (vtcrdhor, self-reported, federal House vote; logit with wave effects, 2016-2025 n=8,688, unit records on the Mac only). Card-following fell from ~56% (1996) to ~30% (2016-2025). Strongest predictors, in points vs the reference: party (Liberal +9 vs Labor; Greens -14; One Nation -34; other/independent -31), strong party identification +12 (weak -3), age +2.6 per decade, decided in the last days or on the day -5, women +3, Victorians +7 vs other states. Degree (-1) and overseas-born (-2) mattered in 1996-2013 (-6, -5) but have faded. Political interest makes no difference.",
    "next_more": "Booth-level measure from the AEC Senate formal-preference files (every ballot, by polling place, 2016-2025): share of each party's above-the-line ballots that follow its card, joined to booth census. Victorian booth-level follow rates by inference from booth 2CP and primaries."
   },
@@ -810,7 +816,7 @@
     "site/data/ballot_effects.json",
     "site/data/ballot_booths.json"
    ],
-   "headline": "",
+   "headline": "Donkey flow at exclusions, 2014-2026: about 4 pts of a pile to the next candidate below, 3 above, 2.5 to the top of the ballot. Weaker in 2026 (below 3.0, above 1.3); minor parties drawn first got no first-preference bonus in 2026 (-0.4 pts v +1.25 in 2022).",
    "triggers": [
     "results_2026",
     "nominations_2026"
@@ -1044,7 +1050,7 @@
     "data/analysis/econ_effects.json",
     "site/data/econ_effects.json"
    ],
-   "headline": "No local effect replicates: within-electorate and between-electorate swings against the governing party show nothing beyond chance for local unemployment change (SALM SA2), rent growth (DFFH) or level crossing removals, across vic2014-22 and fed2016-25; rent growth across seats in 2022/2025 (+1 pt/SD) fails the discovery set."
+   "headline": "2026 added to confirm (19 Dec): still no local effect at the booth (every confirm |t| < 1.5). Rent growth across seats stays the odd one out (confirm +0.82, t +2.9; discover -0.14)."
   },
   {
    "id": "national_census_booths",

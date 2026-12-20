@@ -1,7 +1,7 @@
 """Primary swings: what first-preference swings tell us seat by seat, when a two-party swing may not.
 
 1. Uniform or proportional? For Labor, the Coalition, the Greens and everyone else, at every pair of consecutive
-   elections (state 2002-2022, federal 2007-2025; notional first preferences where boundaries changed), a seat's
+   elections (state 2002-2026, federal 2007-2025; notional first preferences where boundaries changed), a seat's
    change is compared with two rules: uniform (every seat moves by the statewide change) and proportional (every seat
    moves by the same ratio, so more where the party was stronger). lambda = 0 is uniform, 1 is proportional, fitted
    per party group; each rule is scored by how well it predicts seats from the true statewide result, one election
@@ -25,7 +25,7 @@ from collections import defaultdict
 import numpy as np
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SERIES = {'state': ['vic1999', 'vic2002', 'vic2006', 'vic2010', 'vic2014', 'vic2018', 'vic2022'],
+SERIES = {'state': ['vic1999', 'vic2002', 'vic2006', 'vic2010', 'vic2014', 'vic2018', 'vic2022', 'vic2026'],
           'federal': ['fed2004', 'fed2007', 'fed2010', 'fed2013', 'fed2016', 'fed2019', 'fed2022', 'fed2025']}
 GROUPS = ['ALP', 'COAL', 'GRN', 'OTHERS']                     # OTHERS = everyone else
 COUNT_GROUPS = ['ALP', 'LIB', 'NAT', 'GRN', 'ONP', 'IND', 'OTH']
@@ -101,6 +101,10 @@ def pairs(c):
         for i in range(1, len(ser)):
             t0, t1 = ser[i - 1], ser[i]
             a = NOT.get(t1) or seat_fp(c, t0); b = seat_fp(c, t1)
+            if t0 == 'vic2022' and 'Narracan' not in a:   # Narracan's 2022 poll was deferred to a supplementary election (Jan 2023)
+                n = seat_fp(c, 'vic2023n').get('Narracan')
+                if n:
+                    a['Narracan'] = n
             out.append((t0, t1, {s: (a[s], b[s]) for s in b if s in a}))
     return out
 
@@ -229,7 +233,7 @@ def backtest(c, P, lam, flows):
     hist = {(h['to'], h['seat']): h for h in _csv.DictReader(open(os.path.join(ROOT, 'data/analysis/member_history.csv')))}
     me = json.load(open(os.path.join(ROOT, 'data/analysis/member_effects.json')))
     out = {}
-    for t0, t1 in (('vic2014', 'vic2018'), ('vic2018', 'vic2022'), ('fed2019', 'fed2022'), ('fed2022', 'fed2025')):
+    for t0, t1 in (('vic2014', 'vic2018'), ('vic2018', 'vic2022'), ('vic2022', 'vic2026'), ('fed2019', 'fed2022'), ('fed2022', 'fed2025')):
         seats = next(s for a, b, s in P if a == t0 and b == t1)
         level = 'federal' if t1.startswith('fed') else 'state'
         eff = {k: me[level][k]['pts'] for k in ('sophomore_gain', 'sophomore_held', 'sophomore_byelection', 'open')}; eff['veteran'] = 0.0
@@ -261,13 +265,19 @@ def backtest(c, P, lam, flows):
                 if s in pp0:
                     x = pp0[s] + sw + ((eff.get(cat, 0) / 100 * (1 if mp == 'ALP' else -1)) if adj and mp in ('ALP', 'COAL') else 0)
                     tally['two_party' + ('_member' if adj else '')] += ('ALP' if x >= 0.5 else 'COAL') == w
+            # the same count given each seat's true first preferences: separates where the votes landed from the preferences
+            fa = count(shares(b, g7), W)[0]; fa = 'COAL' if fa in ('LIB', 'NAT') else fa
+            tally['actual_primaries'] += fa == w
+            if t1 == 'vic2026':   # and with the flows the Atlas actually used on election night
+                fb = count(shares(b, g7), flows['blend_2026']['weights'])[0]; fb = 'COAL' if fb in ('LIB', 'NAT') else fb
+                tally['actual_primaries_election_night_flows'] += fb == w
             tally['seats'] += 1
         out[f'{t0}->{t1}'] = dict(tally, misses=misses)
-        print(f"backtest {t0}->{t1} ({tally['seats']} seats): primaries {tally['primaries']}, +member {tally['primaries_member']}; uniform two-party {tally['two_party']}, +member {tally['two_party_member']}")
+        print(f"backtest {t0}->{t1} ({tally['seats']} seats): primaries {tally['primaries']}, +member {tally['primaries_member']}; uniform two-party {tally['two_party']}, +member {tally['two_party_member']}; given true primaries {tally['actual_primaries']}")
     tot = defaultdict(int)
     for v in out.values():
         for k, x in v.items():
-            if k != 'misses':
+            if k not in ('misses', 'actual_primaries_election_night_flows'):   # the last exists for 2026 only
                 tot[k] += x
     out['total'] = dict(tot); print('backtest total:', dict(tot))
     return out
@@ -438,7 +448,14 @@ def main():
     lam_onp = float(np.mean([v['lambda'] for v in res['onp_senate'].values()]))
     flows = json.load(open(os.path.join(ROOT, 'site/data/pref_flows.json')))
     res['backtest'] = backtest(c, P, lam, flows)
-    res['outlook_2026'] = outlook_2026(c, lam, min(1.0, max(0.0, lam_onp)), flows)
+    # the 2026 outlook is a pre-election forecast: once 2026 is in the series it is kept as published, not refitted
+    prev_path = os.path.join(ROOT, 'data/analysis/primary_swings.json')
+    prev = json.load(open(prev_path)) if os.path.exists(prev_path) else {}
+    if 'vic2026' in SERIES['state'] and prev.get('outlook_2026'):
+        res['outlook_2026'] = prev['outlook_2026']; res['outlook_2026_generated'] = prev.get('outlook_2026_generated') or prev.get('generated')
+    else:
+        res['outlook_2026'] = outlook_2026(c, lam, min(1.0, max(0.0, lam_onp)), flows)
+        res['outlook_2026_generated'] = dt.date.today().isoformat()
     res['generated'] = dt.date.today().isoformat()
     json.dump(res, open(os.path.join(ROOT, 'data/analysis/primary_swings.json'), 'w'), indent=1)
 

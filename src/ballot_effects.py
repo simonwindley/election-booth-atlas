@@ -21,7 +21,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 from src.pref_flows import KEEP  # noqa: E402
 
-ELECTIONS = ['vic2014', 'vic2018', 'vic2022', 'fed2016', 'fed2019', 'fed2022', 'fed2025']
+ELECTIONS = ['vic2014', 'vic2018', 'vic2022', 'vic2026', 'fed2016', 'fed2019', 'fed2022', 'fed2025']
 
 
 def mparty(p):
@@ -35,13 +35,18 @@ def load():
     cands = {(r[0], r[2]): dict(zip(c['cols'], r)) for r in c['rows']}
     cc = json.load(gzip.open(os.path.join(ROOT, 'site/data/contest_cand.json.gz')))
     fp = {(r[0], r[2]): r[3] for r in cc['rows']}
-    cards = {}
+    cards = {}   # (election, contest, owner) -> order
     p = os.path.join(ROOT, 'raw/htv/cards_vic2022.json')
     if os.path.exists(p):
         for reg, e in json.load(open(p))['cards'].items():
             for cid, r in e['contests'].items():
                 if r.get('status') == 'complete' and r.get('owner'):
-                    cards.setdefault((cid, r['owner']), r['order'])
+                    cards.setdefault(('vic2022', cid, r['owner']), r['order'])
+    p = os.path.join(ROOT, 'site/data/htv_vic2026.json')   # 2026: the cleaned cards (src.build_htv assigns the owners)
+    if os.path.exists(p):
+        for cid, cl in json.load(open(p))['cards'].items():
+            for r in cl:
+                cards.setdefault(('vic2026', cid, r['owner']), r['order'])
     return rows, cands, fp, cards
 
 
@@ -50,6 +55,7 @@ def load():
 def position_effect(cands, fp):
     """share deviation by ballot position, within party x election, for parties with >= 15 candidates"""
     out = {}
+    big = set()   # (election, party) averaging 10%+ of the vote: not a 'minor party' for the pooled figure (One Nation in 2026)
     by = defaultdict(list)
     tot = defaultdict(int)
     for (eid, cid_), v in fp.items():
@@ -67,6 +73,8 @@ def position_effect(cands, fp):
         if len(lst) < 15 or party in ('IND', 'OTH'):
             continue
         mean = sum(s for _, _, s, _ in lst) / len(lst)
+        if mean >= 0.10:
+            big.add((eid, party))
         pos = defaultdict(list)
         for p, n, s, cid in lst:
             key = 'first' if p == 1 else 'last' if p == n else 'middle'
@@ -77,7 +85,7 @@ def position_effect(cands, fp):
     for eid in out:
         acc = defaultdict(lambda: [0, 0.0])
         for party, d in out[eid].items():
-            if party in ('ALP', 'LIB', 'NAT', 'GRN'):
+            if party in ('ALP', 'LIB', 'NAT', 'GRN') or (eid, party) in big:
                 continue
             for k, v in d.items():
                 acc[k][0] += v['n']; acc[k][1] += v['n'] * v['dev_pts']
@@ -125,7 +133,7 @@ def donkey_regression(rows, cands, cards, eid):
         px = cx['ballot_position']; pX = mparty(cx['party'])
         below = [r for r in remaining if pos.get(r, 0) > px]; above = [r for r in remaining if 0 < pos.get(r, 0) < px]
         ind = {'below': min(below, key=lambda r: pos[r]) if below else None, 'above': max(above, key=lambda r: pos[r]) if above else None, 'top': min(pos, key=pos.get)}
-        order = cards.get((cid, x)) if eid == 'vic2022' else None
+        order = cards.get((eid, cid, x))
         ind['card'] = next((c for c in order if c != x and c in remaining), None) if order else None
         remP = [mparty(cands[(eid, r)]['party']) for r in remaining]; cnt = Counter(remP)
         n_ballot = sum(1 for (e2, _), c2 in cands.items() if e2 == eid and c2['contest_id'] == cid)
@@ -238,9 +246,9 @@ def main():
         donkey[eid] = res
         print(f"  {eid:8} next below {res['below']:+.3f}  next above {res['above']:+.3f}  top of ballot {res['top']:+.3f}  card {res['card'] if res['card'] is not None else '–'}  ({res['rows']} candidate-exclusions)  adjacency by ballot size: " + ', '.join(f"{k} {v['adjacency']:+.3f}" for k, v in res['by_ballot_size'].items()))
         print('           adjacency by excluded party: ' + ', '.join(f"{k} {v['adjacency']:+.3f} (n={v['n']})" for k, v in sorted(res['by_party'].items(), key=lambda kv: -kv[1]['n'])[:9]))
-    # seat pooling over the state elections on the 2022 boundaries: 2022 (own), 2018 by seat name
+    # seat pooling over the state elections on the 2022 boundaries: 2022 and 2026 (own), 2018 and 2014 by seat name
     pool = defaultdict(lambda: {'num': 0.0, 'den': 0, 'votes': 0})
-    for eid in ('vic2022', 'vic2018', 'vic2014'):
+    for eid in ('vic2026', 'vic2022', 'vic2018', 'vic2014'):
         for cid, v in donkey.get(eid, {}).get('by_seat', {}).items():
             pool[cid]['num'] += v['adjacency'] * v['n']; pool[cid]['den'] += v['n']; pool[cid]['votes'] += v['votes']
     by_seat_all = {cid: {'d': round(v['num'] / v['den'], 4), 'n': v['den'], 'votes': v['votes']} for cid, v in pool.items() if v['den'] >= 8}

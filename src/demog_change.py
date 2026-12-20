@@ -190,13 +190,16 @@ def bivariate(D):
         es = sorted(e for e in D.election_id.unique() if e.startswith(pre))
         for k in BIV:
             out[lv][XL[k]] = {}
-            for p in ('ALP', 'COAL', 'GRN'):
+            for p in ('ALP', 'COAL', 'GRN', 'ONP'):
                 row = []
                 for e in es:
                     g = D[D.election_id == e].dropna(subset=[k])
+                    if p == 'ONP' and g[p].mean() < 2:
+                        continue   # One Nation only where it stood widely enough to have a lean (2026 at state level)
                     b, se, _ = ols(g[p].values, g[[k]].values, pd.factorize(g.contest_id)[0])
                     row.append({'e': e, 'year': int(e[3:]), 'pts': round(10 * float(b[1]), 2), 'se': round(10 * float(se[1]), 2)})
-                out[lv][XL[k]][p] = row
+                if row:
+                    out[lv][XL[k]][p] = row
     return out
 
 

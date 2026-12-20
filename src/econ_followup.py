@@ -4,7 +4,7 @@ who is exposed to a change, not just where it happened.
 1. Between seats. Each electorate's swing for a party minus that party's statewide swing, against the
    electorate's vote-weighted unemployment change over the last 12 / 6 months, its census mix, and the two
    multiplied, compared only within each election (the census mix's own slope is free in every election), on
-   the same discover (2014/2018 state, 2016/2019 federal) / confirm (2022 state, 2022/2025 federal) split,
+   the same discover (2014/2018 state, 2016/2019 federal) / confirm (2022/2026 state, 2022/2025 federal) split,
    with wrong-term and shuffled placebos. The booth-level interactions from src.econ_groups are re-run the
    same within-election way (pooling across elections let a year-wide fall in unemployment stand in for
    that year's group swing).
@@ -143,6 +143,11 @@ def seat_check(s, o, m, g, wrong):
     A = lambda q: np.column_stack([q.xc, q.xc * q.gc]); bb = np.linalg.lstsq(A(tr), tr.r.values, rcond=None)[0]; pred = A(te) @ bb
     out['heldout'] = {'rmse_census': round(float(np.sqrt((te.r ** 2).mean())), 3), 'rmse_with_economy': round(float(np.sqrt(((te.r - pred) ** 2).mean())), 3),
                       'pred_sd': round(float(pred.std()), 2), 'pred_max': round(float(np.abs(pred).max()), 2), 'corr': round(float(np.corrcoef(pred, te.r)[0, 1]), 2), 'n': int(len(te))}
+    m26 = (te.election_id == 'vic2026').values
+    if m26.any():   # the pre-registered test: the discovery fit, on 2026 alone
+        r26, p26 = te.r.values[m26], pred[m26]
+        out['heldout_vic2026'] = {'rmse_census': round(float(np.sqrt((r26 ** 2).mean())), 3), 'rmse_with_economy': round(float(np.sqrt(((r26 - p26) ** 2).mean())), 3),
+                                  'corr': round(float(np.corrcoef(p26, r26)[0, 1]), 2), 'n': int(m26.sum())}
     f = strict_fit(s, m, g, y, scaled=False); bx, bi = f['b_main'], f['b']
     q = np.percentile(t.gc, [10, 90]); mean_rate = float(s[g].mean())
     out['size'] = {'per_point_main': bx, 'per_point_per_rate': bi, 'rate_mean': round(100 * mean_rate, 1),
@@ -225,11 +230,19 @@ def main(db=os.path.join(ROOT, 'data', 'elections.sqlite'), out=os.path.join(ROO
     dw = d.drop(columns=['unemp_12m', 'unemp_6m']).merge(k, on=['venue_id', 'election_id'])
     seat_pl, Sw = seat_level(dw, ['GOV', 'ALP', 'COAL'], groups)
     checks = [seat_check(S, r['outcome'], r['measure'], r['group'], Sw) for r in seat if r['holds']]
+    # patterns that held before 2026 and no longer do: kept, election by election, so the result can be shown
+    HELD_BEFORE_2026 = [('COAL', 'unemp_12m', 'unemployment_rate')]
+    retired = [dict(seat_check(S, o, m, g, Sw), status='held on the 2014-2025 elections; not in 2026')
+               for o, m, g in HELD_BEFORE_2026 if not any(r['holds'] and (r['outcome'], r['measure'], r['group']) == (o, m, g) for r in seat)]
     booth = booth_recheck(d, [('COAL', 'unemp_12m', 'rented'), ('COAL', 'unemp_12m', 'born_overseas'), ('COAL', 'unemp_12m', 'unemployment_rate'), ('COAL', 'unemp_6m', 'unemployment_rate'), ('COAL', 'unemp_12m', 'owned_mortgage')])
-    imp = implied_2026(con, checks[0]['_coef']) if checks else None
+    prev = json.load(open(out)) if os.path.exists(out) else {}
+    if 'vic2026' in CONFIRM and (prev.get('seats') or {}).get('implied_2026'):
+        imp = prev['seats']['implied_2026']   # a pre-election estimate: kept as published once 2026 is in the data
+    else:
+        imp = implied_2026(con, checks[0]['_coef']) if checks else None
     ex = exposure(d, N)
     res = {'national_shocks': N.round(3).to_dict(orient='index'), 'seats': {'electorate_elections': int(len(S)), 'tests': len(seat), 'found': sum(r['found'] for r in seat), 'holds': sum(r['holds'] for r in seat),
-           'placebo_found': sum(r['found'] for r in seat_pl), 'placebo_holds': sum(r['holds'] for r in seat_pl), 'results': seat, 'checks': checks, 'implied_2026': imp}, 'booth_recheck': booth, 'exposure': ex}
+           'placebo_found': sum(r['found'] for r in seat_pl), 'placebo_holds': sum(r['holds'] for r in seat_pl), 'results': seat, 'checks': checks, 'retired': retired, 'implied_2026': imp}, 'booth_recheck': booth, 'exposure': ex}
     res = json.loads(json.dumps(res, default=str).replace('NaN', 'null'))
     json.dump(res, open(out, 'w'), indent=1)
     print('national shocks:\n', N.round(2).to_string())
@@ -239,6 +252,7 @@ def main(db=os.path.join(ROOT, 'data', 'elections.sqlite'), out=os.path.join(ROO
         if r['found'] or (r['confirm'] and abs(r['confirm']['t']) >= 2):
             print(f"  {'HOLDS' if r['holds'] else '     '} {r['outcome']:4s} {r['measure']:9s} x {r['group']:18s} discover {f(r.get('discover')):16s} confirm {f(r.get('confirm'))}")
     for c in checks: print('\ncheck', json.dumps(c))
+    for c in retired: print('\nretired', json.dumps({k: v for k, v in c.items() if k in ('each_election', 'all', 'heldout', 'heldout_vic2026', 'without', 'shuffle', 'size')}))
     print('\n2026:', imp)
     for r in booth: print('booth', r['outcome'], r['measure'], r['group'], f(r['discover']), f(r['confirm']), 'HOLDS' if r['holds'] else '')
     print('\nexposure:')

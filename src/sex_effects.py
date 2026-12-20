@@ -145,7 +145,7 @@ def candidate_models(S):
     m2 = feols('rel ~ female + fxl + sitting + first_term | pe + sp', d)
     out['female_candidate_x_female_leader'] = coef(m2, 'fxl'); out['female_candidate_male_leader'] = coef(m2, 'female')
     out['by_female_leader'] = {}
-    for p, e in (('ALP', 'fed2010'), ('GRN', 'fed2013'), ('GRN', 'vic2018'), ('GRN', 'vic2022')):
+    for p, e in (('ALP', 'fed2010'), ('GRN', 'fed2013'), ('GRN', 'vic2018'), ('GRN', 'vic2022'), ('LIB', 'vic2026'), ('GRN', 'vic2026')):
         x = d.copy(); x['case'] = ((x.party == p) & (x.election_id == e)).astype(int) * x.female
         out['by_female_leader'][f'{p} {e}'] = coef(feols('rel ~ female + case + sitting + first_term | pe + sp', x), 'case')
     dg = d[d.party == 'GRN']

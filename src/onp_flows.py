@@ -234,7 +234,11 @@ def main():
            'head_to_head_2026': heads, 'surges': surges(), 'validation_sa2026': val, 'validation_sa2026_seats': val_rows}
     os.makedirs(os.path.join(ROOT, 'data/analysis'), exist_ok=True)
     json.dump(out, open(os.path.join(ROOT, 'data/analysis/onp_flows.json'), 'w'), indent=1)
-    flows['blend_2026']['onp_adjusted'] = {'weights': W26a, 'pooled_ratios': P, 'source': 'src.onp_flows'}
+    if flows.get('blend_next') and flows['blend_2026'].get('onp_adjusted'):
+        # after 2026: the election-night adjustment stays as published; the refreshed one goes on the next election's blend
+        flows['blend_next']['onp_adjusted'] = {'weights': adjust(flows['blend_next']['weights'], P), 'pooled_ratios': P, 'source': 'src.onp_flows'}
+    else:
+        flows['blend_2026']['onp_adjusted'] = {'weights': W26a, 'pooled_ratios': P, 'source': 'src.onp_flows'}
     json.dump(flows, open(os.path.join(ROOT, 'site/data/pref_flows.json'), 'w'), separators=(',', ':'))
     print('pooled ratios (ONP strength / reference):')
     for k, v in sorted(P.items()):

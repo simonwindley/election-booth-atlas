@@ -1,0 +1,326 @@
+{
+ "actual": {
+  "seats": {
+   "COAL": 74,
+   "GRN": 9,
+   "ALP": 3,
+   "ONP": 2
+  },
+  "statewide_primaries": {
+   "IND": 3.0,
+   "GRN": 15.0,
+   "COAL": 35.5,
+   "ALP": 17.9,
+   "ONP": 20.5,
+   "OTH": 8.1
+  }
+ },
+ "outlook_9nov": {
+  "label": "9 Nov, polls to 7 Nov",
+  "polls_to": "2026-11-07",
+  "polls": {
+   "ALP": 22.7,
+   "COAL": 29.9,
+   "GRN": 14.4,
+   "ONP": 22.6,
+   "IND": 3.4,
+   "OTH": 7.1
+  },
+  "seats_called": {
+   "GRN": 6,
+   "ALP": 31,
+   "ONP": 12,
+   "COAL": 38,
+   "IND": 1
+  },
+  "seats": 88,
+  "winner_right": 46,
+  "final_two_right": 38,
+  "two_party_pendulum_right": 51,
+  "brier_mean": 0.619,
+  "log_loss_mean": 1.167,
+  "primaries_bias_pts": {
+   "ALP": 5.39,
+   "COAL": -5.18,
+   "GRN": -0.14,
+   "ONP": 2.21
+  },
+  "primaries_mae_pts": {
+   "ALP": 5.93,
+   "COAL": 6.87,
+   "GRN": 2.41,
+   "ONP": 3.46
+  },
+  "simulated_range": {
+   "ALP": {
+    "median": 29,
+    "lo": 18,
+    "hi": 39
+   },
+   "COAL": {
+    "median": 37,
+    "lo": 29,
+    "hi": 47
+   },
+   "GRN": {
+    "median": 6,
+    "lo": 5,
+    "hi": 9
+   },
+   "ONP": {
+    "median": 14,
+    "lo": 7,
+    "hi": 21
+   },
+   "IND": {
+    "median": 1,
+    "lo": 0,
+    "hi": 2
+   }
+  },
+  "actual_in_simulated_range": {
+   "ALP": false,
+   "COAL": false,
+   "GRN": true,
+   "ONP": false,
+   "IND": true
+  },
+  "calibration": {
+   "0-20%": {
+    "n": 139,
+    "won": 24,
+    "rate": 0.17
+   },
+   "20-40%": {
+    "n": 45,
+    "won": 16,
+    "rate": 0.36
+   },
+   "40-60%": {
+    "n": 38,
+    "won": 13,
+    "rate": 0.34
+   },
+   "60-80%": {
+    "n": 21,
+    "won": 5,
+    "rate": 0.24
+   },
+   "80-100%": {
+    "n": 37,
+    "won": 30,
+    "rate": 0.81
+   }
+  },
+  "misses_by_pair": {
+   "ALP->COAL": 22,
+   "ONP->COAL": 11,
+   "ALP->GRN": 5,
+   "GRN->COAL": 2,
+   "ALP->ONP": 1,
+   "IND->COAL": 1
+  }
+ },
+ "outlook_final": {
+  "label": "final polls, to 26 Nov",
+  "polls_to": "2026-11-26",
+  "polls": {
+   "ALP": 21.5,
+   "COAL": 31.7,
+   "GRN": 14.4,
+   "ONP": 22.0,
+   "IND": 3.3,
+   "OTH": 7.0
+  },
+  "seats_called": {
+   "GRN": 6,
+   "COAL": 44,
+   "ONP": 12,
+   "ALP": 25,
+   "IND": 1
+  },
+  "seats": 88,
+  "winner_right": 52,
+  "final_two_right": 44,
+  "two_party_pendulum_right": 58,
+  "brier_mean": 0.497,
+  "log_loss_mean": 0.921,
+  "primaries_bias_pts": {
+   "ALP": 4.26,
+   "COAL": -3.47,
+   "GRN": -0.1,
+   "ONP": 1.65
+  },
+  "primaries_mae_pts": {
+   "ALP": 4.92,
+   "COAL": 5.66,
+   "GRN": 2.36,
+   "ONP": 3.25
+  },
+  "simulated_range": {
+   "ALP": {
+    "median": 24,
+    "lo": 14,
+    "hi": 35
+   },
+   "COAL": {
+    "median": 43,
+    "lo": 33,
+    "hi": 54
+   },
+   "GRN": {
+    "median": 7,
+    "lo": 5,
+    "hi": 10
+   },
+   "ONP": {
+    "median": 12,
+    "lo": 6,
+    "hi": 19
+   },
+   "IND": {
+    "median": 1,
+    "lo": 0,
+    "hi": 2
+   }
+  },
+  "actual_in_simulated_range": {
+   "ALP": false,
+   "COAL": false,
+   "GRN": true,
+   "ONP": false,
+   "IND": true
+  },
+  "calibration": {
+   "0-20%": {
+    "n": 131,
+    "won": 18,
+    "rate": 0.14
+   },
+   "20-40%": {
+    "n": 47,
+    "won": 14,
+    "rate": 0.3
+   },
+   "40-60%": {
+    "n": 47,
+    "won": 18,
+    "rate": 0.38
+   },
+   "60-80%": {
+    "n": 12,
+    "won": 3,
+    "rate": 0.25
+   },
+   "80-100%": {
+    "n": 39,
+    "won": 35,
+    "rate": 0.9
+   }
+  },
+  "misses_by_pair": {
+   "ALP->COAL": 16,
+   "ONP->COAL": 11,
+   "ALP->GRN": 5,
+   "GRN->COAL": 2,
+   "ALP->ONP": 1,
+   "IND->COAL": 1
+  }
+ },
+ "polls_error_final": {
+  "ALP": 3.6,
+  "COAL": -3.8,
+  "GRN": -0.6,
+  "ONP": 1.5,
+  "IND": 0.3,
+  "OTH": -1.1
+ },
+ "economy": {
+  "sha256_stored": "c4f777f4415c3942d51b81aa6e0b4c34260a31522a18e712429533e2711a1b23",
+  "sha256_now": "c4f777f4415c3942d51b81aa6e0b4c34260a31522a18e712429533e2711a1b23",
+  "districts": 87,
+  "coef": -1.617,
+  "se": 1.892,
+  "t": -0.85,
+  "p_one_sided": 0.802,
+  "passes": false,
+  "correlation": -0.079,
+  "test": "The test, fixed now: take each district's Coalition first-preference swing at ordinary polling places (2022 -> 2026) minus the average district's swing; regress it on the prediction and the district's 2016-census unemployment rate (the census mix gets its own slope, as in the fit). The prediction passes if its coefficient is positive with one-sided p < 0.05. We also report the plain correlation. The sha256 of the predictions is stored in the file so any later change shows. "
+ },
+ "members": {
+  "seats": 79,
+  "baseline": "each seat's party first-preference change minus the mean change in that party's seats with a veteran member standing again (as in member_effects)",
+  "by_predicted_category": {
+   "sophomore_held": {
+    "n": 14,
+    "predicted_pts": 1.62,
+    "actual_pts": 3.08
+   },
+   "open": {
+    "n": 21,
+    "predicted_pts": -2.64,
+    "actual_pts": -2.74
+   },
+   "veteran": {
+    "n": 33,
+    "predicted_pts": 0.0,
+    "actual_pts": 0.0
+   },
+   "sophomore_gain": {
+    "n": 6,
+    "predicted_pts": 4.2,
+    "actual_pts": 1.62
+   },
+   "sophomore_byelection": {
+    "n": 5,
+    "predicted_pts": -1.49,
+    "actual_pts": 4.1
+   }
+  },
+  "correlation_seat": 0.228,
+  "category_changed_after_prediction": []
+ },
+ "outlook_true_primaries": {
+  "final_polls": {
+   "mode": "final",
+   "winners_right": 52,
+   "seats": {
+    "GRN": 6,
+    "COAL": 44,
+    "ONP": 11,
+    "ALP": 26,
+    "IND": 1
+   },
+   "pendulum_right": 58
+  },
+  "true_statewide_primaries": {
+   "mode": "perfect",
+   "winners_right": 74,
+   "seats": {
+    "GRN": 9,
+    "COAL": 68,
+    "ALP": 9,
+    "ONP": 1,
+    "IND": 1
+   },
+   "pendulum_right": 58
+  },
+  "note": "the same pre-election outlook code, given the true statewide primaries instead of the polls (tools/score_outlook_true_primaries_2026.py)"
+ },
+ "onp_adjustment": {
+  "blend_2026 (unadjusted)": {
+   "contests": 88,
+   "pair_right": 81,
+   "winner_right": 82,
+   "mean_err": 3.17,
+   "median_err": 2.34
+  },
+  "blend_2026 + One Nation adjustment (as published, used on election night)": {
+   "contests": 88,
+   "pair_right": 80,
+   "winner_right": 80,
+   "mean_err": 3.74,
+   "median_err": 2.99
+  }
+ }
+}

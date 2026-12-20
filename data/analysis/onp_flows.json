@@ -2,7 +2,7 @@
  "method": "One Nation in the preference count: how strongly each party's voters rank One Nation against the alternatives,\nmeasured from every distribution of preferences we hold outside Victoria (and Victoria's own few), for the 2026\nmodel (the onp_effect question in analysis/questions.json).",
  "n_observations": {
   "other_states_and_federal": 5482,
-  "victoria": 2930
+  "victoria": 3488
  },
  "by_election": {
   "fed2004": {
@@ -765,6 +765,40 @@
     "votes": 6220
    }
   },
+  "vic2026": {
+   "LIB": {
+    "ratio": 2.288,
+    "votes": 10280
+   },
+   "NAT": {
+    "ratio": 1.66,
+    "votes": 4168
+   },
+   "GRN": {
+    "ratio": 0.081,
+    "votes": 240962
+   },
+   "ALP": {
+    "ratio": 0.226,
+    "votes": 198850
+   },
+   "IND": {
+    "ratio": 0.577,
+    "votes": 104282
+   },
+   "OTH": {
+    "ratio": 0.851,
+    "votes": 38175
+   },
+   "ONP>LIB/ALP": {
+    "ratio": 7.59,
+    "votes": 429946
+   },
+   "ONP>NAT/ALP": {
+    "ratio": 8.097,
+    "votes": 12450
+   }
+  },
   "wa2017": {
    "LIB": {
     "ratio": 1.232,
@@ -850,60 +884,60 @@
  },
  "pooled": {
   "OTH": {
-   "ratio": 1.598,
-   "elections": 35,
-   "votes": 802288,
-   "spread_x": 2.2,
-   "share_vs_ref": 0.615
+   "ratio": 1.542,
+   "elections": 36,
+   "votes": 840463,
+   "spread_x": 2.19,
+   "share_vs_ref": 0.607
   },
   "ONP>LIB/ALP": {
-   "ratio": 2.252,
-   "elections": 40,
-   "votes": 4217131,
-   "spread_x": 1.53,
-   "share_vs_ref": 0.692
+   "ratio": 2.401,
+   "elections": 41,
+   "votes": 4647077,
+   "spread_x": 1.61,
+   "share_vs_ref": 0.706
   },
   "GRN": {
-   "ratio": 0.198,
-   "elections": 33,
-   "votes": 1491133,
-   "spread_x": 1.49,
-   "share_vs_ref": 0.165
+   "ratio": 0.187,
+   "elections": 34,
+   "votes": 1732095,
+   "spread_x": 1.52,
+   "share_vs_ref": 0.157
   },
   "ALP": {
-   "ratio": 0.56,
-   "elections": 9,
-   "votes": 177239,
-   "spread_x": 1.56,
-   "share_vs_ref": 0.359
+   "ratio": 0.473,
+   "elections": 10,
+   "votes": 376089,
+   "spread_x": 1.68,
+   "share_vs_ref": 0.321
   },
   "LIB": {
-   "ratio": 1.839,
-   "elections": 5,
-   "votes": 183488,
-   "spread_x": 1.44,
-   "share_vs_ref": 0.648
-  },
-  "IND": {
-   "ratio": 0.986,
-   "elections": 35,
-   "votes": 729630,
-   "spread_x": 1.38,
-   "share_vs_ref": 0.496
-  },
-  "NAT": {
    "ratio": 1.964,
-   "elections": 11,
-   "votes": 63257,
-   "spread_x": 2.28,
+   "elections": 6,
+   "votes": 193768,
+   "spread_x": 1.43,
    "share_vs_ref": 0.663
   },
+  "IND": {
+   "ratio": 0.954,
+   "elections": 36,
+   "votes": 833912,
+   "spread_x": 1.39,
+   "share_vs_ref": 0.488
+  },
+  "NAT": {
+   "ratio": 1.926,
+   "elections": 12,
+   "votes": 67425,
+   "spread_x": 2.2,
+   "share_vs_ref": 0.658
+  },
   "ONP>NAT/ALP": {
-   "ratio": 2.99,
-   "elections": 18,
-   "votes": 529170,
-   "spread_x": 1.72,
-   "share_vs_ref": 0.749
+   "ratio": 3.293,
+   "elections": 19,
+   "votes": 541620,
+   "spread_x": 1.82,
+   "share_vs_ref": 0.767
   }
  },
  "pooled_other_state_elections_only": {
@@ -966,87 +1000,94 @@
  },
  "pooled_victoria_only": {
   "IND": {
-   "ratio": 1.055,
-   "elections": 6,
-   "votes": 96329,
-   "spread_x": 1.37,
-   "share_vs_ref": 0.513
+   "ratio": 0.877,
+   "elections": 7,
+   "votes": 200611,
+   "spread_x": 1.42,
+   "share_vs_ref": 0.467
   },
   "OTH": {
-   "ratio": 1.294,
-   "elections": 4,
-   "votes": 36343,
-   "spread_x": 2.88,
-   "share_vs_ref": 0.564
+   "ratio": 1.111,
+   "elections": 5,
+   "votes": 74518,
+   "spread_x": 2.61,
+   "share_vs_ref": 0.526
   },
   "ONP>LIB/ALP": {
-   "ratio": 2.35,
-   "elections": 6,
-   "votes": 490915,
-   "spread_x": 1.55,
-   "share_vs_ref": 0.702
+   "ratio": 3.368,
+   "elections": 7,
+   "votes": 920861,
+   "spread_x": 1.92,
+   "share_vs_ref": 0.771
   },
   "ONP>NAT/ALP": {
-   "ratio": 2.906,
-   "elections": 6,
-   "votes": 124042,
-   "spread_x": 1.74,
-   "share_vs_ref": 0.744
+   "ratio": 3.793,
+   "elections": 7,
+   "votes": 136492,
+   "spread_x": 2.01,
+   "share_vs_ref": 0.791
   },
   "GRN": {
-   "ratio": 0.128,
-   "elections": 4,
-   "votes": 91774,
-   "spread_x": 1.14,
-   "share_vs_ref": 0.114
+   "ratio": 0.109,
+   "elections": 5,
+   "votes": 332736,
+   "spread_x": 1.23,
+   "share_vs_ref": 0.098
   },
   "NAT": {
-   "ratio": 1.335,
-   "elections": 1,
-   "votes": 4572,
-   "spread_x": null,
-   "share_vs_ref": 0.572
+   "ratio": 1.543,
+   "elections": 2,
+   "votes": 8740,
+   "spread_x": 1.11,
+   "share_vs_ref": 0.607
   },
   "ALP": {
-   "ratio": 0.648,
+   "ratio": 0.356,
+   "elections": 2,
+   "votes": 209556,
+   "spread_x": 1.69,
+   "share_vs_ref": 0.262
+  },
+  "LIB": {
+   "ratio": 2.288,
    "elections": 1,
-   "votes": 10706,
+   "votes": 10280,
    "spread_x": null,
-   "share_vs_ref": 0.393
+   "share_vs_ref": 0.696
   }
  },
  "head_to_head_2026": {
   "LIB voters: ONP vs ALP": {
    "before": 65.8,
-   "after": 64.8
+   "after": 66.3
   },
   "NAT voters: ONP vs ALP": {
    "before": 38.9,
-   "after": 66.3
+   "after": 65.8
   },
   "GRN voters: ONP vs ALP": {
    "before": 11.5,
-   "after": 16.5
+   "after": 15.8
   },
   "ALP voters: ONP vs LIB": {
    "before": 40.2,
-   "after": 35.9
+   "after": 32.1
   },
   "IND voters: ONP vs ALP": {
    "before": 54.3,
-   "after": 49.6
+   "after": 48.8
   },
   "OTH voters: ONP vs ALP": {
    "before": 58.3,
-   "after": 61.5
+   "after": 60.7
   },
   "ONP voters: LIB vs ALP": {
    "before": 75.4,
-   "after": 69.2
+   "after": 70.6
   },
   "ONP voters: NAT vs ALP": {
    "before": 78.6,
-   "after": 74.9
+   "after": 76.7
   }
  },
  "surges": [
@@ -1154,7 +1195,7 @@
   "districts": 47,
   "winner_right": 45,
   "winner_right_neutral": 44,
-  "final_two_right": 45,
+  "final_two_right": 46,
   "onp_won_real": [
    "Hammond",
    "MacKillop",
@@ -1174,64 +1215,64 @@
    "Ngadjuri"
   ],
   "onp_in_final_two_real": 32,
-  "onp_in_final_two_model": 32,
-  "onp_2cp_error_pts": 2.44,
+  "onp_in_final_two_model": 33,
+  "onp_2cp_error_pts": 2.25,
   "pooled_ratios_used": {
    "OTH": {
-    "ratio": 1.629,
-    "elections": 34,
-    "votes": 784024,
-    "spread_x": 2.22,
-    "share_vs_ref": 0.62
+    "ratio": 1.567,
+    "elections": 35,
+    "votes": 822199,
+    "spread_x": 2.21,
+    "share_vs_ref": 0.61
    },
    "ONP>LIB/ALP": {
-    "ratio": 2.235,
-    "elections": 39,
-    "votes": 4160620,
-    "spread_x": 1.54,
-    "share_vs_ref": 0.691
+    "ratio": 2.391,
+    "elections": 40,
+    "votes": 4590566,
+    "spread_x": 1.61,
+    "share_vs_ref": 0.705
    },
    "GRN": {
-    "ratio": 0.199,
-    "elections": 32,
-    "votes": 1382054,
-    "spread_x": 1.5,
-    "share_vs_ref": 0.166
+    "ratio": 0.188,
+    "elections": 33,
+    "votes": 1623016,
+    "spread_x": 1.53,
+    "share_vs_ref": 0.158
    },
    "ALP": {
-    "ratio": 0.572,
-    "elections": 8,
-    "votes": 152179,
-    "spread_x": 1.59,
-    "share_vs_ref": 0.364
+    "ratio": 0.466,
+    "elections": 9,
+    "votes": 351029,
+    "spread_x": 1.73,
+    "share_vs_ref": 0.318
    },
    "LIB": {
-    "ratio": 1.645,
-    "elections": 4,
-    "votes": 97024,
-    "spread_x": 1.48,
-    "share_vs_ref": 0.622
+    "ratio": 1.926,
+    "elections": 5,
+    "votes": 107304,
+    "spread_x": 1.47,
+    "share_vs_ref": 0.658
    },
    "IND": {
-    "ratio": 1.008,
-    "elections": 34,
-    "votes": 691837,
-    "spread_x": 1.38,
-    "share_vs_ref": 0.502
+    "ratio": 0.972,
+    "elections": 35,
+    "votes": 796119,
+    "spread_x": 1.39,
+    "share_vs_ref": 0.493
    },
    "NAT": {
-    "ratio": 1.859,
-    "elections": 10,
-    "votes": 61603,
-    "spread_x": 2.31,
-    "share_vs_ref": 0.65
+    "ratio": 1.832,
+    "elections": 11,
+    "votes": 65771,
+    "spread_x": 2.22,
+    "share_vs_ref": 0.647
    },
    "ONP>NAT/ALP": {
-    "ratio": 2.99,
-    "elections": 18,
-    "votes": 529170,
-    "spread_x": 1.72,
-    "share_vs_ref": 0.749
+    "ratio": 3.293,
+    "elections": 19,
+    "votes": 541620,
+    "spread_x": 1.82,
+    "share_vs_ref": 0.767
    }
   }
  },
@@ -1266,7 +1307,7 @@
    "model_winner": "ALP",
    "neutral_winner": "ALP",
    "real_onp_2cp": 29.1,
-   "model_onp_2cp": 27.6
+   "model_onp_2cp": 27.9
   },
   {
    "district": "Black",
@@ -1277,12 +1318,12 @@
    "real_winner": "ALP",
    "model_two": [
     "ALP",
-    "IND"
+    "ONP"
    ],
    "model_winner": "ALP",
    "neutral_winner": "ALP",
    "real_onp_2cp": 34.8,
-   "model_onp_2cp": null
+   "model_onp_2cp": 34.6
   },
   {
    "district": "Bragg",
@@ -1330,7 +1371,7 @@
    "model_winner": "ALP",
    "neutral_winner": "ALP",
    "real_onp_2cp": 32.0,
-   "model_onp_2cp": 30.7
+   "model_onp_2cp": 30.9
   },
   {
    "district": "Colton",
@@ -1362,7 +1403,7 @@
    "model_winner": "ALP",
    "neutral_winner": "ALP",
    "real_onp_2cp": 20.4,
-   "model_onp_2cp": 22.9
+   "model_onp_2cp": 23.1
   },
   {
    "district": "Davenport",
@@ -1378,7 +1419,7 @@
    "model_winner": "ALP",
    "neutral_winner": "ALP",
    "real_onp_2cp": 33.6,
-   "model_onp_2cp": 34.3
+   "model_onp_2cp": 34.9
   },
   {
    "district": "Dunstan",
@@ -1426,7 +1467,7 @@
    "model_winner": "ALP",
    "neutral_winner": "ALP",
    "real_onp_2cp": 45.3,
-   "model_onp_2cp": 41.7
+   "model_onp_2cp": 41.9
   },
   {
    "district": "Enfield",
@@ -1442,7 +1483,7 @@
    "model_winner": "ALP",
    "neutral_winner": "ALP",
    "real_onp_2cp": 31.0,
-   "model_onp_2cp": 34.6
+   "model_onp_2cp": 35.2
   },
   {
    "district": "Finniss",
@@ -1490,7 +1531,7 @@
    "model_winner": "ALP",
    "neutral_winner": "ALP",
    "real_onp_2cp": 34.1,
-   "model_onp_2cp": 32.6
+   "model_onp_2cp": 32.8
   },
   {
    "district": "Gibson",
@@ -1522,7 +1563,7 @@
    "model_winner": "ALP",
    "neutral_winner": "ALP",
    "real_onp_2cp": 41.5,
-   "model_onp_2cp": 41.8
+   "model_onp_2cp": 42.2
   },
   {
    "district": "Hammond",
@@ -1538,7 +1579,7 @@
    "model_winner": "ONP",
    "neutral_winner": "ONP",
    "real_onp_2cp": 54.9,
-   "model_onp_2cp": 52.2
+   "model_onp_2cp": 53.3
   },
   {
    "district": "Hartley",
@@ -1586,7 +1627,7 @@
    "model_winner": "ALP",
    "neutral_winner": "ALP",
    "real_onp_2cp": 39.8,
-   "model_onp_2cp": 39.2
+   "model_onp_2cp": 39.6
   },
   {
    "district": "Kaurna",
@@ -1602,7 +1643,7 @@
    "model_winner": "ALP",
    "neutral_winner": "ALP",
    "real_onp_2cp": 37.9,
-   "model_onp_2cp": 35.6
+   "model_onp_2cp": 35.8
   },
   {
    "district": "Kavel",
@@ -1634,7 +1675,7 @@
    "model_winner": "ALP",
    "neutral_winner": "ALP",
    "real_onp_2cp": 44.3,
-   "model_onp_2cp": 42.9
+   "model_onp_2cp": 43.4
   },
   {
    "district": "Lee",
@@ -1650,7 +1691,7 @@
    "model_winner": "ALP",
    "neutral_winner": "ALP",
    "real_onp_2cp": 40.5,
-   "model_onp_2cp": 39.8
+   "model_onp_2cp": 40.5
   },
   {
    "district": "Light",
@@ -1666,7 +1707,7 @@
    "model_winner": "ALP",
    "neutral_winner": "ALP",
    "real_onp_2cp": 48.8,
-   "model_onp_2cp": 47.6
+   "model_onp_2cp": 48.1
   },
   {
    "district": "MacKillop",
@@ -1682,7 +1723,7 @@
    "model_winner": "ONP",
    "neutral_winner": "ONP",
    "real_onp_2cp": 50.9,
-   "model_onp_2cp": 55.9
+   "model_onp_2cp": 55.8
   },
   {
    "district": "Mawson",
@@ -1698,7 +1739,7 @@
    "model_winner": "ALP",
    "neutral_winner": "ALP",
    "real_onp_2cp": 42.1,
-   "model_onp_2cp": 42.7
+   "model_onp_2cp": 43.4
   },
   {
    "district": "Morialta",
@@ -1746,7 +1787,7 @@
    "model_winner": "IND",
    "neutral_winner": "IND",
    "real_onp_2cp": 40.1,
-   "model_onp_2cp": 46.8
+   "model_onp_2cp": 47.2
   },
   {
    "district": "Narungga",
@@ -1778,7 +1819,7 @@
    "model_winner": "ALP",
    "neutral_winner": "ALP",
    "real_onp_2cp": 39.5,
-   "model_onp_2cp": 38.5
+   "model_onp_2cp": 39.0
   },
   {
    "district": "Ngadjuri",
@@ -1794,7 +1835,7 @@
    "model_winner": "ONP",
    "neutral_winner": "ONP",
    "real_onp_2cp": 56.6,
-   "model_onp_2cp": 54.3
+   "model_onp_2cp": 55.3
   },
   {
    "district": "Playford",
@@ -1810,7 +1851,7 @@
    "model_winner": "ALP",
    "neutral_winner": "ALP",
    "real_onp_2cp": 33.1,
-   "model_onp_2cp": 32.3
+   "model_onp_2cp": 32.5
   },
   {
    "district": "Port Adelaide",
@@ -1842,7 +1883,7 @@
    "model_winner": "ALP",
    "neutral_winner": "ALP",
    "real_onp_2cp": 37.1,
-   "model_onp_2cp": 35.5
+   "model_onp_2cp": 35.6
   },
   {
    "district": "Reynell",
@@ -1858,7 +1899,7 @@
    "model_winner": "ALP",
    "neutral_winner": "ALP",
    "real_onp_2cp": 39.2,
-   "model_onp_2cp": 36.6
+   "model_onp_2cp": 36.8
   },
   {
    "district": "Schubert",
@@ -1890,7 +1931,7 @@
    "model_winner": "IND",
    "neutral_winner": "IND",
    "real_onp_2cp": 43.3,
-   "model_onp_2cp": 39.8
+   "model_onp_2cp": 40.6
   },
   {
    "district": "Taylor",
@@ -1906,7 +1947,7 @@
    "model_winner": "ALP",
    "neutral_winner": "ALP",
    "real_onp_2cp": 45.7,
-   "model_onp_2cp": 43.0
+   "model_onp_2cp": 43.2
   },
   {
    "district": "Torrens",
@@ -1922,7 +1963,7 @@
    "model_winner": "ALP",
    "neutral_winner": "ALP",
    "real_onp_2cp": 34.6,
-   "model_onp_2cp": 36.5
+   "model_onp_2cp": 37.1
   },
   {
    "district": "Unley",
@@ -1970,7 +2011,7 @@
    "model_winner": "ALP",
    "neutral_winner": "ALP",
    "real_onp_2cp": 26.3,
-   "model_onp_2cp": 26.0
+   "model_onp_2cp": 26.2
   },
   {
    "district": "Wright",
@@ -1986,7 +2027,7 @@
    "model_winner": "ALP",
    "neutral_winner": "ALP",
    "real_onp_2cp": 37.5,
-   "model_onp_2cp": 38.6
+   "model_onp_2cp": 39.0
   }
  ]
 }

@@ -3,7 +3,7 @@ vic2010,vic-ballarat-east,vic-ballarat-east-1,Zibell,Linda,Greens,,GRN,1,0
 vic2010,vic-ballarat-east,vic-ballarat-east-2,Taylor,Ben,Liberal,,LIB,2,0
 vic2010,vic-ballarat-east,vic-ballarat-east-3,Howard,Geoff,ALP,,ALP,3,1
 vic2010,vic-ballarat-east,vic-ballarat-east-4,Greville,Gary,FAMILY FIRST,,FFP,4,0
-vic2010,vic-albert-park,vic-albert-park-1,Blakey,Katie,SEX PARTY,,FRP,1,0
+vic2010,vic-albert-park,vic-albert-park-1,Blakey,Katie,SEX PARTY,,REA,1,0
 vic2010,vic-albert-park,vic-albert-park-2,Foley,Martin,ALP,,ALP,2,1
 vic2010,vic-albert-park,vic-albert-park-3,Lopez,Mark,Liberal,,LIB,3,0
 vic2010,vic-albert-park,vic-albert-park-4,Young,Josie,FAMILY FIRST,,FFP,4,0
@@ -23,7 +23,7 @@ vic2010,vic-bass,vic-bass-1,Lonergan,Gerry,ALP,,ALP,1,0
 vic2010,vic-bass,vic-bass-2,Smith,Ken,Liberal,,LIB,2,1
 vic2010,vic-bass,vic-bass-3,Rankine,Neil,Greens,,GRN,3,0
 vic2010,vic-bass,vic-bass-4,Rogers,Bruce,CA,,CYA,4,0
-vic2010,vic-bayswater,vic-bayswater-1,Stratis,Sotiria,SEX PARTY,,FRP,1,0
+vic2010,vic-bayswater,vic-bayswater-1,Stratis,Sotiria,SEX PARTY,,REA,1,0
 vic2010,vic-bayswater,vic-bayswater-2,Prendergast,Ronald,DLP,,DLP,2,0
 vic2010,vic-bayswater,vic-bayswater-3,Tennant,James Ludolf,Greens,,GRN,3,0
 vic2010,vic-bayswater,vic-bayswater-4,Coombes,Gary,FAMILY FIRST,,FFP,4,0
@@ -49,7 +49,7 @@ vic2010,vic-benambra,vic-benambra-4,Cavedon,Robert,FAMILY FIRST,,FFP,4,0
 vic2010,vic-benambra,vic-benambra-5,Williams,John,ALP,,ALP,5,0
 vic2010,vic-bendigo-east,vic-bendigo-east-1,Leunig,Rod,CA,,CYA,1,0
 vic2010,vic-bendigo-east,vic-bendigo-east-2,Allan,Jacinta,ALP,,ALP,2,1
-vic2010,vic-bendigo-east,vic-bendigo-east-3,Hillier,Gary,SEX PARTY,,FRP,3,0
+vic2010,vic-bendigo-east,vic-bendigo-east-3,Hillier,Gary,SEX PARTY,,REA,3,0
 vic2010,vic-bendigo-east,vic-bendigo-east-4,Veitz,Ben,CDP,,CDP,4,0
 vic2010,vic-bendigo-east,vic-bendigo-east-5,Langdon,Michael,Liberal,,LIB,5,0
 vic2010,vic-bendigo-east,vic-bendigo-east-6,Guerra,Belinda,FAMILY FIRST,,FFP,6,0
@@ -89,7 +89,7 @@ vic2010,vic-bulleen,vic-bulleen-2,Mackenzie,Fiona,Greens,,GRN,2,0
 vic2010,vic-bulleen,vic-bulleen-3,Reid,Ivan,ALP,,ALP,3,0
 vic2010,vic-bulleen,vic-bulleen-4,Kotsiras,Nicholas,Liberal,,LIB,4,1
 vic2010,vic-bulleen,vic-bulleen-5,Eldridge,Kelvin Edward,,,IND,5,0
-vic2010,vic-brunswick,vic-brunswick-1,Mulcahy,Amy,SEX PARTY,,FRP,1,0
+vic2010,vic-brunswick,vic-brunswick-1,Mulcahy,Amy,SEX PARTY,,REA,1,0
 vic2010,vic-brunswick,vic-brunswick-2,Dawes,Cyndi,Greens,,GRN,2,0
 vic2010,vic-brunswick,vic-brunswick-3,Garrett,Jane,ALP,,ALP,3,1
 vic2010,vic-brunswick,vic-brunswick-4,Dadleh,Kyle,Liberal,,LIB,4,0
@@ -107,7 +107,7 @@ vic2010,vic-burwood,vic-burwood-2,Chan,Iming,FAMILY FIRST,,FFP,2,0
 vic2010,vic-burwood,vic-burwood-3,De Summa,Lucia,DLP,,DLP,3,0
 vic2010,vic-burwood,vic-burwood-4,Watt,Graham,Liberal,,LIB,4,1
 vic2010,vic-burwood,vic-burwood-5,Stensholt,Bob,ALP,,ALP,5,0
-vic2010,vic-burwood,vic-burwood-6,Cole-Flynn,Eamon,SEX PARTY,,FRP,6,0
+vic2010,vic-burwood,vic-burwood-6,Cole-Flynn,Eamon,SEX PARTY,,REA,6,0
 vic2010,vic-carrum,vic-carrum-1,Churchward,John,FAMILY FIRST,,FFP,1,0
 vic2010,vic-carrum,vic-carrum-2,Bauer,Donna,Liberal,,LIB,2,1
 vic2010,vic-carrum,vic-carrum-3,Losinski,Ewa,DLP,,DLP,3,0
@@ -161,7 +161,7 @@ vic2010,vic-evelyn,vic-evelyn-2,Jenkin,Craig,CA,,CYA,2,0
 vic2010,vic-evelyn,vic-evelyn-3,Fyffe,Christine,Liberal,,LIB,3,1
 vic2010,vic-evelyn,vic-evelyn-4,Szabo,David,FAMILY FIRST,,FFP,4,0
 vic2010,vic-evelyn,vic-evelyn-5,Giles,Tania,Greens,,GRN,5,0
-vic2010,vic-ferntree-gully,vic-ferntree-gully-1,Leahy,Martin,SEX PARTY,,FRP,1,0
+vic2010,vic-ferntree-gully,vic-ferntree-gully-1,Leahy,Martin,SEX PARTY,,REA,1,0
 vic2010,vic-ferntree-gully,vic-ferntree-gully-2,Rouse,Allister,FAMILY FIRST,,FFP,2,0
 vic2010,vic-ferntree-gully,vic-ferntree-gully-3,Wakeling,Nick,Liberal,,LIB,3,1
 vic2010,vic-ferntree-gully,vic-ferntree-gully-4,Bullock,Steve,Greens,,GRN,4,0
@@ -175,12 +175,12 @@ vic2010,vic-footscray,vic-footscray-5,Windisch,Margarita,SA,,OTH,5,0
 vic2010,vic-forest-hill,vic-forest-hill-1,Marshall,Kirstie,ALP,,ALP,1,0
 vic2010,vic-forest-hill,vic-forest-hill-2,Fung,James,DLP,,DLP,2,0
 vic2010,vic-forest-hill,vic-forest-hill-3,Henley,Andrew,Greens,,GRN,3,0
-vic2010,vic-forest-hill,vic-forest-hill-4,Irwin,Daniel,SEX PARTY,,FRP,4,0
+vic2010,vic-forest-hill,vic-forest-hill-4,Irwin,Daniel,SEX PARTY,,REA,4,0
 vic2010,vic-forest-hill,vic-forest-hill-5,Angus,Neil,Liberal,,LIB,5,1
 vic2010,vic-forest-hill,vic-forest-hill-6,Stratov,Ivan,FAMILY FIRST,,FFP,6,0
 vic2010,vic-frankston,vic-frankston-1,De Graaff,Denise,DLP,,DLP,1,0
 vic2010,vic-frankston,vic-frankston-2,Tiller,Simon James,Greens,,GRN,2,0
-vic2010,vic-frankston,vic-frankston-3,Bennett,Shem,SEX PARTY,,FRP,3,0
+vic2010,vic-frankston,vic-frankston-3,Bennett,Shem,SEX PARTY,,REA,3,0
 vic2010,vic-frankston,vic-frankston-4,Pleiter,Michael,FAMILY FIRST,,FFP,4,0
 vic2010,vic-frankston,vic-frankston-5,Harkness,Alistair,ALP,,ALP,5,0
 vic2010,vic-frankston,vic-frankston-6,Mccormack,Quinn,,,IND,6,0
@@ -218,7 +218,7 @@ vic2010,vic-hawthorn,vic-hawthorn-4,Grounds,Peter,FAMILY FIRST,,FFP,4,0
 vic2010,vic-hastings,vic-hastings-1,Hosking,Steve,ALP,,ALP,1,0
 vic2010,vic-hastings,vic-hastings-2,Martin,Dan,CA,,CYA,2,0
 vic2010,vic-hastings,vic-hastings-3,Jones,Rob,DLP,,DLP,3,0
-vic2010,vic-hastings,vic-hastings-4,Mavrikos,Joe,SEX PARTY,,FRP,4,0
+vic2010,vic-hastings,vic-hastings-4,Mavrikos,Joe,SEX PARTY,,REA,4,0
 vic2010,vic-hastings,vic-hastings-5,Marcin,Melanie,FAMILY FIRST,,FFP,5,0
 vic2010,vic-hastings,vic-hastings-6,Martin,Aldona,,,IND,6,0
 vic2010,vic-hastings,vic-hastings-7,Burgess,Neale,Liberal,,LIB,7,1
@@ -238,7 +238,7 @@ vic2010,vic-keilor,vic-keilor-3,Hutchins,Natalie,ALP,,ALP,3,1
 vic2010,vic-keilor,vic-keilor-4,Asbury,Lisa,Greens,,GRN,4,0
 vic2010,vic-keilor,vic-keilor-5,Walia,Harpreet Singh Wally,,,IND,5,0
 vic2010,vic-kilsyth,vic-kilsyth-1,Mckenzie,Shane,,,IND,1,0
-vic2010,vic-kilsyth,vic-kilsyth-2,Haughton-Greene,Sam,SEX PARTY,,FRP,2,0
+vic2010,vic-kilsyth,vic-kilsyth-2,Haughton-Greene,Sam,SEX PARTY,,REA,2,0
 vic2010,vic-kilsyth,vic-kilsyth-3,Sammons,Justin-Paul,Greens,,GRN,3,0
 vic2010,vic-kilsyth,vic-kilsyth-4,Hodgett,David,Liberal,,LIB,4,1
 vic2010,vic-kilsyth,vic-kilsyth-5,Dekter,Reinhard,DLP,,DLP,5,0
@@ -290,7 +290,7 @@ vic2010,vic-melbourne,vic-melbourne-2,Lazzari,Peter,,,IND,2,0
 vic2010,vic-melbourne,vic-melbourne-3,Fensom,Maxine,,,IND,3,0
 vic2010,vic-melbourne,vic-melbourne-4,Martin,Luke,Liberal,,LIB,4,0
 vic2010,vic-melbourne,vic-melbourne-5,Walters,Brian,Greens,,GRN,5,0
-vic2010,vic-melbourne,vic-melbourne-6,Killen,Rory,SEX PARTY,,FRP,6,0
+vic2010,vic-melbourne,vic-melbourne-6,Killen,Rory,SEX PARTY,,REA,6,0
 vic2010,vic-melbourne,vic-melbourne-7,Perkins,John L.,,,IND,7,0
 vic2010,vic-mill-park,vic-mill-park-1,D'Ambrosio,Lily,ALP,,ALP,1,1
 vic2010,vic-mill-park,vic-mill-park-2,Cogger,Phillip,FAMILY FIRST,,FFP,2,0
@@ -306,13 +306,13 @@ vic2010,vic-melton,vic-melton-7,Kean,Braidy,Liberal,,LIB,7,0
 vic2010,vic-mitcham,vic-mitcham-1,O'Shea,Barry,DLP,,DLP,1,0
 vic2010,vic-mitcham,vic-mitcham-2,Ha,Daniel,FAMILY FIRST,,FFP,2,0
 vic2010,vic-mitcham,vic-mitcham-3,Robinson,Tony,ALP,,ALP,3,0
-vic2010,vic-mitcham,vic-mitcham-4,Elliott,Paul,SEX PARTY,,FRP,4,0
+vic2010,vic-mitcham,vic-mitcham-4,Elliott,Paul,SEX PARTY,,REA,4,0
 vic2010,vic-mitcham,vic-mitcham-5,Lewis,Sheridan,Greens,,GRN,5,0
 vic2010,vic-mitcham,vic-mitcham-6,Ryall,Dee,Liberal,,LIB,6,1
 vic2010,vic-mordialloc,vic-mordialloc-1,Feteiha,Camellia,Greens,,GRN,1,0
 vic2010,vic-mordialloc,vic-mordialloc-2,Carty,Michael,,,IND,2,0
 vic2010,vic-mordialloc,vic-mordialloc-3,Hoult,Brandon,,,IND,3,0
-vic2010,vic-mordialloc,vic-mordialloc-4,Killen,Tom,SEX PARTY,,FRP,4,0
+vic2010,vic-mordialloc,vic-mordialloc-4,Killen,Tom,SEX PARTY,,REA,4,0
 vic2010,vic-mordialloc,vic-mordialloc-5,Nowland,Stephen,FAMILY FIRST,,FFP,5,0
 vic2010,vic-mordialloc,vic-mordialloc-6,Munt,Janice,ALP,,ALP,6,0
 vic2010,vic-mordialloc,vic-mordialloc-7,Wreford,Lorraine,Liberal,,LIB,7,1
@@ -353,7 +353,7 @@ vic2010,vic-mount-waverley,vic-mount-waverley-2,Khan,Ali,,,IND,2,0
 vic2010,vic-mount-waverley,vic-mount-waverley-3,Fergeus,Josh,Greens,,GRN,3,0
 vic2010,vic-mount-waverley,vic-mount-waverley-4,Gidley,Michael,Liberal,,LIB,4,1
 vic2010,vic-mount-waverley,vic-mount-waverley-5,Morand,Maxine,ALP,,ALP,5,0
-vic2010,vic-mount-waverley,vic-mount-waverley-6,Chevallier,Lisa Alexandra,SEX PARTY,,FRP,6,0
+vic2010,vic-mount-waverley,vic-mount-waverley-6,Chevallier,Lisa Alexandra,SEX PARTY,,REA,6,0
 vic2010,vic-mount-waverley,vic-mount-waverley-7,Kelly,Des,DLP,,DLP,7,0
 vic2010,vic-narracan,vic-narracan-1,Rogers,Belinda,Greens,,GRN,1,0
 vic2010,vic-narracan,vic-narracan-2,Webb,Jenny,,,IND,2,0
@@ -379,7 +379,7 @@ vic2010,vic-narre-warren-north,vic-narre-warren-north-5,Mckenzie,Lissa,FAMILY FI
 vic2010,vic-narre-warren-north,vic-narre-warren-north-6,Hassan,Taimour,,,IND,6,0
 vic2010,vic-narre-warren-north,vic-narre-warren-north-7,Frazer,Michelle,Liberal,,LIB,7,0
 vic2010,vic-northcote,vic-northcote-1,Martinelli,Anne,Greens,,GRN,1,0
-vic2010,vic-northcote,vic-northcote-2,Bishop,Robert,Sex Party,,FRP,2,0
+vic2010,vic-northcote,vic-northcote-2,Bishop,Robert,Sex Party,,REA,2,0
 vic2010,vic-northcote,vic-northcote-3,Marino,Dominic,,,IND,3,0
 vic2010,vic-northcote,vic-northcote-4,Richardson,Fiona,ALP,,ALP,4,1
 vic2010,vic-northcote,vic-northcote-5,Moran,Steve,Liberal,,LIB,5,0
@@ -416,7 +416,7 @@ vic2010,vic-richmond,vic-richmond-1,Wynne,Richard,ALP,,ALP,1,1
 vic2010,vic-richmond,vic-richmond-2,Jolly,Stephen,,,IND,2,0
 vic2010,vic-richmond,vic-richmond-3,Mcfeely,Tom,Liberal,,LIB,3,0
 vic2010,vic-richmond,vic-richmond-4,Maltzahn,Kathleen,Greens,,GRN,4,0
-vic2010,vic-richmond,vic-richmond-5,White,Angela,SEX PARTY,,FRP,5,0
+vic2010,vic-richmond,vic-richmond-5,White,Angela,SEX PARTY,,REA,5,0
 vic2010,vic-rodney,vic-rodney-1,Moore,Serena,FAMILY FIRST,,FFP,1,0
 vic2010,vic-rodney,vic-rodney-2,Christoe,Ian,Greens,,GRN,2,0
 vic2010,vic-rodney,vic-rodney-3,D'Angelo,Gino,CA,,CYA,3,0
@@ -426,7 +426,7 @@ vic2010,vic-prahran,vic-prahran-1,Newton-Brown,Clem,Liberal,,LIB,1,1
 vic2010,vic-prahran,vic-prahran-2,Christofakis,Meni,Greens,,GRN,2,0
 vic2010,vic-prahran,vic-prahran-3,Anderson,Katharine,,,IND,3,0
 vic2010,vic-prahran,vic-prahran-4,Ronchi,Simon,FAMILY FIRST,,FFP,4,0
-vic2010,vic-prahran,vic-prahran-5,Vega,Christian,SEX PARTY,,FRP,5,0
+vic2010,vic-prahran,vic-prahran-5,Vega,Christian,SEX PARTY,,REA,5,0
 vic2010,vic-prahran,vic-prahran-6,Lupton,Tony,ALP,,ALP,6,0
 vic2010,vic-ripon,vic-ripon-1,Mcivor,Wendy,Nationals,,NAT,1,0
 vic2010,vic-ripon,vic-ripon-2,Helper,Joe,ALP,,ALP,2,1

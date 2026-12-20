@@ -9,7 +9,7 @@ fed2022,fed-197,36377,DOYLE,Mary,Australian Labor Party,ALP,ALP,7,0
 fed2022,fed-198,36491,BARNES,John,The Greens,GRN,GRN,1,0
 fed2022,fed-198,36703,GREEN,Ben,Liberal,LP,LIB,2,0
 fed2022,fed-198,33575,GRAHAM,Alex,Independent,IND,IND,3,0
-fed2022,fed-198,37442,SEDGMAN,Kerryn,Australian Federation Party,CYA,CYA,4,0
+fed2022,fed-198,37442,SEDGMAN,Kerryn,Australian Federation Party,CYA,OTH,4,0
 fed2022,fed-198,35985,PRYSE-SMITH,Terri Elizabeth,United Australia Party,UAPP,UAP,5,0
 fed2022,fed-198,37733,TAXIS,Rosalie,Pauline Hanson's One Nation,ON,ONP,6,0
 fed2022,fed-198,36993,McGRATH,Julia,Liberal Democrats,LDP,LDP,7,0
@@ -33,21 +33,21 @@ fed2022,fed-203,36530,ABBOUD,Natalie,The Greens,GRN,GRN,3,0
 fed2022,fed-203,36419,VAMVAKINOU,Maria,Australian Labor Party,ALP,ALP,4,1
 fed2022,fed-203,35994,NAIM,Joshua,United Australia Party,UAPP,UAP,5,0
 fed2022,fed-203,36640,SMALL,Jerome,Victorian Socialists,VNS,VSP,6,0
-fed2022,fed-203,37441,BENGTSSON,Maria,Australian Federation Party,CYA,CYA,7,0
+fed2022,fed-203,37441,BENGTSSON,Maria,Australian Federation Party,CYA,OTH,7,0
 fed2022,fed-204,36514,GAME,Jenny,The Greens,GRN,GRN,1,0
 fed2022,fed-204,37729,COLE,Craig,Independent,IND,IND,2,0
 fed2022,fed-204,36699,KLOP,Andrew,Animal Justice Party,AJP,AJP,3,0
 fed2022,fed-204,36711,VIOLI,Aaron,Liberal,LP,LIB,4,1
 fed2022,fed-204,36379,BRINDLE,Bill,Australian Labor Party,ALP,ALP,5,0
 fed2022,fed-204,37634,MURPHY,Paul,Pauline Hanson's One Nation,ON,ONP,6,0
-fed2022,fed-204,37849,FIELD,Chris,Australian Federation Party,CYA,CYA,7,0
+fed2022,fed-204,37849,FIELD,Chris,Australian Federation Party,CYA,OTH,7,0
 fed2022,fed-204,36879,SMITH,Trevor Walter,Liberal Democrats,LDP,LDP,8,0
 fed2022,fed-204,37288,SULLIVAN,Peter,Derryn Hinch's Justice Party,DHJP,DHJ,9,0
 fed2022,fed-204,36003,BELLVE,Anthony Sebastian,United Australia Party,UAPP,UAP,10,0
 fed2022,fed-204,36746,FERRES MILES,Claire,Independent,IND,IND,11,0
 fed2022,fed-205,36709,LIU,Gladys,Liberal,LP,LIB,1,0
 fed2022,fed-205,37319,STANFIELD,Thomas,Derryn Hinch's Justice Party,DHJP,DHJ,2,0
-fed2022,fed-205,37796,ANTONIE,Anthea,Australian Federation Party,CYA,CYA,3,0
+fed2022,fed-205,37796,ANTONIE,Anthea,Australian Federation Party,CYA,OTH,3,0
 fed2022,fed-205,37680,TYRRELL,Aaron,Pauline Hanson's One Nation,ON,ONP,4,0
 fed2022,fed-205,36701,WHITFIELD,Rod,Animal Justice Party,AJP,AJP,5,0
 fed2022,fed-205,35969,DARE,Ryan,Citizens Party,CEC,ACP,6,0
@@ -65,7 +65,7 @@ fed2022,fed-320,36730,ATKINSON,Jadon,Liberal,LP,LIB,5,0
 fed2022,fed-320,35995,LA ROSA,Adam,United Australia Party,UAPP,UAP,6,0
 fed2022,fed-320,37778,TURNER,William Tristan,Pauline Hanson's One Nation,ON,ONP,7,0
 fed2022,fed-320,36384,KEARNEY,Ged,Australian Labor Party,ALP,ALP,8,1
-fed2022,fed-328,37799,JUHASZ,Stephen,Australian Federation Party,CYA,CYA,1,0
+fed2022,fed-328,37799,JUHASZ,Stephen,Australian Federation Party,CYA,OTH,1,0
 fed2022,fed-328,36493,MARSHALL,Alex,The Greens,GRN,GRN,2,0
 fed2022,fed-328,36391,COKER,Libby,Australian Labor Party,ALP,ALP,3,1
 fed2022,fed-328,36673,WATKINS,Meg,Animal Justice Party,AJP,AJP,4,0
@@ -74,8 +74,8 @@ fed2022,fed-328,36944,BARKER,Paul,Liberal Democrats,LDP,LDP,6,0
 fed2022,fed-328,37647,SORENSEN,Luke,Pauline Hanson's One Nation,ON,ONP,7,0
 fed2022,fed-328,35997,ABOU-ZEID,Daniel William,United Australia Party,UAPP,UAP,8,0
 fed2022,fed-328,37293,D'ARGENT,Jean-Marie,Derryn Hinch's Justice Party,DHJP,DHJ,9,0
-fed2022,fed-208,36961,BULL,Sue,Socialist Alliance,SAL,SAP,1,0
-fed2022,fed-208,37762,TAYLOR,Jessica,Australian Federation Party,CYA,CYA,2,0
+fed2022,fed-208,36961,BULL,Sue,Socialist Alliance,SAL,SAL,1,0
+fed2022,fed-208,37762,TAYLOR,Jessica,Australian Federation Party,CYA,OTH,2,0
 fed2022,fed-208,36710,PATEL,Manish,Liberal,LP,LIB,3,0
 fed2022,fed-208,36495,NORTHEAST,Simon,The Greens,GRN,GRN,4,0
 fed2022,fed-208,37669,JONES,Robert,Pauline Hanson's One Nation,ON,ONP,5,0
@@ -91,7 +91,7 @@ fed2022,fed-209,36876,CARR,Harrison,Liberal Democrats,LDP,LDP,5,0
 fed2022,fed-209,36712,SUKKAR,Michael,Liberal,LP,LIB,6,1
 fed2022,fed-209,37277,THOMPSON,Judith,Derryn Hinch's Justice Party,DHJP,DHJ,7,0
 fed2022,fed-209,35992,GIDLEY,Bianca Joy,United Australia Party,UAPP,UAP,8,0
-fed2022,fed-209,37444,BASTIN,Samantha,Australian Federation Party,CYA,CYA,9,0
+fed2022,fed-209,37444,BASTIN,Samantha,Australian Federation Party,CYA,OTH,9,0
 fed2022,fed-209,37743,COUGHLAN,Natasha,Pauline Hanson's One Nation,ON,ONP,10,0
 fed2022,fed-210,37460,BERGWERF,Darren,Independent,IND,IND,1,0
 fed2022,fed-210,36389,MURPHY,Peta,Australian Labor Party,ALP,ALP,2,1
@@ -100,13 +100,13 @@ fed2022,fed-210,36742,JOHNSTON,Elizabeth,Animal Justice Party,AJP,AJP,4,0
 fed2022,fed-210,36503,O'BRIEN,Liam,The Greens,GRN,GRN,5,0
 fed2022,fed-210,36713,COOMBES,Sharn,Liberal,LP,LIB,6,0
 fed2022,fed-210,37772,MIDDLEBROOK,Scott,Pauline Hanson's One Nation,ON,ONP,7,0
-fed2022,fed-210,37445,WOODS,Kathryn,Australian Federation Party,CYA,CYA,8,0
+fed2022,fed-210,37445,WOODS,Kathryn,Australian Federation Party,CYA,OTH,8,0
 fed2022,fed-210,35996,IRVINE,Adrian Kain,United Australia Party,UAPP,UAP,9,0
 fed2022,fed-211,36001,VAN DER END,Alex,United Australia Party,UAPP,UAP,1,0
 fed2022,fed-211,37736,MARR,Cyndi,Pauline Hanson's One Nation,ON,ONP,2,0
 fed2022,fed-211,36924,ABRAHAM,Chrysten,Liberal Democrats,LDP,LDP,3,0
 fed2022,fed-211,36714,McKENZIE,Zoe,Liberal,LP,LIB,4,1
-fed2022,fed-211,37798,EARL,Jefferson,Australian Federation Party,CYA,CYA,5,0
+fed2022,fed-211,37798,EARL,Jefferson,Australian Federation Party,CYA,OTH,5,0
 fed2022,fed-211,36506,LANE,Colin,The Greens,GRN,GRN,6,0
 fed2022,fed-211,37583,RUSSELL,Sarah,Independent,IND,IND,7,0
 fed2022,fed-211,36393,SNOWBALL,Surbhi,Australian Labor Party,ALP,ALP,8,0
@@ -121,7 +121,7 @@ fed2022,fed-321,37630,de PYLE,Sabine,Pauline Hanson's One Nation,ON,ONP,6,0
 fed2022,fed-321,36654,ROBERTSON,Catherine,Victorian Socialists,VNS,VSP,7,0
 fed2022,fed-212,36513,RODOREDA,Suzette,The Greens,GRN,GRN,1,0
 fed2022,fed-212,36718,CLARK,Monica,Liberal,LP,LIB,2,0
-fed2022,fed-212,37443,MOORS,Sharynn,Australian Federation Party,CYA,CYA,3,0
+fed2022,fed-212,37443,MOORS,Sharynn,Australian Federation Party,CYA,OTH,3,0
 fed2022,fed-212,36731,CHARLES,Andrew,Victorian Socialists,VNS,VSP,4,0
 fed2022,fed-212,36009,ISAC,Abraham,United Australia Party,UAPP,UAP,5,0
 fed2022,fed-212,36874,GLASSON,Chloe,Liberal Democrats,LDP,LDP,6,0
@@ -149,9 +149,9 @@ fed2022,fed-309,36678,GIBSON,Belle,Victorian Socialists,VNS,VSP,4,0
 fed2022,fed-309,36421,O'CONNOR,Brendan,Australian Labor Party,ALP,ALP,5,1
 fed2022,fed-309,37784,LONCAR,Steven J,Independent,IND,IND,6,0
 fed2022,fed-309,37187,DOBRAN,Tony,The Great Australian Party,GAP,OTH,7,0
-fed2022,fed-309,37681,LASSIG,Paul,Australian Federation Party,CYA,CYA,8,0
+fed2022,fed-309,37681,LASSIG,Paul,Australian Federation Party,CYA,OTH,8,0
 fed2022,fed-309,36719,FLETCHER,John,Liberal,LP,LIB,9,0
-fed2022,fed-326,37769,WILLIAMS,Michael,Australian Federation Party,CYA,CYA,1,0
+fed2022,fed-326,37769,WILLIAMS,Michael,Australian Federation Party,CYA,OTH,1,0
 fed2022,fed-326,37194,LACEY,Michael Edward,The Great Australian Party,GAP,OTH,2,0
 fed2022,fed-326,36426,RAE,Sam,Australian Labor Party,ALP,ALP,3,1
 fed2022,fed-326,37859,BINGHAM,Jarrod James,Independent,IND,IND,4,0
@@ -166,15 +166,15 @@ fed2022,fed-215,36940,FORD,Matthew,Liberal Democrats,LDP,LDP,1,0
 fed2022,fed-215,36017,SPENCER,Ingram Magnus,United Australia Party,UAPP,UAP,2,0
 fed2022,fed-215,36748,WALKER,Alicia,Animal Justice Party,AJP,AJP,3,0
 fed2022,fed-215,36732,ALLEN,Katie,Liberal,LP,LIB,4,0
-fed2022,fed-215,37573,JOHNSON,Andrew,Reason Australia,REAS,RUA,5,0
+fed2022,fed-215,37573,JOHNSON,Andrew,Reason Australia,REAS,REA,5,0
 fed2022,fed-215,36433,ANANDA-RAJAH,Michelle,Australian Labor Party,ALP,ALP,6,1
-fed2022,fed-215,37802,MENOUDAKIS,Suzie,Australian Federation Party,CYA,CYA,7,0
+fed2022,fed-215,37802,MENOUDAKIS,Suzie,Australian Federation Party,CYA,OTH,7,0
 fed2022,fed-215,36521,SEMMENS,Sonya,The Greens,GRN,GRN,8,0
 fed2022,fed-216,37827,RAGUPATHY,Ravi,Independent,IND,IND,1,0
 fed2022,fed-216,36438,FERNANDO,Cassandra,Australian Labor Party,ALP,ALP,2,1
 fed2022,fed-216,36021,HANSEN,Gerardine,United Australia Party,UAPP,UAP,3,0
 fed2022,fed-216,37635,AMBARD,Sandy,Pauline Hanson's One Nation,ON,ONP,4,0
-fed2022,fed-216,37768,SALDANHA,Gregory,Australian Federation Party,CYA,CYA,5,0
+fed2022,fed-216,37768,SALDANHA,Gregory,Australian Federation Party,CYA,OTH,5,0
 fed2022,fed-216,36936,NUNEZ-SILVA,Matthew,Liberal Democrats,LDP,LDP,6,0
 fed2022,fed-216,36525,MATHEW,Sujit,The Greens,GRN,GRN,7,0
 fed2022,fed-216,36722,PERERA,Ranj,Liberal,LP,LIB,8,0
@@ -202,7 +202,7 @@ fed2022,fed-219,36532,BRESKIN,Alex,The Greens,GRN,GRN,5,0
 fed2022,fed-219,36677,LIVINGSTONE,Alix,Animal Justice Party,AJP,AJP,6,0
 fed2022,fed-219,36029,McCAMISH,Scott Anson,United Australia Party,UAPP,UAP,7,0
 fed2022,fed-220,36435,THWAITES,Kate,Australian Labor Party,ALP,ALP,1,1
-fed2022,fed-220,37438,PALMARINI,Brendan,Australian Federation Party,CYA,CYA,2,0
+fed2022,fed-220,37438,PALMARINI,Brendan,Australian Federation Party,CYA,OTH,2,0
 fed2022,fed-220,36032,ZELINKA,Allison,United Australia Party,UAPP,UAP,3,0
 fed2022,fed-220,36896,MUSTAF,Zahra,Independent,IND,IND,4,0
 fed2022,fed-220,36939,TESA,Maya,Liberal Democrats,LDP,LDP,5,0
@@ -225,7 +225,7 @@ fed2022,fed-223,37655,ERVIN,Hadden,Pauline Hanson's One Nation,ON,ONP,2,0
 fed2022,fed-223,36549,SCHILLING,Michael,The Greens,GRN,GRN,3,0
 fed2022,fed-223,36037,MOTT,Merryn,United Australia Party,UAPP,UAP,4,0
 fed2022,fed-223,36458,ABHIMANYU KUMAR,,Australian Labor Party,ALP,ALP,5,0
-fed2022,fed-223,37829,SKINNER,Rebecca,Australian Federation Party,CYA,CYA,6,0
+fed2022,fed-223,37829,SKINNER,Rebecca,Australian Federation Party,CYA,OTH,6,0
 fed2022,fed-223,36965,ABELMAN,Michael,Liberal Democrats,LDP,LDP,7,0
 fed2022,fed-223,36689,JEGES,Helen,Animal Justice Party,AJP,AJP,8,0
 fed2022,fed-222,32267,MOINUDDIN,Aijaz,Independent,IND,IND,1,0
@@ -233,7 +233,7 @@ fed2022,fed-222,36672,URIBE,Claudio,Victorian Socialists,VNS,VSP,2,0
 fed2022,fed-222,36018,PATERSON,Juanita Coral,United Australia Party,UAPP,UAP,3,0
 fed2022,fed-222,36443,RYAN,Joanne,Australian Labor Party,ALP,ALP,4,1
 fed2022,fed-222,36943,BARCATTA,Patrizia,Liberal Democrats,LDP,LDP,5,0
-fed2022,fed-222,37440,MALLIAROS,Peter,Australian Federation Party,CYA,CYA,6,0
+fed2022,fed-222,37440,MALLIAROS,Peter,Australian Federation Party,CYA,OTH,6,0
 fed2022,fed-222,37625,INGARFILL,James,Pauline Hanson's One Nation,ON,ONP,7,0
 fed2022,fed-222,36533,BODDEKE,Jack,The Greens,GRN,GRN,8,0
 fed2022,fed-222,36740,GADDIPATI,Ravi,Liberal,LP,LIB,9,0
@@ -260,11 +260,11 @@ fed2022,fed-225,37751,TINDAL,Jodie,Pauline Hanson's One Nation,ON,ONP,4,0
 fed2022,fed-225,36024,BESANKO,Darren,United Australia Party,UAPP,UAP,5,0
 fed2022,fed-225,36728,D'SILVA,Mira,Liberal,LP,LIB,6,0
 fed2022,fed-225,36543,PRYOR,Rhonda,The Greens,GRN,GRN,7,0
-fed2022,fed-225,37582,ANSALONE,Alexander Anthony,Australian Federation Party,CYA,CYA,8,0
+fed2022,fed-225,37582,ANSALONE,Alexander Anthony,Australian Federation Party,CYA,OTH,8,0
 fed2022,fed-225,36954,SMITH,Cameron,Liberal Democrats,LDP,LDP,9,0
 fed2022,fed-226,36547,BARKER,Neil,The Greens,GRN,GRN,1,0
 fed2022,fed-226,36054,McRAE,Paul Joseph,United Australia Party,UAPP,UAP,2,0
-fed2022,fed-226,37619,NEIL,Christopher,Australian Federation Party,CYA,CYA,3,0
+fed2022,fed-226,37619,NEIL,Christopher,Australian Federation Party,CYA,OTH,3,0
 fed2022,fed-226,37660,BRADBURY,Chris,Pauline Hanson's One Nation,ON,ONP,4,0
 fed2022,fed-226,36957,HERRON,John,Liberal Democrats,LDP,LDP,5,0
 fed2022,fed-226,36724,WELCH,Richard,Liberal,LP,LIB,6,0
@@ -279,7 +279,7 @@ fed2022,fed-228,37775,STRAGAN,Walter,Pauline Hanson's One Nation,ON,ONP,7,0
 fed2022,fed-228,36680,POON,Bruce,Animal Justice Party,AJP,AJP,8,0
 fed2022,fed-228,36661,BOLGER,Colleen,Victorian Socialists,VNS,VSP,9,0
 fed2022,fed-229,36453,OAKLEY,Naomi,Australian Labor Party,ALP,ALP,1,0
-fed2022,fed-229,37646,SABHLOK,Sanjeev,Australian Federation Party,CYA,CYA,2,0
+fed2022,fed-229,37646,SABHLOK,Sanjeev,Australian Federation Party,CYA,OTH,2,0
 fed2022,fed-229,36929,CHEESMAN,Greg,Liberal Democrats,LDP,LDP,3,0
 fed2022,fed-229,37631,HAYES,John,Pauline Hanson's One Nation,ON,ONP,4,0
 fed2022,fed-229,36733,WOLAHAN,Keith,Liberal,LP,LIB,5,1
@@ -289,7 +289,7 @@ fed2022,fed-323,36561,MORGAN,Mat,The Greens,GRN,GRN,1,0
 fed2022,fed-323,36737,BROADBENT,Russell,Liberal,LP,LIB,2,1
 fed2022,fed-323,36065,LEONARD,Deb,Independent,IND,IND,3,0
 fed2022,fed-323,37629,HICKEN,Allan,Pauline Hanson's One Nation,ON,ONP,4,0
-fed2022,fed-323,37637,WELSH,David Matthew,Australian Federation Party,CYA,CYA,5,0
+fed2022,fed-323,37637,WELSH,David Matthew,Australian Federation Party,CYA,OTH,5,0
 fed2022,fed-323,36455,O'DONNELL,Jessica,Australian Labor Party,ALP,ALP,6,0
 fed2022,fed-323,36914,EDWARDS,Meg,Liberal Democrats,LDP,LDP,7,0
 fed2022,fed-323,36039,McSHANE,Christine Ann,United Australia Party,UAPP,UAP,8,0
@@ -302,7 +302,7 @@ fed2022,fed-324,36026,PETERSON,Robert,United Australia Party,UAPP,UAP,6,0
 fed2022,fed-324,36565,CHRISTOE,Ian,The Greens,GRN,GRN,7,0
 fed2022,fed-324,36051,OTTO,Andrea,"FUSION: Science, Pirate, Secular, Climate Emergency",SOPA,FUS,8,0
 fed2022,fed-324,36739,BROOKS,Steve,Liberal,LP,LIB,9,0
-fed2022,fed-324,37764,TABONE,Eleonor,Australian Federation Party,CYA,CYA,10,0
+fed2022,fed-324,37764,TABONE,Eleonor,Australian Federation Party,CYA,OTH,10,0
 fed2022,fed-324,37571,PRIESTLY,Rob,Independent,IND,IND,11,0
 fed2022,fed-232,36567,PATERSON,Patchouli,The Greens,GRN,GRN,1,0
 fed2022,fed-232,37649,van BREE,Ursula,Pauline Hanson's One Nation,ON,ONP,2,0
@@ -322,8 +322,8 @@ fed2022,fed-233,36450,WILSON,Gilbert,Australian Labor Party,ALP,ALP,8,0
 fed2022,fed-234,36738,WRIGHT,Tom,Liberal,LP,LIB,1,0
 fed2022,fed-234,37747,TINDAL,Jill,Pauline Hanson's One Nation,ON,ONP,2,0
 fed2022,fed-234,36664,BLACK,Emma,Victorian Socialists,VNS,VSP,3,0
-fed2022,fed-234,37770,SERGI,Sam,Australian Federation Party,CYA,CYA,4,0
-fed2022,fed-234,36958,BOLTON,Sue,Socialist Alliance,SAL,SAP,5,0
+fed2022,fed-234,37770,SERGI,Sam,Australian Federation Party,CYA,OTH,4,0
+fed2022,fed-234,36958,BOLTON,Sue,Socialist Alliance,SAL,SAL,5,0
 fed2022,fed-234,36031,ZIVKOVIC,Irene,United Australia Party,UAPP,UAP,6,0
 fed2022,fed-234,36452,KHALIL,Peter,Australian Labor Party,ALP,ALP,7,1
 fed2022,fed-234,36686,HORSFALL,Leah,Animal Justice Party,AJP,AJP,8,0

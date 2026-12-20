@@ -29,6 +29,15 @@ def load(eid):
     c = json.load(gzip.open(os.path.join(ROOT, 'site/data/candidates.json.gz')))
     cands = {r[2]: dict(zip(c['cols'], r)) for r in c['rows'] if r[0] == eid}
     cards = json.load(open(os.path.join(ROOT, f'raw/htv/cards_{eid}.json')))['cards']
+    site_cards = os.path.join(ROOT, f'site/data/htv_{eid}.json')
+    if eid != 'vic2022' and os.path.exists(site_cards):
+        # 2026 on: the raw register leaves most owners blank; the site file (src.build_htv) assigns them
+        # from the first number on the card, so read the cleaned cards in the register's shape
+        cards = defaultdict(lambda: {'contests': {}})
+        for cid, cl in json.load(open(site_cards))['cards'].items():
+            for k, c in enumerate(cl):
+                cards[f"{c.get('reg')}|{cid}|{k}"]['contests'][cid] = {'status': 'complete', 'owner': c['owner'], 'order': c['order']}
+        cards = dict(cards)
     pf = json.load(open(os.path.join(ROOT, 'site/data/pref_flows.json')))
     W = pf['per_election'].get(eid, {}).get('weights', {})
     return rows, cands, cards, W
