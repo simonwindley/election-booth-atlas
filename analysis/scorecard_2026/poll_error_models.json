@@ -1,0 +1,332 @@
+{
+ "original": {
+  "ALP": {
+   "median": 24,
+   "p10": 14,
+   "p90": 35,
+   "p2_5": 10,
+   "p97_5": 40,
+   "actual": 3,
+   "actual_percentile": 0.0
+  },
+  "COAL": {
+   "median": 43,
+   "p10": 34,
+   "p90": 54,
+   "p2_5": 30,
+   "p97_5": 59,
+   "actual": 74,
+   "actual_percentile": 1.0
+  },
+  "GRN": {
+   "median": 7,
+   "p10": 5,
+   "p90": 10,
+   "p2_5": 4,
+   "p97_5": 13,
+   "actual": 9,
+   "actual_percentile": 0.859
+  },
+  "ONP": {
+   "median": 12,
+   "p10": 6,
+   "p90": 19,
+   "p2_5": 4,
+   "p97_5": 23,
+   "actual": 2,
+   "actual_percentile": 0.007
+  },
+  "IND": {
+   "median": 1,
+   "p10": 0,
+   "p90": 2,
+   "p2_5": 0,
+   "p97_5": 2,
+   "actual": 0,
+   "actual_percentile": 0.403
+  }
+ },
+ "_note": "Would a better statewide poll-error model have covered the 2026 result? The final-polls outlook (pre-election code,\nrules and flows as of commit bcd4b8ef) re-simulated under four error models, all fitted only on elections before 2026\n(data/analysis/poll_errors.json 'before_2026'):\n  original    independent normal errors, 2.5 pts per party (as published)\n  correlated  multivariate normal with the historical covariance of Labor, Coalition and Greens errors (One Nation 1.1 pts)\n  fat         the same covariance with Student-t tails (4 degrees of freedom)\n  fat_bias    fat, plus One Nation's consistent poll overstatement (-1.0 pt, from 3 federal elections) taken off\n  regional    fat_bias, plus a shared error for each upper-house region (sd from the 2018 and 2022 backtests: Labor 2.7,\n              Coalition 2.3, Greens 1.1 pts; One Nation, with no state history, as the Coalition)\n  regional_flows  regional, plus one shared tilt per simulation in how every non-Coalition party's voters rank the Liberal\n              against One Nation (logit sd 0.5: a judgement, wider than the Greens' 0.22 across 2019-2025, not a calibration)\n  regional_b96  regional, with One Nation's spread b = 0.96 as fitted on 2026 itself (hindsight: labelled as such)\nUsage: python3 tools/score_poll_error_model_2026.py prep | <model>     (prep caches the outlook's seats; writes analysis/scorecard_2026/poll_error_models.json)\n",
+ "correlated": {
+  "ALP": {
+   "median": 24,
+   "p10": 15,
+   "p90": 33,
+   "p2_5": 11,
+   "p97_5": 38,
+   "actual": 3,
+   "actual_percentile": 0.001
+  },
+  "COAL": {
+   "median": 44,
+   "p10": 35,
+   "p90": 53,
+   "p2_5": 32,
+   "p97_5": 58,
+   "actual": 74,
+   "actual_percentile": 1.0
+  },
+  "GRN": {
+   "median": 7,
+   "p10": 5,
+   "p90": 9,
+   "p2_5": 5,
+   "p97_5": 10,
+   "actual": 9,
+   "actual_percentile": 0.938
+  },
+  "ONP": {
+   "median": 12,
+   "p10": 8,
+   "p90": 16,
+   "p2_5": 6,
+   "p97_5": 19,
+   "actual": 2,
+   "actual_percentile": 0.0
+  },
+  "IND": {
+   "median": 1,
+   "p10": 0,
+   "p90": 2,
+   "p2_5": 0,
+   "p97_5": 2,
+   "actual": 0,
+   "actual_percentile": 0.401
+  }
+ },
+ "fat": {
+  "ALP": {
+   "median": 24,
+   "p10": 16,
+   "p90": 32,
+   "p2_5": 12,
+   "p97_5": 37,
+   "actual": 3,
+   "actual_percentile": 0.007
+  },
+  "COAL": {
+   "median": 44,
+   "p10": 36,
+   "p90": 52,
+   "p2_5": 32,
+   "p97_5": 58,
+   "actual": 74,
+   "actual_percentile": 0.999
+  },
+  "GRN": {
+   "median": 7,
+   "p10": 5,
+   "p90": 9,
+   "p2_5": 5,
+   "p97_5": 10,
+   "actual": 9,
+   "actual_percentile": 0.956
+  },
+  "ONP": {
+   "median": 12,
+   "p10": 8,
+   "p90": 17,
+   "p2_5": 6,
+   "p97_5": 19,
+   "actual": 2,
+   "actual_percentile": 0.003
+  },
+  "IND": {
+   "median": 1,
+   "p10": 0,
+   "p90": 2,
+   "p2_5": 0,
+   "p97_5": 2,
+   "actual": 0,
+   "actual_percentile": 0.408
+  }
+ },
+ "fat_bias": {
+  "ALP": {
+   "median": 25,
+   "p10": 17,
+   "p90": 34,
+   "p2_5": 12,
+   "p97_5": 39,
+   "actual": 3,
+   "actual_percentile": 0.006
+  },
+  "COAL": {
+   "median": 44,
+   "p10": 37,
+   "p90": 52,
+   "p2_5": 32,
+   "p97_5": 57,
+   "actual": 74,
+   "actual_percentile": 0.999
+  },
+  "GRN": {
+   "median": 7,
+   "p10": 5,
+   "p90": 9,
+   "p2_5": 5,
+   "p97_5": 10,
+   "actual": 9,
+   "actual_percentile": 0.948
+  },
+  "ONP": {
+   "median": 11,
+   "p10": 7,
+   "p90": 15,
+   "p2_5": 5,
+   "p97_5": 17,
+   "actual": 2,
+   "actual_percentile": 0.005
+  },
+  "IND": {
+   "median": 1,
+   "p10": 0,
+   "p90": 2,
+   "p2_5": 0,
+   "p97_5": 2,
+   "actual": 0,
+   "actual_percentile": 0.393
+  }
+ },
+ "regional": {
+  "ALP": {
+   "median": 25,
+   "p10": 17,
+   "p90": 33,
+   "p2_5": 12,
+   "p97_5": 40,
+   "actual": 3,
+   "actual_percentile": 0.002
+  },
+  "COAL": {
+   "median": 44,
+   "p10": 36,
+   "p90": 52,
+   "p2_5": 30,
+   "p97_5": 58,
+   "actual": 74,
+   "actual_percentile": 0.998
+  },
+  "GRN": {
+   "median": 7,
+   "p10": 5,
+   "p90": 9,
+   "p2_5": 5,
+   "p97_5": 10,
+   "actual": 9,
+   "actual_percentile": 0.926
+  },
+  "ONP": {
+   "median": 11,
+   "p10": 7,
+   "p90": 15,
+   "p2_5": 5,
+   "p97_5": 18,
+   "actual": 2,
+   "actual_percentile": 0.003
+  },
+  "IND": {
+   "median": 1,
+   "p10": 0,
+   "p90": 2,
+   "p2_5": 0,
+   "p97_5": 2,
+   "actual": 0,
+   "actual_percentile": 0.398
+  }
+ },
+ "regional_b96": {
+  "ALP": {
+   "median": 26,
+   "p10": 17,
+   "p90": 34,
+   "p2_5": 13,
+   "p97_5": 39,
+   "actual": 3,
+   "actual_percentile": 0.002
+  },
+  "COAL": {
+   "median": 40,
+   "p10": 32,
+   "p90": 48,
+   "p2_5": 28,
+   "p97_5": 53,
+   "actual": 74,
+   "actual_percentile": 1.0
+  },
+  "GRN": {
+   "median": 7,
+   "p10": 5,
+   "p90": 9,
+   "p2_5": 5,
+   "p97_5": 11,
+   "actual": 9,
+   "actual_percentile": 0.922
+  },
+  "ONP": {
+   "median": 14,
+   "p10": 10,
+   "p90": 19,
+   "p2_5": 8,
+   "p97_5": 22,
+   "actual": 2,
+   "actual_percentile": 0.0
+  },
+  "IND": {
+   "median": 1,
+   "p10": 0,
+   "p90": 2,
+   "p2_5": 0,
+   "p97_5": 2,
+   "actual": 0,
+   "actual_percentile": 0.462
+  }
+ },
+ "regional_flows": {
+  "ALP": {
+   "median": 23,
+   "p10": 13,
+   "p90": 33,
+   "p2_5": 9,
+   "p97_5": 38,
+   "actual": 3,
+   "actual_percentile": 0.003
+  },
+  "COAL": {
+   "median": 43,
+   "p10": 34,
+   "p90": 52,
+   "p2_5": 30,
+   "p97_5": 58,
+   "actual": 74,
+   "actual_percentile": 1.0
+  },
+  "GRN": {
+   "median": 7,
+   "p10": 5,
+   "p90": 9,
+   "p2_5": 5,
+   "p97_5": 11,
+   "actual": 9,
+   "actual_percentile": 0.93
+  },
+  "ONP": {
+   "median": 12,
+   "p10": 6,
+   "p90": 23,
+   "p2_5": 4,
+   "p97_5": 31,
+   "actual": 2,
+   "actual_percentile": 0.004
+  },
+  "IND": {
+   "median": 1,
+   "p10": 0,
+   "p90": 2,
+   "p2_5": 0,
+   "p97_5": 2,
+   "actual": 0,
+   "actual_percentile": 0.403
+  }
+ }
+}

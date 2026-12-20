@@ -246,6 +246,11 @@ def backtest(c, P, lam, flows):
         pp0, pp1 = two_party(c, t0, t1)
         sw = float(np.mean([pp1[s] - pp0[s] for s in pp1 if s in pp0])) if pp1 else 0.0
         tally = defaultdict(int); misses = []
+        onp_place = None
+        if S0.get('ONP', 0) < 0.01 and S1.get('ONP', 0) > 0.05 and t1 == 'vic2026':
+            # One Nation from 0.3% to 20%: its 2025 Senate map (known before the election), spread with the outlook's b
+            votes = {s_: sum(b_.values()) for s_, (a_, b_) in seats.items()}
+            onp_place = onp_seat_shares(onp_geo(), votes, S1['ONP'], ONP_COMPRESS)
         for s, (a, b) in seats.items():
             if s not in win:
                 continue
@@ -255,6 +260,8 @@ def backtest(c, P, lam, flows):
             base = drop_ind(shares(a, g7), keep)
             for adj in (False, True):
                 pr = project(base, S0, S1, lam)
+                if onp_place and s in onp_place:   # a party surging from almost nothing: placed from its Senate map, not its own base
+                    o = onp_place[s]; pr = {k: v * (1 - o) for k, v in pr.items() if k != 'ONP'}; t_ = sum(pr.values()); pr = {k: v / t_ * (1 - o) for k, v in pr.items()}; pr['ONP'] = o
                 if adj:
                     pr = member_adjust(pr, mp, cat, eff)
                 f1, f2, m = count(pr, W)

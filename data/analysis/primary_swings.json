@@ -199,25 +199,15 @@
    ]
   },
   "vic2018->vic2022": {
-   "primaries": 71,
+   "primaries": 74,
    "two_party": 73,
-   "primaries_member": 71,
+   "primaries_member": 75,
    "two_party_member": 74,
-   "actual_primaries": 83,
+   "actual_primaries": 81,
    "seats": 87,
    "misses": [
     {
-     "seat": "Ashwood",
-     "projected": "COAL",
-     "actual": "ALP"
-    },
-    {
      "seat": "Bass",
-     "projected": "COAL",
-     "actual": "ALP"
-    },
-    {
-     "seat": "Bayswater",
      "projected": "COAL",
      "actual": "ALP"
     },
@@ -227,14 +217,9 @@
      "actual": "COAL"
     },
     {
-     "seat": "Glen Waverley",
-     "projected": "COAL",
-     "actual": "ALP"
-    },
-    {
-     "seat": "Hastings",
-     "projected": "COAL",
-     "actual": "ALP"
+     "seat": "Berwick",
+     "projected": "ALP",
+     "actual": "COAL"
     },
     {
      "seat": "Hawthorn",
@@ -257,19 +242,14 @@
      "actual": "COAL"
     },
     {
-     "seat": "Pakenham",
-     "projected": "COAL",
-     "actual": "ALP"
+     "seat": "Prahran",
+     "projected": "ALP",
+     "actual": "GRN"
     },
     {
      "seat": "Richmond",
      "projected": "ALP",
      "actual": "GRN"
-    },
-    {
-     "seat": "Ringwood",
-     "projected": "COAL",
-     "actual": "ALP"
     },
     {
      "seat": "Ripon",
@@ -289,9 +269,9 @@
    ]
   },
   "vic2022->vic2026": {
-   "primaries": 53,
+   "primaries": 72,
    "two_party": 68,
-   "primaries_member": 56,
+   "primaries_member": 73,
    "two_party_member": 68,
    "actual_primaries": 73,
    "actual_primaries_election_night_flows": 82,
@@ -303,64 +283,19 @@
      "actual": "COAL"
     },
     {
-     "seat": "Bendigo East",
-     "projected": "ALP",
-     "actual": "COAL"
-    },
-    {
-     "seat": "Bendigo West",
-     "projected": "ALP",
+     "seat": "Bass",
+     "projected": "ONP",
      "actual": "COAL"
     },
     {
      "seat": "Broadmeadows",
-     "projected": "ALP",
+     "projected": "COAL",
      "actual": "GRN"
-    },
-    {
-     "seat": "Bundoora",
-     "projected": "ALP",
-     "actual": "COAL"
-    },
-    {
-     "seat": "Carrum",
-     "projected": "ALP",
-     "actual": "COAL"
-    },
-    {
-     "seat": "Clarinda",
-     "projected": "ALP",
-     "actual": "COAL"
-    },
-    {
-     "seat": "Cranbourne",
-     "projected": "ALP",
-     "actual": "COAL"
-    },
-    {
-     "seat": "Essendon",
-     "projected": "ALP",
-     "actual": "COAL"
     },
     {
      "seat": "Eureka",
      "projected": "COAL",
      "actual": "ONP"
-    },
-    {
-     "seat": "Frankston",
-     "projected": "ALP",
-     "actual": "COAL"
-    },
-    {
-     "seat": "Geelong",
-     "projected": "ALP",
-     "actual": "COAL"
-    },
-    {
-     "seat": "Greenvale",
-     "projected": "ALP",
-     "actual": "COAL"
     },
     {
      "seat": "Ivanhoe",
@@ -373,28 +308,13 @@
      "actual": "COAL"
     },
     {
-     "seat": "Kororoit",
-     "projected": "ALP",
-     "actual": "COAL"
-    },
-    {
-     "seat": "Lara",
-     "projected": "ALP",
-     "actual": "ONP"
-    },
-    {
      "seat": "Melton",
-     "projected": "ALP",
+     "projected": "ONP",
      "actual": "COAL"
     },
     {
-     "seat": "Mill Park",
-     "projected": "ALP",
-     "actual": "COAL"
-    },
-    {
-     "seat": "Monbulk",
-     "projected": "ALP",
+     "seat": "Morwell",
+     "projected": "ONP",
      "actual": "COAL"
     },
     {
@@ -403,22 +323,7 @@
      "actual": "COAL"
     },
     {
-     "seat": "Narre Warren North",
-     "projected": "ALP",
-     "actual": "COAL"
-    },
-    {
-     "seat": "Narre Warren South",
-     "projected": "ALP",
-     "actual": "COAL"
-    },
-    {
      "seat": "Oakleigh",
-     "projected": "ALP",
-     "actual": "COAL"
-    },
-    {
-     "seat": "Point Cook",
      "projected": "ALP",
      "actual": "COAL"
     },
@@ -433,28 +338,18 @@
      "actual": "GRN"
     },
     {
-     "seat": "Tarneit",
-     "projected": "ALP",
+     "seat": "Ripon",
+     "projected": "ONP",
      "actual": "COAL"
     },
     {
-     "seat": "Thomastown",
-     "projected": "ALP",
-     "actual": "COAL"
-    },
-    {
-     "seat": "Wendouree",
-     "projected": "ALP",
-     "actual": "COAL"
-    },
-    {
-     "seat": "Werribee",
-     "projected": "ALP",
-     "actual": "COAL"
+     "seat": "St Albans",
+     "projected": "COAL",
+     "actual": "ALP"
     },
     {
      "seat": "Williamstown",
-     "projected": "ALP",
+     "projected": "COAL",
      "actual": "GRN"
     }
    ]
@@ -510,11 +405,11 @@
    ]
   },
   "total": {
-   "primaries": 273,
+   "primaries": 295,
    "two_party": 282,
-   "primaries_member": 276,
+   "primaries_member": 297,
    "two_party_member": 282,
-   "actual_primaries": 311,
+   "actual_primaries": 309,
    "seats": 340
   }
  },
@@ -3046,5 +2941,5 @@
   ]
  },
  "outlook_2026_generated": "2026-11-29",
- "generated": "2026-12-19"
+ "generated": "2026-12-20"
 }

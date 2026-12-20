@@ -1,0 +1,30 @@
+{
+ "_about": "Final-week published polls (primary vote, %) and the result, for calibrating statewide poll error. Polls ending in the 7 days before polling day (Victoria 2014: 5 days; long-window and exit polls excluded; polls reporting an undecided share excluded). Transcribed 20 Dec 2026 from the Wikipedia polling tables (pages below); Victorian results checked against data/elections.sqlite; federal results are national (AEC, as in the Wikipedia tables); 2026 polls from site/data/polls_vic2026.json.",
+ "sources": {
+  "vic2014": "https://en.wikipedia.org/wiki/2014_Victorian_state_election", "vic2018": "https://en.wikipedia.org/wiki/2018_Victorian_state_election", "vic2022": "https://en.wikipedia.org/wiki/2022_Victorian_state_election",
+  "fed2016": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_2016_Australian_federal_election", "fed2019": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_2019_Australian_federal_election",
+  "fed2022": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election", "fed2025": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election", "vic2026": "site/data/polls_vic2026.json"},
+ "elections": {
+  "vic2014": {"result": {"ALP": 38.1, "COAL": 42.0, "GRN": 11.48}, "polls": [
+    ["Ipsos", {"ALP": 35, "COAL": 42, "GRN": 15}], ["Newspoll", {"ALP": 39, "COAL": 40, "GRN": 12}], ["ReachTEL", {"ALP": 38.3, "COAL": 39.7, "GRN": 13.5}],
+    ["Roy Morgan", {"ALP": 36, "COAL": 44, "GRN": 13.5}], ["Galaxy", {"ALP": 39, "COAL": 40, "GRN": 13}]]},
+  "vic2018": {"result": {"ALP": 42.86, "COAL": 35.19, "GRN": 10.71}, "polls": [
+    ["Roy Morgan", {"ALP": 39, "COAL": 33, "GRN": 13}], ["Newspoll", {"ALP": 41, "COAL": 40, "GRN": 11}], ["uComms/ReachTEL", {"ALP": 38.7, "COAL": 35.9, "GRN": 10.4}], ["YouGov", {"ALP": 40, "COAL": 40, "GRN": 11}]]},
+  "vic2022": {"result": {"ALP": 37.03, "COAL": 34.54, "GRN": 11.5}, "polls": [
+    ["Newspoll", {"ALP": 38, "COAL": 35, "GRN": 12}], ["Roy Morgan", {"ALP": 38, "COAL": 32.5, "GRN": 12.5}], ["Resolve Strategic", {"ALP": 36.2, "COAL": 35.8, "GRN": 10.1}]]},
+  "vic2026": {"result": {"ALP": 17.93, "COAL": 35.46, "GRN": 15.03, "ONP": 20.47}, "polls": [
+    ["Roy Morgan", {"ALP": 22.5, "COAL": 31, "GRN": 13, "ONP": 20}], ["RedBridge/Accent", {"ALP": 22, "COAL": 33, "GRN": 15, "ONP": 23}], ["Lighthouse/GIC", {"ALP": 22, "COAL": 28, "GRN": 15, "ONP": 26}],
+    ["Resolve", {"ALP": 20, "COAL": 31, "GRN": 13, "ONP": 25}], ["YouGov", {"ALP": 20, "COAL": 31, "GRN": 16, "ONP": 21}], ["Newspoll", {"ALP": 20, "COAL": 33, "GRN": 17, "ONP": 18}],
+    ["DemosAU", {"ALP": 19, "COAL": 34, "GRN": 16, "ONP": 16}], ["Freshwater", {"ALP": 21, "COAL": 34, "GRN": 15, "ONP": 23}]]},
+  "fed2016": {"result": {"ALP": 34.7, "COAL": 42.0, "GRN": 10.2}, "polls": [
+    ["Newspoll", {"ALP": 35, "COAL": 42, "GRN": 10}], ["ReachTEL", {"ALP": 34.6, "COAL": 42.8, "GRN": 10.7}], ["Essential", {"ALP": 34.5, "COAL": 42.5, "GRN": 11.5}], ["Galaxy", {"ALP": 36, "COAL": 43, "GRN": 10}], ["Ipsos", {"ALP": 33, "COAL": 40, "GRN": 13}]]},
+  "fed2019": {"result": {"ALP": 33.34, "COAL": 41.44, "GRN": 10.4, "ONP": 3.08}, "polls": [
+    ["Newspoll", {"ALP": 37, "COAL": 38, "GRN": 9, "ONP": 3}], ["YouGov-Galaxy", {"ALP": 37, "COAL": 39, "GRN": 9, "ONP": 3}], ["Ipsos", {"ALP": 33, "COAL": 39, "GRN": 13, "ONP": 4}],
+    ["Essential", {"ALP": 36.2, "COAL": 38.5, "GRN": 9.1, "ONP": 6.6}], ["Roy Morgan", {"ALP": 35.5, "COAL": 38.5, "GRN": 10, "ONP": 4}]]},
+  "fed2022": {"result": {"ALP": 32.6, "COAL": 35.7, "GRN": 12.2, "ONP": 5.0}, "polls": [
+    ["Newspoll-YouGov", {"ALP": 36, "COAL": 35, "GRN": 12, "ONP": 5}], ["Ipsos", {"ALP": 36, "COAL": 35, "GRN": 13, "ONP": 5}], ["Resolve Strategic", {"ALP": 31.3, "COAL": 34.4, "GRN": 13.5, "ONP": 5.8}]]},
+  "fed2025": {"result": {"ALP": 34.6, "COAL": 31.8, "GRN": 12.2, "ONP": 6.4}, "polls": [
+    ["Roy Morgan", {"ALP": 33, "COAL": 34.5, "GRN": 13.5, "ONP": 6.5}], ["Freshwater Strategy", {"ALP": 33, "COAL": 37, "GRN": 12, "ONP": 8}], ["Newspoll", {"ALP": 33, "COAL": 34, "GRN": 13, "ONP": 8}],
+    ["YouGov", {"ALP": 31.1, "COAL": 31.4, "GRN": 14.6, "ONP": 8.5}], ["DemosAU", {"ALP": 31, "COAL": 33, "GRN": 12, "ONP": 9}]]}
+ }
+}

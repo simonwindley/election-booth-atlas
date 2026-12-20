@@ -493,7 +493,7 @@
     "member_outlook_2026"
    ],
    "question": "What do primary-vote swings tell us seat by seat? Uniform or proportional swings for Labor, Coalition, Greens and others; where minor-party surges land; seats projected from primaries through preference flows instead of a two-party swing.",
-   "headline": "2026 added (19 Dec). Backtest given perfect statewide polls, 2022->2026: primaries 53/88 v uniform two-party 68/88 (up to 2025: 220 v 214). Given each seat's true 2026 primaries the count calls 73 (82 with the election-night flows): the miss was seat-level placement (One Nation 4 candidates in 2022 -> 88; 0.3% -> 20.5%), not preferences. The 2026 outlook is kept as published (outlook_2026_generated).",
+   "headline": "2026 added (19-20 Dec). Backtest given perfect statewide polls, 2022->2026: 72/88 with One Nation placed from its 2025 Senate map (53 without), against a uniform two-party swing's 68; all elections 295 v 282. Given each seat's true primaries the count calls 73 (82 with the election-night flows). The 2026 outlook is kept as published.",
    "triggers": [
     "polls_2026",
     "nominations_2026",
@@ -1140,6 +1140,29 @@
    "triggers": [
     "results_2026"
    ]
+  },
+  {
+   "id": "poll_error",
+   "group": "Models",
+   "status": "done (20 Dec 2026)",
+   "question": "How big is statewide poll error, how do party errors move together, and would a better error model have covered 2026?",
+   "run": [
+    "python3 -m src.poll_errors",
+    "python3 tools/score_poll_error_model_2026.py prep",
+    "python3 tools/score_poll_error_model_2026.py original|correlated|fat|fat_bias|regional|regional_flows|regional_b96"
+   ],
+   "inputs": [
+    "raw/polls/final_polls_history.json"
+   ],
+   "outputs": [
+    "data/analysis/poll_errors.json",
+    "analysis/scorecard_2026/poll_error_models.json"
+   ],
+   "headline": "Final-week poll error, Victoria 2014-2026 and federal 2016-2025: Labor rms 2.1, Coalition 2.0, Greens 0.9 pts; Labor and Coalition errors move against each other (corr -0.93); polls overstated One Nation by about 1 pt in all four elections it was polled. 2026's Labor-minus-Coalition miss (6.5) was about 1.9x the usual. No error model fitted before 2026 covers the Coalition's 74 seats (always above the 99.8th percentile): given perfect statewide numbers the outlook still had the Coalition 6 seats short. The misses were structural: One Nation's surge spread in proportion to its Senate map (b 0.96 in 2026 v 0.67 assumed from other states), Labor and Greens voters put One Nation last far more than any past count (Greens 79% to the Liberal, about 3 sd above 2019-2025), and seat errors cluster by region (half of One Nation's seat error, a third of the Coalition's).",
+   "triggers": [
+    "results_next"
+   ],
+   "next": "Next model: correlated (t-tailed) statewide errors from poll_errors.json, One Nation poll bias -1 pt, region-level errors (sd ~2.5 pts), uncertainty in the One Nation spread b (0.6-1.0) and in progressive voters' Liberal-v-One Nation ranking."
   }
  ]
 }

@@ -1,0 +1,267 @@
+{
+ "by_election": {
+  "fed2016": {
+   "n_polls": 5,
+   "poll_avg": {
+    "ALP": 34.62,
+    "COAL": 42.06,
+    "GRN": 11.04
+   },
+   "result": {
+    "ALP": 34.7,
+    "COAL": 42.0,
+    "GRN": 10.2
+   },
+   "error": {
+    "ALP": -0.08,
+    "COAL": 0.06,
+    "GRN": 0.84
+   }
+  },
+  "fed2019": {
+   "n_polls": 5,
+   "poll_avg": {
+    "ALP": 35.74,
+    "COAL": 38.6,
+    "GRN": 10.02,
+    "ONP": 4.12
+   },
+   "result": {
+    "ALP": 33.34,
+    "COAL": 41.44,
+    "GRN": 10.4,
+    "ONP": 3.08
+   },
+   "error": {
+    "ALP": 2.4,
+    "COAL": -2.84,
+    "GRN": -0.38,
+    "ONP": 1.04
+   }
+  },
+  "fed2022": {
+   "n_polls": 3,
+   "poll_avg": {
+    "ALP": 34.43,
+    "COAL": 34.8,
+    "GRN": 12.83,
+    "ONP": 5.27
+   },
+   "result": {
+    "ALP": 32.6,
+    "COAL": 35.7,
+    "GRN": 12.2,
+    "ONP": 5.0
+   },
+   "error": {
+    "ALP": 1.83,
+    "COAL": -0.9,
+    "GRN": 0.63,
+    "ONP": 0.27
+   }
+  },
+  "fed2025": {
+   "n_polls": 5,
+   "poll_avg": {
+    "ALP": 32.22,
+    "COAL": 33.98,
+    "GRN": 13.02,
+    "ONP": 8.0
+   },
+   "result": {
+    "ALP": 34.6,
+    "COAL": 31.8,
+    "GRN": 12.2,
+    "ONP": 6.4
+   },
+   "error": {
+    "ALP": -2.38,
+    "COAL": 2.18,
+    "GRN": 0.82,
+    "ONP": 1.6
+   }
+  },
+  "vic2014": {
+   "n_polls": 5,
+   "poll_avg": {
+    "ALP": 37.46,
+    "COAL": 41.14,
+    "GRN": 13.4
+   },
+   "result": {
+    "ALP": 38.1,
+    "COAL": 42.0,
+    "GRN": 11.48
+   },
+   "error": {
+    "ALP": -0.64,
+    "COAL": -0.86,
+    "GRN": 1.92
+   }
+  },
+  "vic2018": {
+   "n_polls": 4,
+   "poll_avg": {
+    "ALP": 39.67,
+    "COAL": 37.23,
+    "GRN": 11.35
+   },
+   "result": {
+    "ALP": 42.86,
+    "COAL": 35.19,
+    "GRN": 10.71
+   },
+   "error": {
+    "ALP": -3.19,
+    "COAL": 2.04,
+    "GRN": 0.64
+   }
+  },
+  "vic2022": {
+   "n_polls": 3,
+   "poll_avg": {
+    "ALP": 37.4,
+    "COAL": 34.43,
+    "GRN": 11.53
+   },
+   "result": {
+    "ALP": 37.03,
+    "COAL": 34.54,
+    "GRN": 11.5
+   },
+   "error": {
+    "ALP": 0.37,
+    "COAL": -0.11,
+    "GRN": 0.03
+   }
+  },
+  "vic2026": {
+   "n_polls": 8,
+   "poll_avg": {
+    "ALP": 20.81,
+    "COAL": 31.88,
+    "GRN": 15.0,
+    "ONP": 21.5
+   },
+   "result": {
+    "ALP": 17.93,
+    "COAL": 35.46,
+    "GRN": 15.03,
+    "ONP": 20.47
+   },
+   "error": {
+    "ALP": 2.88,
+    "COAL": -3.59,
+    "GRN": -0.03,
+    "ONP": 1.03
+   }
+  }
+ },
+ "all": {
+  "elections": [
+   "fed2016",
+   "fed2019",
+   "fed2022",
+   "fed2025",
+   "vic2014",
+   "vic2018",
+   "vic2022",
+   "vic2026"
+  ],
+  "bias": {
+   "ALP": 0.15,
+   "COAL": -0.5,
+   "GRN": 0.56
+  },
+  "rms": {
+   "ALP": 2.06,
+   "COAL": 1.98,
+   "GRN": 0.87
+  },
+  "corr_ALP_COAL": -0.93,
+  "rms_ALP_minus_COAL": 3.96,
+  "cov": [
+   [
+    4.22,
+    -3.75,
+    -0.64
+   ],
+   [
+    -3.75,
+    3.93,
+    0.26
+   ],
+   [
+    -0.64,
+    0.26,
+    0.75
+   ]
+  ]
+ },
+ "before_2026": {
+  "elections": [
+   "fed2016",
+   "fed2019",
+   "fed2022",
+   "fed2025",
+   "vic2014",
+   "vic2018",
+   "vic2022"
+  ],
+  "bias": {
+   "ALP": -0.24,
+   "COAL": -0.06,
+   "GRN": 0.64
+  },
+  "rms": {
+   "ALP": 1.91,
+   "COAL": 1.63,
+   "GRN": 0.93
+  },
+  "corr_ALP_COAL": -0.92,
+  "rms_ALP_minus_COAL": 3.45,
+  "cov": [
+   [
+    3.64,
+    -2.81,
+    -0.72
+   ],
+   [
+    -2.81,
+    2.65,
+    0.29
+   ],
+   [
+    -0.72,
+    0.29,
+    0.86
+   ]
+  ]
+ },
+ "onp": {
+  "elections": [
+   "fed2019",
+   "fed2022",
+   "fed2025",
+   "vic2026"
+  ],
+  "errors": [
+   1.04,
+   0.27,
+   1.6,
+   1.03
+  ],
+  "bias": 0.99,
+  "rms": 1.09
+ },
+ "outlook_assumed": {
+  "sd_per_party": 2.5,
+  "independent": true,
+  "implied_rms_ALP_minus_COAL": 3.54
+ },
+ "order": [
+  "ALP",
+  "COAL",
+  "GRN"
+ ]
+}
